@@ -209,8 +209,8 @@ a { color: inherit; }
     display: flex;
     flex-wrap: wrap;
     min-height: 0;
-    padding: .6rem 1.25rem .65rem;
-    gap: .6rem .75rem;
+    padding: .55rem 1.25rem .6rem;
+    gap: .55rem .75rem;
   }
 
   .topbar__actions { margin-inline-start: auto; }
@@ -223,27 +223,37 @@ a { color: inherit; }
 
   .topbar__nav a {
     flex: 1 1 0;
-    padding-block: .45rem;
+    min-width: 0;
+    padding: .44rem .5rem;
+    font-size: .84375rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }
 
 @media (max-width: 480px) {
-  .topbar__inner { padding-inline: 1rem; }
-
-  .topbar__logo img { width: 84px; }
-
-  .lang-select {
-    max-width: 6.5rem;
-    font-size: .8125rem;
-    padding-inline: 1.7rem 1.45rem;
+  .topbar__inner {
+    padding-inline: 1rem;
+    gap: .5rem;
   }
 
-  .lang-picker__icon { inset-inline-start: .55rem; }
-  .lang-picker__chevron { inset-inline-end: .45rem; }
+  .topbar__logo img { width: 78px; }
+  .topbar__actions { gap: .4rem; }
+
+  .lang-select {
+    max-width: 5.75rem;
+    height: 2rem;
+    font-size: .78125rem;
+    padding-inline: 1.55rem 1.35rem;
+  }
+
+  .lang-picker__icon { inset-inline-start: .5rem; }
+  .lang-picker__chevron { inset-inline-end: .4rem; }
 
   .topbar__cta {
-    padding-inline: .8rem;
-    font-size: .8125rem;
+    height: 2rem;
+    padding-inline: .72rem;
+    font-size: .78125rem;
   }
 }
 
@@ -308,7 +318,7 @@ a { color: inherit; }
 
 h1 {
   margin: 0;
-  font-size: clamp(2rem, 5.2vw, 2.625rem);
+  font-size: clamp(1.75rem, 5.5vw, 2.625rem);
   line-height: 1.18;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -391,7 +401,7 @@ blockquote {
 
 .article blockquote p {
   margin: 0;
-  font-size: clamp(1.5rem, 3.4vw, 1.875rem);
+  font-size: clamp(1.25rem, 4vw, 1.875rem);
   line-height: 1.4;
   letter-spacing: -0.01em;
   color: var(--muted);
@@ -585,21 +595,17 @@ hr::before {
 }
 
 .dir-tabs {
-  display: inline-flex;
+  display: flex;
   flex-wrap: wrap;
-  gap: 2px;
-  padding: 3px;
-  border-radius: 999px;
-  background: var(--line);
-  border: 1px solid var(--line-strong);
+  gap: .45rem;
 }
 
 .dir-tab {
   appearance: none;
-  border: 0;
-  padding: .42rem .95rem;
+  padding: .46rem 1rem;
   border-radius: 999px;
-  background: transparent;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
   color: var(--muted);
   font-family: inherit;
   font-size: .875rem;
@@ -607,16 +613,19 @@ hr::before {
   line-height: 1.2;
   cursor: pointer;
   white-space: nowrap;
-  transition: color .15s ease, background .15s ease;
+  transition: color .15s ease, background .15s ease, border-color .15s ease;
 }
 
-.dir-tab:hover { color: var(--text); }
+.dir-tab:hover {
+  color: var(--text);
+  border-color: var(--muted);
+}
 
 .dir-tab[aria-pressed="true"] {
-  background: var(--bg);
-  color: var(--text);
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border-color: var(--btn-bg);
   font-weight: 600;
-  box-shadow: var(--pill-shadow);
 }
 
 .dir-search {
@@ -928,8 +937,15 @@ hr::before {
   }
 }
 
+@media (max-width: 760px) {
+  .dir-controls,
+  .dir-panel__head h2,
+  #impara { scroll-margin-top: 7.25rem; }
+}
+
 @media (max-width: 640px) {
-  .directory { padding-inline: 1.1rem; }
+  .article,
+  .directory { padding-inline: 1.15rem; }
 
   .compare-grid,
   .bento-grid--general {
@@ -941,9 +957,6 @@ hr::before {
     align-items: stretch;
   }
 
-  .dir-tabs { width: 100%; }
-  .dir-tab { flex: 1 1 auto; text-align: center; }
-
   .dir-search { max-width: none; }
 
   .featured-card {
@@ -953,6 +966,18 @@ hr::before {
 }
 
 @media (max-width: 480px) {
+  .article,
+  .directory { padding-inline: 1rem; }
+
+  blockquote { margin: 2.25rem 0; }
+
+  .dir-tab {
+    padding: .44rem .85rem;
+    font-size: .84375rem;
+    white-space: normal;
+    text-align: center;
+  }
+
   .bento-grid--regions { grid-template-columns: 1fr; }
 }
 
@@ -1121,6 +1146,11 @@ hr::before {
   .common-grid,
   .bento-grid--topics { grid-template-columns: 1fr; }
   .rule-card { padding: 1.15rem 1.2rem; }
+  .rules-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.2rem;
+  }
 }
 
 /* 8. Footer --------------------------------------------------------------- */
