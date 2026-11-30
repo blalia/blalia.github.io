@@ -470,7 +470,6 @@ hr::before {
 }
 
 .directory__head {
-  max-width: 44rem;
   margin-block-end: 2rem;
 }
 
@@ -664,7 +663,6 @@ hr::before {
 
 .dir-panel__head {
   margin-block-end: 1.75rem;
-  max-width: 44rem;
 }
 
 .dir-panel__head h2 {
@@ -709,7 +707,7 @@ hr::before {
 .group-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: .55rem;
   padding: 1.15rem 1.25rem;
   border-radius: 14px;
