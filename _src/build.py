@@ -3,8 +3,9 @@
 
 Legge i template HTML in _src/templates/ e i dati in _src/data/, generando:
 - lang.js (selettore lingua + banner di suggerimento multipagina)
-- 103 pagine Panoramica (index.html + <iso3>/index.html)
+- 103 pagine Home (index.html + <iso3>/index.html)
 - 103 pagine Gruppi (gruppi/index.html + <iso3>/gruppi/index.html)
+- 103 pagine Regole (regole/index.html + <iso3>/regole/index.html)
 """
 
 import html
@@ -27,6 +28,7 @@ TPL_TOPBAR = (TEMPLATES_DIR / "topbar.html").read_text(encoding="utf-8").rstrip(
 TPL_FOOTER = (TEMPLATES_DIR / "footer.html").read_text(encoding="utf-8").rstrip("\n")
 TPL_HOME = (TEMPLATES_DIR / "home.html").read_text(encoding="utf-8")
 TPL_GROUPS = (TEMPLATES_DIR / "groups.html").read_text(encoding="utf-8")
+TPL_RULES = (TEMPLATES_DIR / "rules.html").read_text(encoding="utf-8")
 
 ITALIAN_LANG = {
     "native": "Italiano",
@@ -85,6 +87,25 @@ def render_rules_link(s: str, is_rtl: bool) -> str:
     dir_attr = ' dir="ltr"' if is_rtl else ""
     rules_a = f'<a href="https://t.me/RegoleGruppi"{dir_attr}>@RegoleGruppi</a>'
     return esc_text(s).replace("{rules_link}", rules_a)
+
+
+def render_contact_and_admin(s: str, is_rtl: bool) -> str:
+    dir_attr = ' dir="ltr"' if is_rtl else ""
+    contact_a = f'<a href="https://t.me/ParlaConBlalia"{dir_attr}>@ParlaConBlalia</a>'
+    admin_code = f'<code class="inline-code"{dir_attr}>@admin</code>'
+    return (
+        esc_text(s)
+        .replace("{contact_link}", contact_a)
+        .replace("{admin_tag}", admin_code)
+    )
+
+
+def render_privacy_link(s: str) -> str:
+    return (
+        esc_text(s)
+        .replace("{privacy_link_open}", '<a href="tg://settings/privacy">')
+        .replace("{privacy_link_close}", "</a>")
+    )
 
 
 def render_footer_links(s: str, is_rtl: bool) -> str:
@@ -290,6 +311,7 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
     is_rtl = lang["dir"] == "rtl"
     home = loc["home"]
     groups = loc["groups"]
+    rules = loc["rules"]
     ui = loc["ui"]
 
     if active_page == "home":
@@ -298,15 +320,24 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         og_desc = home["og_description"]
         og_type = "article"
         extra_scripts = ""
-    else:
+        home_href, groups_href, rules_href = "./", "gruppi/", "regole/"
+        cta_href = "gruppi/"
+    elif active_page == "groups":
         title = groups["groups_title"]
         meta_desc = groups["groups_meta_description"]
         og_desc = groups["groups_og_description"]
         og_type = "website"
         extra_scripts = f'\n<script src="{root_prefix}groups.js" defer></script>'
-
-    overview_href = "./" if active_page == "home" else "../"
-    groups_href = "gruppi/" if active_page == "home" else "./"
+        home_href, groups_href, rules_href = "../", "./", "../regole/"
+        cta_href = "https://t.me/Gruppi"
+    else:
+        title = rules["rules_title"]
+        meta_desc = rules["rules_meta_description"]
+        og_desc = rules["rules_og_description"]
+        og_type = "article"
+        extra_scripts = f'\n<script src="{root_prefix}rules.js" defer></script>'
+        home_href, groups_href, rules_href = "../", "../gruppi/", "./"
+        cta_href = "../gruppi/"
 
     head_html = render_template(TPL_HEAD, {
         "title": esc_text(title),
@@ -322,25 +353,30 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         "logo_href": root_prefix if root_prefix else "./",
         "root_prefix": root_prefix,
         "nav_label": esc_attr(groups["nav_label"]),
-        "overview_href": overview_href,
-        "overview_current": ' aria-current="page"' if active_page == "home" else "",
-        "nav_overview": esc_text(groups["nav_overview"]),
+        "home_href": home_href,
+        "home_current": ' aria-current="page"' if active_page == "home" else "",
+        "nav_home": esc_text(rules["nav_home"]),
         "groups_href": groups_href,
         "groups_current": ' aria-current="page"' if active_page == "groups" else "",
         "nav_groups": esc_text(groups["nav_groups"]),
+        "rules_href": rules_href,
+        "rules_current": ' aria-current="page"' if active_page == "rules" else "",
+        "nav_rules": esc_text(rules["nav_rules"]),
         "lang_label": esc_attr(ui["lang_label"]),
         "iso_value": esc_attr(lang["iso3"]),
         "native_name": esc_text(lang["native"]),
-        "cta_href": "gruppi/" if active_page == "home" else "https://t.me/Gruppi",
+        "cta_href": cta_href,
         "cta_text": esc_text(home["topbar_cta"]),
     })
 
     footer_html = render_template(TPL_FOOTER, {
         "nav_label": esc_attr(groups["nav_label"]),
-        "overview_href": overview_href,
-        "nav_overview": esc_text(groups["nav_overview"]),
+        "home_href": home_href,
+        "nav_home": esc_text(rules["nav_home"]),
         "groups_href": groups_href,
         "nav_groups": esc_text(groups["nav_groups"]),
+        "rules_href": rules_href,
+        "nav_rules": esc_text(rules["nav_rules"]),
         "footer_links": render_footer_links(home["footer_links"], is_rtl),
         "footer_since": esc_text(home["footer_since"]),
         "root_prefix": root_prefix,
@@ -491,6 +527,10 @@ def render_groups_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "footer": footer_html,
         "groups_h1": esc_text(groups["groups_h1"]),
         "groups_subtitle": esc_text(groups["groups_subtitle"]),
+        "groups_lang_note": esc_text(groups["groups_lang_note"]).replace(
+            "{learn_link}",
+            f'<a href="#impara" data-jump-learn>{esc_text(home["dt_learn_italian"])}</a>',
+        ),
         "ai_note_block": render_ai_note_block(home["ai_note"], ai_href, is_italian, include_comment=False),
         "card_comm_tag": esc_text(groups["card_comm_tag"]),
         "dt_community": esc_text(home["dt_community"]),
@@ -528,6 +568,93 @@ def render_groups_page(lang: dict, loc: dict, hreflang_block: str) -> str:
     })
 
 
+def render_rules_page(lang: dict, loc: dict, hreflang_block: str) -> str:
+    is_italian = bool(lang.get("is_italian"))
+    is_rtl = lang["dir"] == "rtl"
+    root_prefix = "../" if is_italian else "../../"
+    ai_href = "./" if is_italian else "../../regole/"
+    home = loc["home"]
+    rules = loc["rules"]
+
+    head_html, topbar_html, footer_html = render_common_partials(
+        lang, loc, "rules", root_prefix, hreflang_block
+    )
+
+    return render_template(TPL_RULES, {
+        "bcp47": lang["bcp47"],
+        "dir": lang["dir"],
+        "root_prefix": root_prefix,
+        "head": head_html,
+        "topbar": topbar_html,
+        "footer": footer_html,
+        "rules_h1": esc_text(rules["rules_h1"]),
+        "rules_subtitle": esc_text(rules["rules_subtitle"]),
+        "ai_note_block": render_ai_note_block(home["ai_note"], ai_href, is_italian, include_comment=False),
+        "common_h2": esc_text(rules["common_h2"]),
+        "common_account_title": esc_text(rules["common_account_title"]),
+        "common_account_text": render_contact_and_admin(rules["common_account_text"], is_rtl),
+        "common_respect_title": esc_text(rules["common_respect_title"]),
+        "common_respect_text": esc_text(rules["common_respect_text"]),
+        "common_spam_title": esc_text(rules["common_spam_title"]),
+        "common_spam_text": esc_text(rules["common_spam_text"]),
+        "common_staff_title": esc_text(rules["common_staff_title"]),
+        "common_staff_text": render_contact_and_admin(rules["common_staff_text"], is_rtl),
+        "rules_filter_label": esc_attr(rules["rules_filter_label"]),
+        "dt_community": esc_text(home["dt_community"]),
+        "dt_group_chat": esc_text(home["dt_group_chat"]),
+        "dt_learn_italian": esc_text(home["dt_learn_italian"]),
+        "rules_tab_all": esc_text(rules["rules_tab_all"]),
+        "r_comm_h2": esc_text(rules["r_comm_h2"]),
+        "r_comm_lead": esc_text(rules["r_comm_lead"]),
+        "r_comm_intro_title": esc_text(rules["r_comm_intro_title"]),
+        "r_comm_intro_p": esc_text(rules["r_comm_intro_p"]),
+        "r_comm_intro_b1": esc_text(rules["r_comm_intro_b1"]),
+        "r_comm_intro_b2": esc_text(rules["r_comm_intro_b2"]),
+        "r_comm_intro_b3": esc_text(rules["r_comm_intro_b3"]),
+        "r_comm_profile_title": esc_text(rules["r_comm_profile_title"]),
+        "r_comm_profile_p": esc_text(rules["r_comm_profile_p"]),
+        "r_comm_profile_b1": render_privacy_link(rules["r_comm_profile_b1"]),
+        "r_comm_profile_b2": esc_text(rules["r_comm_profile_b2"]),
+        "r_comm_profile_b3": esc_text(rules["r_comm_profile_b3"]),
+        "r_comm_part_title": esc_text(rules["r_comm_part_title"]),
+        "r_comm_part_b1": esc_text(rules["r_comm_part_b1"]),
+        "r_comm_part_b2": esc_text(rules["r_comm_part_b2"]),
+        "r_comm_part_b3": esc_text(rules["r_comm_part_b3"]),
+        "r_comm_part_b4": esc_text(rules["r_comm_part_b4"]),
+        "r_chat_h2": esc_text(rules["r_chat_h2"]),
+        "r_chat_lead": esc_text(rules["r_chat_lead"]),
+        "r_chat_scope_title": esc_text(rules["r_chat_scope_title"]),
+        "r_chat_scope_p": esc_text(rules["r_chat_scope_p"]),
+        "r_chat_part_title": esc_text(rules["r_chat_part_title"]),
+        "r_chat_part_b1": esc_text(rules["r_chat_part_b1"]),
+        "r_chat_part_b2": esc_text(rules["r_chat_part_b2"]),
+        "r_chat_part_b3": esc_text(rules["r_chat_part_b3"]),
+        "r_learn_h2": esc_text(rules["r_learn_h2"]),
+        "r_learn_lead": esc_text(rules["r_learn_lead"]),
+        "r_learn_core_title": esc_text(rules["r_learn_core_title"]),
+        "r_learn_b1": esc_text(rules["r_learn_b1"]),
+        "r_learn_b2": esc_text(rules["r_learn_b2"]),
+        "r_learn_b3": esc_text(rules["r_learn_b3"]),
+        "r_learn_b4": esc_text(rules["r_learn_b4"]),
+        "r_learn_topics_title": esc_text(rules["r_learn_topics_title"]),
+        "r_topic_intro_name": esc_text(rules["r_topic_intro_name"]),
+        "r_topic_intro_desc": esc_text(rules["r_topic_intro_desc"]),
+        "r_topic_a_name": esc_text(rules["r_topic_a_name"]),
+        "r_topic_a_desc": esc_text(rules["r_topic_a_desc"]),
+        "r_topic_b_name": esc_text(rules["r_topic_b_name"]),
+        "r_topic_b_desc": esc_text(rules["r_topic_b_desc"]),
+        "r_topic_c_name": esc_text(rules["r_topic_c_name"]),
+        "r_topic_c_desc": esc_text(rules["r_topic_c_desc"]),
+        "r_topic_voice_name": esc_text(rules["r_topic_voice_name"]),
+        "r_topic_voice_desc": esc_text(rules["r_topic_voice_desc"]),
+        "r_topic_en_name": esc_text(rules["r_topic_en_name"]),
+        "r_topic_en_desc": esc_text(rules["r_topic_en_desc"]),
+        "rules_cta_text": esc_text(rules["rules_cta_text"]),
+        "rules_cta_btn": esc_text(rules["rules_cta_btn"]),
+        "dir_arrow": "←" if is_rtl else "→",
+    })
+
+
 def main() -> None:
     locales: dict[str, dict] = {"": load_locale("")}
     for lang in LANGUAGES:
@@ -540,23 +667,30 @@ def main() -> None:
 
     home_hreflang = build_hreflang_block("")
     groups_hreflang = build_hreflang_block("gruppi/")
+    rules_hreflang = build_hreflang_block("regole/")
 
     lang_js = build_lang_js(locales)
     (SITE_DIR / "lang.js").write_text(lang_js, encoding="utf-8", newline="\n")
 
+    # Italiano (root + /gruppi/ + /regole/)
     (SITE_DIR / "index.html").write_text(
         render_home_page(ITALIAN_LANG, locales[""], home_hreflang),
         encoding="utf-8",
         newline="\n",
     )
-    it_groups_dir = SITE_DIR / "gruppi"
-    it_groups_dir.mkdir(parents=True, exist_ok=True)
-    (it_groups_dir / "index.html").write_text(
-        render_groups_page(ITALIAN_LANG, locales[""], groups_hreflang),
-        encoding="utf-8",
-        newline="\n",
-    )
+    for slug, fn, hl in [
+        ("gruppi", render_groups_page, groups_hreflang),
+        ("regole", render_rules_page, rules_hreflang),
+    ]:
+        d = SITE_DIR / slug
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            fn(ITALIAN_LANG, locales[""], hl),
+            encoding="utf-8",
+            newline="\n",
+        )
 
+    # 102 traduzioni
     for lang in LANGUAGES:
         iso3 = lang["iso3"]
         loc = locales[iso3]
@@ -569,16 +703,20 @@ def main() -> None:
             newline="\n",
         )
 
-        lang_groups_dir = lang_dir / "gruppi"
-        lang_groups_dir.mkdir(parents=True, exist_ok=True)
-        (lang_groups_dir / "index.html").write_text(
-            render_groups_page(lang, loc, groups_hreflang),
-            encoding="utf-8",
-            newline="\n",
-        )
+        for slug, fn, hl in [
+            ("gruppi", render_groups_page, groups_hreflang),
+            ("regole", render_rules_page, rules_hreflang),
+        ]:
+            d = lang_dir / slug
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "index.html").write_text(
+                fn(lang, loc, hl),
+                encoding="utf-8",
+                newline="\n",
+            )
 
     print(
-        f"Build completata: lang.js ({len(lang_js.encode('utf-8'))} byte) + 206 pagine HTML (103 Home + 103 Gruppi)."
+        f"Build completata: lang.js ({len(lang_js.encode('utf-8'))} byte) + 309 pagine HTML (103 Home + 103 Gruppi + 103 Regole)."
     )
 
 

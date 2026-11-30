@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="{{bcp47}}" dir="{{dir}}" data-root="{{root_prefix}}" data-page="regole/">
+{{head}}
+<body>
+
+{{topbar}}
+
+<main>
+  <div class="directory" data-rules>
+
+    <header class="directory__head">
+      <h1>{{rules_h1}}</h1>
+      <p class="subtitle">{{rules_subtitle}}</p>
+{{ai_note_block}}
+    </header>
+
+    <section class="common-rules" aria-labelledby="regole-comuni">
+      <h2 class="dir-subhead" id="regole-comuni">{{common_h2}}</h2>
+      <div class="common-grid">
+        <div class="common-card common-card--highlight">
+          <h3>{{common_account_title}}</h3>
+          <p>{{common_account_text}}</p>
+        </div>
+        <div class="common-card">
+          <h3>{{common_respect_title}}</h3>
+          <p>{{common_respect_text}}</p>
+        </div>
+        <div class="common-card">
+          <h3>{{common_spam_title}}</h3>
+          <p>{{common_spam_text}}</p>
+        </div>
+        <div class="common-card">
+          <h3>{{common_staff_title}}</h3>
+          <p>{{common_staff_text}}</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="dir-controls dir-controls--rules">
+      <div class="dir-tabs" role="group" aria-label="{{rules_filter_label}}">
+        <button type="button" class="dir-tab" data-tab="community" aria-pressed="true">{{dt_community}}</button>
+        <button type="button" class="dir-tab" data-tab="chat" aria-pressed="false">{{dt_group_chat}}</button>
+        <button type="button" class="dir-tab" data-tab="italiano" aria-pressed="false">{{dt_learn_italian}}</button>
+        <button type="button" class="dir-tab" data-tab="all" aria-pressed="false">{{rules_tab_all}}</button>
+      </div>
+    </div>
+
+    <section class="dir-panel" data-panel="community" aria-labelledby="community">
+      <div class="dir-panel__head">
+        <h2 id="community">{{r_comm_h2}}</h2>
+        <p>{{r_comm_lead}}</p>
+      </div>
+      <div class="rules-stack">
+        <div class="rule-card">
+          <h3>{{r_comm_intro_title}}</h3>
+          <p>{{r_comm_intro_p}}</p>
+          <ul>
+            <li>{{r_comm_intro_b1}}</li>
+            <li>{{r_comm_intro_b2}}</li>
+            <li>{{r_comm_intro_b3}}</li>
+          </ul>
+        </div>
+        <div class="rule-card">
+          <h3>{{r_comm_profile_title}}</h3>
+          <p>{{r_comm_profile_p}}</p>
+          <ul>
+            <li>{{r_comm_profile_b1}}</li>
+            <li>{{r_comm_profile_b2}}</li>
+            <li>{{r_comm_profile_b3}}</li>
+          </ul>
+        </div>
+        <div class="rule-card">
+          <h3>{{r_comm_part_title}}</h3>
+          <ul>
+            <li>{{r_comm_part_b1}}</li>
+            <li>{{r_comm_part_b2}}</li>
+            <li>{{r_comm_part_b3}}</li>
+            <li>{{r_comm_part_b4}}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="dir-panel" data-panel="chat" aria-labelledby="chat">
+      <div class="dir-panel__head">
+        <h2 id="chat">{{r_chat_h2}}</h2>
+        <p>{{r_chat_lead}}</p>
+      </div>
+      <div class="rules-stack">
+        <div class="rule-card">
+          <h3>{{r_chat_scope_title}}</h3>
+          <p>{{r_chat_scope_p}}</p>
+        </div>
+        <div class="rule-card">
+          <h3>{{r_chat_part_title}}</h3>
+          <ul>
+            <li>{{r_chat_part_b1}}</li>
+            <li>{{r_chat_part_b2}}</li>
+            <li>{{r_chat_part_b3}}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano">
+      <div class="dir-panel__head">
+        <h2 id="italiano">{{r_learn_h2}}</h2>
+        <p>{{r_learn_lead}}</p>
+      </div>
+      <div class="rules-stack">
+        <div class="rule-card">
+          <h3>{{r_learn_core_title}}</h3>
+          <ol>
+            <li>{{r_learn_b1}}</li>
+            <li>{{r_learn_b2}}</li>
+            <li>{{r_learn_b3}}</li>
+            <li>{{r_learn_b4}}</li>
+          </ol>
+        </div>
+        <div class="dir-subgroup">
+          <h3 class="dir-subhead">{{r_learn_topics_title}}</h3>
+          <div class="bento-grid bento-grid--topics">
+            <div class="topic-card">
+              <h4>{{r_topic_intro_name}}</h4>
+              <p>{{r_topic_intro_desc}}</p>
+            </div>
+            <div class="topic-card">
+              <h4>{{r_topic_a_name}}</h4>
+              <p>{{r_topic_a_desc}}</p>
+            </div>
+            <div class="topic-card">
+              <h4>{{r_topic_b_name}}</h4>
+              <p>{{r_topic_b_desc}}</p>
+            </div>
+            <div class="topic-card">
+              <h4>{{r_topic_c_name}}</h4>
+              <p>{{r_topic_c_desc}}</p>
+            </div>
+            <div class="topic-card">
+              <h4>{{r_topic_voice_name}}</h4>
+              <p>{{r_topic_voice_desc}}</p>
+            </div>
+            <div class="topic-card">
+              <h4>{{r_topic_en_name}}</h4>
+              <p>{{r_topic_en_desc}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules-cta">
+      <p>{{rules_cta_text}}</p>
+      <a class="btn" href="../gruppi/">{{rules_cta_btn}} <span aria-hidden="true">{{dir_arrow}}</span></a>
+    </section>
+
+  </div>
+</main>
+
+{{footer}}
+</body>
+</html>

@@ -9,7 +9,7 @@ if git diff --cached --name-only | grep -q "^_src/"; then
   echo "[pre-commit] Modifiche in _src/ rilevate: eseguo build e verify..."
   python _src/build.py
   python _src/verify.py
-  git add index.html lang.js gruppi/
+  git add index.html lang.js gruppi/ regole/
   for d in [a-z][a-z][a-z]/; do
     [ -d "$d" ] && git add "$d"
   done

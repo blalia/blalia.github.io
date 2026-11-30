@@ -40,10 +40,12 @@ class PageValidator(HTMLParser):
         self.lang_banner_found = False
         self.lang_script_found = False
         self.groups_script_found = False
+        self.rules_script_found = False
         self.logo_href = None
         self.cta_href = None
         self.nav_links = []
         self.group_card_urls = []
+        self.has_privacy_link = False
         self.in_ai_note = False
         self.in_nav = False
         self.text_chunks = []
@@ -87,6 +89,8 @@ class PageValidator(HTMLParser):
                 self.lang_script_found = True
             if attr_dict["src"].endswith("groups.js") and "defer" in attr_dict:
                 self.groups_script_found = True
+            if attr_dict["src"].endswith("rules.js") and "defer" in attr_dict:
+                self.rules_script_found = True
         elif tag == "select" and attr_dict.get("id") == "lang-select":
             self.lang_select_found = True
             if "aria-label" in attr_dict:
@@ -113,9 +117,11 @@ class PageValidator(HTMLParser):
                 self.cta_href = href
             elif cls in ("group-card", "featured-card"):
                 self.group_card_urls.append(href)
+            if href == "tg://settings/privacy":
+                self.has_privacy_link = True
             if self.in_nav:
                 self.nav_links.append((href, attr_dict.get("aria-current")))
-            if not href.startswith("http") and not href.startswith("#"):
+            if not href.startswith("http") and not href.startswith("#") and not href.startswith("tg://"):
                 self.local_refs.append(href)
             if self.in_ai_note and attr_dict.get("hreflang") == "it":
                 self.ai_note_href = href
@@ -168,9 +174,9 @@ def check_page(
         errs.append(f"Expected 104 hreflang links, found {len(v.hreflangs)}")
     else:
         for _, url in v.hreflangs:
-            if expected_page == "gruppi/" and not url.endswith("/gruppi/"):
-                errs.append(f"Bad gruppi hreflang URL: {url}")
-            if expected_page == "" and url.endswith("/gruppi/"):
+            if expected_page and not url.endswith("/" + expected_page):
+                errs.append(f"Bad {expected_page} hreflang URL: {url}")
+            if not expected_page and (url.endswith("/gruppi/") or url.endswith("/regole/")):
                 errs.append(f"Bad home hreflang URL: {url}")
 
     if not v.ai_note_found:
@@ -191,15 +197,18 @@ def check_page(
     if v.logo_href != expected_logo_href:
         errs.append(f"topbar__logo href={v.logo_href!r}, expected {expected_logo_href!r}")
 
-    expected_cta_href = "gruppi/" if expected_page == "" else "https://t.me/Gruppi"
-    if v.cta_href != expected_cta_href:
-        errs.append(f"topbar__cta href={v.cta_href!r}, expected {expected_cta_href!r}")
+    if expected_page == "":
+        expected_cta = "gruppi/"
+        expected_nav = [("./", "page"), ("gruppi/", None), ("regole/", None)]
+    elif expected_page == "gruppi/":
+        expected_cta = "https://t.me/Gruppi"
+        expected_nav = [("../", None), ("./", "page"), ("../regole/", None)]
+    else:
+        expected_cta = "../gruppi/"
+        expected_nav = [("../", None), ("../gruppi/", None), ("./", "page")]
 
-    expected_nav = (
-        [("./", "page"), ("gruppi/", None)]
-        if expected_page == ""
-        else [("../", None), ("./", "page")]
-    )
+    if v.cta_href != expected_cta:
+        errs.append(f"topbar__cta href={v.cta_href!r}, expected {expected_cta!r}")
     if v.nav_links != expected_nav:
         errs.append(f"topbar__nav={v.nav_links!r}, expected {expected_nav!r}")
 
@@ -208,6 +217,12 @@ def check_page(
             errs.append("Missing <script src='...groups.js' defer>")
         if v.group_card_urls != EXPECTED_GROUP_URLS:
             errs.append(f"group_card_urls mismatch (got {len(v.group_card_urls)}, expected {len(EXPECTED_GROUP_URLS)})")
+
+    if expected_page == "regole/":
+        if not v.rules_script_found:
+            errs.append("Missing <script src='...rules.js' defer>")
+        if not v.has_privacy_link:
+            errs.append("Missing tg://settings/privacy link")
 
     all_visible = "\n".join(v.text_chunks + v.meta_contents)
     if "'" in all_visible:
@@ -229,6 +244,7 @@ def main() -> None:
     for rel, args in [
         ("index.html", ("it", "ltr", "", "", True, "../")),
         ("gruppi/index.html", ("it", "ltr", "../", "gruppi/", True, "./")),
+        ("regole/index.html", ("it", "ltr", "../", "regole/", True, "./")),
     ]:
         errs = check_page(SITE_DIR / rel, *args)
         if errs:
@@ -239,17 +255,17 @@ def main() -> None:
         bcp47 = lang["bcp47"]
         d = lang["dir"]
 
-        home_p = SITE_DIR / iso3 / "index.html"
-        errs = ["Missing file"] if not home_p.exists() else check_page(home_p, bcp47, d, "../", "", False, "../")
-        if errs:
-            all_errors[f"{iso3}/index.html"] = errs
+        for rel, root_p, page_s, ai_h in [
+            (f"{iso3}/index.html", "../", "", "../"),
+            (f"{iso3}/gruppi/index.html", "../../", "gruppi/", "../../gruppi/"),
+            (f"{iso3}/regole/index.html", "../../", "regole/", "../../regole/"),
+        ]:
+            p = SITE_DIR / rel
+            errs = ["Missing file"] if not p.exists() else check_page(p, bcp47, d, root_p, page_s, False, ai_h)
+            if errs:
+                all_errors[rel] = errs
 
-        grp_p = SITE_DIR / iso3 / "gruppi" / "index.html"
-        errs = ["Missing file"] if not grp_p.exists() else check_page(grp_p, bcp47, d, "../../", "gruppi/", False, "../../gruppi/")
-        if errs:
-            all_errors[f"{iso3}/gruppi/index.html"] = errs
-
-    expected_dirs = {l["iso3"] for l in LANGUAGES} | {"gruppi", "_src"}
+    expected_dirs = {l["iso3"] for l in LANGUAGES} | {"gruppi", "regole", "_src"}
     actual_dirs = {d.name for d in SITE_DIR.iterdir() if d.is_dir() and not d.name.startswith(".")}
     extra_dirs = actual_dirs - expected_dirs
     missing_dirs = expected_dirs - actual_dirs
@@ -264,8 +280,9 @@ def main() -> None:
             assert "'" not in cell, f"Straight apostrophe in lang.js data: {row}"
 
     assert (SITE_DIR / "groups.js").exists(), "groups.js missing"
+    assert (SITE_DIR / "rules.js").exists(), "rules.js missing"
 
-    print(f"Verificati 206 file HTML (103 Home + 103 Gruppi) + lang.js ({len(langs_data)} lingue) + groups.js.")
+    print(f"Verificati 309 file HTML (103 Home + 103 Gruppi + 103 Regole) + lang.js + groups.js + rules.js.")
     print(f"Cartelle root: {len(actual_dirs)} (mancanti: {len(missing_dirs)}, impreviste: {len(extra_dirs)})")
     print(f"File con errori: {len(all_errors)}")
     for k, v in all_errors.items():

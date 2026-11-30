@@ -342,6 +342,20 @@ h1 {
   text-underline-offset: .2em;
 }
 
+.lang-notice {
+  margin: 1.15rem 0 0;
+  font-size: .9375rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.lang-notice a {
+  font-weight: 600;
+  text-underline-offset: .2em;
+}
+
+#impara { scroll-margin-top: 6rem; }
+
 .article p,
 .article li,
 .article dd {
@@ -924,6 +938,173 @@ hr::before {
 
 @media (max-width: 480px) {
   .bento-grid--regions { grid-template-columns: 1fr; }
+}
+
+/* 7b. Pagina Regole ------------------------------------------------------- */
+.common-rules { margin-block-end: 2.5rem; }
+
+.common-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem;
+}
+
+.common-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: .45rem;
+  padding: 1.25rem 1.35rem;
+  border-radius: 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+}
+
+.common-card--highlight {
+  border-color: var(--text);
+  background: var(--bg);
+}
+
+.common-card h3 {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.common-card p {
+  margin: 0;
+  font-size: .9375rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.common-card a,
+.rule-card a {
+  color: var(--text);
+  font-weight: 500;
+  text-underline-offset: .2em;
+}
+
+.inline-code {
+  display: inline-block;
+  padding: .05rem .4rem;
+  border-radius: 6px;
+  background: var(--line);
+  border: 1px solid var(--line-strong);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .875em;
+  color: var(--text);
+}
+
+.dir-controls--rules { margin-block-end: 2rem; }
+
+.rules-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.rule-card {
+  padding: 1.35rem 1.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+}
+
+.rule-card h3 {
+  margin: 0 0 .6rem;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.rule-card p {
+  margin: 0 0 .75rem;
+  font-size: .96875rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.rule-card p:last-child { margin-block-end: 0; }
+
+.rule-card ul,
+.rule-card ol {
+  margin: 0;
+  padding-inline-start: 1.35rem;
+}
+
+.rule-card li {
+  margin-block-end: .55rem;
+  font-size: .96875rem;
+  line-height: 1.58;
+  color: var(--text);
+}
+
+.rule-card li:last-child { margin-block-end: 0; }
+.rule-card li::marker { color: var(--muted); }
+
+.bento-grid--topics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.topic-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: .35rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+}
+
+.topic-card h4 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.topic-card p {
+  margin: 0;
+  font-size: .875rem;
+  line-height: 1.48;
+  color: var(--muted);
+}
+
+.rules-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-block-start: 3rem;
+  padding: 1.4rem 1.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+}
+
+.rules-cta p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--text);
+}
+
+@media (max-width: 860px) {
+  .bento-grid--topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .common-grid,
+  .bento-grid--topics { grid-template-columns: 1fr; }
+  .rule-card { padding: 1.15rem 1.2rem; }
 }
 
 /* 8. Footer --------------------------------------------------------------- */

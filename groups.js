@@ -106,8 +106,17 @@
     var h = (location.hash || "").toLowerCase();
     if (h === "#chat") activeTab = "chat";
     else if (h === "#all") activeTab = "all";
-    else if (h === "#community") activeTab = "community";
+    else if (h === "#community" || h === "#impara") activeTab = "community";
     applyState();
+  }
+
+  var jumpLearnLinks = Array.prototype.slice.call(root.querySelectorAll("[data-jump-learn]"));
+  for (var l = 0; l < jumpLearnLinks.length; l++) {
+    jumpLearnLinks[l].addEventListener("click", function () {
+      activeTab = "community";
+      if (searchInput && searchInput.value) searchInput.value = "";
+      applyState();
+    });
   }
 
   for (var t = 0; t < tabs.length; t++) {
