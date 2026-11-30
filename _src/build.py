@@ -1,0 +1,586 @@
+#!/usr/bin/env python3
+"""Generatore statico per blalia.github.io (zero dipendenze esterne).
+
+Legge i template HTML in _src/templates/ e i dati in _src/data/, generando:
+- lang.js (selettore lingua + banner di suggerimento multipagina)
+- 103 pagine Panoramica (index.html + <iso3>/index.html)
+- 103 pagine Gruppi (gruppi/index.html + <iso3>/gruppi/index.html)
+"""
+
+import html
+import json
+import re
+from pathlib import Path
+
+SRC_DIR = Path(__file__).resolve().parent
+SITE_DIR = SRC_DIR.parent
+DATA_DIR = SRC_DIR / "data"
+LOCALES_DIR = DATA_DIR / "locales"
+TEMPLATES_DIR = SRC_DIR / "templates"
+BASE_URL = "https://blalia.github.io"
+
+LANGUAGES = json.loads((DATA_DIR / "languages.json").read_text(encoding="utf-8"))
+GROUPS_DATA = json.loads((DATA_DIR / "groups.json").read_text(encoding="utf-8"))
+
+TPL_HEAD = (TEMPLATES_DIR / "head.html").read_text(encoding="utf-8").rstrip("\n")
+TPL_TOPBAR = (TEMPLATES_DIR / "topbar.html").read_text(encoding="utf-8").rstrip("\n")
+TPL_FOOTER = (TEMPLATES_DIR / "footer.html").read_text(encoding="utf-8").rstrip("\n")
+TPL_HOME = (TEMPLATES_DIR / "home.html").read_text(encoding="utf-8")
+TPL_GROUPS = (TEMPLATES_DIR / "groups.html").read_text(encoding="utf-8")
+
+ITALIAN_LANG = {
+    "native": "Italiano",
+    "it": "Italiano",
+    "iso3": "",
+    "bcp47": "it",
+    "dir": "ltr",
+    "is_italian": True,
+}
+
+
+def render_template(template: str, ctx: dict[str, str]) -> str:
+    out = template
+    for key, val in ctx.items():
+        out = out.replace("{{" + key + "}}", val)
+    leftover = re.findall(r"\{\{[a-z0-9_]+\}\}", out)
+    if leftover:
+        raise ValueError(f"Unresolved template placeholders: {leftover}")
+    return out
+
+
+def esc_attr(s: str) -> str:
+    return html.escape(s, quote=True)
+
+
+def esc_text(s: str) -> str:
+    return html.escape(s, quote=False)
+
+
+def render_inline_strong(s: str) -> str:
+    return (
+        esc_text(s)
+        .replace("{strong_open}", "<strong>")
+        .replace("{strong_close}", "</strong>")
+    )
+
+
+def render_ai_note_block(ai_note: str, href: str, is_italian: bool, include_comment: bool = False) -> str:
+    lang_attr = ' lang="it"' if is_italian else ""
+    hidden_attr = " hidden" if is_italian else ""
+    body = (
+        esc_text(ai_note)
+        .replace("{link_open}", f'<a href="{href}" hreflang="it"{lang_attr}>')
+        .replace("{link_close}", "</a>")
+    )
+    comment = (
+        "      <!-- Avviso traduzione: nella versione italiana resta nascosto.\n"
+        "           Nelle versioni tradotte togliere l’attributo hidden e tradurre il testo. -->\n"
+        if include_comment and is_italian
+        else ""
+    )
+    return f'{comment}      <aside class="ai-note"{hidden_attr}>\n        <p>{body}</p>\n      </aside>'
+
+
+def render_rules_link(s: str, is_rtl: bool) -> str:
+    dir_attr = ' dir="ltr"' if is_rtl else ""
+    rules_a = f'<a href="https://t.me/RegoleGruppi"{dir_attr}>@RegoleGruppi</a>'
+    return esc_text(s).replace("{rules_link}", rules_a)
+
+
+def render_footer_links(s: str, is_rtl: bool) -> str:
+    dir_attr = ' dir="ltr"' if is_rtl else ""
+    rules_a = f'<a href="https://t.me/RegoleGruppi"{dir_attr}>@RegoleGruppi</a>'
+    contacts_a = f'<a href="https://t.me/ParlaConBlalia"{dir_attr}>@ParlaConBlalia</a>'
+    return (
+        esc_text(s)
+        .replace("{rules_link}", rules_a)
+        .replace("{contacts_link}", contacts_a)
+    )
+
+
+def render_rtl_token(s: str, token: str, is_rtl: bool) -> str:
+    escaped = esc_text(s)
+    if is_rtl:
+        return escaped.replace(token, f'<bdi dir="ltr">{token}</bdi>', 1)
+    return escaped
+
+
+def build_hreflang_block(page_slug: str = "") -> str:
+    lines = [f'  <link rel="alternate" hreflang="it" href="{BASE_URL}/{page_slug}">']
+    for lang in LANGUAGES:
+        lines.append(
+            f'  <link rel="alternate" hreflang="{lang["bcp47"]}" href="{BASE_URL}/{lang["iso3"]}/{page_slug}">'
+        )
+    lines.append(f'  <link rel="alternate" hreflang="x-default" href="{BASE_URL}/{page_slug}">')
+    return "\n".join(lines)
+
+
+def load_locale(iso3: str) -> dict:
+    filename = "ita.json" if not iso3 else f"{iso3}.json"
+    return json.loads((LOCALES_DIR / filename).read_text(encoding="utf-8"))
+
+
+def build_lang_js(locales: dict[str, dict]) -> str:
+    it_ui = locales[""]["ui"]
+    entries = [
+        ["", "it", "Italiano", "ltr", it_ui["lang_label"], it_ui["banner_cta"], it_ui["banner_close"]]
+    ]
+    for lang in LANGUAGES:
+        ui = locales[lang["iso3"]]["ui"]
+        entries.append([
+            lang["iso3"],
+            lang["bcp47"],
+            lang["native"],
+            lang["dir"],
+            ui["lang_label"],
+            ui["banner_cta"],
+            ui["banner_close"],
+        ])
+
+    entries_json = json.dumps(entries, ensure_ascii=False, separators=(",", ":"))
+    return f"""(function () {{
+  "use strict";
+
+  var LANGS = {entries_json};
+  var STORAGE_KEY = "blalia_lang_chosen";
+  var docEl = document.documentElement;
+  var currentLang = (docEl.lang || "it").toLowerCase();
+  var rootPrefix = docEl.getAttribute("data-root");
+  if (rootPrefix === null) rootPrefix = currentLang === "it" ? "" : "../";
+  var pageSlug = docEl.getAttribute("data-page") || "";
+  var isFile = location.protocol === "file:";
+
+  var byBcp = Object.create(null);
+  for (var i = 0; i < LANGS.length; i++) {{
+    byBcp[LANGS[i][1].toLowerCase()] = LANGS[i];
+  }}
+
+  function urlFor(iso) {{
+    var path = rootPrefix + (iso ? iso + "/" : "") + pageSlug;
+    if (!path) path = "./";
+    return isFile ? path + "index.html" : path;
+  }}
+
+  function markChosen() {{
+    try {{ sessionStorage.setItem(STORAGE_KEY, "1"); }} catch (e) {{}}
+  }}
+
+  function wasChosen() {{
+    try {{ return sessionStorage.getItem(STORAGE_KEY) === "1"; }} catch (e) {{ return false; }}
+  }}
+
+  function cameFromSameSite() {{
+    if (!document.referrer) return false;
+    try {{
+      var ref = new URL(document.referrer);
+      return ref.origin === location.origin && ref.pathname !== location.pathname;
+    }} catch (e) {{
+      return false;
+    }}
+  }}
+
+  function matchLang(raw) {{
+    if (!raw) return null;
+    var tag = raw.toLowerCase().replace(/_/g, "-");
+    if (byBcp[tag]) return byBcp[tag];
+    if (tag === "nb" || tag.indexOf("nb-") === 0) return byBcp["no"];
+    if (tag === "nn" || tag.indexOf("nn-") === 0) return byBcp["nn"];
+    if (tag === "pt-br" || tag.indexOf("pt-br-") === 0) return byBcp["pt-br"];
+    if (tag === "pt" || tag.indexOf("pt-") === 0) return byBcp["pt-pt"];
+    if (tag === "yue" || tag.indexOf("yue-") === 0 || tag === "zh-yue") return byBcp["yue"];
+    if (tag.indexOf("zh-hant") === 0 || tag === "zh-tw" || tag === "zh-hk" || tag === "zh-mo") return byBcp["zh-hant"];
+    if (tag === "zh" || tag.indexOf("zh-") === 0) return byBcp["zh-hans"];
+    if (tag === "sr" || tag.indexOf("sr-") === 0) return byBcp["sr-latn"];
+    if (tag === "cnr" || tag.indexOf("cnr-") === 0) return byBcp["cnr-latn"];
+    if (tag === "kk" || tag.indexOf("kk-") === 0) return byBcp["kk-latn"];
+    if (tag === "tl" || tag.indexOf("tl-") === 0) return byBcp["fil"];
+    if (tag === "iw" || tag.indexOf("iw-") === 0) return byBcp["he"];
+    if (tag === "in" || tag.indexOf("in-") === 0) return byBcp["id"];
+    if (tag === "mo" || tag.indexOf("mo-") === 0) return byBcp["ro"];
+    var base = tag.split("-")[0];
+    return byBcp[base] || null;
+  }}
+
+  // 1. Populate language selector in the topbar
+  var select = document.getElementById("lang-select");
+  if (select) {{
+    var frag = document.createDocumentFragment();
+    for (var j = 0; j < LANGS.length; j++) {{
+      var item = LANGS[j];
+      var opt = document.createElement("option");
+      opt.value = item[0];
+      opt.textContent = item[2];
+      if (item[1].toLowerCase() === currentLang) opt.selected = true;
+      frag.appendChild(opt);
+    }}
+    select.textContent = "";
+    select.appendChild(frag);
+    select.addEventListener("change", function () {{
+      markChosen();
+      location.href = urlFor(select.value);
+    }});
+  }}
+
+  // 2. Respect explicit clicks on the AI-note link to the Italian original
+  var aiLink = document.querySelector(".ai-note a");
+  if (aiLink) {{
+    aiLink.addEventListener("click", markChosen);
+  }}
+
+  // 3. Discreet language suggestion banner based on navigator.languages
+  var banner = document.getElementById("lang-banner");
+  if (!banner || wasChosen() || cameFromSameSite()) return;
+
+  var prefs = navigator.languages && navigator.languages.length
+    ? navigator.languages
+    : (navigator.language ? [navigator.language] : []);
+
+  var suggested = null;
+  for (var k = 0; k < prefs.length; k++) {{
+    var m = matchLang(prefs[k]);
+    if (m) {{
+      suggested = m;
+      break;
+    }}
+  }}
+
+  if (!suggested || suggested[1].toLowerCase() === currentLang) return;
+
+  banner.lang = suggested[1];
+  banner.dir = suggested[3];
+  banner.setAttribute("aria-label", suggested[4]);
+
+  var inner = document.createElement("div");
+  inner.className = "lang-banner__inner";
+
+  var link = document.createElement("a");
+  link.className = "lang-banner__link";
+  link.href = urlFor(suggested[0]);
+  link.hreflang = suggested[1];
+  link.addEventListener("click", markChosen);
+
+  var text = document.createElement("span");
+  text.textContent = suggested[5];
+  var arrow = document.createElement("span");
+  arrow.setAttribute("aria-hidden", "true");
+  arrow.textContent = suggested[3] === "rtl" ? "\\u2190" : "\\u2192";
+  link.appendChild(text);
+  link.appendChild(arrow);
+
+  var closeBtn = document.createElement("button");
+  closeBtn.type = "button";
+  closeBtn.className = "lang-banner__close";
+  closeBtn.setAttribute("aria-label", suggested[6]);
+  closeBtn.textContent = "\\u00d7";
+  closeBtn.addEventListener("click", function () {{
+    markChosen();
+    banner.hidden = true;
+  }});
+
+  inner.appendChild(link);
+  inner.appendChild(closeBtn);
+  banner.textContent = "";
+  banner.appendChild(inner);
+  banner.hidden = false;
+}})();
+"""
+
+
+def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix: str, hreflang_block: str):
+    is_rtl = lang["dir"] == "rtl"
+    home = loc["home"]
+    groups = loc["groups"]
+    ui = loc["ui"]
+
+    if active_page == "home":
+        title = home["title"]
+        meta_desc = home["meta_description"]
+        og_desc = home["og_description"]
+        og_type = "article"
+        extra_scripts = ""
+    else:
+        title = groups["groups_title"]
+        meta_desc = groups["groups_meta_description"]
+        og_desc = groups["groups_og_description"]
+        og_type = "website"
+        extra_scripts = f'\n<script src="{root_prefix}groups.js" defer></script>'
+
+    overview_href = "./" if active_page == "home" else "../"
+    groups_href = "gruppi/" if active_page == "home" else "./"
+
+    head_html = render_template(TPL_HEAD, {
+        "title": esc_text(title),
+        "meta_description": esc_attr(meta_desc),
+        "og_title": esc_attr(title),
+        "og_description": esc_attr(og_desc),
+        "og_type": og_type,
+        "hreflang_block": hreflang_block,
+        "root_prefix": root_prefix,
+    })
+
+    topbar_html = render_template(TPL_TOPBAR, {
+        "logo_href": root_prefix if root_prefix else "./",
+        "root_prefix": root_prefix,
+        "nav_label": esc_attr(groups["nav_label"]),
+        "overview_href": overview_href,
+        "overview_current": ' aria-current="page"' if active_page == "home" else "",
+        "nav_overview": esc_text(groups["nav_overview"]),
+        "groups_href": groups_href,
+        "groups_current": ' aria-current="page"' if active_page == "groups" else "",
+        "nav_groups": esc_text(groups["nav_groups"]),
+        "lang_label": esc_attr(ui["lang_label"]),
+        "iso_value": esc_attr(lang["iso3"]),
+        "native_name": esc_text(lang["native"]),
+        "cta_href": "gruppi/" if active_page == "home" else "https://t.me/Gruppi",
+        "cta_text": esc_text(home["topbar_cta"]),
+    })
+
+    footer_html = render_template(TPL_FOOTER, {
+        "nav_label": esc_attr(groups["nav_label"]),
+        "overview_href": overview_href,
+        "nav_overview": esc_text(groups["nav_overview"]),
+        "groups_href": groups_href,
+        "nav_groups": esc_text(groups["nav_groups"]),
+        "footer_links": render_footer_links(home["footer_links"], is_rtl),
+        "footer_since": esc_text(home["footer_since"]),
+        "root_prefix": root_prefix,
+        "extra_scripts": extra_scripts,
+    })
+
+    return head_html, topbar_html, footer_html
+
+
+def render_home_page(lang: dict, loc: dict, hreflang_block: str) -> str:
+    is_italian = bool(lang.get("is_italian"))
+    is_rtl = lang["dir"] == "rtl"
+    root_prefix = "" if is_italian else "../"
+    home = loc["home"]
+
+    head_html, topbar_html, footer_html = render_common_partials(
+        lang, loc, "home", root_prefix, hreflang_block
+    )
+
+    return render_template(TPL_HOME, {
+        "bcp47": lang["bcp47"],
+        "dir": lang["dir"],
+        "root_prefix": root_prefix,
+        "head": head_html,
+        "topbar": topbar_html,
+        "footer": footer_html,
+        "h1": esc_text(home["h1"]),
+        "subtitle": esc_text(home["subtitle"]),
+        "ai_note_block": render_ai_note_block(home["ai_note"], "../", is_italian, include_comment=True),
+        "p1": esc_text(home["p1"]),
+        "p2": esc_text(home["p2"]),
+        "p3": esc_text(home["p3"]),
+        "h2_community": esc_text(home["h2_community"]),
+        "p4": esc_text(home["p4"]),
+        "p5": esc_text(home["p5"]),
+        "li_the_club": render_inline_strong(home["li_the_club"]),
+        "li_quasi_quasi": render_inline_strong(home["li_quasi_quasi"]),
+        "li_italia": render_inline_strong(home["li_italia"]),
+        "p6": esc_text(home["p6"]),
+        "p7": esc_text(home["p7"]),
+        "blockquote": esc_text(home["blockquote"]),
+        "h2_group_chat": esc_text(home["h2_group_chat"]),
+        "p8": esc_text(home["p8"]),
+        "p9": esc_text(home["p9"]),
+        "p10": esc_text(home["p10"]),
+        "h2_learn_italian": esc_text(home["h2_learn_italian"]),
+        "p11": esc_text(home["p11"]),
+        "p12": render_inline_strong(home["p12"]),
+        "h2_summary": esc_text(home["h2_summary"]),
+        "dt_community": esc_text(home["dt_community"]),
+        "dd_community": esc_text(home["dd_community"]),
+        "dt_group_chat": esc_text(home["dt_group_chat"]),
+        "dd_group_chat": esc_text(home["dd_group_chat"]),
+        "dt_learn_italian": esc_text(home["dt_learn_italian"]),
+        "dd_learn_italian": esc_text(home["dd_learn_italian"]),
+        "h2_for_whom": esc_text(home["h2_for_whom"]),
+        "p13": esc_text(home["p13"]),
+        "h2_start": esc_text(home["h2_start"]),
+        "p14": esc_text(home["p14"]),
+        "btn_open_gruppi": render_rtl_token(home["btn_open_gruppi"], "@Gruppi", is_rtl),
+        "link_visit_site": render_rtl_token(home["link_visit_site"], "blalia.net", is_rtl),
+    })
+
+
+def render_group_card(name: str, desc: str, url: str, is_rtl: bool, is_italian_geo: bool, is_page_italian: bool) -> str:
+    arrow = "↖" if is_rtl else "↗"
+    search_val = esc_attr(f"{name} {desc}")
+    if is_italian_geo and not is_page_italian:
+        name_html = f'<bdi lang="it">{esc_text(name)}</bdi>'
+        desc_html = f'<bdi lang="it">{esc_text(desc)}</bdi>'
+    elif is_rtl and name in ("The Club", "Quasi Quasi", "Italia"):
+        name_html = f'<bdi dir="ltr">{esc_text(name)}</bdi>'
+        desc_html = esc_text(desc)
+    else:
+        name_html = esc_text(name)
+        desc_html = esc_text(desc)
+
+    return (
+        f'          <a class="group-card" href="{esc_attr(url)}" rel="noopener" data-search="{search_val}">\n'
+        f'            <span class="group-card__top">\n'
+        f'              <span class="group-card__name">{name_html}</span>\n'
+        f'              <span class="group-card__arrow" aria-hidden="true">{arrow}</span>\n'
+        f'            </span>\n'
+        f'            <p class="group-card__desc">{desc_html}</p>\n'
+        f'          </a>'
+    )
+
+
+def render_featured_learn_card(name: str, desc: str, url: str, badge: str, cta: str, is_rtl: bool) -> str:
+    arrow = "↖" if is_rtl else "↗"
+    search_val = esc_attr(f"{name} {desc} italiano")
+    return (
+        f'        <a class="featured-card" href="{esc_attr(url)}" rel="noopener" data-search="{search_val}">\n'
+        f'          <span class="featured-card__body">\n'
+        f'            <span class="featured-card__badge">{esc_text(badge)}</span>\n'
+        f'            <span class="featured-card__name">{esc_text(name)}</span>\n'
+        f'            <p class="featured-card__desc">{esc_text(desc)}</p>\n'
+        f'          </span>\n'
+        f'          <span class="featured-card__cta">{esc_text(cta)} <span aria-hidden="true">{arrow}</span></span>\n'
+        f'        </a>'
+    )
+
+
+def render_groups_page(lang: dict, loc: dict, hreflang_block: str) -> str:
+    is_italian = bool(lang.get("is_italian"))
+    is_rtl = lang["dir"] == "rtl"
+    root_prefix = "../" if is_italian else "../../"
+    ai_href = "./" if is_italian else "../../gruppi/"
+    home = loc["home"]
+    groups = loc["groups"]
+
+    head_html, topbar_html, footer_html = render_common_partials(
+        lang, loc, "groups", root_prefix, hreflang_block
+    )
+
+    comm_general_cards = "\n".join(
+        render_group_card(g["name"], groups[g["desc_key"]], g["url"], is_rtl, False, is_italian)
+        for g in GROUPS_DATA["community_general"]
+    )
+    learn = GROUPS_DATA["community_learn"][0]
+    comm_learn_card = render_featured_learn_card(
+        home[learn["name_key"]],
+        groups[learn["desc_key"]],
+        learn["url"],
+        groups["badge_learn"],
+        groups["cta_open_telegram"],
+        is_rtl,
+    )
+    comm_local_cards = "\n".join(
+        render_group_card(r["name"], r["provinces"], r["comm_url"], is_rtl, True, is_italian)
+        for r in GROUPS_DATA["regions"]
+    )
+    chat_general_cards = "\n".join(
+        render_group_card(g["name"], groups[g["desc_key"]], g["url"], is_rtl, False, is_italian)
+        for g in GROUPS_DATA["chat_general"]
+    )
+    chat_local_cards = "\n".join(
+        render_group_card(r["name"], r["provinces"], r["chat_url"], is_rtl, True, is_italian)
+        for r in GROUPS_DATA["regions"]
+    )
+
+    return render_template(TPL_GROUPS, {
+        "bcp47": lang["bcp47"],
+        "dir": lang["dir"],
+        "root_prefix": root_prefix,
+        "head": head_html,
+        "topbar": topbar_html,
+        "footer": footer_html,
+        "groups_h1": esc_text(groups["groups_h1"]),
+        "groups_subtitle": esc_text(groups["groups_subtitle"]),
+        "ai_note_block": render_ai_note_block(home["ai_note"], ai_href, is_italian, include_comment=False),
+        "card_comm_tag": esc_text(groups["card_comm_tag"]),
+        "dt_community": esc_text(home["dt_community"]),
+        "card_comm_summary": esc_text(groups["card_comm_summary"]),
+        "card_chat_tag": esc_text(groups["card_chat_tag"]),
+        "dt_group_chat": esc_text(home["dt_group_chat"]),
+        "card_chat_summary": esc_text(groups["card_chat_summary"]),
+        "filter_label": esc_attr(groups["filter_label"]),
+        "jump_community": esc_text(groups["jump_community"]),
+        "jump_chat": esc_text(groups["jump_chat"]),
+        "tab_all": esc_text(groups["tab_all"]),
+        "search_placeholder": esc_attr(groups["search_placeholder"]),
+        "search_label": esc_attr(groups["search_label"]),
+        "search_clear": esc_attr(groups["search_clear"]),
+        "search_empty": esc_text(groups["search_empty"]),
+        "comm_h2": esc_text(groups["comm_h2"]),
+        "comm_multi": esc_text(groups["comm_multi"]),
+        "comm_sub_general": esc_text(groups["comm_sub_general"]),
+        "comm_general_cards": comm_general_cards,
+        "comm_sub_learn": esc_text(groups["comm_sub_learn"]),
+        "comm_learn_card": comm_learn_card,
+        "comm_sub_local": esc_text(groups["comm_sub_local"]),
+        "comm_local_cards": comm_local_cards,
+        "comm_rules": render_rules_link(groups["comm_rules"], is_rtl),
+        "switch_to_chat": esc_text(groups["switch_to_chat"]),
+        "chat_h2": esc_text(groups["chat_h2"]),
+        "chat_multi": esc_text(groups["chat_multi"]),
+        "chat_sub_general": esc_text(groups["chat_sub_general"]),
+        "chat_general_cards": chat_general_cards,
+        "chat_sub_local": esc_text(groups["chat_sub_local"]),
+        "chat_local_cards": chat_local_cards,
+        "chat_rules": render_rules_link(groups["chat_rules"], is_rtl),
+        "switch_to_comm": esc_text(groups["switch_to_comm"]),
+        "dir_arrow": "←" if is_rtl else "→",
+    })
+
+
+def main() -> None:
+    locales: dict[str, dict] = {"": load_locale("")}
+    for lang in LANGUAGES:
+        locales[lang["iso3"]] = load_locale(lang["iso3"])
+
+    for iso3, loc in locales.items():
+        for section, mapping in loc.items():
+            for k, v in mapping.items():
+                assert "'" not in v, f"{iso3 or 'ita'}.{section}.{k}: apostrofo dritto (') non ammesso"
+
+    home_hreflang = build_hreflang_block("")
+    groups_hreflang = build_hreflang_block("gruppi/")
+
+    lang_js = build_lang_js(locales)
+    (SITE_DIR / "lang.js").write_text(lang_js, encoding="utf-8", newline="\n")
+
+    (SITE_DIR / "index.html").write_text(
+        render_home_page(ITALIAN_LANG, locales[""], home_hreflang),
+        encoding="utf-8",
+        newline="\n",
+    )
+    it_groups_dir = SITE_DIR / "gruppi"
+    it_groups_dir.mkdir(parents=True, exist_ok=True)
+    (it_groups_dir / "index.html").write_text(
+        render_groups_page(ITALIAN_LANG, locales[""], groups_hreflang),
+        encoding="utf-8",
+        newline="\n",
+    )
+
+    for lang in LANGUAGES:
+        iso3 = lang["iso3"]
+        loc = locales[iso3]
+
+        lang_dir = SITE_DIR / iso3
+        lang_dir.mkdir(parents=True, exist_ok=True)
+        (lang_dir / "index.html").write_text(
+            render_home_page(lang, loc, home_hreflang),
+            encoding="utf-8",
+            newline="\n",
+        )
+
+        lang_groups_dir = lang_dir / "gruppi"
+        lang_groups_dir.mkdir(parents=True, exist_ok=True)
+        (lang_groups_dir / "index.html").write_text(
+            render_groups_page(lang, loc, groups_hreflang),
+            encoding="utf-8",
+            newline="\n",
+        )
+
+    print(
+        f"Build completata: lang.js ({len(lang_js.encode('utf-8'))} byte) + 206 pagine HTML (103 Home + 103 Gruppi)."
+    )
+
+
+if __name__ == "__main__":
+    main()

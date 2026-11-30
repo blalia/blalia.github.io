@@ -1,0 +1,920 @@
+[
+  {
+    "native": "English",
+    "it": "Inglese",
+    "iso3": "eng",
+    "bcp47": "en",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Standard international English"
+  },
+  {
+    "native": "Français",
+    "it": "Francese",
+    "iso3": "fra",
+    "bcp47": "fr",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Standard international French"
+  },
+  {
+    "native": "Deutsch",
+    "it": "Tedesco",
+    "iso3": "deu",
+    "bcp47": "de",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Informal du-form"
+  },
+  {
+    "native": "Español",
+    "it": "Spagnolo",
+    "iso3": "spa",
+    "bcp47": "es",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Neutral international Spanish (tú)"
+  },
+  {
+    "native": "Português",
+    "it": "Portoghese",
+    "iso3": "por",
+    "bcp47": "pt-PT",
+    "dir": "ltr",
+    "set": "base",
+    "note": "European Portuguese (Portugal)"
+  },
+  {
+    "native": "Polski",
+    "it": "Polacco",
+    "iso3": "pol",
+    "bcp47": "pl",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Română",
+    "it": "Rumeno",
+    "iso3": "ron",
+    "bcp47": "ro",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Nederlands",
+    "it": "Olandese",
+    "iso3": "nld",
+    "bcp47": "nl",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Ελληνικά",
+    "it": "Greco",
+    "iso3": "ell",
+    "bcp47": "el",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Magyar",
+    "it": "Ungherese",
+    "iso3": "hun",
+    "bcp47": "hu",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Čeština",
+    "it": "Ceco",
+    "iso3": "ces",
+    "bcp47": "cs",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Svenska",
+    "it": "Svedese",
+    "iso3": "swe",
+    "bcp47": "sv",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Български",
+    "it": "Bulgaro",
+    "iso3": "bul",
+    "bcp47": "bg",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Dansk",
+    "it": "Danese",
+    "iso3": "dan",
+    "bcp47": "da",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Suomi",
+    "it": "Finlandese",
+    "iso3": "fin",
+    "bcp47": "fi",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Slovenčina",
+    "it": "Slovacco",
+    "iso3": "slk",
+    "bcp47": "sk",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Hrvatski",
+    "it": "Croato",
+    "iso3": "hrv",
+    "bcp47": "hr",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Lietuvių",
+    "it": "Lituano",
+    "iso3": "lit",
+    "bcp47": "lt",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Slovenščina",
+    "it": "Sloveno",
+    "iso3": "slv",
+    "bcp47": "sl",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Latviešu",
+    "it": "Lettone",
+    "iso3": "lav",
+    "bcp47": "lv",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Eesti",
+    "it": "Estone",
+    "iso3": "est",
+    "bcp47": "et",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Malti",
+    "it": "Maltese",
+    "iso3": "mlt",
+    "bcp47": "mt",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Gaeilge",
+    "it": "Irlandese",
+    "iso3": "gle",
+    "bcp47": "ga",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Русский",
+    "it": "Russo",
+    "iso3": "rus",
+    "bcp47": "ru",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Türkçe",
+    "it": "Turco",
+    "iso3": "tur",
+    "bcp47": "tr",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Українська",
+    "it": "Ucraino",
+    "iso3": "ukr",
+    "bcp47": "uk",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Srpski",
+    "it": "Serbo",
+    "iso3": "srp",
+    "bcp47": "sr-Latn",
+    "dir": "ltr",
+    "set": "base",
+    "note": "MUST be in Serbian Latin script (sr-Latn), NOT Cyrillic"
+  },
+  {
+    "native": "Shqip",
+    "it": "Albanese",
+    "iso3": "sqi",
+    "bcp47": "sq",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Bosanski",
+    "it": "Bosniaco",
+    "iso3": "bos",
+    "bcp47": "bs",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Беларуская",
+    "it": "Bielorusso",
+    "iso3": "bel",
+    "bcp47": "be",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Македонски",
+    "it": "Macedone",
+    "iso3": "mkd",
+    "bcp47": "mk",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Norsk (Bokmål)",
+    "it": "Norvegese (Bokmål)",
+    "iso3": "nor",
+    "bcp47": "no",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Norwegian Bokmål"
+  },
+  {
+    "native": "ქართული",
+    "it": "Georgiano",
+    "iso3": "kat",
+    "bcp47": "ka",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Հայերեն",
+    "it": "Armeno",
+    "iso3": "hye",
+    "bcp47": "hy",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Crnogorski",
+    "it": "Montenegrino",
+    "iso3": "cnr",
+    "bcp47": "cnr-Latn",
+    "dir": "ltr",
+    "set": "base",
+    "note": "MUST be in Montenegrin Latin script (cnr-Latn), NOT Cyrillic"
+  },
+  {
+    "native": "Íslenska",
+    "it": "Islandese",
+    "iso3": "isl",
+    "bcp47": "is",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "简体中文",
+    "it": "Cinese Semplificato",
+    "iso3": "zho",
+    "bcp47": "zh-Hans",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Simplified Chinese (zh-Hans)"
+  },
+  {
+    "native": "हिन्दी",
+    "it": "Hindi",
+    "iso3": "hin",
+    "bcp47": "hi",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "العربية",
+    "it": "Arabo",
+    "iso3": "ara",
+    "bcp47": "ar",
+    "dir": "rtl",
+    "set": "base",
+    "note": "Modern Standard Arabic, RTL"
+  },
+  {
+    "native": "繁體中文",
+    "it": "Cinese Tradizionale",
+    "iso3": "zht",
+    "bcp47": "zh-Hant",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Traditional Chinese (zh-Hant)"
+  },
+  {
+    "native": "Português (Brasil)",
+    "it": "Portoghese (Brasile)",
+    "iso3": "ptb",
+    "bcp47": "pt-BR",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Brazilian Portuguese (pt-BR)"
+  },
+  {
+    "native": "Bahasa Indonesia",
+    "it": "Indonesiano",
+    "iso3": "ind",
+    "bcp47": "id",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "اردو",
+    "it": "Urdu",
+    "iso3": "urd",
+    "bcp47": "ur",
+    "dir": "rtl",
+    "set": "base",
+    "note": "Urdu, RTL"
+  },
+  {
+    "native": "বাংলা",
+    "it": "Bengalese",
+    "iso3": "ben",
+    "bcp47": "bn",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "粵語",
+    "it": "Cantonese",
+    "iso3": "yue",
+    "bcp47": "yue",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Natural written Cantonese in Traditional Chinese characters (Hong Kong/Cantonese idioms)"
+  },
+  {
+    "native": "日本語",
+    "it": "Giapponese",
+    "iso3": "jpn",
+    "bcp47": "ja",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Natural friendly Japanese (desu/masu)"
+  },
+  {
+    "native": "ਪੰਜਾਬੀ",
+    "it": "Punjabi",
+    "iso3": "pan",
+    "bcp47": "pa",
+    "dir": "ltr",
+    "set": "base",
+    "note": "MUST be in Gurmukhi script (LTR), NOT Shahmukhi"
+  },
+  {
+    "native": "Bahasa Melayu",
+    "it": "Malese",
+    "iso3": "msa",
+    "bcp47": "ms",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Tiếng Việt",
+    "it": "Vietnamita",
+    "iso3": "vie",
+    "bcp47": "vi",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "한국어",
+    "it": "Coreano",
+    "iso3": "kor",
+    "bcp47": "ko",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Natural friendly Korean (haeyoche)"
+  },
+  {
+    "native": "தமிழ்",
+    "it": "Tamil",
+    "iso3": "tam",
+    "bcp47": "ta",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "فارسی",
+    "it": "Persiano",
+    "iso3": "fas",
+    "bcp47": "fa",
+    "dir": "rtl",
+    "set": "base",
+    "note": "Persian (Farsi), RTL"
+  },
+  {
+    "native": "አማርኛ",
+    "it": "Amarico",
+    "iso3": "amh",
+    "bcp47": "am",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Ethiopic/Ge'ez script"
+  },
+  {
+    "native": "Kiswahili",
+    "it": "Swahili",
+    "iso3": "swa",
+    "bcp47": "sw",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Filipino",
+    "it": "Filipino",
+    "iso3": "fil",
+    "bcp47": "fil",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Natural Filipino"
+  },
+  {
+    "native": "ไทย",
+    "it": "Tailandese",
+    "iso3": "tha",
+    "bcp47": "th",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "עברית",
+    "it": "Ebraico",
+    "iso3": "heb",
+    "bcp47": "he",
+    "dir": "rtl",
+    "set": "base",
+    "note": "Hebrew, RTL"
+  },
+  {
+    "native": "Hausa",
+    "it": "Hausa",
+    "iso3": "hau",
+    "bcp47": "ha",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Yorùbá",
+    "it": "Yoruba",
+    "iso3": "yor",
+    "bcp47": "yo",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Use proper Yoruba diacritics"
+  },
+  {
+    "native": "Igbo",
+    "it": "Igbo",
+    "iso3": "ibo",
+    "bcp47": "ig",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Use proper Igbo diacritics"
+  },
+  {
+    "native": "ትግርኛ",
+    "it": "Tigrino",
+    "iso3": "tir",
+    "bcp47": "ti",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Ethiopic/Ge'ez script"
+  },
+  {
+    "native": "नेपाली",
+    "it": "Nepalese",
+    "iso3": "nep",
+    "bcp47": "ne",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Devanagari script"
+  },
+  {
+    "native": "සිංහල",
+    "it": "Singalese",
+    "iso3": "sin",
+    "bcp47": "si",
+    "dir": "ltr",
+    "set": "base",
+    "note": "Sinhala script"
+  },
+  {
+    "native": "Wolof",
+    "it": "Wolof",
+    "iso3": "wol",
+    "bcp47": "wo",
+    "dir": "ltr",
+    "set": "base",
+    "note": ""
+  },
+  {
+    "native": "Català",
+    "it": "Catalano",
+    "iso3": "cat",
+    "bcp47": "ca",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Galego",
+    "it": "Galiziano",
+    "iso3": "glg",
+    "bcp47": "gl",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Euskara",
+    "it": "Basco",
+    "iso3": "eus",
+    "bcp47": "eu",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Lëtzebuergesch",
+    "it": "Lussemburghese",
+    "iso3": "ltz",
+    "bcp47": "lb",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Cymraeg",
+    "it": "Gallese",
+    "iso3": "cym",
+    "bcp47": "cy",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Norsk (Nynorsk)",
+    "it": "Norvegese (Nynorsk)",
+    "iso3": "nno",
+    "bcp47": "nn",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Norwegian Nynorsk"
+  },
+  {
+    "native": "Rumantsch",
+    "it": "Romancio",
+    "iso3": "roh",
+    "bcp47": "rm",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Rumantsch Grischun"
+  },
+  {
+    "native": "मराठी",
+    "it": "Marathi",
+    "iso3": "mar",
+    "bcp47": "mr",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "తెలుగు",
+    "it": "Telugu",
+    "iso3": "tel",
+    "bcp47": "te",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "ગુજરાતી",
+    "it": "Gujarati",
+    "iso3": "guj",
+    "bcp47": "gu",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "ಕನ್ನಡ",
+    "it": "Kannada",
+    "iso3": "kan",
+    "bcp47": "kn",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "മലയാളം",
+    "it": "Malayalam",
+    "iso3": "mal",
+    "bcp47": "ml",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "O‘zbek tili",
+    "it": "Uzbeco",
+    "iso3": "uzb",
+    "bcp47": "uz",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "MUST be in Uzbek Latin script (use ‘ for o‘/g‘ and ’ for tutuq belgisi, NEVER straight ')"
+  },
+  {
+    "native": "Azərbaycan dili",
+    "it": "Azero",
+    "iso3": "aze",
+    "bcp47": "az",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "MUST be in Azerbaijani Latin script, NOT Cyrillic"
+  },
+  {
+    "native": "پښتو",
+    "it": "Pashto",
+    "iso3": "pus",
+    "bcp47": "ps",
+    "dir": "rtl",
+    "set": "extended",
+    "note": "Pashto, RTL"
+  },
+  {
+    "native": "Sinugboanon",
+    "it": "Cebuano",
+    "iso3": "ceb",
+    "bcp47": "ceb",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Qazaq tili",
+    "it": "Kazako",
+    "iso3": "kaz",
+    "bcp47": "kk-Latn",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "MUST be in Kazakh Latin script (kk-Latn, modern Kazakh Latin alphabet), NOT Cyrillic"
+  },
+  {
+    "native": "Runasimi",
+    "it": "Quechua",
+    "iso3": "que",
+    "bcp47": "qu",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Southern Quechua (Runasimi)"
+  },
+  {
+    "native": "မြန်မာစာ",
+    "it": "Birmano",
+    "iso3": "mya",
+    "bcp47": "my",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Myanmar script"
+  },
+  {
+    "native": "isiZulu",
+    "it": "Zulu",
+    "iso3": "zul",
+    "bcp47": "zu",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "isiXhosa",
+    "it": "Xhosa",
+    "iso3": "xho",
+    "bcp47": "xh",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "سنڌي",
+    "it": "Sindhi",
+    "iso3": "snd",
+    "bcp47": "sd",
+    "dir": "rtl",
+    "set": "extended",
+    "note": "Sindhi in Perso-Arabic script, RTL"
+  },
+  {
+    "native": "ខ្មែរ",
+    "it": "Khmer",
+    "iso3": "khm",
+    "bcp47": "km",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Khmer script"
+  },
+  {
+    "native": "Avañe’ẽ",
+    "it": "Guarani",
+    "iso3": "grn",
+    "bcp47": "gn",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Use curly apostrophe ’ for puso (glottal stop), NEVER straight '"
+  },
+  {
+    "native": "Lingála",
+    "it": "Lingala",
+    "iso3": "lin",
+    "bcp47": "ln",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Кыргызча",
+    "it": "Kirghiso",
+    "iso3": "kir",
+    "bcp47": "ky",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Cyrillic script"
+  },
+  {
+    "native": "Тоҷикӣ",
+    "it": "Tagico",
+    "iso3": "tgk",
+    "bcp47": "tg",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Cyrillic script"
+  },
+  {
+    "native": "ລາວ",
+    "it": "Lao",
+    "iso3": "lao",
+    "bcp47": "lo",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Lao script"
+  },
+  {
+    "native": "Türkmençe",
+    "it": "Turkmeno",
+    "iso3": "tuk",
+    "bcp47": "tk",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Latin script"
+  },
+  {
+    "native": "Монгол хэл",
+    "it": "Mongolo",
+    "iso3": "mon",
+    "bcp47": "mn",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Cyrillic Mongolian"
+  },
+  {
+    "native": "Luganda",
+    "it": "Luganda",
+    "iso3": "lug",
+    "bcp47": "lg",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Ikinyarwanda",
+    "it": "Kinyarwanda",
+    "iso3": "kin",
+    "bcp47": "rw",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Malagasy",
+    "it": "Malgascio",
+    "iso3": "mlg",
+    "bcp47": "mg",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Sesotho",
+    "it": "Sotho del sud",
+    "iso3": "sot",
+    "bcp47": "st",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Sepedi",
+    "it": "Sotho del nord",
+    "iso3": "nso",
+    "bcp47": "nso",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Setswana",
+    "it": "Tswana",
+    "iso3": "tsn",
+    "bcp47": "tn",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  },
+  {
+    "native": "Twi",
+    "it": "Twi",
+    "iso3": "twi",
+    "bcp47": "tw",
+    "dir": "ltr",
+    "set": "extended",
+    "note": "Akan / Asante Twi"
+  },
+  {
+    "native": "Afrikaans",
+    "it": "Afrikaans",
+    "iso3": "afr",
+    "bcp47": "af",
+    "dir": "ltr",
+    "set": "extended",
+    "note": ""
+  }
+]

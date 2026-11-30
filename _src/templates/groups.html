@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="{{bcp47}}" dir="{{dir}}" data-root="{{root_prefix}}" data-page="gruppi/">
+{{head}}
+<body>
+
+{{topbar}}
+
+<main>
+  <div class="directory" data-directory>
+
+    <header class="directory__head">
+      <h1>{{groups_h1}}</h1>
+      <p class="subtitle">{{groups_subtitle}}</p>
+{{ai_note_block}}
+    </header>
+
+    <div class="compare-grid">
+      <button type="button" class="compare-card" data-select-tab="community" aria-pressed="true">
+        <span class="compare-card__top">
+          <span class="compare-card__tag">{{card_comm_tag}}</span>
+          <span class="compare-card__count">24</span>
+        </span>
+        <span class="compare-card__title">{{dt_community}}</span>
+        <p class="compare-card__desc">{{card_comm_summary}}</p>
+      </button>
+      <button type="button" class="compare-card" data-select-tab="chat" aria-pressed="false">
+        <span class="compare-card__top">
+          <span class="compare-card__tag">{{card_chat_tag}}</span>
+          <span class="compare-card__count">23</span>
+        </span>
+        <span class="compare-card__title">{{dt_group_chat}}</span>
+        <p class="compare-card__desc">{{card_chat_summary}}</p>
+      </button>
+    </div>
+
+    <div class="dir-controls" id="dir-controls">
+      <div class="dir-tabs" role="group" aria-label="{{filter_label}}">
+        <button type="button" class="dir-tab" data-tab="community" aria-pressed="true">{{jump_community}}</button>
+        <button type="button" class="dir-tab" data-tab="chat" aria-pressed="false">{{jump_chat}}</button>
+        <button type="button" class="dir-tab" data-tab="all" aria-pressed="false">{{tab_all}}</button>
+      </div>
+      <div class="dir-search">
+        <svg class="dir-search__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input class="dir-search__input" id="group-search" type="search" placeholder="{{search_placeholder}}" aria-label="{{search_label}}" autocomplete="off">
+        <button type="button" class="dir-search__clear" id="group-search-clear" aria-label="{{search_clear}}" hidden>×</button>
+      </div>
+    </div>
+
+    <p class="dir-empty" id="group-search-empty" hidden>{{search_empty}}</p>
+
+    <section class="dir-panel" data-panel="community" aria-labelledby="community">
+      <div class="dir-panel__head">
+        <h2 id="community">{{comm_h2}}</h2>
+        <p>{{comm_multi}}</p>
+      </div>
+
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">{{comm_sub_general}}</h3>
+        <div class="bento-grid bento-grid--general">
+{{comm_general_cards}}
+        </div>
+      </div>
+
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">{{comm_sub_learn}}</h3>
+{{comm_learn_card}}
+      </div>
+
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">{{comm_sub_local}}</h3>
+        <div class="bento-grid bento-grid--regions">
+{{comm_local_cards}}
+        </div>
+      </div>
+
+      <div class="dir-panel__foot">
+        <p class="rules-note">{{comm_rules}}</p>
+        <button type="button" class="switch-card" data-switch-tab="chat">
+          <span>{{switch_to_chat}}</span>
+          <span class="switch-card__arrow" aria-hidden="true">{{dir_arrow}}</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="dir-panel" data-panel="chat" aria-labelledby="chat">
+      <div class="dir-panel__head">
+        <h2 id="chat">{{chat_h2}}</h2>
+        <p>{{chat_multi}}</p>
+      </div>
+
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">{{chat_sub_general}}</h3>
+        <div class="bento-grid bento-grid--general">
+{{chat_general_cards}}
+        </div>
+      </div>
+
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">{{chat_sub_local}}</h3>
+        <div class="bento-grid bento-grid--regions">
+{{chat_local_cards}}
+        </div>
+      </div>
+
+      <div class="dir-panel__foot">
+        <p class="rules-note">{{chat_rules}}</p>
+        <button type="button" class="switch-card" data-switch-tab="community">
+          <span>{{switch_to_comm}}</span>
+          <span class="switch-card__arrow" aria-hidden="true">{{dir_arrow}}</span>
+        </button>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+{{footer}}
+</body>
+</html>

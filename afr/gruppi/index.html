@@ -147,502 +147,455 @@
 <aside class="lang-banner" id="lang-banner" hidden></aside>
 
 <main>
-  <article class="article article--groups">
+  <div class="directory" data-directory>
 
-    <header class="article__head">
+    <header class="directory__head">
       <h1>Gemeenskappe en Groepkletse</h1>
       <p class="subtitle">Kies een of meer ruimtes op Telegram: eers die 24 Gemeenskappe om mekaar te leer ken en in lewende lywe te ontmoet, dan die 23 openbare Groepkletse om lekker te gesels.</p>
-      <nav class="jump-nav" aria-label="Gaan na afdeling">
-        <a class="jump-pill" href="#community">Gemeenskappe (24) <span aria-hidden="true">↓</span></a>
-        <a class="jump-pill" href="#chat">Groepkletse (23) <span aria-hidden="true">↓</span></a>
-      </nav>
       <aside class="ai-note">
         <p>Hierdie bladsy is met die hulp van kunsmatige intelligensie uit Italiaans vertaal en kan onakkuraathede bevat. In geval van twyfel geld die <a href="../../gruppi/" hreflang="it">oorspronklike weergawe in Italiaans</a>.</p>
       </aside>
     </header>
 
-    <h2 id="community">Blalia se Gemeenskappe</h2>
+    <div class="compare-grid">
+      <button type="button" class="compare-card" data-select-tab="community" aria-pressed="true">
+        <span class="compare-card__top">
+          <span class="compare-card__tag">Privaat · Ontmoetings</span>
+          <span class="compare-card__count">24</span>
+        </span>
+        <span class="compare-card__title">Gemeenskappe</span>
+        <p class="compare-card__desc">Om mekaar werklik te leer ken, ontmoetings, aktiwiteite, saamrygeleenthede, verblyf, studie en werk te reël.</p>
+      </button>
+      <button type="button" class="compare-card" data-select-tab="chat" aria-pressed="false">
+        <span class="compare-card__top">
+          <span class="compare-card__tag">Openbaar · Gesels</span>
+          <span class="compare-card__count">23</span>
+        </span>
+        <span class="compare-card__title">Groepkletse</span>
+        <p class="compare-card__desc">Om vrylik te gesels en nuwe mense aanlyn te ontmoet, sonder ’n verpligte bekendstelling.</p>
+      </button>
+    </div>
 
-    <p>Die Gemeenskappe is privaat en gemodereerde groepkletse. Die plek vir almal wat regtig dinge wil doen en mekaar wil ontmoet:</p>
+    <div class="dir-controls" id="dir-controls">
+      <div class="dir-tabs" role="group" aria-label="Filtreer volgens tipe ruimte">
+        <button type="button" class="dir-tab" data-tab="community" aria-pressed="true">Gemeenskappe (24)</button>
+        <button type="button" class="dir-tab" data-tab="chat" aria-pressed="false">Groepkletse (23)</button>
+        <button type="button" class="dir-tab" data-tab="all" aria-pressed="false">Almal (47)</button>
+      </div>
+      <div class="dir-search">
+        <svg class="dir-search__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input class="dir-search__input" id="group-search" type="search" placeholder="Soek streek, stad of groep…" aria-label="Soek tussen Gemeenskappe en Groepkletse" autocomplete="off">
+        <button type="button" class="dir-search__clear" id="group-search-clear" aria-label="Maak soektog skoon" hidden>×</button>
+      </div>
+    </div>
 
-    <ul>
-      <li>reël en vind aktiwiteite en geleenthede</li>
-      <li>soek en bied saamrygeleenthede, verblyf en werk aan</li>
-      <li>gesels oor studie, opleiding en die plaaslike lewe</li>
-    </ul>
+    <p class="dir-empty" id="group-search-empty" hidden>Geen ruimte gevind vir hierdie soektog nie.</p>
 
-    <p>Jy kan by verskeie Gemeenskappe aansluit: kies dié wat die beste by jou pas.</p>
+    <section class="dir-panel" data-panel="community" aria-labelledby="community">
+      <div class="dir-panel__head">
+        <h2 id="community">Blalia se Gemeenskappe</h2>
+        <p>Jy kan by verskeie Gemeenskappe aansluit: kies dié wat die beste by jou pas.</p>
+      </div>
 
-    <h3>Algemene Gemeenskappe</h3>
-    <ul class="group-list">
-      <li>
-        <a class="group-row" href="https://t.me/+chXcd-weI9E5ZDgy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name">The Club</span>
-            <span class="group-row__desc">Leer nuwe mense ken, gesels en deel gedagtes op ’n spontane, lewendige manier sonder te veel reëls.</span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+A1Y16b8Zxc5lOGVi" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name">Quasi Quasi</span>
-            <span class="group-row__desc">Leer nuwe mense ken, gesels en deel gedagtes op ’n rustige manier, sonder haas en sonder druk.</span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+_PeWwngM5Pk2ZGFi" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name">Italia</span>
-            <span class="group-row__desc">Leer nuwe Italianers en buitelanders ken wat belangstel in Italië, die kultuur en die lewe in die land.</span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-    </ul>
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">Algemene Gemeenskappe</h3>
+        <div class="bento-grid bento-grid--general">
+          <a class="group-card" href="https://t.me/+chXcd-weI9E5ZDgy" rel="noopener" data-search="The Club Leer nuwe mense ken, gesels en deel gedagtes op ’n spontane, lewendige manier sonder te veel reëls.">
+            <span class="group-card__top">
+              <span class="group-card__name">The Club</span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc">Leer nuwe mense ken, gesels en deel gedagtes op ’n spontane, lewendige manier sonder te veel reëls.</p>
+          </a>
+          <a class="group-card" href="https://t.me/+A1Y16b8Zxc5lOGVi" rel="noopener" data-search="Quasi Quasi Leer nuwe mense ken, gesels en deel gedagtes op ’n rustige manier, sonder haas en sonder druk.">
+            <span class="group-card__top">
+              <span class="group-card__name">Quasi Quasi</span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc">Leer nuwe mense ken, gesels en deel gedagtes op ’n rustige manier, sonder haas en sonder druk.</p>
+          </a>
+          <a class="group-card" href="https://t.me/+_PeWwngM5Pk2ZGFi" rel="noopener" data-search="Italia Leer nuwe Italianers en buitelanders ken wat belangstel in Italië, die kultuur en die lewe in die land.">
+            <span class="group-card__top">
+              <span class="group-card__name">Italia</span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc">Leer nuwe Italianers en buitelanders ken wat belangstel in Italië, die kultuur en die lewe in die land.</p>
+          </a>
+        </div>
+      </div>
 
-    <h3>Gemeenskappe om te leer</h3>
-    <ul class="group-list">
-      <li>
-        <a class="group-row" href="https://t.me/+2B-AG773k8djNGM0" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name">Leer en oefen Italiaans</span>
-            <span class="group-row__desc">Vir buitelanders wat Italiaans wil leer of oefen, ook oop vir Italiaanssprekendes wat wil help.</span>
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">Gemeenskappe om te leer</h3>
+        <a class="featured-card" href="https://t.me/+2B-AG773k8djNGM0" rel="noopener" data-search="Leer en oefen Italiaans Vir buitelanders wat Italiaans wil leer of oefen, ook oop vir Italiaanssprekendes wat wil help. italiano">
+          <span class="featured-card__body">
+            <span class="featured-card__badge">Italiaanse taal</span>
+            <span class="featured-card__name">Leer en oefen Italiaans</span>
+            <p class="featured-card__desc">Vir buitelanders wat Italiaans wil leer of oefen, ook oop vir Italiaanssprekendes wat wil help.</p>
           </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
+          <span class="featured-card__cta">Maak oop op Telegram <span aria-hidden="true">↗</span></span>
         </a>
-      </li>
-    </ul>
+      </div>
 
-    <h3>Plaaslike Gemeenskappe</h3>
-    <ul class="group-list">
-      <li>
-        <a class="group-row" href="https://t.me/+MojOXE-zp_o2Njky" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Abruzzo</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Chieti, L’Aquila, Pescara, Teramo</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+bXLT6jsz9WIwODIy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Basilicata</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Matera, Potenza</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+aiofEA7PB19jZmYy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Calabria</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Catanzaro, Cosenza, Crotone, Reggio Calabria, Vibo Valentia</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+6wpUeefAq0k4NzEy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Campania</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Avellino, Benevento, Caserta, Napoli, Salerno</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+pG3tNkKK-4s4YmMy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Emilia-Romagna</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bologna, Ferrara, Forlì-Cesena, Modena, Parma, Piacenza, Ravenna, Reggio Emilia, Rimini</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+H5VTXg_Zd-I1MDky" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Friuli-Venezia Giulia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Gorizia, Pordenone, Trieste, Udine</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+KClvgaT4wvtjYjgy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Lazio</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Frosinone, Latina, Rieti, Roma, Viterbo</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+aiYYZZ4S9gszMjEy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Liguria</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Genova, Imperia, La Spezia, Savona</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+A_v1YitTCqcxM2Ji" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Lombardia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Milano, Monza e Brianza, Pavia, Sondrio, Varese</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+f9i2W73OLC4wNGM6" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Marche</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Ancona, Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+X92ZZbjdUKNhNWQy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Molise</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Campobasso, Isernia</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+WrcOouiRXpc5ZmMy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Piemonte</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Alessandria, Asti, Biella, Cuneo, Novara, Torino, Verbano-Cusio-Ossola, Vercelli</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+k6wDNxXMpclmYzg6" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Puglia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce, Taranto</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+iXOQLdJz8X43M2Fi" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Sardegna</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Cagliari, Gallura Nord-Est Sardegna, Medio Campidano, Nuoro, Ogliastra, Oristano, Sassari, Sulcis Iglesiente</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+npVIpS_AfqtiMGMy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Sicilia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+iwiN-Rqd9rs0MDZi" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Toscana</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Arezzo, Firenze, Grosseto, Livorno, Lucca, Massa-Carrara, Pisa, Pistoia, Prato, Siena</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+OrX2Ku0lRVk3ODBi" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Trentino-Alto Adige</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bolzano, Trento</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+wMOZHoZKaXk1NGYy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Umbria</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Perugia, Terni</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+-nqDVgubkTg0NTIy" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Valle d’Aosta</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Aosta</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/+x26jU6oLttgwMDFi" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Veneto</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Belluno, Padova, Rovigo, Treviso, Venezia, Verona, Vicenza</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-    </ul>
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">Plaaslike Gemeenskappe</h3>
+        <div class="bento-grid bento-grid--regions">
+          <a class="group-card" href="https://t.me/+MojOXE-zp_o2Njky" rel="noopener" data-search="Abruzzo Chieti, L’Aquila, Pescara, Teramo">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Abruzzo</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Chieti, L’Aquila, Pescara, Teramo</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+bXLT6jsz9WIwODIy" rel="noopener" data-search="Basilicata Matera, Potenza">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Basilicata</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Matera, Potenza</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+aiofEA7PB19jZmYy" rel="noopener" data-search="Calabria Catanzaro, Cosenza, Crotone, Reggio Calabria, Vibo Valentia">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Calabria</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Catanzaro, Cosenza, Crotone, Reggio Calabria, Vibo Valentia</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+6wpUeefAq0k4NzEy" rel="noopener" data-search="Campania Avellino, Benevento, Caserta, Napoli, Salerno">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Campania</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Avellino, Benevento, Caserta, Napoli, Salerno</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+pG3tNkKK-4s4YmMy" rel="noopener" data-search="Emilia-Romagna Bologna, Ferrara, Forlì-Cesena, Modena, Parma, Piacenza, Ravenna, Reggio Emilia, Rimini">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Emilia-Romagna</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bologna, Ferrara, Forlì-Cesena, Modena, Parma, Piacenza, Ravenna, Reggio Emilia, Rimini</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+H5VTXg_Zd-I1MDky" rel="noopener" data-search="Friuli-Venezia Giulia Gorizia, Pordenone, Trieste, Udine">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Friuli-Venezia Giulia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Gorizia, Pordenone, Trieste, Udine</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+KClvgaT4wvtjYjgy" rel="noopener" data-search="Lazio Frosinone, Latina, Rieti, Roma, Viterbo">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Lazio</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Frosinone, Latina, Rieti, Roma, Viterbo</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+aiYYZZ4S9gszMjEy" rel="noopener" data-search="Liguria Genova, Imperia, La Spezia, Savona">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Liguria</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Genova, Imperia, La Spezia, Savona</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+A_v1YitTCqcxM2Ji" rel="noopener" data-search="Lombardia Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Milano, Monza e Brianza, Pavia, Sondrio, Varese">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Lombardia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Milano, Monza e Brianza, Pavia, Sondrio, Varese</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+f9i2W73OLC4wNGM6" rel="noopener" data-search="Marche Ancona, Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Marche</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Ancona, Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+X92ZZbjdUKNhNWQy" rel="noopener" data-search="Molise Campobasso, Isernia">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Molise</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Campobasso, Isernia</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+WrcOouiRXpc5ZmMy" rel="noopener" data-search="Piemonte Alessandria, Asti, Biella, Cuneo, Novara, Torino, Verbano-Cusio-Ossola, Vercelli">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Piemonte</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Alessandria, Asti, Biella, Cuneo, Novara, Torino, Verbano-Cusio-Ossola, Vercelli</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+k6wDNxXMpclmYzg6" rel="noopener" data-search="Puglia Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce, Taranto">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Puglia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce, Taranto</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+iXOQLdJz8X43M2Fi" rel="noopener" data-search="Sardegna Cagliari, Gallura Nord-Est Sardegna, Medio Campidano, Nuoro, Ogliastra, Oristano, Sassari, Sulcis Iglesiente">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Sardegna</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Cagliari, Gallura Nord-Est Sardegna, Medio Campidano, Nuoro, Ogliastra, Oristano, Sassari, Sulcis Iglesiente</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+npVIpS_AfqtiMGMy" rel="noopener" data-search="Sicilia Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Sicilia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+iwiN-Rqd9rs0MDZi" rel="noopener" data-search="Toscana Arezzo, Firenze, Grosseto, Livorno, Lucca, Massa-Carrara, Pisa, Pistoia, Prato, Siena">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Toscana</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Arezzo, Firenze, Grosseto, Livorno, Lucca, Massa-Carrara, Pisa, Pistoia, Prato, Siena</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+OrX2Ku0lRVk3ODBi" rel="noopener" data-search="Trentino-Alto Adige Bolzano, Trento">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Trentino-Alto Adige</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bolzano, Trento</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+wMOZHoZKaXk1NGYy" rel="noopener" data-search="Umbria Perugia, Terni">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Umbria</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Perugia, Terni</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+-nqDVgubkTg0NTIy" rel="noopener" data-search="Valle d’Aosta Aosta">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Valle d’Aosta</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Aosta</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/+x26jU6oLttgwMDFi" rel="noopener" data-search="Veneto Belluno, Padova, Rovigo, Treviso, Venezia, Verona, Vicenza">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Veneto</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Belluno, Padova, Rovigo, Treviso, Venezia, Verona, Vicenza</bdi></p>
+          </a>
+        </div>
+      </div>
 
-    <p class="rules-note">Lees altyd die Gemeenskappe se reëls op <a href="https://t.me/RegoleGruppi">@RegoleGruppi</a>.</p>
+      <div class="dir-panel__foot">
+        <p class="rules-note">Lees altyd die Gemeenskappe se reëls op <a href="https://t.me/RegoleGruppi">@RegoleGruppi</a>.</p>
+        <button type="button" class="switch-card" data-switch-tab="chat">
+          <span>Verkies jy om net informeel te gesels? Verken die 23 openbare Groepkletse</span>
+          <span class="switch-card__arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
 
-    <hr>
+    <section class="dir-panel" data-panel="chat" aria-labelledby="chat">
+      <div class="dir-panel__head">
+        <h2 id="chat">Blalia se openbare Groepkletse</h2>
+        <p>Jy kan by verskeie Groepkletse aansluit: kies dié wat die beste by jou pas.</p>
+      </div>
 
-    <h2 id="chat">Blalia se openbare Groepkletse</h2>
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">Algemene Groepkletse</h3>
+        <div class="bento-grid bento-grid--general">
+          <a class="group-card" href="https://t.me/ChatGruppoTheClub" rel="noopener" data-search="The Club Gesels op ’n spontane, lewendige manier sonder te veel reëls.">
+            <span class="group-card__top">
+              <span class="group-card__name">The Club</span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc">Gesels op ’n spontane, lewendige manier sonder te veel reëls.</p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoQuasiQuasi" rel="noopener" data-search="Quasi Quasi Gesels rustig, sonder haas en sonder druk.">
+            <span class="group-card__top">
+              <span class="group-card__name">Quasi Quasi</span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc">Gesels rustig, sonder haas en sonder druk.</p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoItalia" rel="noopener" data-search="Italia Gesels met Italianers en buitelanders wat belangstel in Italië, die kultuur en die lewe in die land.">
+            <span class="group-card__top">
+              <span class="group-card__name">Italia</span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc">Gesels met Italianers en buitelanders wat belangstel in Italië, die kultuur en die lewe in die land.</p>
+          </a>
+        </div>
+      </div>
 
-    <p>Die Groepkletse is openbaar: boodskappe is leesbaar selfs sonder om aan te sluit. Hulle is bedoel vir almal wat vrylik wil gesels en nuwe mense aanlyn wil leer ken:</p>
+      <div class="dir-subgroup" data-subgroup>
+        <h3 class="dir-subhead">Plaaslike Groepkletse</h3>
+        <div class="bento-grid bento-grid--regions">
+          <a class="group-card" href="https://t.me/ChatGruppoAbruzzo" rel="noopener" data-search="Abruzzo Chieti, L’Aquila, Pescara, Teramo">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Abruzzo</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Chieti, L’Aquila, Pescara, Teramo</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoBasilicata" rel="noopener" data-search="Basilicata Matera, Potenza">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Basilicata</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Matera, Potenza</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoCalabria" rel="noopener" data-search="Calabria Catanzaro, Cosenza, Crotone, Reggio Calabria, Vibo Valentia">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Calabria</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Catanzaro, Cosenza, Crotone, Reggio Calabria, Vibo Valentia</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoCampania" rel="noopener" data-search="Campania Avellino, Benevento, Caserta, Napoli, Salerno">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Campania</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Avellino, Benevento, Caserta, Napoli, Salerno</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoEmiliaromagna" rel="noopener" data-search="Emilia-Romagna Bologna, Ferrara, Forlì-Cesena, Modena, Parma, Piacenza, Ravenna, Reggio Emilia, Rimini">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Emilia-Romagna</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bologna, Ferrara, Forlì-Cesena, Modena, Parma, Piacenza, Ravenna, Reggio Emilia, Rimini</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoFriuliveneziagiulia" rel="noopener" data-search="Friuli-Venezia Giulia Gorizia, Pordenone, Trieste, Udine">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Friuli-Venezia Giulia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Gorizia, Pordenone, Trieste, Udine</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoLazio" rel="noopener" data-search="Lazio Frosinone, Latina, Rieti, Roma, Viterbo">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Lazio</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Frosinone, Latina, Rieti, Roma, Viterbo</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoLiguria" rel="noopener" data-search="Liguria Genova, Imperia, La Spezia, Savona">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Liguria</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Genova, Imperia, La Spezia, Savona</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoLombardia" rel="noopener" data-search="Lombardia Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Milano, Monza e Brianza, Pavia, Sondrio, Varese">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Lombardia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Milano, Monza e Brianza, Pavia, Sondrio, Varese</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoMarche" rel="noopener" data-search="Marche Ancona, Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Marche</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Ancona, Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoMolise" rel="noopener" data-search="Molise Campobasso, Isernia">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Molise</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Campobasso, Isernia</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoPiemonte" rel="noopener" data-search="Piemonte Alessandria, Asti, Biella, Cuneo, Novara, Torino, Verbano-Cusio-Ossola, Vercelli">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Piemonte</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Alessandria, Asti, Biella, Cuneo, Novara, Torino, Verbano-Cusio-Ossola, Vercelli</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoPuglia" rel="noopener" data-search="Puglia Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce, Taranto">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Puglia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce, Taranto</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoSardegna" rel="noopener" data-search="Sardegna Cagliari, Gallura Nord-Est Sardegna, Medio Campidano, Nuoro, Ogliastra, Oristano, Sassari, Sulcis Iglesiente">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Sardegna</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Cagliari, Gallura Nord-Est Sardegna, Medio Campidano, Nuoro, Ogliastra, Oristano, Sassari, Sulcis Iglesiente</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoSicilia" rel="noopener" data-search="Sicilia Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Sicilia</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoToscana" rel="noopener" data-search="Toscana Arezzo, Firenze, Grosseto, Livorno, Lucca, Massa-Carrara, Pisa, Pistoia, Prato, Siena">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Toscana</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Arezzo, Firenze, Grosseto, Livorno, Lucca, Massa-Carrara, Pisa, Pistoia, Prato, Siena</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoTrentinoaltoadige" rel="noopener" data-search="Trentino-Alto Adige Bolzano, Trento">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Trentino-Alto Adige</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Bolzano, Trento</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoUmbria" rel="noopener" data-search="Umbria Perugia, Terni">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Umbria</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Perugia, Terni</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoValledaosta" rel="noopener" data-search="Valle d’Aosta Aosta">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Valle d’Aosta</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Aosta</bdi></p>
+          </a>
+          <a class="group-card" href="https://t.me/ChatGruppoVeneto" rel="noopener" data-search="Veneto Belluno, Padova, Rovigo, Treviso, Venezia, Verona, Vicenza">
+            <span class="group-card__top">
+              <span class="group-card__name"><bdi lang="it">Veneto</bdi></span>
+              <span class="group-card__arrow" aria-hidden="true">↗</span>
+            </span>
+            <p class="group-card__desc"><bdi lang="it">Belluno, Padova, Rovigo, Treviso, Venezia, Verona, Vicenza</bdi></p>
+          </a>
+        </div>
+      </div>
 
-    <ul>
-      <li>gesels vrylik oor enigiets</li>
-      <li>leer nuwe mense ken</li>
-    </ul>
+      <div class="dir-panel__foot">
+        <p class="rules-note">Lees die Groepkletse se reëls op <a href="https://t.me/RegoleGruppi">@RegoleGruppi</a>.</p>
+        <button type="button" class="switch-card" data-switch-tab="community">
+          <span>Wil jy ontmoetings in persoon reël? Verken die 24 private Gemeenskappe</span>
+          <span class="switch-card__arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
 
-    <p>Jy kan by verskeie Groepkletse aansluit: kies dié wat die beste by jou pas.</p>
-
-    <h3>Algemene Groepkletse</h3>
-    <ul class="group-list">
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoTheClub" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name">The Club</span>
-            <span class="group-row__desc">Gesels op ’n spontane, lewendige manier sonder te veel reëls.</span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoQuasiQuasi" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name">Quasi Quasi</span>
-            <span class="group-row__desc">Gesels rustig, sonder haas en sonder druk.</span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoItalia" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name">Italia</span>
-            <span class="group-row__desc">Gesels met Italianers en buitelanders wat belangstel in Italië, die kultuur en die lewe in die land.</span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-    </ul>
-
-    <h3>Plaaslike Groepkletse</h3>
-    <ul class="group-list">
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoAbruzzo" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Abruzzo</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Chieti, L’Aquila, Pescara, Teramo</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoBasilicata" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Basilicata</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Matera, Potenza</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoCalabria" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Calabria</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Catanzaro, Cosenza, Crotone, Reggio Calabria, Vibo Valentia</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoCampania" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Campania</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Avellino, Benevento, Caserta, Napoli, Salerno</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoEmiliaromagna" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Emilia-Romagna</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bologna, Ferrara, Forlì-Cesena, Modena, Parma, Piacenza, Ravenna, Reggio Emilia, Rimini</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoFriuliveneziagiulia" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Friuli-Venezia Giulia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Gorizia, Pordenone, Trieste, Udine</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoLazio" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Lazio</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Frosinone, Latina, Rieti, Roma, Viterbo</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoLiguria" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Liguria</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Genova, Imperia, La Spezia, Savona</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoLombardia" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Lombardia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Milano, Monza e Brianza, Pavia, Sondrio, Varese</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoMarche" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Marche</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Ancona, Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoMolise" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Molise</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Campobasso, Isernia</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoPiemonte" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Piemonte</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Alessandria, Asti, Biella, Cuneo, Novara, Torino, Verbano-Cusio-Ossola, Vercelli</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoPuglia" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Puglia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce, Taranto</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoSardegna" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Sardegna</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Cagliari, Gallura Nord-Est Sardegna, Medio Campidano, Nuoro, Ogliastra, Oristano, Sassari, Sulcis Iglesiente</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoSicilia" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Sicilia</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoToscana" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Toscana</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Arezzo, Firenze, Grosseto, Livorno, Lucca, Massa-Carrara, Pisa, Pistoia, Prato, Siena</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoTrentinoaltoadige" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Trentino-Alto Adige</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Bolzano, Trento</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoUmbria" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Umbria</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Perugia, Terni</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoValledaosta" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Valle d’Aosta</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Aosta</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li>
-        <a class="group-row" href="https://t.me/ChatGruppoVeneto" rel="noopener">
-          <span class="group-row__body">
-            <span class="group-row__name"><bdi lang="it">Veneto</bdi></span>
-            <span class="group-row__desc"><bdi lang="it">Belluno, Padova, Rovigo, Treviso, Venezia, Verona, Vicenza</bdi></span>
-          </span>
-          <span class="group-row__arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-    </ul>
-
-    <p class="rules-note">Lees die Groepkletse se reëls op <a href="https://t.me/RegoleGruppi">@RegoleGruppi</a>.</p>
-
-  </article>
+  </div>
 </main>
 
 <footer class="footer">
   <div class="footer__inner">
-    <p>Reëls: <a href="https://t.me/RegoleGruppi">@RegoleGruppi</a> · Kontak: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+    <div class="footer__meta">
+      <nav class="footer__nav" aria-label="Hoofnavigasie">
+        <a href="../">Oorsig</a>
+        <a href="./">Groepe</a>
+      </nav>
+      <p>Reëls: <a href="https://t.me/RegoleGruppi">@RegoleGruppi</a> · Kontak: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+    </div>
     <p>Blalia · sedert 2016</p>
   </div>
 </footer>
 
 <script src="../../lang.js" defer></script>
+<script src="../../groups.js" defer></script>
 </body>
 </html>

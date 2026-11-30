@@ -1,0 +1,165 @@
+{
+  "community_general": [
+    {
+      "name": "The Club",
+      "url": "https://t.me/+chXcd-weI9E5ZDgy",
+      "desc_key": "comm_the_club_desc"
+    },
+    {
+      "name": "Quasi Quasi",
+      "url": "https://t.me/+A1Y16b8Zxc5lOGVi",
+      "desc_key": "comm_quasi_quasi_desc"
+    },
+    {
+      "name": "Italia",
+      "url": "https://t.me/+_PeWwngM5Pk2ZGFi",
+      "desc_key": "comm_italia_desc"
+    }
+  ],
+  "community_learn": [
+    {
+      "name_key": "dt_learn_italian",
+      "url": "https://t.me/+2B-AG773k8djNGM0",
+      "desc_key": "comm_learn_desc"
+    }
+  ],
+  "chat_general": [
+    {
+      "name": "The Club",
+      "url": "https://t.me/ChatGruppoTheClub",
+      "desc_key": "chat_the_club_desc"
+    },
+    {
+      "name": "Quasi Quasi",
+      "url": "https://t.me/ChatGruppoQuasiQuasi",
+      "desc_key": "chat_quasi_quasi_desc"
+    },
+    {
+      "name": "Italia",
+      "url": "https://t.me/ChatGruppoItalia",
+      "desc_key": "chat_italia_desc"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Abruzzo",
+      "provinces": "Chieti, L’Aquila, Pescara, Teramo",
+      "comm_url": "https://t.me/+MojOXE-zp_o2Njky",
+      "chat_url": "https://t.me/ChatGruppoAbruzzo"
+    },
+    {
+      "name": "Basilicata",
+      "provinces": "Matera, Potenza",
+      "comm_url": "https://t.me/+bXLT6jsz9WIwODIy",
+      "chat_url": "https://t.me/ChatGruppoBasilicata"
+    },
+    {
+      "name": "Calabria",
+      "provinces": "Catanzaro, Cosenza, Crotone, Reggio Calabria, Vibo Valentia",
+      "comm_url": "https://t.me/+aiofEA7PB19jZmYy",
+      "chat_url": "https://t.me/ChatGruppoCalabria"
+    },
+    {
+      "name": "Campania",
+      "provinces": "Avellino, Benevento, Caserta, Napoli, Salerno",
+      "comm_url": "https://t.me/+6wpUeefAq0k4NzEy",
+      "chat_url": "https://t.me/ChatGruppoCampania"
+    },
+    {
+      "name": "Emilia-Romagna",
+      "provinces": "Bologna, Ferrara, Forlì-Cesena, Modena, Parma, Piacenza, Ravenna, Reggio Emilia, Rimini",
+      "comm_url": "https://t.me/+pG3tNkKK-4s4YmMy",
+      "chat_url": "https://t.me/ChatGruppoEmiliaromagna"
+    },
+    {
+      "name": "Friuli-Venezia Giulia",
+      "provinces": "Gorizia, Pordenone, Trieste, Udine",
+      "comm_url": "https://t.me/+H5VTXg_Zd-I1MDky",
+      "chat_url": "https://t.me/ChatGruppoFriuliveneziagiulia"
+    },
+    {
+      "name": "Lazio",
+      "provinces": "Frosinone, Latina, Rieti, Roma, Viterbo",
+      "comm_url": "https://t.me/+KClvgaT4wvtjYjgy",
+      "chat_url": "https://t.me/ChatGruppoLazio"
+    },
+    {
+      "name": "Liguria",
+      "provinces": "Genova, Imperia, La Spezia, Savona",
+      "comm_url": "https://t.me/+aiYYZZ4S9gszMjEy",
+      "chat_url": "https://t.me/ChatGruppoLiguria"
+    },
+    {
+      "name": "Lombardia",
+      "provinces": "Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Milano, Monza e Brianza, Pavia, Sondrio, Varese",
+      "comm_url": "https://t.me/+A_v1YitTCqcxM2Ji",
+      "chat_url": "https://t.me/ChatGruppoLombardia"
+    },
+    {
+      "name": "Marche",
+      "provinces": "Ancona, Ascoli Piceno, Fermo, Macerata, Pesaro e Urbino",
+      "comm_url": "https://t.me/+f9i2W73OLC4wNGM6",
+      "chat_url": "https://t.me/ChatGruppoMarche"
+    },
+    {
+      "name": "Molise",
+      "provinces": "Campobasso, Isernia",
+      "comm_url": "https://t.me/+X92ZZbjdUKNhNWQy",
+      "chat_url": "https://t.me/ChatGruppoMolise"
+    },
+    {
+      "name": "Piemonte",
+      "provinces": "Alessandria, Asti, Biella, Cuneo, Novara, Torino, Verbano-Cusio-Ossola, Vercelli",
+      "comm_url": "https://t.me/+WrcOouiRXpc5ZmMy",
+      "chat_url": "https://t.me/ChatGruppoPiemonte"
+    },
+    {
+      "name": "Puglia",
+      "provinces": "Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce, Taranto",
+      "comm_url": "https://t.me/+k6wDNxXMpclmYzg6",
+      "chat_url": "https://t.me/ChatGruppoPuglia"
+    },
+    {
+      "name": "Sardegna",
+      "provinces": "Cagliari, Gallura Nord-Est Sardegna, Medio Campidano, Nuoro, Ogliastra, Oristano, Sassari, Sulcis Iglesiente",
+      "comm_url": "https://t.me/+iXOQLdJz8X43M2Fi",
+      "chat_url": "https://t.me/ChatGruppoSardegna"
+    },
+    {
+      "name": "Sicilia",
+      "provinces": "Agrigento, Caltanissetta, Catania, Enna, Messina, Palermo, Ragusa, Siracusa, Trapani",
+      "comm_url": "https://t.me/+npVIpS_AfqtiMGMy",
+      "chat_url": "https://t.me/ChatGruppoSicilia"
+    },
+    {
+      "name": "Toscana",
+      "provinces": "Arezzo, Firenze, Grosseto, Livorno, Lucca, Massa-Carrara, Pisa, Pistoia, Prato, Siena",
+      "comm_url": "https://t.me/+iwiN-Rqd9rs0MDZi",
+      "chat_url": "https://t.me/ChatGruppoToscana"
+    },
+    {
+      "name": "Trentino-Alto Adige",
+      "provinces": "Bolzano, Trento",
+      "comm_url": "https://t.me/+OrX2Ku0lRVk3ODBi",
+      "chat_url": "https://t.me/ChatGruppoTrentinoaltoadige"
+    },
+    {
+      "name": "Umbria",
+      "provinces": "Perugia, Terni",
+      "comm_url": "https://t.me/+wMOZHoZKaXk1NGYy",
+      "chat_url": "https://t.me/ChatGruppoUmbria"
+    },
+    {
+      "name": "Valle d’Aosta",
+      "provinces": "Aosta",
+      "comm_url": "https://t.me/+-nqDVgubkTg0NTIy",
+      "chat_url": "https://t.me/ChatGruppoValledaosta"
+    },
+    {
+      "name": "Veneto",
+      "provinces": "Belluno, Padova, Rovigo, Treviso, Venezia, Verona, Vicenza",
+      "comm_url": "https://t.me/+x26jU6oLttgwMDFi",
+      "chat_url": "https://t.me/ChatGruppoVeneto"
+    }
+  ]
+}

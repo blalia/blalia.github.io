@@ -1,0 +1,16 @@
+#!/bin/sh
+# Hook Git pre-commit: rigenera e verifica il sito prima di ogni commit
+# Attivazione una tantum nella cartella del repo:
+#   git config core.hooksPath .githooks
+
+set -e
+
+if git diff --cached --name-only | grep -q "^_src/"; then
+  echo "[pre-commit] Modifiche in _src/ rilevate: eseguo build e verify..."
+  python _src/build.py
+  python _src/verify.py
+  git add index.html lang.js gruppi/
+  for d in [a-z][a-z][a-z]/; do
+    [ -d "$d" ] && git add "$d"
+  done
+fi
