@@ -44,7 +44,7 @@
     "p14": "Tutte le Community e le Chat di Gruppo sono raccolte in un unico indice su Telegram. Scegli lo spazio che ti somiglia di più e fai il primo passo.",
     "btn_open_gruppi": "Apri @Gruppi su Telegram",
     "link_visit_site": "Visita blalia.net",
-    "footer_links": "Regole: {rules_link} · Contatti: {contacts_link}",
+    "footer_links": "Contatti: {contacts_link}",
     "footer_since": "Blalia · dal 2016"
   },
   "groups": {
@@ -72,7 +72,7 @@
     "comm_sub_learn": "Community per imparare",
     "comm_learn_desc": "Per persone straniere che vogliono imparare o praticare l’italiano, aperta anche a chi parla italiano e vuole aiutare.",
     "comm_sub_local": "Community locali",
-    "comm_rules": "Leggi sempre le regole delle Community su {rules_link}.",
+    "comm_rules": "Prima di entrare, leggi sempre {link_open}le regole delle Community{link_close}.",
     "chat_h2": "Le Chat di Gruppo pubbliche di Blalia",
     "chat_intro": "Le Chat di Gruppo sono pubbliche: i messaggi sono leggibili anche senza entrare. Sono pensate per chi vuole conversare liberamente e fare nuove conoscenze online:",
     "chat_b1": "parla di tutto in libertà",
@@ -83,7 +83,7 @@
     "chat_quasi_quasi_desc": "Chiacchiera con calma, senza fretta e senza pressioni.",
     "chat_italia_desc": "Chiacchiera con persone italiane e straniere interessate all’Italia, alla sua cultura e alla vita nel Paese.",
     "chat_sub_local": "Chat di Gruppo locali",
-    "chat_rules": "Leggi le regole delle Chat di Gruppo su {rules_link}.",
+    "chat_rules": "Prima di entrare, leggi {link_open}le regole delle Chat di Gruppo{link_close}.",
     "search_placeholder": "Cerca regione, città o gruppo…",
     "search_label": "Cerca tra Community e Chat di Gruppo",
     "search_clear": "Cancella ricerca",

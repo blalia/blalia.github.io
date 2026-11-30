@@ -299,9 +299,9 @@ a { color: inherit; }
 
 /* 5. Articolo: intestazione e corpo --------------------------------------- */
 .article {
-  max-width: calc(var(--column) + 3rem);
+  max-width: calc(var(--wide) + 3rem);
   margin-inline: auto;
-  padding: clamp(2.5rem, 6vw, 4.25rem) 1.5rem 0;
+  padding: clamp(2.25rem, 5vw, 3.75rem) 1.5rem 0;
 }
 
 .article__head { margin-block-end: 2.5rem; }
@@ -413,24 +413,40 @@ hr::before {
 }
 
 /* 6. Riepilogo e chiusura ------------------------------------------------- */
-.summary { margin: 0 0 1.75rem; }
-
-.summary div {
-  padding-block: 1.1rem;
-  border-block-end: 1px solid var(--line-strong);
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .9rem;
+  margin: 0 0 1.75rem;
 }
 
-.summary div:first-child { border-block-start: 1px solid var(--line-strong); }
+.summary div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: .35rem;
+  padding: 1.2rem 1.3rem;
+  border-radius: 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+}
 
 .summary dt {
-  font-size: 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.3;
   font-weight: 700;
-  margin-block-end: .2rem;
+  color: var(--text);
 }
 
 .summary dd {
   margin: 0;
+  font-size: .9375rem;
+  line-height: 1.5;
   color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .summary { grid-template-columns: 1fr; }
 }
 
 .end {

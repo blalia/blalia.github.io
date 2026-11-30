@@ -231,7 +231,10 @@ def check_page(
         errs.append(f"Unresolved placeholder found: {re.findall(r'\{\{?[a-z0-9_]+\}?\}', all_visible)}")
 
     for ref in v.local_refs:
-        target = (path.parent / ref).resolve()
+        clean_ref = ref.split("#", 1)[0]
+        if not clean_ref:
+            continue
+        target = (path.parent / clean_ref).resolve()
         if not target.exists():
             errs.append(f"Broken relative reference: {ref!r} -> {target}")
 

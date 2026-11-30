@@ -83,10 +83,12 @@ def render_ai_note_block(ai_note: str, href: str, is_italian: bool, include_comm
     return f'{comment}      <aside class="ai-note"{hidden_attr}>\n        <p>{body}</p>\n      </aside>'
 
 
-def render_rules_link(s: str, is_rtl: bool) -> str:
-    dir_attr = ' dir="ltr"' if is_rtl else ""
-    rules_a = f'<a href="https://t.me/RegoleGruppi"{dir_attr}>@RegoleGruppi</a>'
-    return esc_text(s).replace("{rules_link}", rules_a)
+def render_rules_page_link(s: str, href: str) -> str:
+    return (
+        esc_text(s)
+        .replace("{link_open}", f'<a href="{href}">')
+        .replace("{link_close}", "</a>")
+    )
 
 
 def render_contact_and_admin(s: str, is_rtl: bool) -> str:
@@ -110,13 +112,8 @@ def render_privacy_link(s: str) -> str:
 
 def render_footer_links(s: str, is_rtl: bool) -> str:
     dir_attr = ' dir="ltr"' if is_rtl else ""
-    rules_a = f'<a href="https://t.me/RegoleGruppi"{dir_attr}>@RegoleGruppi</a>'
     contacts_a = f'<a href="https://t.me/ParlaConBlalia"{dir_attr}>@ParlaConBlalia</a>'
-    return (
-        esc_text(s)
-        .replace("{rules_link}", rules_a)
-        .replace("{contacts_link}", contacts_a)
-    )
+    return esc_text(s).replace("{contacts_link}", contacts_a)
 
 
 def render_rtl_token(s: str, token: str, is_rtl: bool) -> str:
@@ -554,7 +551,7 @@ def render_groups_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "comm_learn_card": comm_learn_card,
         "comm_sub_local": esc_text(groups["comm_sub_local"]),
         "comm_local_cards": comm_local_cards,
-        "comm_rules": render_rules_link(groups["comm_rules"], is_rtl),
+        "comm_rules": render_rules_page_link(groups["comm_rules"], "../regole/#community"),
         "switch_to_chat": esc_text(groups["switch_to_chat"]),
         "chat_h2": esc_text(groups["chat_h2"]),
         "chat_multi": esc_text(groups["chat_multi"]),
@@ -562,7 +559,7 @@ def render_groups_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "chat_general_cards": chat_general_cards,
         "chat_sub_local": esc_text(groups["chat_sub_local"]),
         "chat_local_cards": chat_local_cards,
-        "chat_rules": render_rules_link(groups["chat_rules"], is_rtl),
+        "chat_rules": render_rules_page_link(groups["chat_rules"], "../regole/#chat"),
         "switch_to_comm": esc_text(groups["switch_to_comm"]),
         "dir_arrow": "←" if is_rtl else "→",
     })
