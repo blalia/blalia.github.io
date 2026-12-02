@@ -31,7 +31,7 @@
     "og_description": "Kogukonnad, Grupivestlused ja Õpi ja harjuta itaalia keelt: kolm ruumi Telegramis, et üksteist tundma õppida ja päriselt kohtuda.",
     "p1": "Uute inimestega tutvumine pole alati lihtne. Vahetad töö või õpingute tõttu linna, tuled teisest riigist või tahad lihtsalt seltskonda, kellega veidi juttu ajada, jalutama minna või koos õhtust süüa.",
     "p10": "Kui mõnest vestlusest tekib soov päriselt kokku saada, on järgmine samm mõni Kogukond — just seal korraldatakse kohtumisi.",
-    "p11": "Kogukondades ja Grupivestlustes räägitakse itaalia keelt. Aga mis siis, kui alles õpid seda? Selleks on loodud eraldi ruum.",
+    "p11": "Kogukondades ja Grupivestlustes kirjutatakse ja räägitakse itaalia keeles: teiste keelte sõnad sobivad, kui sõnum jääb arusaadavaks, kuid väldi vestluslühendeid nagu „cmq” ja „xké”. Aga mis siis, kui sa alles õpid itaalia keelt? Selleks on loodud eraldi ruum.",
     "p12": "{strong_open}Õpi ja harjuta itaalia keelt{strong_close} on Kogukond neile, kes tahavad itaalia keelt õppida või harjutada, ning avatud ka neile, kes seda juba räägivad ja tahavad aidata. Saad küsida nõu ja harjutada igapäevast vestlust omas tempos. Need, kes itaalia keelt juba oskavad, saavad abiks olla ja leida samal ajal uusi tuttavaid.",
     "p13": "Kõigile, kes tahavad uute inimestega tutvuda — nii itaallastele kui ka välismaalastele, Itaalias või välismaal. Sa ei pea elama Itaalias ja võid kuuluda mitmesse ruumi korraga, näiteks ühte üldisesse Kogukonda, ühte või mitmesse piirkondlikku Kogukonda ning alustuseks ka mõnda Grupivestlusse.",
     "p14": "Kõik Kogukonnad ja Grupivestlused on koondatud ühte kataloogi Telegramis. Vali endale kõige sobivam ruum ja tee esimene samm.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Eelistad lihtsalt vabalt vestelda? Avasta 23 avalikku Grupivestlust",
     "switch_to_comm": "Soovid korraldada kohtumisi päriselus? Avasta 24 privaatset Kogukonda",
     "tab_all": "Kõik (47)",
-    "groups_lang_note": "Kõigis Kogukondades ja Grupivestlustes räägitakse itaalia keelt. Kui sa seda alles õpid, alusta siit: {learn_link}."
+    "groups_lang_note": "Kõigis Kogukondades ja Grupivestlustes kirjutatakse ja räägitakse itaalia keeles: teiste keelte sõnad sobivad, kui sõnum jääb arusaadavaks, aga väldi vestluslühendeid nagu „cmq” ja „xké”. Kui sa seda alles õpid, alusta siit: {learn_link}."
   },
   "rules": {
     "common_account_text": "Liitu ainult oma isikliku Telegrami kontoga. Ettevõtete, äritegevuste, brändide või mitme inimese vahel jagatud kontod ei ole lubatud. Kui kasutad sama kontot nii eraelus kui ka tööks, hoia äriline viide kaudne (nimes, fotol ja biograafias); kahtluse korral võta esmalt ühendust kontoga {contact_link}, et abi saada.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Avalikud itaaliakeelsed grupid, mille sõnumeid saab lugeda ka liitumata, mõeldud vabaks vestlemiseks ja uute tutvuste loomiseks veebis.",
     "r_chat_part_b1": "Tutvustamine on valikuline: kui otsustad oma nime öelda, kasuta oma ametlikku või valitud nime, mitte lühendeid, hüüdnimesid ega pseudonüüme.",
     "r_chat_part_b2": "Et mitte tunduda mitteaktiivse või automaatse kontona, saada liitumisel vähemalt üks sõnum ja ära jää vaikseks kauemaks kui mõneks nädalaks.",
-    "r_chat_part_b3": "Kirjuta itaalia keeles, väldi tarbetuid lühendeid (välja arvatud tavapärased nagu „km”, „kg” jne) ja kasuta vajadusel kirjavahemärke.",
+    "r_chat_part_b3": "Kirjuta ja räägi itaalia keeles. Võid julgelt kasutada teiste keelte sõnu või väljendeid, uudissõnu ja veebislängi — ka nende algses kirjapildis — kui kogu sõnum jääb itaalia keeles arusaadavaks; kui mõni sõna või koht võib kontekstist arusaamatuks jääda, lisa lühike selgitus või tõlge. Väldi aga vestluslühendeid: kirjuta välja „comunque” ja „perché”, mitte „cmq” või „xké” (ega ka „xke”). Tavalised sümbolid ja standardlühendid, nagu „km” ja „kg”, sobivad igati hästi ning kasuta vajadusel kirjavahemärke.",
     "r_chat_part_title": "Valikuline tutvustus ja osalemine",
     "r_chat_scope_p": "Grupivestlused on mõeldud pingevabaks suhtlemiseks. Päriselus kohtumisi siin ei korraldata: kui tekib soov kokku saada, kasuta mõnda Kogukonda.",
     "r_chat_scope_title": "Ainult veebivestlused",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Kohustuslik tutvustus",
     "r_comm_lead": "Privaatsed ja modereeritud itaaliakeelsed grupid, et päriselt tuttavaks saada ning korraldada kohtumisi, tegevusi, ühissõite, majutust, tööd, kasutatud asju ja õpinguid.",
     "r_comm_part_b1": "Osale, tee ettepanekuid, vasta ja aita lugupidavalt ning viisakalt.",
-    "r_comm_part_b2": "Kirjuta itaalia keeles, väldi tarbetuid lühendeid (välja arvatud tavapärased nagu „km”, „kg” jne) ja kasuta vajadusel kirjavahemärke.",
+    "r_comm_part_b2": "Kirjuta ja räägi itaalia keeles. Võid julgelt kasutada teiste keelte sõnu või väljendeid, uudissõnu ja veebislängi — ka nende algses kirjapildis — kui kogu sõnum jääb itaalia keeles arusaadavaks; kui mõni sõna või koht võib kontekstist arusaamatuks jääda, lisa lühike selgitus või tõlge. Väldi aga vestluslühendeid: kirjuta välja „comunque” ja „perché”, mitte „cmq” või „xké” (ega ka „xke”). Tavalised sümbolid ja standardlühendid, nagu „km” ja „kg”, sobivad igati hästi ning kasuta vajadusel kirjavahemärke.",
     "r_comm_part_b3": "Koonda sama mõte või vastus ühte sõnumisse: kui pead midagi parandama või lisama, muuda juba saadetud sõnumit. Võid siiski saata mitu järjestikust sõnumit, kui vahetad teemat või adressaati.",
     "r_comm_part_b4": "Ära kustuta sõnumeid ilma olulise põhjuseta, et vestlused ei muutuks segaseks.",
     "r_comm_part_title": "Korrastatud osalemine",

@@ -31,7 +31,7 @@
     "og_description": "Comunități, Chat-uri de Grup și Învață și exersează italiana: trei spații pe Telegram pentru a vă cunoaște și a vă întâlni cu adevărat.",
     "p1": "Să cunoști oameni noi nu e mereu ușor. Schimbi orașul pentru muncă sau studii, vii dintr-o altă țară sau pur și simplu ai chef de companie pentru o poveste, o plimbare sau o cină.",
     "p10": "Când dintr-o conversație se naște dorința de a vă vedea, pasul următor este o Comunitate: acolo se organizează întâlnirile.",
-    "p11": "În Comunități și în Chat-urile de Grup se vorbește italiană. Dar dacă încă o înveți? Există un spațiu gândit special pentru asta.",
+    "p11": "În Comunități și în Chat-urile de Grup se scrie și se vorbește în italiană: termenii din alte limbi sunt în regulă dacă mesajul rămâne ușor de înțeles, evitând prescurtările de chat precum „cmq” și „xké”. Dar dacă încă înveți italiana? Există un spațiu gândit special pentru asta.",
     "p12": "{strong_open}Învață și exersează italiana{strong_close} este Comunitatea pentru cei care vor să învețe sau să exerseze limba italiană, deschisă și celor care vorbesc deja italiană și vor să ajute. Poți pune întrebări și poți exersa conversația de zi cu zi, în ritmul tău. Iar cei care vorbesc deja italiană pot da o mână de ajutor, făcându-și cunoștințe noi pe parcurs.",
     "p13": "Pentru oricine are chef să cunoască oameni noi: italieni și străini, în Italia sau în străinătate. Nu trebuie să locuiești în Italia și poți face parte din mai multe spații în același timp — de exemplu o Comunitate generalistă, una sau mai multe Comunități regionale și un Chat de Grup pentru început.",
     "p14": "Toate Comunitățile și Chat-urile de Grup sunt adunate într-un singur index pe Telegram. Alege spațiul care ți se potrivește cel mai bine și fă primul pas.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Preferi doar să stai de vorbă fără obligații? Explorează cele 23 de Chat-uri de Grup publice",
     "switch_to_comm": "Vrei să organizezi întâlniri față în față? Explorează cele 24 de Comunități private",
     "tab_all": "Toate (47)",
-    "groups_lang_note": "În toate Comunitățile și Chat-urile de Grup se vorbește în italiană. Dacă încă o înveți, începe cu {learn_link}."
+    "groups_lang_note": "În toate Comunitățile și Chat-urile de Grup se scrie și se vorbește în italiană: termenii din alte limbi sunt în regulă dacă mesajul rămâne ușor de înțeles, dar evită prescurtările de chat precum „cmq” și „xké”. Dacă încă o înveți, începe cu {learn_link}."
   },
   "rules": {
     "common_account_text": "Intră exclusiv cu contul tău personal de Telegram. Nu sunt permise conturi de firmă, de afaceri, de brand sau folosite la comun de mai multe persoane. Dacă folosești același cont și în viața privată, și pentru muncă, fă ca referința comercială să nu fie directă (în nume, poză și bio); dacă ai nelămuriri, scrie-i mai întâi lui {contact_link} pentru ajutor.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Grupuri publice în limba italiană, ale căror mesaje pot fi citite chiar și fără a intra, gândite pentru discuții libere și noi cunoștințe online.",
     "r_chat_part_b1": "Prezentarea este opțională: dacă alegi să-ți spui numele, folosește prenumele tău din acte sau cel ales, nu prescurtări, porecle sau pseudonime.",
     "r_chat_part_b2": "Ca să nu pară un cont inactiv sau automat, trimite cel puțin un mesaj la intrare și nu sta fără să scrii mai mult de câteva săptămâni.",
-    "r_chat_part_b3": "Scrie în italiană, evită prescurtările inutile (cu excepția celor standard, precum „km”, „kg” etc.) și folosește punctuația unde este nevoie.",
+    "r_chat_part_b3": "Scrie și vorbește în italiană. Poți folosi liniștit cuvinte sau expresii din alte limbi, neologisme și termeni din jargonul online — chiar și în grafia lor originală — atât timp cât mesajul în ansamblu rămâne ușor de înțeles în italiană; dacă un termen sau un pasaj riscă să nu se înțeleagă din context, adaugă o scurtă explicație sau traducere. Evită însă prescurtările de chat: scrie întreg „comunque” și „perché”, nu „cmq” sau „xké” (nici măcar „xke”). Simbolurile și abrevierile standard, precum „km” și „kg”, sunt foarte în regulă, și folosește punctuația unde este nevoie.",
     "r_chat_part_title": "Prezentare opțională și participare",
     "r_chat_scope_p": "Chat-urile de Grup sunt făcute pentru conversații lejere. Nu se organizează întâlniri față în față: când apare cheful de a vă vedea, folosiți o Comunitate.",
     "r_chat_scope_title": "Doar discuții online",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Prezentare obligatorie",
     "r_comm_lead": "Grupuri private și moderate în limba italiană pentru a ne cunoaște cu adevărat și a organiza întâlniri, activități, călătorii comune, cazare, muncă, obiecte second-hand și studiu.",
     "r_comm_part_b1": "Participă, propune, răspunde și ajută cu respect și bun-simț.",
-    "r_comm_part_b2": "Scrie în italiană, evită prescurtările inutile (cu excepția celor standard, precum „km”, „kg” etc.) și folosește punctuația unde este nevoie.",
+    "r_comm_part_b2": "Scrie și vorbește în italiană. Poți folosi liniștit cuvinte sau expresii din alte limbi, neologisme și termeni din jargonul online — chiar și în grafia lor originală — atât timp cât mesajul în ansamblu rămâne ușor de înțeles în italiană; dacă un termen sau un pasaj riscă să nu se înțeleagă din context, adaugă o scurtă explicație sau traducere. Evită însă prescurtările de chat: scrie întreg „comunque” și „perché”, nu „cmq” sau „xké” (nici măcar „xke”). Simbolurile și abrevierile standard, precum „km” și „kg”, sunt foarte în regulă, și folosește punctuația unde este nevoie.",
     "r_comm_part_b3": "Adună aceeași idee sau același răspuns într-un singur mesaj: dacă ai ceva de corectat sau de adăugat, editează mesajul deja trimis. Poți totuși să trimiți mai multe mesaje consecutive dacă schimbi subiectul sau destinatarul.",
     "r_comm_part_b4": "Nu șterge mesaje fără un motiv serios, ca să nu devină dezordonate conversațiile.",
     "r_comm_part_title": "Participare ordonată",

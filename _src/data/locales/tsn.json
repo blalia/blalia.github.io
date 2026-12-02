@@ -31,7 +31,7 @@
     "og_description": "Ditshaba, Dipuisano tsa Setlhopha le Ithute mme o ikatise ka Setaliana: mafelo a mararo mo Telegram a go itsane le go kopana tota.",
     "p1": "Go itse batho ba basha ga go motlhofo ka metlha. O fudugela kwa toropong e ntsha ka ntlha ya tiro kgotsa dithuto, o goroga o tswa kwa nageng e nngwe, kgotsa o batla fela botsala jwa go tlotla go le gonnye, go tsamaya-tsamaya, kgotsa go ja dijo tsa maitseboa mmogo.",
     "p10": "Fa motlotlo o tsosa keletso ya go bonana, kgato e e latelang ke Setshaba: ke koo dikopano di rulaganngwang teng.",
-    "p11": "Mo Ditshabeng le mo Dipuisanong tsa Setlhopha go buiwa Setaliana. Mme go tweng fa o sa ntse o ithuta Setaliana? Go na le lefelo le le diretsweng seo ka go kgethega.",
+    "p11": "Mo Ditshabeng le mo Dipuisanong tsa Setlhopha go kwalwa le go buiwa Setaliana: mafoko a dipuo tse dingwe a siame fa molaetsa o ntse o tlhaloganyesega, go tila dikhutshwafatso tsa puisano tse di jaaka “cmq” le “xké”. Mme go tweng fa o sa ntse o ithuta Setaliana? Go na le lefelo le le diretsweng seo ka go kgethega.",
     "p12": "{strong_open}Ithute mme o ikatise ka Setaliana{strong_close} ke Setshaba sa ba ba batlang go ithuta kgotsa go ikatisa ka Setaliana, se se bulegetseng le ba ba buang Setaliana ba ba batlang go thusa. O ka botsa dipotso mme wa ikatisa ka puisano ya letsatsi le letsatsi, ka lobelo lwa gago. Mme ba ba setseng ba bua Setaliana ba ka thusa, fa ba ntse ba dira ditsala tse dintsha mo tseleng.",
     "p13": "Ke ya mongwe le mongwe yo o batlang go itse batho ba basha: Mataliana le batho ba ba tswang kwa dinageng tse dingwe, kwa Itali kgotsa kwa ntle ga yone. Ga go tlhokege gore o nne kwa Itali, mme o ka nna karolo ya mafelo a mantsi ka nako e le nngwe, sekai Setshaba sa kakaretso, Setshaba se le sengwe kgotsa tse mmalwa tsa dikgaolo le Puisano ya Setlhopha go simolola.",
     "p14": "Ditshaba tsotlhe le Dipuisano tsa Setlhopha di kgobokantswe mo lenaaneng le le lengwe mo Telegram. Tlhopha lefelo le le go tshwanelang thata mme o tseye kgato ya ntlha.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "A o rata go tlotla fela kwantle ga maitlamo? Lebelela Dipuisano tsa Setlhopha tsa botlhe tse 23",
     "switch_to_comm": "A o batla go rulaganya dikopano tsa sebele? Lebelela Ditshaba tsa sephiri tse 24",
     "tab_all": "Tsotlhe (47)",
-    "groups_lang_note": "Mo Ditshabeng tsotlhe le Dipuisanong tsa Setlhopha tsotlhe go buiwa Setaliana. Fa o santse o se ithuta, simolola ka {learn_link}."
+    "groups_lang_note": "Mo Ditshabeng tsotlhe le Dipuisanong tsa Setlhopha tsotlhe go kwalwa le go buiwa Setaliana: mafoko a dipuo tse dingwe a siame fa molaetsa o ntse o tlhaloganyesega, mme tila dikhutshwafatso tsa puisano tse di jaaka “cmq” le “xké”. Fa o santse o se ithuta, simolola ka {learn_link}."
   },
   "rules": {
     "common_account_text": "Tsena fela ka akhaonto ya gago ya Telegram ya botho. Diakhaonto tsa dikgwebo, tsa mabentlele, tsa maina a kgwebo kgotsa tse di abelanwang ke batho ba bantsi ga di letlelelwe. Fa o dirisa akhaonto e le nngwe mo botshelong jwa gago jwa sephiri le kwa tirong, dira gore go umakiwa ga kgwebo go se ka ga tlhamalala (mo leineng, mo setshwantshong le mo bio); fa o na le dipelaelo, kwalela {contact_link} pele go bona thuso.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Ditlhopha tsa setshaba ka Setaliana, tse melaetsa ya tsone e ka balwang le fa o sa tsene, tse di diretsweng go buisana ka kgololosego le go itse batho ba basha mo inthaneteng.",
     "r_chat_part_b1": "Go ikitsise ke boitlhophelo: fa o tlhopha go bolela leina la gago, dirisa leina la gago la semmuso kgotsa le o le itlhophetseng, e seng dikhutshwafatso, maina a metlae kgotsa maina a maitirelo.",
     "r_chat_part_b2": "Gore o se ka wa lebega jaaka akhaonto e e sa direng kgotsa e e itirang, romela bonnye molaetsa o le mongwe fa o tsena mme o se ka wa didimala go feta dibeke di se kae.",
-    "r_chat_part_b3": "Kwala ka Setaliana, tila dikhutshwafatso tse di sa tlhokegeng (kwantle ga tse di tlwaelegileng jaaka “km”, “kg”, jalo le jalo) mme o dirise matshwao a puiso fa go tlhokega.",
+    "r_chat_part_b3": "Kwala mme o bue ka Setaliana. O ka dirisa ka kgololesego mafoko kgotsa dipolelo tsa dipuo tse dingwe, mafoko a masha le mafoko a puo ya mo inthaneteng — le ka mopeleto wa ona wa ntlha — fa fela molaetsa ka kakaretso o ntse o tlhaloganyesega ka Setaliana; fa lefoko kgotsa karolo nngwe e ka tloga e sa tlhaloganyesege go tswa mo bokaoeng, tsenya tlhaloso e khutshwane kgotsa thanolo. Tila fela dikhutshwafatso tsa puisano: kwala ka botlalo “comunque” le “perché”, e seng “cmq” kgotsa “xké” (le fa e le “xke”). Matshwao le dikhutshwafatso tse di tlwaelegileng jaaka “km” le “kg” di siame thata, mme o dirise matshwao a puiso fa go tlhokega.",
     "r_chat_part_title": "Go ikitsise ka boitlhophelo le go tsaya karolo",
     "r_chat_scope_p": "Dipuisano tsa Setlhopha di diretswe go tlotla ka boiketlo. Ga go rulaganngwe dikopano tsa matlho a matlho: fa keletso ya go kopana e tlhaga, dirisa Setshaba.",
     "r_chat_scope_title": "Go tlotla mo inthaneteng fela",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Go ikitsise go a patelesega",
     "r_comm_lead": "Ditlhopha tsa sephiri le tse di laolwang ka Setaliana tsa go itsanye tota le go rulaganya dikopano, ditiragalo, dipalamo tse di abelanwang, bonno, tiro, mmaraka wa dithoto tse di dirisitsweng le dithuto.",
     "r_comm_part_b1": "Tsaya karolo, akantsha, araba mme o thuse ka tlotlo le boitsholo jo bontle.",
-    "r_comm_part_b2": "Kwala ka Setaliana, tila dikhutshwafatso tse di sa tlhokegeng (kwantle ga tse di tlwaelegileng jaaka “km”, “kg”, jalo le jalo) mme o dirise matshwao a puiso fa go tlhokega.",
+    "r_comm_part_b2": "Kwala mme o bue ka Setaliana. O ka dirisa ka kgololesego mafoko kgotsa dipolelo tsa dipuo tse dingwe, mafoko a masha le mafoko a puo ya mo inthaneteng — le ka mopeleto wa ona wa ntlha — fa fela molaetsa ka kakaretso o ntse o tlhaloganyesega ka Setaliana; fa lefoko kgotsa karolo nngwe e ka tloga e sa tlhaloganyesege go tswa mo bokaoeng, tsenya tlhaloso e khutshwane kgotsa thanolo. Tila fela dikhutshwafatso tsa puisano: kwala ka botlalo “comunque” le “perché”, e seng “cmq” kgotsa “xké” (le fa e le “xke”). Matshwao le dikhutshwafatso tse di tlwaelegileng jaaka “km” le “kg” di siame thata, mme o dirise matshwao a puiso fa go tlhokega.",
     "r_comm_part_b3": "Kgobokanya kakanyo e le nngwe kgotsa karabo e le nngwe mo molaetseng o le mongwe: fa o tlhoka go baakanya kgotsa go oketsa sengwe, fetola molaetsa o o setseng o o rometse. Le fa go ntse jalo, o ka romela melaetsa e mentsi e e latelanang fa o fetola setlhogo kgotsa motho yo o buang le ene.",
     "r_comm_part_b4": "O se ka wa phimola melaetsa kwantle ga lebaka le le botlhokwa, gore dipuisano di se ka tsa tlhakatlhakana.",
     "r_comm_part_title": "Go tsaya karolo ka thulaganyo",

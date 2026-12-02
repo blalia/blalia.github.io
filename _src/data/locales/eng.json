@@ -31,7 +31,7 @@
     "og_description": "Communities, Group Chats, and Learn and Practice Italian: three spaces on Telegram to get to know people and really meet up.",
     "p1": "Meeting new people isn’t always easy. You move to a new city for work or study, arrive from another country, or simply feel like some company for a chat, a walk, or dinner.",
     "p10": "When a chat sparks the urge to meet in person, the next step is a Community: that’s where meetups are organized.",
-    "p11": "Italian is the language spoken in our Communities and Group Chats. What if you’re still learning Italian? There’s a space made just for you.",
+    "p11": "In our Communities and Group Chats, people write and speak in Italian: words from other languages are fine as long as the message stays easy to understand, while avoiding chat abbreviations like “cmq” and “xké”. And what if you’re still learning Italian? There’s a space made just for that.",
     "p12": "{strong_open}Learn and Practice Italian{strong_close} is the Community for anyone who wants to learn or practice Italian, and it’s also open to Italian speakers who want to help. You can ask questions and practice everyday conversation at your own pace. And those who already speak Italian can lend a hand, making new connections along the way.",
     "p13": "Anyone who wants to meet new people: Italians and internationals, in Italy or abroad. You don’t need to live in Italy, and you can be part of several spaces at once, such as a general Community, one or more regional Communities, and a Group Chat to get started.",
     "p14": "All Communities and Group Chats are gathered in a single directory on Telegram. Pick the space that feels most like you and take the first step.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Prefer to just chat casually? Explore the 23 public Group Chats",
     "switch_to_comm": "Want to organize real-life meetups? Explore the 24 private Communities",
     "tab_all": "All (47)",
-    "groups_lang_note": "Italian is spoken in all Communities and Group Chats. If you’re still learning, start with {learn_link}."
+    "groups_lang_note": "In all Communities and Group Chats, people write and speak in Italian: words from other languages are fine as long as the message stays easy to understand, but avoid chat abbreviations like “cmq” and “xké”. If you’re still learning, start with {learn_link}."
   },
   "rules": {
     "common_account_text": "Join exclusively with your personal Telegram account. Company, business, brand, or shared accounts aren’t allowed. If you use the same account for both personal life and work, keep any commercial references indirect (in your name, photo, and bio); if in doubt, message {contact_link} first for help.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Public Italian-language groups whose messages can be read even without joining, designed to chat freely and meet new people online.",
     "r_chat_part_b1": "Introducing yourself is optional: if you choose to share your name, use your legal or chosen first name—not abbreviations, nicknames, or pseudonyms.",
     "r_chat_part_b2": "So you don’t look like an inactive or automated account, send at least one message when you join and don’t stay silent for more than a few weeks.",
-    "r_chat_part_b3": "Write in Italian, avoid unnecessary abbreviations (except standard ones like “km”, “kg”, etc.), and use punctuation where needed.",
+    "r_chat_part_b3": "Write and speak in Italian. Feel free to use words or expressions from other languages, neologisms, and online slang — even in their original spelling — as long as your message as a whole stays understandable in Italian; if a term or phrase might not be clear from context, add a short explanation or translation. Avoid chat abbreviations instead: write “comunque” and “perché” out in full, not “cmq” or “xké” (nor “xke”). Standard symbols and abbreviations like “km” and “kg” are completely fine, and use punctuation where needed.",
     "r_chat_part_title": "Optional introduction and participation",
     "r_chat_scope_p": "Group Chats are for lighthearted conversation. In-person meetups aren’t organized here: whenever you feel like meeting up, use a Community.",
     "r_chat_scope_title": "Online chat only",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Mandatory introduction",
     "r_comm_lead": "Private, moderated Italian-language groups for genuinely getting to know each other and organizing meetups, activities, rides, housing, jobs, second-hand items, and study.",
     "r_comm_part_b1": "Join in, share ideas, reply, and help out with respect and courtesy.",
-    "r_comm_part_b2": "Write in Italian, avoid unnecessary abbreviations (except standard ones like “km”, “kg”, etc.), and use punctuation where needed.",
+    "r_comm_part_b2": "Write and speak in Italian. Feel free to use words or expressions from other languages, neologisms, and online slang — even in their original spelling — as long as your message as a whole stays understandable in Italian; if a term or phrase might not be clear from context, add a short explanation or translation. Avoid chat abbreviations instead: write “comunque” and “perché” out in full, not “cmq” or “xké” (nor “xke”). Standard symbols and abbreviations like “km” and “kg” are completely fine, and use punctuation where needed.",
     "r_comm_part_b3": "Keep a single thought or reply in one message: if you need to fix or add something, edit the message you already sent. You can still send multiple messages in a row if you’re changing topic or addressing someone else.",
     "r_comm_part_b4": "Don’t delete messages without a good reason, so conversations stay clear and easy to follow.",
     "r_comm_part_title": "Tidy participation",

@@ -31,7 +31,7 @@
     "og_description": "Imiryango, Ibiganiro by’amatsinda na Iga kandi witoze Igitaliyani: ahantu hatatu kuri Telegram ho kumenyana no guhura by’ukuri.",
     "p1": "Kumenyana n’abantu bashya si ibintu byoroha buri gihe. Uhindura umujyi kubera akazi cyangwa amashuri, uba uturutse mu kindi gihugu, cyangwa se uba wifuza gusa abo mugendana ngo muganire, mutembere cyangwa musangire ifunguro.",
     "p10": "Iyo ikiganiro kibyaye icyifuzo cyo kubonana, intambwe ikurikiraho ni ukujya mu Muryango: ni ho hategurirwa guhura.",
-    "p11": "Mu Miryango no mu Biganiro by’amatsinda havugwa Igitaliyani. Ese niba ukirimo kwiga Igitaliyani? Hari ahantu hateguwe by’umwihariko.",
+    "p11": "Mu Miryango no mu Biganiro by’amatsinda handikwa kandi havugwa Igitaliyani: amagambo yo mu zindi ndimi nta kibazo iyo ubutumwa bukomeje kumvikana, ukirinda impine zo mu biganiro bya chat nka “cmq” na “xké”. Ese niba ukirimo kwiga Igitaliyani? Hari ahantu hateguwe by’umwihariko.",
     "p12": "{strong_open}Iga kandi witoze Igitaliyani{strong_close} ni Umuryango w’abifuza kwiga cyangwa kwitoza Igitaliyani, ufunguriye n’abavuga Igitaliyani bashaka gufasha. Ushobora kubaza ibibazo kandi ukitoza ibiganiro bya buri munsi, ku muvuduko wawe. Kandi abasanzwe bavuga Igitaliyani bashobora gufasha, bakanamenyana n’abantu bashya muri urwo rugendo.",
     "p13": "Yagenewe buri wese wifuza kumenyana n’abantu bashya: Abataliyani n’abanyamahanga, mu Butaliyani cyangwa hanze yabwo. Ntibisaba kuba utuye mu Butaliyani, kandi ushobora kuba mu byiciro byinshi icyarimwe, urugero Umuryango rusange, Umuryango umwe cyangwa myinshi y’uturere n’Ikiganiro cy’itsinda cyo gutangiriraho.",
     "p14": "Imiryango yose n’Ibiganiro by’amatsinda byose bikusanyirijwe hamwe kuri Telegram. Hitamo ahantu hakunogeye kurusha ahandi maze utere intambwe ya mbere.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Ukunda kuganira gusa nta gahato? Reba Ibiganiro by’amatsinda 23 rusange",
     "switch_to_comm": "Ushaka gutegura guhura imbonankubone? Reba Imiryango 24 yihariye",
     "tab_all": "Byose (47)",
-    "groups_lang_note": "Mu Miryango yose no mu Biganiro by’amatsinda byose tuvuga Igitaliyani. Niba ukicyiga, tangirira kuri {learn_link}."
+    "groups_lang_note": "Mu Miryango yose no mu Biganiro by’amatsinda byose twandika kandi tuvuga Igitaliyani: amagambo yo mu zindi ndimi nta kibazo iyo ubutumwa bukomeje kumvikana, ariko irinde impine zo mu biganiro bya chat nka “cmq” na “xké”. Niba ukicyiga, tangirira kuri {learn_link}."
   },
   "rules": {
     "common_account_text": "Injira ukoresheje gusa konti yawe bwite ya Telegram. Konti z’ibigo, iz’ubucuruzi, iz’ibirango cyangwa izihuriweho n’abantu benshi ntizemewe. Niba ukoresha konti imwe mu buzima bwawe bwite no mu kazi, irinde kugaragaza ubucuruzi ku buryo butaziguye (mu izina, ku ifoto no muri biyo); niba ushidikanya, banza wandikire {contact_link} kugira ngo uhabwe ubufasha.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Amatsinda rusange mu Gitaliyani, ubutumwa bwayo bukaba bushobora gusomwa n’iyo utarinjiramo, yateguriwe kuganira mu bwisanzure no kumenyana n’abantu bashya kuri interineti.",
     "r_chat_part_b1": "Kwimenyekanisha ni ku bushake: niba uhisemo kuvuga izina ryawe, koresha izina ryawe ryemewe cyangwa iryo wahisemo, atari impine, amazina y’amanyereri cyangwa amahimbano.",
     "r_chat_part_b2": "Kugira ngo utagaragara nka konti idakora cyangwa iyikoresha ubwayo, ohereza nibura ubutumwa bumwe ukinjira kandi ntumare ibyumweru byinshi ucecetse.",
-    "r_chat_part_b3": "Andika mu Gitaliyani, irinde impine zidafite akamaro (uretse izimenyerewe nka “km”, “kg”, n’izindi) kandi ukoreshe utwatuzo aho bikenewe.",
+    "r_chat_part_b3": "Andika kandi uvuge mu Gitaliyani. Ushobora gukoresha wisanzuye amagambo cyangwa imvugo zo mu zindi ndimi, amagambo mashya n’imvugo za internet — ndetse no mu myandikire yayo y’umwimerere — upfa kuba gusa ubutumwa muri rusange bukomeza kumvikana mu Gitaliyani; niba hari ijambo cyangwa agace gashobora kutumvikana ukurikije ibivugwa, ongeraho ibisobanuro bigufi cyangwa ubusobanuro mu rundi rurimi. Ahubwo irinde impine zo mu biganiro bya chat: andika mu magambo arambuye “comunque” na “perché”, aho kwandika “cmq” cyangwa “xké” (ndetse na “xke” ntuyikoreshe). Ibimenyetso n’impine zisanzwe nka “km” na “kg” ni byiza cyane, kandi ukoreshe utwatuzo aho bikenewe.",
     "r_chat_part_title": "Kwimenyekanisha ku bushake no kwitabira",
     "r_chat_scope_p": "Ibiganiro by’amatsinda bigenewe kuganira mu buryo bworoshye kandi busanzwe. Ntihategurirwamo guhura imbonankubone: igihe wifuza guhura n’abandi, koresha Umuryango.",
     "r_chat_scope_title": "Ibiganiro byo kuri interineti gusa",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Kwimenyekanisha ni itegeko",
     "r_comm_lead": "Amatsinda yihariye kandi agenzurwa mu Gitaliyani yo kumenyana by’ukuri no gutegura guhura, ibikorwa, ingendo zihuriweho, icumbi, akazi, isoko ry’ibikoresho byakoreshejwe n’amasomo.",
     "r_comm_part_b1": "Itabira, tanga ibitekerezo, subiza kandi ufashe abandi mu kinyabupfura n’ubwubahane.",
-    "r_comm_part_b2": "Andika mu Gitaliyani, irinde impine zidafite akamaro (uretse izimenyerewe nka “km”, “kg”, n’izindi) kandi ukoreshe utwatuzo aho bikenewe.",
+    "r_comm_part_b2": "Andika kandi uvuge mu Gitaliyani. Ushobora gukoresha wisanzuye amagambo cyangwa imvugo zo mu zindi ndimi, amagambo mashya n’imvugo za internet — ndetse no mu myandikire yayo y’umwimerere — upfa kuba gusa ubutumwa muri rusange bukomeza kumvikana mu Gitaliyani; niba hari ijambo cyangwa agace gashobora kutumvikana ukurikije ibivugwa, ongeraho ibisobanuro bigufi cyangwa ubusobanuro mu rundi rurimi. Ahubwo irinde impine zo mu biganiro bya chat: andika mu magambo arambuye “comunque” na “perché”, aho kwandika “cmq” cyangwa “xké” (ndetse na “xke” ntuyikoreshe). Ibimenyetso n’impine zisanzwe nka “km” na “kg” ni byiza cyane, kandi ukoreshe utwatuzo aho bikenewe.",
     "r_comm_part_b3": "Huriza igitekerezo kimwe cyangwa igisubizo kimwe mu butumwa bumwe: niba ushaka gukosora cyangwa kongeramo ikintu, hindura ubutumwa wamaze kohereza. Ushobora ariko kohereza ubutumwa bwinshi bukurikiranye niba uhinduye ingingo cyangwa uwo ubwira.",
     "r_comm_part_b4": "Ntusibe ubutumwa nta mpamvu ikomeye ihari, kugira ngo ibiganiro bidatakaza umurongo.",
     "r_comm_part_title": "Kwitabira mu murongo mwiza",

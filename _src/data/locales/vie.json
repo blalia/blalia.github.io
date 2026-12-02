@@ -31,7 +31,7 @@
     "og_description": "Cộng đồng, Nhóm Trò chuyện và Học và thực hành tiếng Ý: ba không gian trên Telegram để thực sự làm quen và gặp gỡ nhau.",
     "p1": "Làm quen với người mới không phải lúc nào cũng dễ. Bạn có thể chuyển thành phố vì công việc hay học tập, đến từ một đất nước khác, hoặc đơn giản chỉ muốn có người bầu bạn để tán gẫu vài câu, đi dạo hay ăn tối cùng nhau.",
     "p10": "Khi từ những câu chuyện phiếm nảy sinh mong muốn gặp mặt nhau, bước tiếp theo chính là tham gia một Cộng đồng: đó mới là nơi tổ chức các buổi gặp gỡ.",
-    "p11": "Trong các Cộng đồng và Nhóm Trò chuyện, mọi người nói tiếng Ý. Còn nếu bạn vẫn đang học tiếng Ý thì sao? Đã có một không gian dành riêng cho bạn.",
+    "p11": "Trong các Cộng đồng và Nhóm Trò chuyện, mọi người viết và nói bằng tiếng Ý: dùng từ ngữ từ ngôn ngữ khác vẫn ổn miễn là tin nhắn dễ hiểu, nhưng tránh viết tắt kiểu chat như “cmq” và “xké”. Còn nếu bạn vẫn đang học tiếng Ý thì sao? Đã có một không gian dành riêng cho việc đó.",
     "p12": "{strong_open}Học và thực hành tiếng Ý{strong_close} là Cộng đồng dành cho những ai muốn học hoặc luyện tiếng Ý, đồng thời rộng mở cho những người nói tiếng Ý muốn giúp đỡ. Bạn có thể đặt câu hỏi và luyện giao tiếp hằng ngày theo nhịp độ riêng của mình. Còn những ai đã nói được tiếng Ý có thể góp một tay, vừa giúp người khác vừa kết thêm bạn mới trên hành trình đó.",
     "p13": "Dành cho bất kỳ ai muốn làm quen với những người bạn mới: người Ý hay người nước ngoài, ở Ý hay ở nước ngoài. Bạn không cần phải đang sống tại Ý, và có thể tham gia nhiều không gian cùng lúc — ví dụ một Cộng đồng chung, một hoặc vài Cộng đồng vùng miền, cùng một Nhóm Trò chuyện để bắt đầu.",
     "p14": "Tất cả các Cộng đồng và Nhóm Trò chuyện đều được tập hợp trong một danh mục duy nhất trên Telegram. Hãy chọn không gian hợp với bạn nhất và bước bước đầu tiên nhé.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Chỉ muốn trò chuyện nhẹ nhàng, không ràng buộc? Khám phá 23 Nhóm Trò chuyện công khai",
     "switch_to_comm": "Muốn tổ chức gặp gỡ trực tiếp? Khám phá 24 Cộng đồng riêng tư",
     "tab_all": "Tất cả (47)",
-    "groups_lang_note": "Trong tất cả các Cộng đồng và Nhóm Trò chuyện, mọi người đều giao tiếp bằng tiếng Ý. Nếu bạn vẫn đang học, hãy bắt đầu từ {learn_link}."
+    "groups_lang_note": "Trong tất cả các Cộng đồng và Nhóm Trò chuyện, mọi người đều viết và nói bằng tiếng Ý: từ ngữ của ngôn ngữ khác vẫn ổn miễn là tin nhắn dễ hiểu, nhưng hãy tránh viết tắt kiểu chat như “cmq” và “xké”. Nếu bạn vẫn đang học, hãy bắt đầu từ {learn_link}."
   },
   "rules": {
     "common_account_text": "Chỉ tham gia bằng tài khoản Telegram cá nhân của bạn. Không chấp nhận tài khoản doanh nghiệp, hộ kinh doanh, thương hiệu hoặc tài khoản dùng chung nhiều người. Nếu bạn dùng chung một tài khoản cho cả đời sống cá nhân lẫn công việc, hãy tránh thể hiện trực tiếp yếu tố thương mại (trong tên, ảnh đại diện và tiểu sử); nếu còn băn khoăn, hãy nhắn trước cho {contact_link} để được hỗ trợ.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Các nhóm công khai bằng tiếng Ý mà bạn vẫn có thể đọc tin nhắn ngay cả khi chưa tham gia, được tạo ra để trò chuyện thoải mái và kết bạn mới trực tuyến.",
     "r_chat_part_b1": "Giới thiệu bản thân là tùy chọn: nếu chọn nói tên mình, hãy dùng tên thật hoặc tên tự chọn, không dùng tên viết tắt, biệt danh hay bút danh.",
     "r_chat_part_b2": "Để không trông như tài khoản không hoạt động hoặc tự động, hãy gửi ít nhất một tin nhắn khi mới vào và đừng im lặng quá vài tuần.",
-    "r_chat_part_b3": "Viết bằng tiếng Ý, tránh viết tắt không cần thiết (trừ các ký hiệu phổ biến như “km”, “kg”, v.v.) và dùng dấu câu khi cần.",
+    "r_chat_part_b3": "Hãy viết và nói bằng tiếng Ý. Bạn có thể thoải mái dùng từ ngữ hay cách diễn đạt từ các ngôn ngữ khác, từ mới và tiếng lóng trên mạng — kể cả theo cách viết gốc của chúng — miễn là nhìn chung tin nhắn vẫn dễ hiểu bằng tiếng Ý; nếu một từ hay một đoạn có nguy cơ khó hiểu qua ngữ cảnh, hãy thêm một lời giải thích ngắn hoặc bản dịch. Ngược lại, hãy tránh viết tắt kiểu chat: viết đầy đủ “comunque” và “perché”, đừng viết “cmq” hay “xké” (kể cả “xke”). Các ký hiệu và chữ viết tắt tiêu chuẩn như “km” và “kg” hoàn toàn được chấp nhận, và nhớ dùng dấu câu ở những chỗ cần thiết.",
     "r_chat_part_title": "Giới thiệu tùy chọn và cách tham gia",
     "r_chat_scope_p": "Nhóm Trò chuyện dùng để trò chuyện nhẹ nhàng. Không tổ chức gặp mặt trực tiếp tại đây: khi muốn gặp nhau ngoài đời, hãy dùng một Cộng đồng.",
     "r_chat_scope_title": "Chỉ trò chuyện trực tuyến",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Bắt buộc giới thiệu bản thân",
     "r_comm_lead": "Các nhóm riêng tư, có kiểm duyệt bằng tiếng Ý để làm quen nghiêm túc và tổ chức gặp gỡ, hoạt động, đi chung xe, chỗ ở, việc làm, đồ cũ và học tập.",
     "r_comm_part_b1": "Tham gia, đề xuất, phản hồi và giúp đỡ nhau một cách tôn trọng, văn minh.",
-    "r_comm_part_b2": "Viết bằng tiếng Ý, tránh viết tắt không cần thiết (trừ các ký hiệu phổ biến như “km”, “kg”, v.v.) và dùng dấu câu khi cần.",
+    "r_comm_part_b2": "Hãy viết và nói bằng tiếng Ý. Bạn có thể thoải mái dùng từ ngữ hay cách diễn đạt từ các ngôn ngữ khác, từ mới và tiếng lóng trên mạng — kể cả theo cách viết gốc của chúng — miễn là nhìn chung tin nhắn vẫn dễ hiểu bằng tiếng Ý; nếu một từ hay một đoạn có nguy cơ khó hiểu qua ngữ cảnh, hãy thêm một lời giải thích ngắn hoặc bản dịch. Ngược lại, hãy tránh viết tắt kiểu chat: viết đầy đủ “comunque” và “perché”, đừng viết “cmq” hay “xké” (kể cả “xke”). Các ký hiệu và chữ viết tắt tiêu chuẩn như “km” và “kg” hoàn toàn được chấp nhận, và nhớ dùng dấu câu ở những chỗ cần thiết.",
     "r_comm_part_b3": "Gom cùng một ý hoặc cùng một câu trả lời vào một tin nhắn duy nhất: nếu cần sửa hay bổ sung, hãy chỉnh sửa tin nhắn đã gửi. Bạn vẫn có thể gửi nhiều tin nhắn liên tiếp nếu đổi chủ đề hoặc người nhận.",
     "r_comm_part_b4": "Không xóa tin nhắn nếu không có lý do quan trọng để tránh làm cuộc trò chuyện trở nên lộn xộn.",
     "r_comm_part_title": "Tham gia gọn gàng, lịch sự",

@@ -31,7 +31,7 @@
     "og_description": "Jumuiya, Vikundi vya Gumzo na Jifunze na fanya mazoezi ya Kiitaliano: nafasi tatu kwenye Telegram za kufahamiana na kukutana kweli.",
     "p1": "Kufahamiana na watu wapya si rahisi kila wakati. Unaweza kuhamia mji mwingine kwa ajili ya kazi au masomo, kufika kutoka nchi nyingine, au tu kutamani rafiki wa kupiga naye soga, kutembea au kula chakula cha jioni pamoja.",
     "p10": "Mazungumzo yanapoibua hamu ya kuonana, hatua inayofuata ni Jumuiya: hapo ndipo mikutano hupangwa.",
-    "p11": "Katika Jumuiya na Vikundi vya Gumzo lugha inayotumika ni Kiitaliano. Vipi kama bado unajifunza Kiitaliano? Kuna nafasi iliyoandaliwa mahsusi kwa hilo.",
+    "p11": "Katika Jumuiya na Vikundi vya Gumzo watu huandika na kuzungumza kwa Kiitaliano: maneno ya lugha nyingine yanakubalika mradi ujumbe uendelee kueleweka, ukiepuka vifupisho vya gumzo kama «cmq» na «xké». Vipi kama bado unajifunza Kiitaliano? Kuna nafasi iliyoandaliwa mahsusi kwa ajili hiyo.",
     "p12": "{strong_open}Jifunze na fanya mazoezi ya Kiitaliano{strong_close} ni Jumuiya kwa yeyote anayetaka kujifunza au kufanya mazoezi ya Kiitaliano, na pia iko wazi kwa wanaozungumza Kiitaliano na wangependa kusaidia. Unaweza kuuliza maswali na kufanya mazoezi ya mazungumzo ya kila siku, kwa kasi yako mwenyewe. Na wale wanaozungumza Kiitaliano tayari wanaweza kusaidia, huku wakipata marafiki wapya.",
     "p13": "Kwa yeyote anayetaka kufahamiana na watu wapya: Waitaliano na wageni, nchini Italia au nje ya nchi. Huhitaji kuwa unaishi Italia, na unaweza kuwa mwanachama wa nafasi kadhaa kwa wakati mmoja, kwa mfano Jumuiya moja ya jumla, Jumuiya moja au zaidi za kikanda na Kikundi kimoja cha Gumzo cha kuanzia.",
     "p14": "Jumuiya zote na Vikundi vyote vya Gumzo vimekusanywa katika orodha moja kwenye Telegram. Chagua nafasi inayokufaa zaidi na upige hatua ya kwanza.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Unapendelea kupiga soga tu bila masharti? Chunguza Vikundi vya Gumzo 23 vya umma",
     "switch_to_comm": "Unataka kupanga mikutano ya ana kwa ana? Chunguza Jumuiya 24 za binafsi",
     "tab_all": "Zote (47)",
-    "groups_lang_note": "Katika Jumuiya zote na Vikundi vya Gumzo, Kiitaliano ndicho kinachozungumzwa. Ikiwa bado unajifunza, anzia kwenye {learn_link}."
+    "groups_lang_note": "Katika Jumuiya zote na Vikundi vya Gumzo watu huandika na kuzungumza kwa Kiitaliano: maneno ya lugha nyingine yanakubalika mradi ujumbe uendelee kueleweka, lakini epuka vifupisho vya gumzo kama «cmq» na «xké». Ikiwa bado unajifunza, anzia kwenye {learn_link}."
   },
   "rules": {
     "common_account_text": "Jiunge ukitumia akaunti yako binafsi ya Telegram pekee. Akaunti za kampuni, biashara, chapa au zinazoshirikiwa na watu wengi haziruhusiwi. Ikiwa unatumia akaunti moja kwa maisha binafsi na kazi pia, epuka kuweka marejeleo ya moja kwa moja ya kibiashara (kwenye jina, picha na bio); ukiwa na shaka, andika kwanza kwa {contact_link} ili kupata msaada.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Makundi ya umma kwa lugha ya Kiitaliano ambayo ujumbe wake unaweza kusomwa hata bila kujiunga, yaliyoundwa kwa ajili ya kupiga gumzo kwa uhuru na kufahamiana na watu wapya mtandaoni.",
     "r_chat_part_b1": "Kujitambulisha ni hiari: ukichagua kutaja jina lako, tumia jina lako halisi au jina ulilochagua, si vifupisho, majina ya utani au majina bandia.",
     "r_chat_part_b2": "Ili usionekane kama akaunti isiyotumika au ya kiotomatiki, tuma angalau ujumbe mmoja unapojiunga na usikae kimya kwa zaidi ya wiki chache.",
-    "r_chat_part_b3": "Andika kwa Kiitaliano, epuka vifupisho visivyo vya lazima (isipokuwa vile vya kawaida kama «km», «kg», n.k.) na tumia alama za uakifishaji pale inapohitajika.",
+    "r_chat_part_b3": "Andika na zungumza kwa Kiitaliano. Unaweza kutumia bila shaka maneno au misemo ya lugha nyingine, maneno mapya na misemo ya mtandaoni — hata kwa tahajia yake ya asili — mradi ujumbe kwa ujumla uendelee kueleweka kwa Kiitaliano; kama neno au sehemu ina hatari ya kutoeleweka kutokana na muktadha, ongeza maelezo mafupi au tafsiri. Badala yake, epuka vifupisho vya gumzo: andika kwa kirefu «comunque» na «perché», si «cmq» au «xké» (wala si «xke»). Alama na vifupisho vya kawaida kama «km» na «kg» vinafaa kabisa, na tumia alama za uakifishaji pale inapohitajika.",
     "r_chat_part_title": "Kujitambulisha kwa hiari na ushiriki",
     "r_chat_scope_p": "Vikundi vya Gumzo ni kwa ajili ya mazungumzo mepesi na ya kirafiki. Mikutano ya ana kwa ana haipangwi hapa: ukitaka kukutana ana kwa ana, tumia Jumuiya.",
     "r_chat_scope_title": "Gumzo la mtandaoni pekee",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Kujitambulisha ni lazima",
     "r_comm_lead": "Makundi ya faragha na yanayosimamiwa kwa lugha ya Kiitaliano ili kufahamiana kwelikweli na kupanga mikutano, shughuli, safari za pamoja, malazi, kazi, soko la bidhaa zilizotumika na masomo.",
     "r_comm_part_b1": "Shiriki, pendekeza, jibu na saidia kwa heshima na ustaarabu.",
-    "r_comm_part_b2": "Andika kwa Kiitaliano, epuka vifupisho visivyo vya lazima (isipokuwa vile vya kawaida kama «km», «kg», n.k.) na tumia alama za uakifishaji pale inapohitajika.",
+    "r_comm_part_b2": "Andika na zungumza kwa Kiitaliano. Unaweza kutumia bila shaka maneno au misemo ya lugha nyingine, maneno mapya na misemo ya mtandaoni — hata kwa tahajia yake ya asili — mradi ujumbe kwa ujumla uendelee kueleweka kwa Kiitaliano; kama neno au sehemu ina hatari ya kutoeleweka kutokana na muktadha, ongeza maelezo mafupi au tafsiri. Badala yake, epuka vifupisho vya gumzo: andika kwa kirefu «comunque» na «perché», si «cmq» au «xké» (wala si «xke»). Alama na vifupisho vya kawaida kama «km» na «kg» vinafaa kabisa, na tumia alama za uakifishaji pale inapohitajika.",
     "r_comm_part_b3": "Kusanya wazo moja au jibu moja katika ujumbe mmoja: ukihitaji kurekebisha au kuongeza kitu, hariri ujumbe uliokwisha kutuma. Hata hivyo unaweza kutuma ujumbe kadhaa mfululizo ukibadilisha mada au mtu unayemwandikia.",
     "r_comm_part_b4": "Usifute ujumbe bila sababu muhimu, ili kutovuruga mtiririko wa mazungumzo.",
     "r_comm_part_title": "Ushiriki wenye mpangilio",

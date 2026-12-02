@@ -31,7 +31,7 @@
     "og_description": "Zajednice, Grupni chatovi i Uči i vježbaj italijanski: tri prostora na Telegramu za pravo upoznavanje i druženje uživo.",
     "p1": "Upoznati nove ljude nije uvijek jednostavno. Promijeniš grad zbog posla ili studija, dođeš iz druge zemlje ili ti jednostavno treba društvo za malo priče, šetnju ili večeru.",
     "p10": "Kada iz ćaskanja krene želja za druženjem uživo, sljedeći korak je Zajednica: tamo se organizuju susreti.",
-    "p11": "U Zajednicama i Grupnim chatovima govori se italijanski. A šta ako tek učiš italijanski? Postoji prostor osmišljen baš za to.",
+    "p11": "U Zajednicama i Grupnim chatovima piše se i govori italijanski: riječi iz drugih jezika su u redu ako poruka ostaje razumljiva, uz izbjegavanje chat skraćenica poput „cmq“ i „xké“. A šta ako tek učiš italijanski? Postoji prostor osmišljen baš za to.",
     "p12": "{strong_open}Uči i vježbaj italijanski{strong_close} je Zajednica za sve koji žele učiti ili vježbati italijanski, a otvorena je i za one koji ga već govore i žele pomoći. Možeš postavljati pitanja i vježbati svakodnevni razgovor, vlastitim tempom. A ko već govori italijanski može pružiti ruku pomoći i usput upoznati nove ljude.",
     "p13": "Za svakoga ko želi upoznati nove ljude: Italijane i strance, u Italiji ili u inostranstvu. Ne moraš živjeti u Italiji, a možeš biti dio više prostora istovremeno — na primjer, jedne opće Zajednice, jedne ili više regionalnih Zajednica i jednog Grupnog chata za početak.",
     "p14": "Sve Zajednice i Grupni chatovi okupljeni su na jednom mjestu na Telegramu. Odaberi prostor koji ti najviše odgovara i napravi prvi korak.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Više voliš samo opušteno ćaskanje bez obaveza? Istraži 23 javna Grupna chata",
     "switch_to_comm": "Želiš organizovati susrete uživo? Istraži 24 privatne Zajednice",
     "tab_all": "Svi (47)",
-    "groups_lang_note": "U svim Zajednicama i Grupnim chatovima govori se italijanski. Ako ga još uvijek učiš, kreni od {learn_link}."
+    "groups_lang_note": "U svim Zajednicama i Grupnim chatovima piše se i govori italijanski: riječi iz drugih jezika su u redu ako poruka ostaje razumljiva, ali izbjegavaj chat skraćenice poput „cmq“ i „xké“. Ako ga još uvijek učiš, kreni od {learn_link}."
   },
   "rules": {
     "common_account_text": "Pridruži se isključivo sa svojim ličnim Telegram računom. Poslovni, komercijalni, brend ili zajednički računi više osoba nisu dozvoljeni. Ako koristiš isti račun i u privatnom životu i za posao, izbjegavaj direktne komercijalne reference (u imenu, fotografiji i biografiji); u slučaju nedoumica, prvo piši na {contact_link} za podršku.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Javne grupe na italijanskom jeziku, čije se poruke mogu čitati i bez pridruživanja, osmišljene za opušteno ćaskanje i nova poznanstva online.",
     "r_chat_part_b1": "Predstavljanje nije obavezno: ako odlučiš reći svoje ime, koristi svoje pravo ili izabrano ime, a ne skraćenice, nadimke ili pseudonime.",
     "r_chat_part_b2": "Da tvoj račun ne bi djelovao neaktivno ili automatski, pošalji barem jednu poruku po ulasku i ne ostaj bez poruke duže od nekoliko sedmica.",
-    "r_chat_part_b3": "Piši na italijanskom, izbjegavaj nepotrebne skraćenice (osim standardnih kao što su „km“, „kg“ itd.) i koristi interpunkciju gdje je potrebno.",
+    "r_chat_part_b3": "Piši i govori na italijanskom. Slobodno možeš koristiti riječi ili izraze iz drugih jezika, neologizme i termine iz online žargona — čak i u njihovom izvornom obliku — sve dok poruka u cjelini ostaje razumljiva na italijanskom; ako neki termin ili dio teksta možda neće biti jasan iz konteksta, dodaj kratko objašnjenje ili prevod. S druge strane, izbjegavaj chat skraćenice: napiši u potpunosti „comunque“ i „perché“, a ne „cmq“ ili „xké“ (niti „xke“). Standardni simboli i skraćenice, kao što su „km“ i „kg“, sasvim su u redu, i koristi interpunkciju gdje je potrebno.",
     "r_chat_part_title": "Neobavezno predstavljanje i učešće",
     "r_chat_scope_p": "Grupni chatovi služe za opušten razgovor. Ovdje se ne organizuju susreti uživo: kada se javi želja za viđanjem, koristi Zajednicu.",
     "r_chat_scope_title": "Samo online dopisivanje",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Obavezno predstavljanje",
     "r_comm_lead": "Privatne i moderirane grupe na italijanskom jeziku za pravo upoznavanje i organizovanje susreta, aktivnosti, prijevoza, smještaja, posla, polovnih stvari i studija.",
     "r_comm_part_b1": "Učestvuj, predlaži, odgovaraj i pomaži s poštovanjem i kulturno.",
-    "r_comm_part_b2": "Piši na italijanskom, izbjegavaj nepotrebne skraćenice (osim standardnih kao što su „km“, „kg“ itd.) i koristi interpunkciju gdje je potrebno.",
+    "r_comm_part_b2": "Piši i govori na italijanskom. Slobodno možeš koristiti riječi ili izraze iz drugih jezika, neologizme i termine iz online žargona — čak i u njihovom izvornom obliku — sve dok poruka u cjelini ostaje razumljiva na italijanskom; ako neki termin ili dio teksta možda neće biti jasan iz konteksta, dodaj kratko objašnjenje ili prevod. S druge strane, izbjegavaj chat skraćenice: napiši u potpunosti „comunque“ i „perché“, a ne „cmq“ ili „xké“ (niti „xke“). Standardni simboli i skraćenice, kao što su „km“ i „kg“, sasvim su u redu, i koristi interpunkciju gdje je potrebno.",
     "r_comm_part_b3": "Okupi istu misao ili odgovor u jednu poruku: ako trebaš nešto ispraviti ili dodati, uredi već poslanu poruku. Ipak, možeš poslati više poruka zaredom ako mijenjaš temu ili sagovornika.",
     "r_comm_part_b4": "Ne briši poruke bez važnog razloga, kako razgovori ne bi postali neuredni.",
     "r_comm_part_title": "Uredno učešće",

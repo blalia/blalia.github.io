@@ -31,7 +31,7 @@
     "og_description": "Communautés, Chats de groupe et Apprendre et pratiquer l’italien : trois espaces sur Telegram pour faire connaissance et se rencontrer vraiment.",
     "p1": "Rencontrer de nouvelles personnes n’est pas toujours facile. On change de ville pour le travail ou les études, on arrive d’un autre pays, ou on a tout simplement envie de compagnie pour discuter, faire une balade ou dîner ensemble.",
     "p10": "Quand une discussion donne envie de se voir en vrai, l’étape suivante est une Communauté : c’est là que s’organisent les rencontres.",
-    "p11": "Dans les Communautés et les Chats de groupe, on parle italien. Et si tu es encore en train d’apprendre l’italien ? Il existe un espace pensé tout spécialement pour ça.",
+    "p11": "Dans les Communautés et les Chats de groupe, on écrit et on parle en italien : les mots d’autres langues vont bien tant que le message reste compréhensible, en évitant les abréviations de chat comme « cmq » et « xké ». Et si tu es encore en train d’apprendre l’italien ? Il existe un espace pensé tout spécialement pour ça.",
     "p12": "{strong_open}Apprendre et pratiquer l’italien{strong_close} est la Communauté dédiée à celles et ceux qui souhaitent apprendre ou pratiquer l’italien, ouverte aussi aux italophones qui ont envie d’aider. Tu peux poser des questions et t’exercer à la conversation de tous les jours, à ton rythme. Et celles et ceux qui parlent déjà italien peuvent donner un coup de main, tout en faisant de nouvelles connaissances en chemin.",
     "p13": "À toute personne qui a envie de faire de nouvelles rencontres : italiennes et étrangères, en Italie ou à l’étranger. Pas besoin de résider en Italie, et tu peux participer à plusieurs espaces à la fois, par exemple une Communauté généraliste, une ou plusieurs Communautés régionales et un Chat de groupe pour commencer.",
     "p14": "Toutes les Communautés et tous les Chats de groupe sont réunis dans un seul répertoire sur Telegram. Choisis l’espace qui te ressemble le plus et fais le premier pas.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Vous préférez simplement discuter sans engagement ? Explorez les 23 Chats de groupe publics",
     "switch_to_comm": "Vous souhaitez organiser des rencontres en personne ? Explorez les 24 Communautés privées",
     "tab_all": "Tous (47)",
-    "groups_lang_note": "Dans toutes les Communautés et tous les Chats de groupe, on parle italien. Si vous l’apprenez encore, commencez par {learn_link}."
+    "groups_lang_note": "Dans toutes les Communautés et tous les Chats de groupe, on écrit et on parle en italien : les mots d’autres langues vont bien tant que le message reste compréhensible, mais évite les abréviations de chat comme « cmq » et « xké ». Si tu l’apprends encore, commence par {learn_link}."
   },
   "rules": {
     "common_account_text": "Rejoins-nous uniquement avec ton compte Telegram personnel. Les comptes d’entreprise, commerciaux, de marque ou partagés entre plusieurs personnes ne sont pas autorisés. Si tu utilises le même compte pour ta vie privée et ton travail, veille à ce que toute référence commerciale reste indirecte (dans ton nom, ta photo et ta bio) ; en cas de doute, écris d’abord à {contact_link} pour obtenir de l’aide.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Groupes publics en langue italienne, dont les messages sont lisibles même sans rejoindre, pensés pour discuter librement et faire de nouvelles connaissances en ligne.",
     "r_chat_part_b1": "La présentation est facultative : si tu choisis de donner ton prénom, utilise ton prénom d’état civil ou d’usage, pas d’abréviations, de surnoms ni de pseudonymes.",
     "r_chat_part_b2": "Pour ne pas passer pour un compte inactif ou automatisé, envoie au moins un message à ton arrivée et ne reste pas silencieux plus de quelques semaines.",
-    "r_chat_part_b3": "Écris en italien, évite les abréviations inutiles (sauf celles d’usage comme « km », « kg », etc.) et utilise la ponctuation là où il le faut.",
+    "r_chat_part_b3": "Écris et parle en italien. Tu peux tout à fait utiliser des mots ou expressions d’autres langues, des néologismes et du jargon en ligne — même dans leur orthographe d’origine — tant que le message dans son ensemble reste compréhensible en italien ; si un terme ou un passage risque de ne pas se comprendre d’après le contexte, ajoute une brève explication ou traduction. Évite en revanche les abréviations de chat : écris « comunque » et « perché » en toutes lettres, pas « cmq » ni « xké » (ni même « xke »). Les symboles et abréviations standard comme « km » et « kg » sont tout à fait acceptés, et utilise la ponctuation là où il le faut.",
     "r_chat_part_title": "Présentation facultative et participation",
     "r_chat_scope_p": "Les Chats de groupe servent à bavarder en toute légèreté. On n’y organise pas de rencontres en personne : quand l’envie de se voir arrive, passe par une Communauté.",
     "r_chat_scope_title": "Uniquement des discussions en ligne",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Présentation obligatoire",
     "r_comm_lead": "Groupes privés et modérés en langue italienne pour vraiment se connaître et organiser des rencontres, activités, covoiturages, logements, travail, articles d’occasion et études.",
     "r_comm_part_b1": "Participe, propose, réponds et aide avec respect et civisme.",
-    "r_comm_part_b2": "Écris en italien, évite les abréviations inutiles (sauf celles d’usage comme « km », « kg », etc.) et utilise la ponctuation là où il le faut.",
+    "r_comm_part_b2": "Écris et parle en italien. Tu peux tout à fait utiliser des mots ou expressions d’autres langues, des néologismes et du jargon en ligne — même dans leur orthographe d’origine — tant que le message dans son ensemble reste compréhensible en italien ; si un terme ou un passage risque de ne pas se comprendre d’après le contexte, ajoute une brève explication ou traduction. Évite en revanche les abréviations de chat : écris « comunque » et « perché » en toutes lettres, pas « cmq » ni « xké » (ni même « xke »). Les symboles et abréviations standard comme « km » et « kg » sont tout à fait acceptés, et utilise la ponctuation là où il le faut.",
     "r_comm_part_b3": "Regroupe une même idée ou une même réponse dans un seul message : si tu dois corriger ou ajouter quelque chose, modifie le message déjà envoyé. Tu peux bien sûr envoyer plusieurs messages à la suite si tu changes de sujet ou d’interlocuteur.",
     "r_comm_part_b4": "Ne supprime pas de messages sans raison valable, afin de ne pas désorganiser les conversations.",
     "r_comm_part_title": "Participation ordonnée",

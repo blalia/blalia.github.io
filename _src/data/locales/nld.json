@@ -31,7 +31,7 @@
     "og_description": "Community’s, Groepschats en Leer en oefen Italiaans: drie plekken op Telegram om elkaar echt te leren kennen en te ontmoeten.",
     "p1": "Nieuwe mensen leren kennen is niet altijd makkelijk. Je verhuist naar een andere stad voor werk of studie, je komt uit een ander land, of je hebt gewoon zin in gezelschap voor een praatje, een wandeling of een etentje.",
     "p10": "Wanneer er uit een gezellig gesprek zin ontstaat om elkaar te zien, is de volgende stap een Community: daar worden de ontmoetingen georganiseerd.",
-    "p11": "In de Community’s en Groepschats wordt Italiaans gesproken. En als je nog Italiaans aan het leren bent? Daar is een speciale plek voor.",
+    "p11": "In de Community’s en Groepschats wordt Italiaans geschreven en gesproken: woorden uit andere talen zijn prima zolang het bericht begrijpelijk blijft, maar vermijd chat-afkortingen zoals “cmq” en “xké”. En als je nog Italiaans aan het leren bent? Daar is een speciale plek voor.",
     "p12": "{strong_open}Leer en oefen Italiaans{strong_close} is de Community voor wie Italiaans wil leren of oefenen, en staat ook open voor mensen die al Italiaans spreken en graag willen helpen. Je kunt vragen stellen en oefenen met alledaagse gesprekken, op je eigen tempo. En wie al Italiaans spreekt, kan een handje helpen en onderweg nieuwe mensen leren kennen.",
     "p13": "Voor iedereen die zin heeft om nieuwe mensen te leren kennen: Italianen en buitenlanders, in Italië of in het buitenland. Je hoeft niet in Italië te wonen en je kunt tegelijk in meerdere ruimtes zitten, bijvoorbeeld één algemene Community, een of meer regionale Community’s en een Groepschat om mee te beginnen.",
     "p14": "Alle Community’s en Groepschats staan overzichtelijk bij elkaar in één overzicht op Telegram. Kies de plek die het best bij je past en zet de eerste stap.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Liever gewoon vrijblijvend kletsen? Ontdek de 23 openbare Groepschats",
     "switch_to_comm": "Wil je ontmoetingen in het echt organiseren? Ontdek de 24 besloten Community’s",
     "tab_all": "Alle (47)",
-    "groups_lang_note": "In alle Community’s en Groepschats wordt Italiaans gesproken. Als je het nog aan het leren bent, begin dan bij {learn_link}."
+    "groups_lang_note": "In alle Community’s en Groepschats wordt Italiaans geschreven en gesproken: woorden uit andere talen zijn prima zolang het bericht begrijpelijk blijft, maar vermijd chat-afkortingen zoals “cmq” en “xké”. Als je het nog aan het leren bent, begin dan bij {learn_link}."
   },
   "rules": {
     "common_account_text": "Doe uitsluitend mee met je eigen persoonlijke Telegram-account. Zakelijke accounts, bedrijfs- of merkaccounts en accounts die door meerdere mensen worden gedeeld zijn niet toegestaan. Gebruik je hetzelfde account zowel privé als voor werk, zorg er dan voor dat de commerciële kant niet direct zichtbaar is (in je naam, foto en bio); twijfel je, stuur dan eerst een bericht naar {contact_link} voor hulp.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Openbare Italiaanstalige groepen waarvan de berichten ook zonder lid te worden leesbaar zijn, bedoeld om vrijuit te kletsen en online nieuwe mensen te leren kennen.",
     "r_chat_part_b1": "Jezelf voorstellen is niet verplicht: als je ervoor kiest je naam te noemen, gebruik dan je officiële of gekozen voornaam, geen afkortingen, bijnamen of pseudoniemen.",
     "r_chat_part_b2": "Om niet over te komen als een inactief of geautomatiseerd account, stuur je bij binnenkomst minstens één bericht en blijf je niet langer dan een paar weken stil.",
-    "r_chat_part_b3": "Schrijf in het Italiaans, vermijd onnodige afkortingen (behalve gangbare zoals “km”, “kg” enz.) en gebruik leestekens waar dat nodig is.",
+    "r_chat_part_b3": "Schrijf en spreek in het Italiaans. Je kunt gerust woorden of uitdrukkingen uit andere talen, neologismen en online jargon gebruiken — ook in hun oorspronkelijke spelling — zolang je bericht als geheel begrijpelijk blijft in het Italiaans; als een term of stukje tekst uit de context mogelijk niet duidelijk is, voeg dan een korte uitleg of vertaling toe. Vermijd daarentegen chat-afkortingen: schrijf “comunque” en “perché” voluit, niet “cmq” of “xké” (en ook geen “xke”). Standaardsymbolen en -afkortingen, zoals “km” en “kg”, zijn helemaal prima, en gebruik leestekens waar dat nodig is.",
     "r_chat_part_title": "Vrijblijvend voorstellen en deelname",
     "r_chat_scope_p": "De Groepschats zijn bedoeld om luchtig met elkaar te praten. Er worden geen fysieke ontmoetingen georganiseerd: als je zin krijgt om af te spreken, gebruik dan een Community.",
     "r_chat_scope_title": "Alleen online kletsen",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Verplichte voorstelronde",
     "r_comm_lead": "Besloten en gemodereerde Italiaanstalige groepen om elkaar echt te leren kennen en ontmoetingen, activiteiten, ritten, woonruimte, werk, tweedehands spullen en studie te organiseren.",
     "r_comm_part_b1": "Doe mee, doe voorstellen, reageer en help elkaar met respect en fatsoen.",
-    "r_comm_part_b2": "Schrijf in het Italiaans, vermijd onnodige afkortingen (behalve gangbare zoals “km”, “kg” enz.) en gebruik leestekens waar dat nodig is.",
+    "r_comm_part_b2": "Schrijf en spreek in het Italiaans. Je kunt gerust woorden of uitdrukkingen uit andere talen, neologismen en online jargon gebruiken — ook in hun oorspronkelijke spelling — zolang je bericht als geheel begrijpelijk blijft in het Italiaans; als een term of stukje tekst uit de context mogelijk niet duidelijk is, voeg dan een korte uitleg of vertaling toe. Vermijd daarentegen chat-afkortingen: schrijf “comunque” en “perché” voluit, niet “cmq” of “xké” (en ook geen “xke”). Standaardsymbolen en -afkortingen, zoals “km” en “kg”, zijn helemaal prima, en gebruik leestekens waar dat nodig is.",
     "r_comm_part_b3": "Bundel dezelfde gedachte of hetzelfde antwoord in één bericht: wil je iets aanpassen of toevoegen, bewerk dan het bericht dat je al hebt gestuurd. Je kunt wel meerdere berichten achter elkaar sturen als je van onderwerp of gesprekspartner wisselt.",
     "r_comm_part_b4": "Verwijder geen berichten zonder goede reden, zodat gesprekken overzichtelijk blijven.",
     "r_comm_part_title": "Overzichtelijk meedoen",

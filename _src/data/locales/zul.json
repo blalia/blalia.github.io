@@ -31,7 +31,7 @@
     "og_description": "Imiphakathi, Izingxoxo Zeqembu kanye ne-Funda futhi uzijwayeze isiNtaliyane: izindawo ezintathu ku-Telegram zokwazana nokuhlangana ngempela.",
     "p1": "Ukwazi abantu abasha akulula ngaso sonke isikhathi. Uthuthela kwelinye idolobha ngenxa yomsebenzi noma izifundo, ufika uvela kwelinye izwe, noma umane ufuna nje umngane wokuxoxa naye, ukuhambahamba, noma ukudla isidlo sakusihlwa.",
     "p10": "Uma isifiso sokuhlangana sivuka phakathi kwengxoxo, isinyathelo esilandelayo uMphakathi: kulapho kuhlelwa khona ukuhlangana.",
-    "p11": "EMiphakathini naseZingxoxweni Zeqembu kukhulunywa isiNtaliyane. Kuthiwani uma usafunda isiNtaliyane? Kukhona indawo eyenzelwe lokho ngqo.",
+    "p11": "EMiphakathini naseZingxoxweni Zeqembu kubhalwa futhi kukhulunywa isiNtaliyane: amagama ezinye izilimi alungile uma umlayezo uqondakala, kodwa gwema izifinyezo zokuxoxa ezinjengo-«cmq» no-«xké». Kuthiwani uma usafunda isiNtaliyane? Kukhona indawo eyenzelwe lokho ngqo.",
     "p12": "{strong_open}Funda futhi uzijwayeze isiNtaliyane{strong_close} uMphakathi wabafuna ukufunda noma ukuzijwayeza isiNtaliyane, ovulekele nalabo abakhuluma isiNtaliyane abafuna ukusiza. Ungabuza imibuzo futhi uzijwayeze izingxoxo zansuku zonke, ngejubane lakho. Futhi labo abasesikhuluma isiNtaliyane bangasiza, bazi abantu abasha endleleni.",
     "p13": "Ngeyabo bonke abafuna ukwazi abantu abasha: abantu base-Italiya nabokufika, e-Italiya noma kwamanye amazwe. Akudingeki uhlale e-Italiya, futhi ungaba yingxenye yezindawo ezingaphezu kweyodwa ngesikhathi esisodwa, isibonelo Umphakathi womphakathi wonke, Umphakathi owodwa noma eminingi yesifunda kanye Nengxoxo Yeqembu ukuze uqale.",
     "p14": "Yonke Imiphakathi neZingxoxo Zeqembu kuhlanganiswe ohlwini olulodwa ku-Telegram. Khetha indawo ehambisana nawe kakhulu bese uthatha isinyathelo sokuqala.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Uncamela ukuxoxa nje ngaphandle kwesibopho? Hlola Izingxoxo Zeqembu ezivulekile ezingama-23",
     "switch_to_comm": "Ufuna ukuhlela ukuhlangana mathupha? Hlola Imiphakathi eyimfihlo engama-24",
     "tab_all": "Konke (47)",
-    "groups_lang_note": "Kuyo yonke Imiphakathi nakuzo zonke Izingxoxo Zeqembu kukhulunywa isiNtaliyane. Uma usasifunda, qala ku-{learn_link}."
+    "groups_lang_note": "Kuyo yonke Imiphakathi nakuzo zonke Izingxoxo Zeqembu kubhalwa futhi kukhulunywa isiNtaliyane: amagama ezinye izilimi alungile uma umlayezo uqondakala, kodwa gwema izifinyezo zokuxoxa ezinjengo-«cmq» no-«xké». Uma usasifunda, qala ku-{learn_link}."
   },
   "rules": {
     "common_account_text": "Ngena nge-akhawunti yakho ye-Telegram yomuntu siqu kuphela. Ama-akhawunti ezinkampani, amabhizinisi, imikhiqizo, noma okwabelwana ngawo abantu abaningi awavunyelwe. Uma usebenzisa i-akhawunti efanayo empilweni yakho yangasese nasemsebenzini, qiniseka ukuthi ukuhlobana nebhizinisi akuveli ngokuqondile (egameni, esithombeni nasembhalweni we-bio); uma unokungabaza, bhalela u-{contact_link} kuqala ukuze uthole usizo.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Amaqembu omphakathi esiNtaliyane, lapho imilayezo yawo ifundeka ngisho nangaphandle kokujoyina, aklanyelwe ukuxoxa ngokukhululeka nokwazana nabantu abasha ku-inthanethi.",
     "r_chat_part_b1": "Ukuzethula akuyona impoqo: uma ukhetha ukusho igama lakho, sebenzisa igama lakho elisemthethweni noma olikhethile, hhayi izifinyezo, iziteketiso noma amagama mbumbulu.",
     "r_chat_part_b2": "Ukuze ungabonakali njenge-akhawunti engasebenzi noma ezenzakalelayo, thumela okungenani umlayezo owodwa uma ungena futhi ungathuli isikhathi esingaphezu kwamasonto ambalwa.",
-    "r_chat_part_b3": "Bhala ngesiNtaliyane, gwema izifinyezo ezingadingeki (ngaphandle kwezejwayelekile njengo-«km», «kg», njll.) futhi usebenzise izimpawu zokuloba lapho kudingeka khona.",
+    "r_chat_part_b3": "Bhala futhi ukhulume ngesiNtaliyane. Ungasebenzisa ngokukhululeka amagama noma izinkulumo zezinye izilimi, amagama amasha nezifinyezo noma ulimi lwe-inthanethi — ngisho nangendlela yazo yokuqala yokubhala — inqobo nje uma umlayezo wonke uqondakala ngesiNtaliyane; uma igama noma ingxenye ethile isengozini yokungaqondakali ngokwengqikithi, engeza incazelo emfushane noma ukuhumusha. Esikhundleni salokho, gwema izifinyezo zokuxoxa: bhala ngokuphelele u-«comunque» no-«perché», hhayi u-«cmq» noma u-«xké» (ngisho no-«xke» imbala). Izimpawu nezifinyezo ezijwayelekile, njengo-«km» no-«kg», zilungile kakhulu, futhi usebenzise izimpawu zokuloba lapho kudingeka khona.",
     "r_chat_part_title": "Ukuzethula okungesiyo impoqo nokubamba iqhaza",
     "r_chat_scope_p": "Izingxoxo Zeqembu zenzelwe ukuxoxa kalula nje. Ukuhlangana mathupha akuhlelwa lapha: uma usufuna ukubonana nabantu, sebenzisa uMphakathi.",
     "r_chat_scope_title": "Ukuxoxa ku-inthanethi kuphela",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Ukuzethula okuyimpoqo",
     "r_comm_lead": "Amaqembu ayimfihlo futhi alawulwayo esiNtaliyane okwazana ngempela nokuhlela imihlangano, izinhlelo, ukugibela ndawonye, indawo yokuhlala, umsebenzi, imakethe yezimpahla ezike zasetshenziswa nezifundo.",
     "r_comm_part_b1": "Bamba iqhaza, phakamisa imibono, phendula futhi usize ngenhlonipho nobuntu.",
-    "r_comm_part_b2": "Bhala ngesiNtaliyane, gwema izifinyezo ezingadingeki (ngaphandle kwezejwayelekile njengo-«km», «kg», njll.) futhi usebenzise izimpawu zokuloba lapho kudingeka khona.",
+    "r_comm_part_b2": "Bhala futhi ukhulume ngesiNtaliyane. Ungasebenzisa ngokukhululeka amagama noma izinkulumo zezinye izilimi, amagama amasha nezifinyezo noma ulimi lwe-inthanethi — ngisho nangendlela yazo yokuqala yokubhala — inqobo nje uma umlayezo wonke uqondakala ngesiNtaliyane; uma igama noma ingxenye ethile isengozini yokungaqondakali ngokwengqikithi, engeza incazelo emfushane noma ukuhumusha. Esikhundleni salokho, gwema izifinyezo zokuxoxa: bhala ngokuphelele u-«comunque» no-«perché», hhayi u-«cmq» noma u-«xké» (ngisho no-«xke» imbala). Izimpawu nezifinyezo ezijwayelekile, njengo-«km» no-«kg», zilungile kakhulu, futhi usebenzise izimpawu zokuloba lapho kudingeka khona.",
     "r_comm_part_b3": "Qoqa umcabango ofanayo noma impendulo efanayo emlayezweni owodwa: uma kudingeka ulungise noma wengeze okuthile, hlela umlayezo osuwuthumele. Noma kunjalo, ungathumela imilayezo eminingi elandelanayo uma ushintsha isihloko noma umuntu okhuluma naye.",
     "r_comm_part_b4": "Ungasusi imilayezo ngaphandle kwesizathu esibalulekile, ukuze izingxoxo zingaphazamiseki.",
     "r_comm_part_title": "Ukubamba iqhaza ngokuhlelekile",

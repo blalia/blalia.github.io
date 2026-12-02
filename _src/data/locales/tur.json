@@ -31,7 +31,7 @@
     "og_description": "Topluluklar, Grup Sohbetleri ve İtalyanca Öğren ve Pratik Yap: tanışmak ve gerçekten buluşmak için Telegram’da üç alan.",
     "p1": "Yeni insanlarla tanışmak her zaman kolay değildir. İş ya da eğitim için şehir değiştirirsin, başka bir ülkeden gelirsin ya da sadece biraz sohbet etmek, yürüyüşe çıkmak veya birlikte akşam yemeği yemek için arkadaşlık ararsın.",
     "p10": "Bir sohbetten yüz yüze görüşme isteği doğduğunda sıradaki adım bir Topluluk olur: buluşmalar orada organize edilir.",
-    "p11": "Topluluklarda ve Grup Sohbetlerinde İtalyanca konuşulur. Peki ya İtalyancayı hâlâ öğreniyorsan? Bunun için özel olarak düşünülmüş bir alan var.",
+    "p11": "Topluluklarda ve Grup Sohbetlerinde İtalyanca yazılır ve konuşulur: mesaj anlaşılır kaldığı sürece başka dillerden ifadeler sorun olmaz; ancak “cmq” ve “xké” gibi sohbet kısaltmalarından kaçın. Peki ya İtalyancayı hâlâ öğreniyorsan? Bunun için özel olarak düşünülmüş bir alan var.",
     "p12": "{strong_open}İtalyanca Öğren ve Pratik Yap{strong_close}, İtalyanca öğrenmek ya da pratik yapmak isteyenler için bir Topluluk; aynı zamanda İtalyanca konuşan ve yardımcı olmak isteyenlere de açık. Kendi hızında sorular sorabilir ve günlük konuşma pratiği yapabilirsin. İtalyancayı zaten konuşanlar da destek olabilir ve bu arada yeni insanlarla tanışabilir.",
     "p13": "Yeni insanlarla tanışmak isteyen herkes için: İtalya’da ya da yurt dışında yaşayan İtalyanlar ve yabancılar. İtalya’da yaşaman gerekmiyor ve aynı anda birden fazla alanda yer alabilirsin; örneğin genel bir Topluluk, bir veya daha fazla bölgesel Topluluk ve başlangıç için bir Grup Sohbeti.",
     "p14": "Tüm Topluluklar ve Grup Sohbetleri Telegram’da tek bir dizinde toplanmıştır. Sana en yakın gelen alanı seç ve ilk adımı at.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Sadece rahatça sohbet etmek mi istiyorsun? Herkese açık 23 Grup Sohbetini keşfet",
     "switch_to_comm": "Yüz yüze buluşmalar mı düzenlemek istiyorsun? 24 özel Topluluğu keşfet",
     "tab_all": "Tümü (47)",
-    "groups_lang_note": "Tüm Topluluklarda ve Grup Sohbetlerinde İtalyanca konuşulur. Hâlâ öğreniyorsan {learn_link} ile başla."
+    "groups_lang_note": "Tüm Topluluklarda ve Grup Sohbetlerinde İtalyanca yazılır ve konuşulur: mesaj anlaşılır kaldığı sürece başka dillerden ifadeler sorun olmaz, ama “cmq” ve “xké” gibi sohbet kısaltmalarından kaçın. Hâlâ öğreniyorsan {learn_link} ile başla."
   },
   "rules": {
     "common_account_text": "Yalnızca kendi kişisel Telegram hesabınla katıl. Şirket, işletme, marka veya birden fazla kişi tarafından ortak kullanılan hesaplara izin verilmez. Aynı hesabı hem özel hayatında hem de iş için kullanıyorsan ticari yönü dolaylı tut (isimde, fotoğrafta ve biyografide); tereddüt edersen destek almak için önce {contact_link} hesabına yaz.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Katılmadan bile mesajları okunabilen, özgürce sohbet etmek ve çevrimiçi yeni insanlarla tanışmak için tasarlanmış İtalyanca konuşulan herkese açık gruplar.",
     "r_chat_part_b1": "Tanışmak isteğe bağlıdır: Adını paylaşmayı seçersen kısaltma, lakap veya takma ad değil, resmî veya tercih ettiğin adını kullan.",
     "r_chat_part_b2": "Etkin olmayan veya otomatik bir hesap gibi görünmemek için katıldığında en az bir mesaj gönder ve birkaç haftadan uzun süre sessiz kalma.",
-    "r_chat_part_b3": "İtalyanca yaz, gereksiz kısaltmalardan kaçın (“km”, “kg” vb. standart olanlar hariç) ve gereken yerlerde noktalama işaretlerini kullan.",
+    "r_chat_part_b3": "İtalyanca yaz ve konuş. Mesajın bütünü İtalyancada anlaşılır kaldığı sürece başka dillerden sözcükler veya ifadeler, yeni türetilen kelimeler ve çevrimiçi argo terimleri — hatta özgün yazılışlarıyla bile — rahatlıkla kullanabilirsin; bir terim ya da bölüm bağlamdan anlaşılmayacaksa kısa bir açıklama veya çeviri ekle. Buna karşılık sohbet kısaltmalarından kaçın: “cmq” veya “xké” (hatta “xke” bile) değil, açıkça “comunque” ve “perché” yaz. “km” ve “kg” gibi standart semboller ve kısaltmalar gayet uygundur ve gereken yerlerde noktalama işaretlerini kullan.",
     "r_chat_part_title": "İsteğe bağlı tanışma ve katılım",
     "r_chat_scope_p": "Grup Sohbetleri rahatça muhabbet etmek içindir. Burada yüz yüze buluşma organize edilmez: görüşmek istediğinizde bir Topluluk kullan.",
     "r_chat_scope_title": "Sadece çevrim içi sohbet",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Zorunlu tanışma",
     "r_comm_lead": "Gerçekten tanışmak; buluşmalar, etkinlikler, ortak yolculuklar, konaklama, iş, ikinci el eşya ve eğitim konularında organize olmak için İtalyanca konuşulan özel ve moderatörlü gruplar.",
     "r_comm_part_b1": "Saygılı ve medeni bir şekilde katıl, öneride bulun, yanıtla ve yardımcı ol.",
-    "r_comm_part_b2": "İtalyanca yaz, gereksiz kısaltmalardan kaçın (“km”, “kg” vb. standart olanlar hariç) ve gereken yerlerde noktalama işaretlerini kullan.",
+    "r_comm_part_b2": "İtalyanca yaz ve konuş. Mesajın bütünü İtalyancada anlaşılır kaldığı sürece başka dillerden sözcükler veya ifadeler, yeni türetilen kelimeler ve çevrimiçi argo terimleri — hatta özgün yazılışlarıyla bile — rahatlıkla kullanabilirsin; bir terim ya da bölüm bağlamdan anlaşılmayacaksa kısa bir açıklama veya çeviri ekle. Buna karşılık sohbet kısaltmalarından kaçın: “cmq” veya “xké” (hatta “xke” bile) değil, açıkça “comunque” ve “perché” yaz. “km” ve “kg” gibi standart semboller ve kısaltmalar gayet uygundur ve gereken yerlerde noktalama işaretlerini kullan.",
     "r_comm_part_b3": "Aynı düşünceyi veya aynı yanıtı tek bir mesajda topla: Bir şeyi düzeltmen veya eklemen gerekirse zaten gönderdiğin mesajı düzenle. Yine de konuyu veya muhatabı değiştiriyorsan arka arkaya birden fazla mesaj gönderebilirsin.",
     "r_comm_part_b4": "Sohbetlerin düzenini bozmamak için önemli bir neden olmadan mesaj silme.",
     "r_comm_part_title": "Düzenli katılım",

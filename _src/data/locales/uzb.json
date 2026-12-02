@@ -31,7 +31,7 @@
     "og_description": "Hamjamiyatlar, Guruh chatlari va Italyan tilini o‘rganing va mashq qiling: bir-birini bilish va haqiqatan uchrashish uchun Telegramdagi uchta makon.",
     "p1": "Yangi odamlar bilan tanishish har doim ham oson emas. Ish yoki o‘qish sabab boshqa shaharga ko‘chib o‘tasiz, boshqa mamlakatdan kelasiz yoki shunchaki biroz suhbatlashish, sayr qilish yo birga kechki ovqatlanish uchun hamroh istaysiz.",
     "p10": "Suhbat davomida ko‘rishish istagi tug‘ilsa, keyingi qadam — Hamjamiyat: uchrashuvlar aynan o‘sha yerda tashkil qilinadi.",
-    "p11": "Hamjamiyatlar va Guruh chatlarida italyan tilida gaplashiladi. Agar italyan tilini hali o‘rganayotgan bo‘lsangiz-chi? Buning uchun maxsus makon bor.",
+    "p11": "Hamjamiyatlar va Guruh chatlarida italyan tilida yoziladi va gaplashiladi: xabar tushunarli bo‘lib qolsa, boshqa tillardagi so‘zlarni ham ishlatish mumkin, faqat «cmq» va «xké» kabi chat qisqartmalaridan saqlanish kerak. Agar italyan tilini hali o‘rganayotgan bo‘lsangiz-chi? Buning uchun maxsus makon bor.",
     "p12": "{strong_open}Italyan tilini o‘rganing va mashq qiling{strong_close} — italyan tilini o‘rganishni yoki mashq qilishni istaganlar uchun Hamjamiyat bo‘lib, yordam berishni xohlovchi italyan tilida so‘zlashuvchilar uchun ham ochiq. O‘z sur’atingizda savollar berishingiz va kundalik suhbatda mashq qilishingiz mumkin. Italyan tilini allaqachon biladiganlar esa yordam berib, shu asnoda yangi do‘stlar orttirishlari mumkin.",
     "p13": "Yangi odamlar bilan tanishishni istagan har bir kishi uchun: italiyaliklar va xorijliklar, Italiyada yoki chet elda yashovchilar uchun. Italiyada yashash shart emas, bir vaqtning o‘zida bir nechta makonga a’zo bo‘lishingiz mumkin — masalan, bitta umumiy Hamjamiyat, bir yoki bir nechta hududiy Hamjamiyat va boshlash uchun bitta Guruh chatiga.",
     "p14": "Barcha Hamjamiyatlar va Guruh chatlari Telegramdagi bitta umumiy ro‘yxatda jamlangan. O‘zingizga eng yaqin tuyulgan makonni tanlang va birinchi qadamni tashlang.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Shunchaki erkin suhbatlashishni afzal ko‘rasizmi? 23 ta ochiq Guruh chatlarini ko‘ring",
     "switch_to_comm": "Jonli uchrashuvlar tashkil qilmoqchimisiz? 24 ta yopiq Hamjamiyatlarni ko‘ring",
     "tab_all": "Barchasi (47)",
-    "groups_lang_note": "Barcha Hamjamiyatlar va Guruh chatlarida italyan tilida muloqot qilinadi. Agar uni hali o‘rganayotgan bo‘lsangiz, {learn_link} dan boshlang."
+    "groups_lang_note": "Barcha Hamjamiyatlar va Guruh chatlarida italyan tilida yoziladi va gaplashiladi: xabar tushunarli bo‘lib qolsa, boshqa tillardagi so‘zlarni ham ishlatish mumkin, lekin «cmq» va «xké» kabi chat qisqartmalaridan saqlaning. Agar uni hali o‘rganayotgan bo‘lsangiz, {learn_link} dan boshlang."
   },
   "rules": {
     "common_account_text": "Faqat o‘zingizning shaxsiy Telegram akkauntingiz bilan kiring. Kompaniya, tijorat faoliyati, brend yoki bir necha kishi birgalikda ishlatadigan akkauntlarga ruxsat berilmaydi. Agar bitta akkauntdan ham shaxsiy hayotda, ham ish uchun foydalansangiz, tijoratga oid ishoralarni (ism, rasm va bioda) to‘g‘ridan-to‘g‘ri ko‘rsatmang; shubhangiz bo‘lsa, yordam olish uchun avval {contact_link} manziliga yozing.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Xabarlarini a’zo bo‘lmasdan ham o‘qish mumkin bo‘lgan, erkin suhbatlashish va onlayn yangi tanishlar orttirish uchun mo‘ljallangan italyan tilidagi ochiq guruhlar.",
     "r_chat_part_b1": "Tanishuv ixtiyoriy: agar ismingizni aytishni istasangiz, qisqartmalar, laqablar yoki taxalluslarni emas, rasmiy yoki o‘zingiz tanlagan ismingizni ishlating.",
     "r_chat_part_b2": "Nofaol yoki avtomatik akkauntga o‘xshab qolmaslik uchun kirganingizda kamida bitta xabar yuboring va bir necha haftadan ortiq jim qolmang.",
-    "r_chat_part_b3": "Italyan tilida yozing, keraksiz qisqartmalardan saqlaning («km», «kg» kabi standart qisqartmalar bundan mustasno) va kerakli joylarda tinish belgilaridan foydalaning.",
+    "r_chat_part_b3": "Italyan tilida yozing va gaplashing. Boshqa tillardagi so‘z yoki iboralarni, neologizmlarni va onlayn jargondagi atamalarni — hatto asl yozilishida ham — bemalol ishlatishingiz mumkin, faqat xabar umumiy ma’noda italyan tilida tushunarli bo‘lib qolsin; agar biror atama yoki qism kontekstdan tushunilmay qolish xavfi bo‘lsa, qisqa izoh yoki tarjima qo‘shing. Ammo chat qisqartmalaridan saqlaning: «comunque» va «perché» so‘zlarini to‘liq yozing, «cmq» yoki «xké» (hatto «xke» ham) emas. «km» va «kg» kabi standart belgilar va qisqartmalar bemalol mumkin, shuningdek kerakli joylarda tinish belgilaridan foydalaning.",
     "r_chat_part_title": "Ixtiyoriy tanishuv va ishtirok",
     "r_chat_scope_p": "Guruh chatlari yengil va erkin suhbatlashish uchun. Bu yerda jonli uchrashuvlar tashkil qilinmaydi: ko‘rishish istagi tug‘ilsa, biror Hamjamiyatdan foydalaning.",
     "r_chat_scope_title": "Faqat onlayn suhbat",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Majburiy tanishuv",
     "r_comm_lead": "Bir-birini yaqindan tanish hamda uchrashuvlar, tadbirlar, hamroh safarlar, turar joy, ish, ikkilamchi buyumlar bozori va o‘qishni tashkil etish uchun mo‘ljallangan italyan tilidagi yopiq va moderatsiya qilinadigan guruhlar.",
     "r_comm_part_b1": "Hurmat va madaniyat bilan ishtirok eting, taklif bildiring, javob bering va yordam qo‘lini cho‘zing.",
-    "r_comm_part_b2": "Italyan tilida yozing, keraksiz qisqartmalardan saqlaning («km», «kg» kabi standart qisqartmalar bundan mustasno) va kerakli joylarda tinish belgilaridan foydalaning.",
+    "r_comm_part_b2": "Italyan tilida yozing va gaplashing. Boshqa tillardagi so‘z yoki iboralarni, neologizmlarni va onlayn jargondagi atamalarni — hatto asl yozilishida ham — bemalol ishlatishingiz mumkin, faqat xabar umumiy ma’noda italyan tilida tushunarli bo‘lib qolsin; agar biror atama yoki qism kontekstdan tushunilmay qolish xavfi bo‘lsa, qisqa izoh yoki tarjima qo‘shing. Ammo chat qisqartmalaridan saqlaning: «comunque» va «perché» so‘zlarini to‘liq yozing, «cmq» yoki «xké» (hatto «xke» ham) emas. «km» va «kg» kabi standart belgilar va qisqartmalar bemalol mumkin, shuningdek kerakli joylarda tinish belgilaridan foydalaning.",
     "r_comm_part_b3": "Bitta fikr yoki javobni bitta xabarga jamlang: biror narsani tuzatish yoki qo‘shish kerak bo‘lsa, yuborilgan xabarni tahrirlang. Biroq mavzu yoki suhbatdosh o‘zgarsa, ketma-ket bir nechta xabar yuborishingiz mumkin.",
     "r_comm_part_b4": "Suhbatlar tartibsiz bo‘lib qolmasligi uchun jiddiy sababsiz xabarlarni o‘chirmang.",
     "r_comm_part_title": "Tartibli ishtirok",

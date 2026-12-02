@@ -31,7 +31,7 @@
     "og_description": "Gemeenskappe, Groepkletse en Leer en oefen Italiaans: drie ruimtes op Telegram om mekaar regtig te leer ken en te ontmoet.",
     "p1": "Dit is nie altyd maklik om nuwe mense te leer ken nie. Jy trek na ’n ander stad vir werk of studie, jy kom uit ’n ander land, of jy het eenvoudig lus vir geselskap vir ’n geselsie, ’n wandeling of ’n aandete.",
     "p10": "Wanneer ’n geselsie jou lus maak om mekaar in persoon te sien, is die volgende stap ’n Gemeenskap: dis daar waar die ontmoetings gereël word.",
-    "p11": "In die Gemeenskappe en Groepkletse word daar Italiaans gepraat. En wat as jy nog besig is om Italiaans te leer? Daar is ’n ruimte wat spesiaal daarvoor gemaak is.",
+    "p11": "In die Gemeenskappe en Groepkletse word daar in Italiaans geskryf en gepraat: woorde uit ander tale is heeltemal reg solank die boodskap verstaanbaar bly, en vermy kletsafkortings soos “cmq” en “xké”. En wat as jy nog besig is om Italiaans te leer? Daar is ’n ruimte wat spesiaal daarvoor gemaak is.",
     "p12": "{strong_open}Leer en oefen Italiaans{strong_close} is die Gemeenskap vir almal wat Italiaans wil leer of oefen, en staan ook oop vir mense wat Italiaans praat en graag wil help. Jy kan vrae vra en alledaagse gesprekke oefen teen jou eie pas. En diegene wat al Italiaans praat kan ’n hand bysit en terselfdertyd nuwe mense ontmoet.",
     "p13": "Vir enigiemand wat lus is om nuwe mense te leer ken: Italianers en buitelanders, in Italië of oorsee. Jy hoef nie in Italië te woon nie, en jy kan tegelykertyd deel wees van verskeie ruimtes — byvoorbeeld ’n algemene Gemeenskap, een of meer streeksgemeenskappe en ’n Groepklets om mee te begin.",
     "p14": "Al die Gemeenskappe en Groepkletse is saamgevoeg in een enkele indeks op Telegram. Kies die ruimte wat die beste by jou pas en neem die eerste stap.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Verkies jy om net informeel te gesels? Verken die 23 openbare Groepkletse",
     "switch_to_comm": "Wil jy ontmoetings in persoon reël? Verken die 24 private Gemeenskappe",
     "tab_all": "Almal (47)",
-    "groups_lang_note": "In alle Gemeenskappe en Groepkletse word Italiaans gepraat. As jy dit nog leer, begin by {learn_link}."
+    "groups_lang_note": "In alle Gemeenskappe en Groepkletse word daar in Italiaans geskryf en gepraat: woorde uit ander tale is heeltemal reg solank die boodskap verstaanbaar bly, maar vermy kletsafkortings soos “cmq” en “xké”. As jy dit nog leer, begin by {learn_link}."
   },
   "rules": {
     "common_account_text": "Sluit uitsluitlik met jou persoonlike Telegram-rekening aan. Besigheids-, handels-, handelsmerk- of gedeelde rekeninge tussen verskeie mense word nie toegelaat nie. As jy dieselfde rekening vir jou privaat lewe én werk gebruik, maak die verwysing na die kommersiële kant indirek (in jou naam, foto en bio); as jy twyfel, skryf eers aan {contact_link} vir hulp.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Openbare groepe in Italiaans waarvan die boodskappe ook sonder om aan te sluit gelees kan word, bedoel om vrylik te gesels en aanlyn nuwe mense te leer ken.",
     "r_chat_part_b1": "Voorstelling is opsioneel: as jy kies om jou naam te noem, gebruik jou regte of gekose naam — geen afkortings, byname of skuilname nie.",
     "r_chat_part_b2": "Om nie soos ’n onaktiewe of outomatiese rekening te lyk nie, stuur ten minste een boodskap wanneer jy aansluit en moenie langer as ’n paar weke stil bly nie.",
-    "r_chat_part_b3": "Skryf in Italiaans, vermy onnodige afkortings (behalwe standaardafkortings soos “km”, “kg”, ens.) en gebruik leestekens waar nodig.",
+    "r_chat_part_b3": "Skryf en praat in Italiaans. Jy kan gerus woorde of uitdrukkings uit ander tale, neologismes en aanlyn sleng gebruik — selfs in hul oorspronklike spelling — solank die boodskap in die geheel in Italiaans verstaanbaar bly; as ’n woord of gedeelte dalk moeilik uit die konteks verstaanbaar is, voeg ’n kort verduideliking of vertaling by. Vermy egter kletsafkortings: skryf voluit “comunque” en “perché”, nie “cmq” of “xké” nie (ook nie “xke” nie). Standaardsimbole en -afkortings, soos “km” en “kg”, is heeltemal reg, en gebruik leestekens waar nodig.",
     "r_chat_part_title": "Opsionele voorstelling en deelname",
     "r_chat_scope_p": "Die Groepkletse is daar om ontspanne te gesels. Geen regstreekse ontmoetings word hier gereël nie: wanneer jy lus kry om mekaar in persoon te sien, gebruik ’n Gemeenskap.",
     "r_chat_scope_title": "Net aanlyn geselsies",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Verpligte voorstelling",
     "r_comm_lead": "Privaat en gemodereerde groepe in Italiaans om mekaar regtig te leer ken en ontmoetings, aktiwiteite, saamrygeleenthede, verblyf, werk, tweedehandse goedere en studie te reël.",
     "r_comm_part_b1": "Neem deel, stel voor, antwoord en help met respek en beleefdheid.",
-    "r_comm_part_b2": "Skryf in Italiaans, vermy onnodige afkortings (behalwe standaardafkortings soos “km”, “kg”, ens.) en gebruik leestekens waar nodig.",
+    "r_comm_part_b2": "Skryf en praat in Italiaans. Jy kan gerus woorde of uitdrukkings uit ander tale, neologismes en aanlyn sleng gebruik — selfs in hul oorspronklike spelling — solank die boodskap in die geheel in Italiaans verstaanbaar bly; as ’n woord of gedeelte dalk moeilik uit die konteks verstaanbaar is, voeg ’n kort verduideliking of vertaling by. Vermy egter kletsafkortings: skryf voluit “comunque” en “perché”, nie “cmq” of “xké” nie (ook nie “xke” nie). Standaardsimbole en -afkortings, soos “km” en “kg”, is heeltemal reg, en gebruik leestekens waar nodig.",
     "r_comm_part_b3": "Plaas dieselfde gedagte of antwoord in een enkele boodskap: as jy iets wil regmaak of byvoeg, wysig die boodskap wat jy reeds gestuur het. Jy kan wel verskeie boodskappe ná mekaar stuur as jy van onderwerp of ontvanger verander.",
     "r_comm_part_b4": "Moenie boodskappe sonder ’n goeie rede uitvee nie, sodat gesprekke nie deurmekaar raak nie.",
     "r_comm_part_title": "Ordelike deelname",

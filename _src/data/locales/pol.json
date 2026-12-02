@@ -31,7 +31,7 @@
     "og_description": "Społeczności, Czaty grupowe oraz Ucz się i ćwicz włoski: trzy przestrzenie na Telegramie, by naprawdę się poznać i spotkać.",
     "p1": "Poznawanie nowych osób nie zawsze jest łatwe. Zmieniasz miasto z powodu pracy albo studiów, przyjeżdżasz z innego kraju albo po prostu masz ochotę na towarzystwo — na krótką pogawędkę, spacer czy kolację.",
     "p10": "Kiedy z luźnej rozmowy rodzi się chęć spotkania na żywo, kolejnym krokiem jest Społeczność — to tam organizuje się spotkania.",
-    "p11": "W Społecznościach i na Czatach grupowych rozmawia się po włosku. A jeśli dopiero się go uczysz? Mamy przestrzeń stworzoną specjalnie z myślą o Tobie.",
+    "p11": "W Społecznościach i na Czatach grupowych pisze się i rozmawia po włosku: słowa z innych języków są w porządku, jeśli wiadomość pozostaje zrozumiała, bez czatowych skrótów takich jak „cmq” i „xké”. A jeśli dopiero uczysz się włoskiego? Jest przestrzeń stworzona specjalnie po to.",
     "p12": "{strong_open}Ucz się i ćwicz włoski{strong_close} to Społeczność dla osób, które chcą uczyć się włoskiego albo go szlifować — otwarta też dla tych, którzy już mówią po włosku i chcą pomóc. Możesz zadawać pytania i ćwiczyć codzienne rozmowy we własnym tempie. A osoby mówiące po włosku mogą podać pomocną dłoń i przy okazji zawrzeć nowe znajomości.",
     "p13": "Dla każdego, kto ma ochotę poznać nowe osoby — Włochów i obcokrajowców, we Włoszech i za granicą. Nie musisz mieszkać we Włoszech i możesz należeć do wielu przestrzeni jednocześnie, na przykład do jednej Społeczności ogólnotematycznej, jednej lub kilku Społeczności regionalnych oraz Czatu grupowego na początek.",
     "p14": "Wszystkie Społeczności i Czaty grupowe zebraliśmy w jednym spisie na Telegramie. Wybierz przestrzeń, która najbardziej do Ciebie pasuje, i zrób pierwszy krok.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Wolisz po prostu luźno porozmawiać bez zobowiązań? Odkryj 23 publiczne Czaty grupowe",
     "switch_to_comm": "Chcesz organizować spotkania na żywo? Odkryj 24 prywatne Społeczności",
     "tab_all": "Wszystkie (47)",
-    "groups_lang_note": "We wszystkich Społecznościach i Czatach grupowych rozmawia się po włosku. Jeśli nadal się go uczysz, zacznij od {learn_link}."
+    "groups_lang_note": "We wszystkich Społecznościach i Czatach grupowych pisze się i rozmawia po włosku: słowa z innych języków są w porządku, jeśli wiadomość pozostaje zrozumiała, ale unikaj czatowych skrótów takich jak „cmq” i „xké”. Jeśli nadal się go uczysz, zacznij od {learn_link}."
   },
   "rules": {
     "common_account_text": "Dołączaj wyłącznie ze swojego prywatnego konta na Telegramie. Konta firmowe, komercyjne, marek oraz współdzielone przez kilka osób nie są dozwolone. Jeśli używasz tego samego konta prywatnie i zawodowo, zadbaj o to, by wątek biznesowy nie był bezpośredni (w nazwie, zdjęciu i opisie bio); w razie wątpliwości napisz najpierw do {contact_link}, aby uzyskać pomoc.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Publiczne grupy w języku włoskim, których wiadomości można czytać nawet bez dołączania, stworzone do swobodnych rozmów i zawierania nowych znajomości online.",
     "r_chat_part_b1": "Przedstawienie się nie jest obowiązkowe: jeśli zdecydujesz się podać swoje imię, użyj imienia z dokumentów lub wybranego imienia, a nie skrótów, ksywek czy pseudonimów.",
     "r_chat_part_b2": "Aby Twoje konto nie wyglądało na nieaktywne lub zautomatyzowane, wyślij przynajmniej jedną wiadomość po dołączeniu i nie pozostawaj w ciszy dłużej niż kilka tygodni.",
-    "r_chat_part_b3": "Pisz po włosku, unikaj zbędnych skrótów (poza standardowymi, takimi jak „km”, „kg” itp.) i używaj interpunkcji tam, gdzie jest potrzebna.",
+    "r_chat_part_b3": "Pisz i mów po włosku. Możesz śmiało używać słów lub wyrażeń z innych języków, neologizmów i internetowego slangu — nawet w ich oryginalnej pisowni — o ile cała wiadomość pozostaje zrozumiała po włosku; jeśli jakieś słowo lub fragment może nie być jasny z kontekstu, dodaj krótkie wyjaśnienie lub tłumaczenie. Unikaj natomiast czatowych skrótów: pisz w całości „comunque” i „perché”, a nie „cmq” czy „xké” (ani tym bardziej „xke”). Standardowe symbole i skróty, takie jak „km” i „kg”, są jak najbardziej w porządku, i używaj interpunkcji tam, gdzie jest potrzebna.",
     "r_chat_part_title": "Dobrowolne przedstawienie się i udział",
     "r_chat_scope_p": "Czaty grupowe służą do niezobowiązujących rozmów. Nie organizujemy tu spotkań na żywo: gdy pojawi się ochota na spotkanie, skorzystaj ze Społeczności.",
     "r_chat_scope_title": "Tylko pogawędki online",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Obowiązkowe przedstawienie się",
     "r_comm_lead": "Prywatne i moderowane grupy w języku włoskim, aby naprawdę się poznać i organizować spotkania, aktywności, wspólne przejazdy, zakwaterowanie, pracę, rzeczy z drugiej ręki i naukę.",
     "r_comm_part_b1": "Bierz udział, proponuj, odpowiadaj i pomagaj z szacunkiem i kulturą.",
-    "r_comm_part_b2": "Pisz po włosku, unikaj zbędnych skrótów (poza standardowymi, takimi jak „km”, „kg” itp.) i używaj interpunkcji tam, gdzie jest potrzebna.",
+    "r_comm_part_b2": "Pisz i mów po włosku. Możesz śmiało używać słów lub wyrażeń z innych języków, neologizmów i internetowego slangu — nawet w ich oryginalnej pisowni — o ile cała wiadomość pozostaje zrozumiała po włosku; jeśli jakieś słowo lub fragment może nie być jasny z kontekstu, dodaj krótkie wyjaśnienie lub tłumaczenie. Unikaj natomiast czatowych skrótów: pisz w całości „comunque” i „perché”, a nie „cmq” czy „xké” (ani tym bardziej „xke”). Standardowe symbole i skróty, takie jak „km” i „kg”, są jak najbardziej w porządku, i używaj interpunkcji tam, gdzie jest potrzebna.",
     "r_comm_part_b3": "Zbieraj jedną myśl lub jedną odpowiedź w pojedynczej wiadomości: jeśli chcesz coś poprawić albo dopisać, edytuj już wysłaną wiadomość. Możesz jednak wysłać kilka wiadomości z rzędu, jeśli zmieniasz temat lub rozmówcę.",
     "r_comm_part_b4": "Nie usuwaj wiadomości bez ważnego powodu, aby nie wprowadzać chaosu w rozmowach.",
     "r_comm_part_title": "Uporządkowany udział",

@@ -31,7 +31,7 @@
     "og_description": "Communitads, Chats da gruppa ed Emprenda e pratichescha il talian: trais spazis sin Telegram per s’enconuscher e s’inscuntrar propi.",
     "p1": "Emprender ad enconuscher novas persunas n’è betg adina simpel. Ins mida citad per lavur u studi, arriva d’in auter pajais, u ha simplamain gust da cumpagnia per discurrer in pau, far ina spassegiada u ina tschaina.",
     "p10": "Cura ch’i nascha ord in discurs il gust da sa vesair, è il proxim pass ina Communitad: là vegnan organisads ils inscunters.",
-    "p11": "En las Communitads ed en las Chats da gruppa discurr’ins talian. E sche ti es anc londervi d’emprender talian? I dat in spazi fatg aposta per quai.",
+    "p11": "En las Communitads ed en las Chats da gruppa scriva e discurr’ins talian: pleds dad autras linguas van bain sch’il messadi resta chapibel, evitond abreviaziuns da chat sco «cmq» ed «xké». E sche ti es anc londervi d’emprender talian? I dat in spazi fatg aposta per quai.",
     "p12": "{strong_open}Emprenda e pratichescha il talian{strong_close} è la Communitad per tgi che vul emprender u praticar il talian, averta era a tgi che discurra talian e vul gidar. Ti pos far dumondas ed exercitar la conversaziun da mintgadi, en tes agen ritmus. E tgi che discurra gia talian po dar in maun, faschend novas enconuschientschas sin via.",
     "p13": "Per mintgin che ha gust d’emprender ad enconuscher novas persunas: talianas ed estras, en l’Italia u a l’exteriur. Ti na stos betg viver en l’Italia, e ti pos far part da plirs spazis a medem temp, per exempel ina Communitad generalista, ina u pliras Communitads regiunalas ed ina Chat da gruppa per cumenzar.",
     "p14": "Tut las Communitads e las Chats da gruppa èn rimnadas en in sulet index sin Telegram. Tscherna il spazi che s’accorda il meglier cun tai e fa l’emprim pass.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Preferischas ti da mo discurrer senza obligaziun? Scuvra ils 23 Chats da gruppa publics",
     "switch_to_comm": "Vuls ti organisar inscunters persunals? Scuvra las 24 Communitads privatas",
     "tab_all": "Tuts (47)",
-    "groups_lang_note": "En tut las Communitads e tut ils Chats da gruppa vegn discurrì talian. Sche ti emprendas anc il talian, cumenza cun {learn_link}."
+    "groups_lang_note": "En tut las Communitads e tut ils Chats da gruppa vegn scrit e discurrì talian: pleds dad autras linguas van bain sch’il messadi resta chapibel, ma evita abreviaziuns da chat sco «cmq» ed «xké». Sche ti emprendas anc il talian, cumenza cun {learn_link}."
   },
   "rules": {
     "common_account_text": "Entra exclusivamain cun tes conto da Telegram persunal. Contos da firmas, da fatschentas, da marcas u contos partids tranter pliras persunas n’èn betg permess. Sche ti dovras il medem conto tant en la vita privata sco per la lavur, na fa nagin renviament direct a l’aspect commercial (en il num, en la fotografia ed en la bio); en cas da dubis scriva l’emprim a {contact_link} per survegnir agid.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Gruppas publicas en lingua taliana, nua ch’ils messadis pon vegnir legids er senza entrar, pensadas per conversar libramain e far novas enconuschientschas online.",
     "r_chat_part_b1": "La preschentaziun è facultativa: sche ti decidas da dir tes num, dovra tes num uffizial u elegì, naginas abreviaziuns, surnums u pseudonims.",
     "r_chat_part_b2": "Per betg parair in conto inactiv u automatic, trametta almain in messadi cur che ti entras e na resta betg en silenzi per dapli ch’intginas emnas.",
-    "r_chat_part_b3": "Scriva per talian, evita abreviaziuns inutilas (exceptà quellas standard sco «km», «kg» e.u.v.) e dovra la punctuaziun nua ch’i fa basegn.",
+    "r_chat_part_b3": "Scriva e discurra per talian. Ti pos senz’auter duvrar pleds u expressiuns dad autras linguas, neologissems e terms dal giargon d’internet — er en lur scripziun originala — uscheditg ch’il messadi en sia totalitad resta chapibel per talian; sch’in term u in passagi ristga da betg vegnir chapì ord il context, agiunta ina curta decleraziun u translaziun. Evita percunter las abreviaziuns da chat: scriva ora per entir «comunque» e «perché», betg «cmq» u «xké» (ni er «xke»). Simbols ed abreviaziuns standard, sco «km» e «kg», van fitg bain, e dovra la punctuaziun nua ch’i fa basegn.",
     "r_chat_part_title": "Preschentaziun facultativa e participaziun",
     "r_chat_scope_p": "Ils Chats da gruppa servan a discutar a moda leiva. Ins n’organisescha nagins inscunters en persuna: cur ch’i nascha la veglia da sa vesair, dovra ina Communitad.",
     "r_chat_scope_title": "Mo discurs online",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Preschentaziun obligatorica",
     "r_comm_lead": "Gruppas privatas e moderadas en lingua taliana per s’enconuscher propi bain ed organisar scuntradas, activitads, cumpagnias da viadi, alloschis, lavur, martgà da segunda man e studi.",
     "r_comm_part_b1": "Partecipescha, propona, respunda e gida cun respect e curtaschia.",
-    "r_comm_part_b2": "Scriva per talian, evita abreviaziuns inutilas (exceptà quellas standard sco «km», «kg» e.u.v.) e dovra la punctuaziun nua ch’i fa basegn.",
+    "r_comm_part_b2": "Scriva e discurra per talian. Ti pos senz’auter duvrar pleds u expressiuns dad autras linguas, neologissems e terms dal giargon d’internet — er en lur scripziun originala — uscheditg ch’il messadi en sia totalitad resta chapibel per talian; sch’in term u in passagi ristga da betg vegnir chapì ord il context, agiunta ina curta decleraziun u translaziun. Evita percunter las abreviaziuns da chat: scriva ora per entir «comunque» e «perché», betg «cmq» u «xké» (ni er «xke»). Simbols ed abreviaziuns standard, sco «km» e «kg», van fitg bain, e dovra la punctuaziun nua ch’i fa basegn.",
     "r_comm_part_b3": "Metta ensemen in medem patratg u ina medema resposta en in sulet messadi: sche ti stos curreger u agiuntar insatge, elavurescha il messadi gia tramess. Ti pos tuttina trametter plirs messadis in suenter l’auter sche ti midas tema u destinatur.",
     "r_comm_part_b4": "Na stizza nagins messadis senza in motiv impurtant, per betg render disordinads ils discurs.",
     "r_comm_part_title": "Participaziun ordinada",

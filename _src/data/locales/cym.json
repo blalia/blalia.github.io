@@ -31,7 +31,7 @@
     "og_description": "Cymunedau, Sgyrsiau Grŵp a Dysgu ac ymarfer Eidaleg: tri gofod ar Telegram i ddod i adnabod ei gilydd a chyfarfod go iawn.",
     "p1": "Nid yw cwrdd â phobl newydd bob amser yn hawdd. Rydyn ni’n symud i ddinas newydd am waith neu astudiaethau, yn cyrraedd o wlad arall, neu dim ond eisiau cwmni am sgwrs, tro bach neu swper.",
     "p10": "Pan fydd sgwrs yn creu’r awydd i gyfarfod, y cam nesaf yw Cymuned: yno y trefnir y cyfarfodydd.",
-    "p11": "Yn y Cymunedau a’r Sgyrsiau Grŵp, Eidaleg a siaredir. A beth os wyt ti dal yn dysgu Eidaleg? Mae gofod wedi’i gynllunio’n arbennig ar gyfer hynny.",
+    "p11": "Yn y Cymunedau a’r Sgyrsiau Grŵp, Eidaleg a ysgrifennir ac a siaredir: mae geiriau o ieithoedd eraill yn iawn os yw’r neges yn parhau’n ddealladwy, gan osgoi byrfoddau sgwrsio fel «cmq» ac «xké». A beth os wyt ti dal yn dysgu Eidaleg? Mae gofod wedi’i gynllunio’n arbennig ar gyfer hynny.",
     "p12": "{strong_open}Dysgu ac ymarfer Eidaleg{strong_close} yw’r Gymuned ar gyfer unrhyw un sydd eisiau dysgu neu ymarfer Eidaleg, ac mae hefyd ar agor i’r rhai sy’n siarad Eidaleg ac eisiau helpu. Galli di ofyn cwestiynau ac ymarfer sgwrsio bob dydd, ar dy gyflymder dy hun. A gall y rhai sydd eisoes yn siarad Eidaleg roi help llaw, gan wneud ffrindiau newydd ar hyd y ffordd.",
     "p13": "Ar gyfer unrhyw un sydd eisiau cwrdd â phobl newydd: Eidalwyr a phobl o dramor, yn yr Eidal neu dramor. Does dim rhaid i ti fyw yn yr Eidal, a galli di fod yn rhan o fwy nag un gofod ar yr un pryd, er enghraifft Cymuned gyffredinol, un neu fwy o Gymunedau rhanbarthol a Sgwrs Grŵp i ddechrau.",
     "p14": "Mae’r holl Gymunedau a Sgyrsiau Grŵp wedi’u casglu mewn un mynegai ar Telegram. Dewisa’r gofod sy’n gweddu orau i ti a chymera’r cam cyntaf.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Yn well gennych sgwrsio’n hamddenol yn unig? Archwiliwch y 23 o Sgyrsiau Grŵp cyhoeddus",
     "switch_to_comm": "Eisiau trefnu cyfarfodydd wyneb yn wyneb? Archwiliwch y 24 o Gymunedau preifat",
     "tab_all": "Pob un (47)",
-    "groups_lang_note": "Ym mhob un o’r Cymunedau a’r Sgyrsiau Grŵp, Eidaleg yw’r iaith a siaredir. Os ydych chi dal i’w dysgu, dechreuwch gyda {learn_link}."
+    "groups_lang_note": "Ym mhob un o’r Cymunedau a’r Sgyrsiau Grŵp, Eidaleg yw’r iaith a ysgrifennir ac a siaredir: mae geiriau o ieithoedd eraill yn iawn os yw’r neges yn parhau’n ddealladwy, ond osgoiwch fyrfoddau sgwrsio fel «cmq» ac «xké». Os ydych chi dal i’w dysgu, dechreuwch gyda {learn_link}."
   },
   "rules": {
     "common_account_text": "Ymuna gyda dy gyfrif Telegram personol yn unig. Dydy cyfrifon busnes, masnachol, brand na chyfrifon a rennir rhwng sawl person ddim yn cael eu caniatáu. Os wyt ti’n defnyddio’r un cyfrif ar gyfer bywyd preifat a gwaith, cadwa unrhyw gyfeiriad masnachol yn anuniongyrchol (yn yr enw, y llun a’r bio); os oes gen ti amheuon, ysgrifenna at {contact_link} yn gyntaf i gael cymorth.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Grwpiau cyhoeddus yn yr iaith Eidaleg, y gellir darllen eu negeseuon hyd yn oed heb ymuno, wedi’u cynllunio ar gyfer sgwrsio’n rhydd a dod i adnabod pobl newydd ar-lein.",
     "r_chat_part_b1": "Mae cyflwyno dy hun yn ddewisol: os wyt ti’n dewis dweud dy enw, defnyddia dy enw cyfreithiol neu ddewisol, nid talfyriadau, llysenwau na ffugenwau.",
     "r_chat_part_b2": "Er mwyn peidio â swnio fel cyfrif anweithredol neu awtomatig, anfona o leiaf un neges pan fyddi di’n ymuno a phaid â bod yn dawel am fwy nag ychydig wythnosau.",
-    "r_chat_part_b3": "Ysgrifenna yn Eidaleg, osgoa dalfyriadau diangen (heblaw am rai safonol fel «km», «kg», ac ati) a defnyddia atalnodi lle bo angen.",
+    "r_chat_part_b3": "Ysgrifenna a siarada yn Eidaleg. Gallet ti ddefnyddio geiriau neu ymadroddion o ieithoedd eraill, geiriau newydd a thermau bratiaith ar-lein yn rhydd — hyd yn oed yn eu sillafiad gwreiddiol — cyn belled â bod y neges gyfan yn parhau’n ddealladwy yn Eidaleg; os oes perygl na fydd term neu ddarn yn cael ei ddeall o’r cyd-destun, ychwanega esboniad byr neu gyfieithiad. Osgoa fyrfoddau sgwrsio yn lle hynny: ysgrifenna «comunque» a «perché» yn llawn, nid «cmq» na «xké» (nac «xke» chwaith). Mae symbolau a byrfoddau safonol, fel «km» a «kg», yn gwbl iawn, a defnyddia atalnodi lle bo angen.",
     "r_chat_part_title": "Cyflwyniad dewisol a chyfranogiad",
     "r_chat_scope_p": "Mae’r Sgyrsiau Grŵp yno ar gyfer sgwrsio’n ysgafn. Dydy cyfarfodydd wyneb yn wyneb ddim yn cael eu trefnu yma: pan fydd awydd cwrdd yn bersonol yn codi, defnyddia Gymuned.",
     "r_chat_scope_title": "Sgwrsio ar-lein yn unig",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Cyflwyniad gorfodol",
     "r_comm_lead": "Grwpiau preifat wedi’u cymedroli yn yr iaith Eidaleg i ddod i adnabod eich gilydd go iawn a threfnu cyfarfodydd, gweithgareddau, lifftiau, llety, gwaith, marchnad eitemau ail-law ac astudiaethau.",
     "r_comm_part_b1": "Cymera ran, awgryma, ateba a helpa gyda pharch a chwrteisi.",
-    "r_comm_part_b2": "Ysgrifenna yn Eidaleg, osgoa dalfyriadau diangen (heblaw am rai safonol fel «km», «kg», ac ati) a defnyddia atalnodi lle bo angen.",
+    "r_comm_part_b2": "Ysgrifenna a siarada yn Eidaleg. Gallet ti ddefnyddio geiriau neu ymadroddion o ieithoedd eraill, geiriau newydd a thermau bratiaith ar-lein yn rhydd — hyd yn oed yn eu sillafiad gwreiddiol — cyn belled â bod y neges gyfan yn parhau’n ddealladwy yn Eidaleg; os oes perygl na fydd term neu ddarn yn cael ei ddeall o’r cyd-destun, ychwanega esboniad byr neu gyfieithiad. Osgoa fyrfoddau sgwrsio yn lle hynny: ysgrifenna «comunque» a «perché» yn llawn, nid «cmq» na «xké» (nac «xke» chwaith). Mae symbolau a byrfoddau safonol, fel «km» a «kg», yn gwbl iawn, a defnyddia atalnodi lle bo angen.",
     "r_comm_part_b3": "Casgla’r un meddwl neu’r un ateb mewn un neges: os oes angen i ti gywiro neu ychwanegu rhywbeth, golyga’r neges rwyt ti eisoes wedi’i hanfon. Gallet ti anfon sawl neges yn olynol serch hynny os wyt ti’n newid pwnc neu dderbynnydd.",
     "r_comm_part_b4": "Paid â dileu negeseuon heb reswm pwysig, er mwyn peidio â gwneud sgyrsiau’n anniben.",
     "r_comm_part_title": "Cyfranogiad trefnus",

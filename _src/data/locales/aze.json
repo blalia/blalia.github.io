@@ -31,7 +31,7 @@
     "og_description": "İcmalar, Qrup Çatları və İtalyan dilini öyrən və məşq et: tanış olmaq və doğrudan görüşmək üçün Telegram-da üç məkan.",
     "p1": "Yeni insanlarla tanış olmaq həmişə asan olmur. İş və ya təhsil üçün başqa şəhərə köçürsən, başqa ölkədən gəlirsən, ya da sadəcə iki kəlmə söhbət, bir gəzinti və ya şam yeməyi üçün şirkət axtarırsan.",
     "p10": "Bir söhbətdən görüşmək istəyi yarananda növbəti addım İcmadır: görüşlər məhz orada təşkil olunur.",
-    "p11": "İcmalarda və Qrup Çatlarında italyan dilində danışılır. Bəs italyan dilini hələ öyrənirsənsə? Bunun üçün xüsusi yaradılmış məkan var.",
+    "p11": "İcmalarda və Qrup Çatlarında italyan dilində yazılır və danışılır: mesaj başa düşülən qaldığı müddətcə başqa dillərdən olan sözlər də olar, amma «cmq» və «xké» kimi çat qısaltmalarından qaçınmaq lazımdır. Bəs italyan dilini hələ öyrənirsənsə? Bunun üçün xüsusi yaradılmış məkan var.",
     "p12": "{strong_open}İtalyan dilini öyrən və məşq et{strong_close} italyan dilini öyrənmək və ya məşq etmək istəyənlər üçün İcmadır, kömək etmək istəyən italyan dilində danışanlar üçün də açıqdır. Öz tempində suallar verə və gündəlik danışıqda məşq edə bilərsən. İtalyan dilini artıq bilənlər isə kömək edə, bu arada yeni tanışlıqlar qazana bilərlər.",
     "p13": "Yeni insanlarla tanış olmaq istəyən hər kəs üçün: italiyalılar və əcnəbilər, İtaliyada və ya xaricdə yaşayanlar üçün. İtaliyada yaşamaq şərt deyil və eyni anda bir neçə məkana qoşula bilərsən — məsələn, bir ümumi İcmaya, bir və ya bir neçə regional İcmaya və başlanğıc üçün bir Qrup Çatına.",
     "p14": "Bütün İcmalar və Qrup Çatları Telegram-da vahid bir siyahıda toplanıb. Sənə ən çox uyğun gələn məkanı seç və ilk addımı at.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Sadəcə sərbəst söhbət etməyə üstünlük verirsiniz? 23 açıq Qrup Çatını kəşf edin",
     "switch_to_comm": "Canlı görüşlər təşkil etmək istəyirsiniz? 24 qapalı İcmanı kəşf edin",
     "tab_all": "Hamısı (47)",
-    "groups_lang_note": "Bütün İcmalar və Qrup Çatlarında italyan dilində danışılır. Əgər onu hələ öyrənirsinizsə, {learn_link} ilə başlayın."
+    "groups_lang_note": "Bütün İcmalar və Qrup Çatlarında italyan dilində yazılır və danışılır: mesaj başa düşülən qaldığı müddətcə başqa dillərdən olan sözlər də olar, amma «cmq» və «xké» kimi çat qısaltmalarından çəkinin. Əgər onu hələ öyrənirsinizsə, {learn_link} ilə başlayın."
   },
   "rules": {
     "common_account_text": "Yalnız öz şəxsi Telegram hesabınla qoşul. Şirkət, kommersiya fəaliyyəti, brend və ya bir neçə nəfərin ortaq istifadə etdiyi hesablar qəbul edilmir. Eyni hesabdan həm şəxsi həyatında, həm də iş üçün istifadə edirsənsə, kommersiya tərəfinə istinadı (adda, fotoda və bioda) birbaşa etmə; tərəddüdün varsa, dəstək almaq üçün əvvəlcə {contact_link} hesabına yaz.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Mesajları qoşulmadan da oxuna bilən, sərbəst söhbət etmək və onlayn yeni tanışlıqlar qurmaq üçün nəzərdə tutulmuş italyan dilində açıq qruplar.",
     "r_chat_part_b1": "Təqdimat könüllüdür: adını deməyi seçsən, qısaltmalar, ləqəblər və ya təxəllüslər deyil, rəsmi və ya öz seçdiyin adını istifadə et.",
     "r_chat_part_b2": "Qeyri-aktiv və ya avtomatik hesab kimi görünməmək üçün qoşulanda ən azı bir mesaj yaz və bir neçə həftədən çox səssiz qalma.",
-    "r_chat_part_b3": "İtalyan dilində yaz, lazımsız qısaltmalardan çəkin («km», «kg» və s. kimi standart qısaltmalar istisna olmaqla) və lazım olan yerlərdə durğu işarələrindən istifadə et.",
+    "r_chat_part_b3": "İtalyan dilində yaz və danış. Başqa dillərdən söz və ya ifadələri, neologizmləri və onlayn jarqon terminlərini — hətta orijinal yazılışında belə — rahatlıqla işlədə bilərsən, bir şərtlə ki, mesaj bütövlükdə italyan dilində başa düşülən qalsın; əgər hansısa terminin və ya hissənin kontekstdən başa düşülməməsi riski varsa, qısa izah və ya tərcümə əlavə et. Bunun əvəzinə çat qısaltmalarından çəkin: «comunque» və «perché» sözlərini tam yaz, «cmq» və ya «xké» (hətta «xke» də) yox. «km» və «kg» kimi standart işarələr və qısaltmalar tamamilə məqbuldur, lazım olan yerlərdə durğu işarələrindən də istifadə et.",
     "r_chat_part_title": "Könüllü təqdimat və iştirak",
     "r_chat_scope_p": "Qrup Çatları rahat söhbət etmək üçündür. Burada canlı görüşlər təşkil olunmur: görüşmək istəyi yarandıqda bir İcmadan istifadə et.",
     "r_chat_scope_title": "Yalnız onlayn söhbət",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Məcburi təqdimat",
     "r_comm_lead": "Bir-birini yaxından tanımaq və görüşlər, tədbirlər, birgə səfərlər, yaşayış yeri, iş, ikinci əl bazarı və təhsil təşkil etmək üçün italyan dilində qapalı və moderasiya olunan qruplar.",
     "r_comm_part_b1": "Hörmət və mədəniyyətlə iştirak et, təkliflər ver, cavab yaz və kömək et.",
-    "r_comm_part_b2": "İtalyan dilində yaz, lazımsız qısaltmalardan çəkin («km», «kg» və s. kimi standart qısaltmalar istisna olmaqla) və lazım olan yerlərdə durğu işarələrindən istifadə et.",
+    "r_comm_part_b2": "İtalyan dilində yaz və danış. Başqa dillərdən söz və ya ifadələri, neologizmləri və onlayn jarqon terminlərini — hətta orijinal yazılışında belə — rahatlıqla işlədə bilərsən, bir şərtlə ki, mesaj bütövlükdə italyan dilində başa düşülən qalsın; əgər hansısa terminin və ya hissənin kontekstdən başa düşülməməsi riski varsa, qısa izah və ya tərcümə əlavə et. Bunun əvəzinə çat qısaltmalarından çəkin: «comunque» və «perché» sözlərini tam yaz, «cmq» və ya «xké» (hətta «xke» də) yox. «km» və «kg» kimi standart işarələr və qısaltmalar tamamilə məqbuldur, lazım olan yerlərdə durğu işarələrindən də istifadə et.",
     "r_comm_part_b3": "Eyni fikri və ya cavabı tək bir mesajda topla: nəsə düzəltmək və ya əlavə etmək lazımdırsa, artıq göndərdiyin mesajı redaktə et. Bununla belə, mövzunu və ya həmsöhbəti dəyişirsənsə, ardıcıl bir neçə mesaj göndərə bilərsən.",
     "r_comm_part_b4": "Söhbətlərin nizamını pozmamaq üçün ciddi səbəb olmadan mesajları silmə.",
     "r_comm_part_title": "Nizamlı iştirak",

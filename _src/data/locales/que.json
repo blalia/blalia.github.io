@@ -31,7 +31,7 @@
     "og_description": "Ayllukuna, Qutu Rimanakuykuna, Italiano simita yachakuy, rimaypas ima: Telegram ukhupi kimsa k’itikuna riqsinakunapaq chiqapmanta tinkunapaqpas.",
     "p1": "Musuq runakunata riqsiyqa manam sapa kutichu facil. Llamk’anapaq icha yachakunapaq huk llaqtaman ripunchik, huk suyumanta chayamunchik, ichaqa rimanakunapaq, puriykachanapaq, mikhunapaq huk masillatam munanchik.",
     "p10": "Huk rimanakuymanta tinkunakuy munay paqariptinqa, qatiqnin rurayqa huk Ayllum: chaypim tinkunakuykuna wakichikun.",
-    "p11": "Ayllukunapi Qutu Rimanakuykunapipas italiano simipim rimakun. ¿Italiano simita yachakushankiraqchu? Chaypaqpunim huk k’iti rurasqa kan.",
+    "p11": "Ayllukunapi Qutu Rimanakuykunapipas italiano simipim qillqakun rimakunpas: willakuy hamut’anallaraq kaptinqa huk simikunamanta rimaykunapas allinmi, ichaqa «cmq» hinallataq «xké» hina chat k’utuykunata saqey. ¿Italiano simita yachakushankiraqchu? Chaypaqpunim huk k’iti rurasqa kan.",
     "p12": "{strong_open}Italiano simita yachakuy, rimaypas{strong_close} nisqaqa italiano simita yachakuy icha rimay munaqkunapaq Ayllum, italiano rimaq yanapay munaqkunapaqpas kichasqa. Tapuykunata ruwayta atinki, sapa p’unchaw rimanakuyta qampa utqayniykiman hina yachakuyta atinki. Italiano rimaqkunapas yanapayta atinkum, chaykamataq musuq runakunata riqsinku.",
     "p13": "Musuq runakunata riqsiy munaq tukuy runapaqmi: italiyanokunapaq hawa llaqtayuqkunapaqpas, Italiyapi icha hawa llaqtapi tiyaqkunapaq. Manam Italiyapi tiyaychu kamachisqa, achka k’itikunapipas hukllapi kayta atinkim, kayhina: huk tukuy runapaq Ayllupi, huk icha achka suyu Ayllukunapi, qallarinapaqtaq huk Qutu Rimanakuypi.",
     "p14": "Tukuy Ayllukuna Qutu Rimanakuykunapas Telegram ukhupi huk ch’ulla yupaypim huñusqa kanku. Qamman astawan rikch’akuq k’itita akllay hinaspa ñawpaq thatkita puriy.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Qispisqalla rimanakuyllatachu munanki? 23 kichasqa Qutu Rimanakuykunata qhaway",
     "switch_to_comm": "Uya-uyapura tupanakuykunata wakichiyta munankichu? 24 wichq’asqa Ayllukunata qhaway",
     "tab_all": "Llapan (47)",
-    "groups_lang_note": "Llapan Ayllukunapi hinallataq Qutu Rimanakuykunapipas italiano simipim rimanku. Chay simita yachakuchkankiraq chayqa, {learn_link} nisqamanta qallariy."
+    "groups_lang_note": "Llapan Ayllukunapi hinallataq Qutu Rimanakuykunapipas italiano simipim qillqanku rimankupas: willakuy hamut’anallaraq kaptinqa huk simikunamanta rimaykunapas allinmi, ichaqa «cmq» hinallataq «xké» hina chat k’utuykunata saqey. Chay simita yachakuchkankiraq chayqa, {learn_link} nisqamanta qallariy."
   },
   "rules": {
     "common_account_text": "Kikiykipa Telegram cuentaykillawan yaykuy. Manam chaskikunchu empresakunapa, qhatuykunapa, markakunapa nitaq achka runakunaq kuska llamk’achisqan cuentakunaqa. Sichus chaynallataq cuentata sapa p’unchaw kawsayniykipipas llamk’ayniykipipas llamk’achinki chayqa, qhatuymanta willakuyqa ama sut’illachu kachun (sutiykipi, fotoykipi, bio nisqaykipipas); iskayrayanki chayqa, ñawpaqta {contact_link} nisqaman qillqay yanapayta chaskinaykipaq.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Italiano simipi kichasqa qutukuna, chaypi willakuykunata mana yaykuspapas ñawinchayta atikunmi; qispisqa rimanakuypaq hinallataq internetpi musuq runakunata riqsinapaq rurasqa.",
     "r_chat_part_b1": "Reqsinachikuyqa munasqaykiman hinam: sutiykita willayta akllanki chayqa, cheqaq sutiykita utaq akllasqayki sutiykita llamk’achiy, ama suti k’utuykunata, apodokunata nitaq llulla sutikunatachu.",
     "r_chat_part_b2": "Mana llamk’aq utaq kikillan puriq cuenta hina ama rikch’akunaykipaq, yaykuspayki huk qillqallatapas kachay hinaspa ama wakin semanakunamanta aswanta ch’inlla qhepaychu.",
-    "r_chat_part_b3": "Italiano simipi qillqay, mana munasqa k’utuykunata saqey (riqsisqa «km», «kg», hukkunamanta hawa) hinallataq maypi munasqanpi puntuacionta llamk’achiy.",
+    "r_chat_part_b3": "Italiano simipi qillqay rimaypas. Huk simikunamanta rimaykunata utaq rimariykunata, musuq rimaykunata, internetpi rimaykunatapas — qallariy qillqayninpipas — mana manchakuspa llamk’achiyta atinki, llapan willakuy italiano simipi hamut’anallaraq kaptinqa; sichus huk simi utaq huk raki qillqasqamanta mana hamut’anapaq hina kaptinqa, huk pisi sut’inchayta utaq tikrayta yapay. Chat k’utuykunataqa saqey: «comunque» hinallataq «perché» hunt’ata qillqay, ama «cmq» nitaq «xké» (nitaq «xke» nisqatapas) qillqaychu. «km» hinallataq «kg» hina riqsisqa sananchakuna k’utuykunapas allillanmi, hinallataq maypi munasqanpi puntuacionta llamk’achiy.",
     "r_chat_part_title": "Munasqaman hina reqsinachikuy, yanapakuypas",
     "r_chat_scope_p": "Qutu Rimanakuykunaqa kusikuywan rimanakuypaqmi. Manam uya-uya tupanakuykunaqa wakichikunchu: rikunakuy munaspaqa huk Aylluta llamk’achiy.",
     "r_chat_scope_title": "Internetllapi rimanakuy",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Reqsinachikuyqa kamachisqam",
     "r_comm_lead": "Italiano simipi wichqasqa, qhawasqa qutukuna, chiqapmanta riqsinakunapaq hinallataq tinkuykunata, ruraykunata, kuska puriykunata, tiyanakunata, llamk’ayta, mawk’a imakuna qhatuta, yachakuytapas wakichinapaq.",
     "r_comm_part_b1": "Yupaychaywan, sumaq kawsaywan rimay, yuyaychay, kutichiy, yanapay ima.",
-    "r_comm_part_b2": "Italiano simipi qillqay, mana munasqa k’utuykunata saqey (riqsisqa «km», «kg», hukkunamanta hawa) hinallataq maypi munasqanpi puntuacionta llamk’achiy.",
+    "r_comm_part_b2": "Italiano simipi qillqay rimaypas. Huk simikunamanta rimaykunata utaq rimariykunata, musuq rimaykunata, internetpi rimaykunatapas — qallariy qillqayninpipas — mana manchakuspa llamk’achiyta atinki, llapan willakuy italiano simipi hamut’anallaraq kaptinqa; sichus huk simi utaq huk raki qillqasqamanta mana hamut’anapaq hina kaptinqa, huk pisi sut’inchayta utaq tikrayta yapay. Chat k’utuykunataqa saqey: «comunque» hinallataq «perché» hunt’ata qillqay, ama «cmq» nitaq «xké» (nitaq «xke» nisqatapas) qillqaychu. «km» hinallataq «kg» hina riqsisqa sananchakuna k’utuykunapas allillanmi, hinallataq maypi munasqanpi puntuacionta llamk’achiy.",
     "r_comm_part_b3": "Huk yuyayllata utaq huk kutichiyllata huk qillqallapi huñuy: imatapas allichanayki utaq yapanayki kaptinqa, kachasqayki qillqata tikray. Huk temaman utaq huk runaman rimaspaqa achka qatiq qillqakunata kachayta atinkim.",
     "r_comm_part_b4": "Rimanakuykuna ama ch’aqwananpaq, mana hatun raykuqa ama qillqakunata qulluychu.",
     "r_comm_part_title": "Allin kamachisqa yanapakuy",

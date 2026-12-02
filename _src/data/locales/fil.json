@@ -31,7 +31,7 @@
     "og_description": "Komunidad, Chat ng Grupo, at Matuto at magsanay ng Italyano: tatlong espasyo sa Telegram para magkakilala at magkita nang personal.",
     "p1": "Hindi laging madali ang makakilala ng mga bagong tao. Lumilipat tayo ng lungsod para sa trabaho o pag-aaral, dumarating mula sa ibang bansa, o gusto lang talaga ng makakasama sa kwentuhan, paglalakad, o hapunan.",
     "p10": "Kapag mula sa kwentuhan ay nagkaroon ng gustong magkita sa personal, ang susunod na hakbang ay ang Komunidad: doon inaayos ang mga pagkikita.",
-    "p11": "Sa mga Komunidad at Chat ng Grupo, Italyano ang ginagamit na wika. Paano kung nag-aaral ka pa lang ng Italyano? May espasyong sadyang ginawa para diyan.",
+    "p11": "Sa mga Komunidad at Chat ng Grupo, sa Italyano tayo nagsusulat at nag-uusap: ayos lang gumamit ng mga salita mula sa ibang wika basta naiintindihan pa rin ang mensahe, pero iwasan ang mga pagpapaikli sa chat tulad ng «cmq» at «xké». Paano kung nag-aaral ka pa lang ng Italyano? May espasyong sadyang ginawa para diyan.",
     "p12": "Ang {strong_open}Matuto at magsanay ng Italyano{strong_close} ay ang Komunidad para sa mga gustong matuto o magsanay ng Italyano, at bukas din sa mga marunong nang magsalita ng Italyano at gustong tumulong. Puwede kang magtanong at magsanay sa pang-araw-araw na usapan, sa sarili mong bilis. At ang mga marunong na ng Italyano ay puwedeng tumulong habang nakakakilala rin ng mga bagong tao.",
     "p13": "Para sa sinumang gustong makakilala ng mga bagong tao: Italyano man o dayuhan, nasa Italya man o nasa ibang bansa. Hindi kailangang nakatira sa Italya, at puwede kang sumali sa higit sa isang espasyo nang sabay-sabay, halimbawa isang pangkalahatang Komunidad, isa o higit pang panrehiyong Komunidad, at isang Chat ng Grupo para makapagsimula.",
     "p14": "Ang lahat ng Komunidad at Chat ng Grupo ay nakalap sa iisang listahan sa Telegram. Piliin ang espasyong pinakabagay sa iyo at gawin ang unang hakbang.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Mas gusto mo lang bang makipagkuwentuhan nang walang pressure? Tingnan ang 23 pampublikong Chat ng Grupo",
     "switch_to_comm": "Gusto mo bang mag-ayos ng personal na pagkikita? Tingnan ang 24 pribadong Komunidad",
     "tab_all": "Lahat (47)",
-    "groups_lang_note": "Sa lahat ng Komunidad at Chat ng Grupo, Italyano ang gamit na wika. Kung nag-aaral ka pa lang nito, magsimula sa {learn_link}."
+    "groups_lang_note": "Sa lahat ng Komunidad at Chat ng Grupo, sa Italyano tayo nagsusulat at nag-uusap: ayos lang ang mga salita mula sa ibang wika basta naiintindihan pa rin ang mensahe, pero iwasan ang mga pagpapaikli sa chat tulad ng «cmq» at «xké». Kung nag-aaral ka pa lang nito, magsimula sa {learn_link}."
   },
   "rules": {
     "common_account_text": "Sumali gamit lamang ang iyong personal na Telegram account. Hindi pinapayagan ang mga account ng kumpanya, negosyo, brand, o account na pinaghahatian ng maraming tao. Kung iisang account ang gamit mo sa personal na buhay at sa trabaho, gawing hindi direkta ang pagtukoy sa negosyo (sa pangalan, litrato, at bio); kung may pag-aalinlangan ka, mag-message muna sa {contact_link} para matulungan ka.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Mga pampublikong grupo sa wikang Italyano, kung saan mababasa ang mga mensahe kahit hindi ka sumali, na ginawa para malayang makipagkuwentuhan at makakilala ng mga bagong kaibigan online.",
     "r_chat_part_b1": "Opsyonal ang pagpapakilala: kung pipiliin mong sabihin ang pangalan mo, gamitin ang iyong tunay o piniling pangalan, hindi pinaikli, palayaw, o alyas.",
     "r_chat_part_b2": "Para hindi magmukhang hindi aktibo o awtomatikong account, magpadala ng kahit isang mensahe pagkapasok mo at huwag manahimik nang higit sa ilang linggo.",
-    "r_chat_part_b3": "Magsulat sa Italyano, iwasan ang hindi kailangang pagpapaikli (maliban sa mga karaniwan tulad ng «km», «kg», atbp.), at gumamit ng tamang bantas kung saan kailangan.",
+    "r_chat_part_b3": "Magsulat at magsalita sa Italyano. Malaya kang gumamit ng mga salita o ekspresyon mula sa ibang wika, mga bagong likhang salita, at salitang balbal sa internet — kahit sa orihinal nilang baybay — basta’t naiintindihan pa rin sa kabuuan ang mensahe sa Italyano; kung may salita o bahaging posibleng hindi maintindihan mula sa konteksto, magdagdag ng maikling paliwanag o salin. Sa halip, iwasan ang mga pagpapaikli sa chat: isulat nang buo ang «comunque» at «perché», huwag «cmq» o «xké» (at huwag din «xke»). Ayos na ayos ang mga karaniwang simbolo at pagpapaikli, tulad ng «km» at «kg», at gumamit ng bantas kung saan kailangan.",
     "r_chat_part_title": "Opsyonal na pagpapakilala at pakikilahok",
     "r_chat_scope_p": "Ang mga Chat ng Grupo ay para sa magaan na kuwentuhan. Hindi rito nag-oorganisa ng mga pagkikita nang personal: kung gusto ninyong magkita sa personal, gumamit ng Komunidad.",
     "r_chat_scope_title": "Kuwentuhan online lang",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Kailangang magpakilala",
     "r_comm_lead": "Mga pribado at pinamamahalaang grupo sa wikang Italyano para tunay na magkakilala at mag-organisa ng mga pagkikita, aktibidad, sabay sa biyahe, matutuluyan, trabaho, mga gamit na segunda-mano, at pag-aaral.",
     "r_comm_part_b1": "Makilahok, magmungkahi, sumagot, at tumulong nang may respeto at kagandahang-asal.",
-    "r_comm_part_b2": "Magsulat sa Italyano, iwasan ang hindi kailangang pagpapaikli (maliban sa mga karaniwan tulad ng «km», «kg», atbp.), at gumamit ng tamang bantas kung saan kailangan.",
+    "r_comm_part_b2": "Magsulat at magsalita sa Italyano. Malaya kang gumamit ng mga salita o ekspresyon mula sa ibang wika, mga bagong likhang salita, at salitang balbal sa internet — kahit sa orihinal nilang baybay — basta’t naiintindihan pa rin sa kabuuan ang mensahe sa Italyano; kung may salita o bahaging posibleng hindi maintindihan mula sa konteksto, magdagdag ng maikling paliwanag o salin. Sa halip, iwasan ang mga pagpapaikli sa chat: isulat nang buo ang «comunque» at «perché», huwag «cmq» o «xké» (at huwag din «xke»). Ayos na ayos ang mga karaniwang simbolo at pagpapaikli, tulad ng «km» at «kg», at gumamit ng bantas kung saan kailangan.",
     "r_comm_part_b3": "Pagsamahin sa iisang mensahe ang isang kaisipan o sagot: kung may kailangan kang itama o idagdag, i-edit lang ang mensaheng naipadala mo na. Maaari ka pa ring magpadala ng sunod-sunod na mensahe kung nagpalit ka ng paksa o kausap.",
     "r_comm_part_b4": "Huwag magbura ng mga mensahe nang walang mahalagang dahilan para hindi magulo ang usapan.",
     "r_comm_part_title": "Maayos na pakikilahok",

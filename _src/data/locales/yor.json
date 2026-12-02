@@ -31,7 +31,7 @@
     "og_description": "Àwùjọ, Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́ àti Kọ́ kí o sì máa sọ èdè Ítálì: àyè mẹ́ta lórí Telegram láti mọ ara ẹni kí a sì pàdé ní tòótọ́.",
     "p1": "Mímọ àwọn ènìyàn tuntun kì í rọrùn nígbà gbogbo. Ẹnì kan lè kó lọ sí ìlú mìíràn fún iṣẹ́ tàbí ẹ̀kọ́, wá láti orílẹ̀-èdè mìíràn, tàbí kí ó kàn fẹ́ alábàárìn fún ìfọ̀rọ̀wérọ̀ díẹ̀, ìrìn àfẹ́fẹ́, tàbí oúnjẹ alẹ́.",
     "p10": "Nígbà tí ìfẹ́ láti rí ara ẹni bá ti inú ìfọ̀rọ̀wérọ̀ jáde, ìgbésẹ̀ tí ó kàn ni Àwùjọ: ibẹ̀ ni a ti ń ṣètò àwọn ìpàdé.",
-    "p11": "Nínú àwọn Àwùjọ àti Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́, èdè Ítálì ni a ń sọ. Bí o bá ṣì ń kọ́ èdè Ítálì ńkọ́? Àyè kan wà tí a ṣètò pàápàá fún ìyẹn.",
+    "p11": "Nínú àwọn Àwùjọ àti Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́, èdè Ítálì ni a fi ń kọ̀wé tí a sì ń sọ: ọ̀rọ̀ àwọn èdè mìíràn dára bí ìránṣẹ́ náà bá ṣì yéni, níwọ̀n ìgbà tí a bá yẹra fún ìkékúrú ìfọ̀rọ̀wérọ̀ bíi “cmq” àti “xké”. Bí o bá ṣì ń kọ́ èdè Ítálì ńkọ́? Àyè kan wà tí a ṣètò pàápàá fún ìyẹn.",
     "p12": "{strong_open}Kọ́ kí o sì máa sọ èdè Ítálì{strong_close} ni Àwùjọ fún ẹni tí ó fẹ́ kọ́ tàbí dán èdè Ítálì wò, tí ó sì tún ṣí sílẹ̀ fún àwọn tí wọ́n ń sọ èdè Ítálì tí wọ́n fẹ́ ràn wọ́n lọ́wọ́. O lè béèrè ìbéèrè kí o sì dán ìfọ̀rọ̀wérọ̀ ojoojúmọ́ wò, ní ìgbésẹ̀ tirẹ̀. Àwọn tí wọ́n sì ti ń sọ èdè Ítálì tẹ́lẹ̀ lè ran àwọn ẹlòmíràn lọ́wọ́, kí wọ́n sì mọ àwọn ènìyàn tuntun lọ́nà náà.",
     "p13": "Fún ẹnikẹ́ni tí ó fẹ́ mọ àwọn ènìyàn tuntun: ọmọ Ítálì àti àlejò, ní Ítálì tàbí ní òkè-òkun. Kò pọn dandan kí o máa gbé ní Ítálì, o sì lè wà ní àyè púpọ̀ ní àkókò kan náà, fún àpẹẹrẹ Àwùjọ gbogbogbòò kan, Àwùjọ agbègbè kan tàbí jù bẹ́ẹ̀ lọ àti Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́ kan láti bẹ̀rẹ̀.",
     "p14": "Gbogbo Àwùjọ àti Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́ ni a kó jọ sínú àtòjọ kan ṣoṣo lórí Telegram. Yan àyè tí ó bá ọ mu jù lọ kí o sì gbé ìgbésẹ̀ àkọ́kọ́.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Ṣé o kàn fẹ́ jíròrò láìsí wàhálà? Ṣàwárí Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́ gbogbogbòò 23",
     "switch_to_comm": "Ṣé o fẹ́ ṣètò ìpàdé ojúkojú? Ṣàwárí Àwùjọ àdáni 24",
     "tab_all": "Gbogbo rẹ̀ (47)",
-    "groups_lang_note": "Èdè Ítálì ni a ń sọ nínú gbogbo Àwùjọ àti Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́. Tí o bá ṣì ń kọ́ ọ, bẹ̀rẹ̀ láti {learn_link}."
+    "groups_lang_note": "Nínú gbogbo Àwùjọ àti Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́, èdè Ítálì ni a fi ń kọ̀wé tí a sì ń sọ: ọ̀rọ̀ àwọn èdè mìíràn dára bí ìránṣẹ́ náà bá ṣì yéni, ṣùgbọ́n yẹra fún ìkékúrú ìfọ̀rọ̀wérọ̀ bíi “cmq” àti “xké”. Tí o bá ṣì ń kọ́ ọ, bẹ̀rẹ̀ láti {learn_link}."
   },
   "rules": {
     "common_account_text": "Wọlé pẹ̀lú àkọọ́lẹ̀ Telegram tìrẹ nìkan. A kò gba àkọọ́lẹ̀ ilé-iṣẹ́, ti ìṣòwò, ti àmì-ìdánimọ̀ ọjà tàbí èyí tí ọ̀pọ̀ ènìyàn ń pín lò. Tí o bá ń lo àkọọ́lẹ̀ kan náà fún ìgbésí ayé àdáni àti iṣẹ́, má ṣe fi ìtọ́kasí ìṣòwò hàn ní tààràtà (nínú orúkọ, fọ́tò àti àlàyé ara ẹni); tí o bá ní iyèméjì, kọ́kọ́ kọ̀wé sí {contact_link} fún ìrànlọ́wọ́.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Àwọn ẹgbẹ́ gbogbogbòò ní èdè Ítálì, tí a lè ka àwọn ìfìránṣẹ́ wọn kódà láì darapọ̀ mọ́ wọn, tí a ṣètò fún ìfọ̀rọ̀wérọ̀ ní òmìnira àti mímọ àwọn ènìyàn tuntun lórí ayélujára.",
     "r_chat_part_b1": "Ìfihàn ara ẹni jẹ́ àṣàyàn: tí o bá yan láti sọ orúkọ rẹ, lo orúkọ gidi rẹ tàbí orúkọ tí o yàn fún ara rẹ, kì í ṣe ìkékúrú, orúkọ ìnájẹ tàbí orúkọ àyédèrú.",
     "r_chat_part_b2": "Kí o má bàa dà bí àkọọ́lẹ̀ tí kò ṣiṣẹ́ tàbí ti ẹ̀rọ, fi ó kéré tán ìfiránṣẹ́ kan ránṣẹ́ nígbà tí o bá wọlé kí o má sì dákẹ́ fún ju ọ̀sẹ̀ díẹ̀ lọ.",
-    "r_chat_part_b3": "Kọ̀wé ní èdè Ítálì, yẹra fún ìkékúrú ọ̀rọ̀ tí kò pọn dandan (àyàfi àwọn tó jẹ́ ìwọ̀n àṣà bíi “km”, “kg”, abbl.) kí o sì lo àmì ìdádúró níbi tó yẹ.",
+    "r_chat_part_b3": "Kọ̀wé kí o sì sọ̀rọ̀ ní èdè Ítálì. O lè lo àwọn ọ̀rọ̀ tàbí gbólóhùn láti inú àwọn èdè mìíràn, àwọn ọ̀rọ̀ tuntun àti èdè àṣà orí ìkànnì láìsí ìṣòro — kódà ní ọ̀nà tí wọ́n ṣe máa ń kọ wọ́n gan-an — níwọ̀n ìgbà tí gbogbo ìránṣẹ́ náà bá ṣì ṣeé yéni ní èdè Ítálì; bí ọ̀rọ̀ tàbí apá kan bá lè ṣòro láti yéni látinú àyíká ọ̀rọ̀, fi àlàyé kúkúrú tàbí ìtumọ̀ kún un. Dípò bẹ́ẹ̀, yẹra fún ìkékúrú ìfọ̀rọ̀wérọ̀: kọ “comunque” àti “perché” ní kíkún, kì í ṣe “cmq” tàbí “xké” (kódà kì í ṣe “xke” pẹ̀lú). Àwọn àmì àti ìkékúrú tó jẹ́ ìwọ̀n àṣà bíi “km” àti “kg” dára púpọ̀, kí o sì lo àmì ìdádúró níbi tó yẹ.",
     "r_chat_part_title": "Ìfihàn ara ẹni tó jẹ́ àṣàyàn àti ìkópa",
     "r_chat_scope_p": "Ìfọ̀rọ̀wérọ̀ Ẹgbẹ́ wà fún ìjíròrò fúyẹ́fúyẹ́. A kì í ṣètò ìpàdé ojú-korojú níbẹ̀: nígbà tí ìfẹ́ láti pàdé bá dìde, lo Àwùjọ kan.",
     "r_chat_scope_title": "Ìfọ̀rọ̀wérọ̀ lórí íńtánẹ́ẹ̀tì nìkan",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Ìfihàn ara ẹni jẹ́ dandan",
     "r_comm_lead": "Àwọn ẹgbẹ́ àdáni tí a ń ṣàkóso ní èdè Ítálì láti mọ ara ẹni ní tòótọ́ àti láti ṣètò ìpàdé, àwọn ìgbòkègbodò, ìpínkiri ìrìnàjò, ibùgbé, iṣẹ́, ọjà àlòkù àti ẹ̀kọ́.",
     "r_comm_part_b1": "Kópa, dábàá, dáhùn kí o sì ran àwọn ènìyàn lọ́wọ́ pẹ̀lú ọ̀wọ̀ àti ìwà ọmọlúàbí.",
-    "r_comm_part_b2": "Kọ̀wé ní èdè Ítálì, yẹra fún ìkékúrú ọ̀rọ̀ tí kò pọn dandan (àyàfi àwọn tó jẹ́ ìwọ̀n àṣà bíi “km”, “kg”, abbl.) kí o sì lo àmì ìdádúró níbi tó yẹ.",
+    "r_comm_part_b2": "Kọ̀wé kí o sì sọ̀rọ̀ ní èdè Ítálì. O lè lo àwọn ọ̀rọ̀ tàbí gbólóhùn láti inú àwọn èdè mìíràn, àwọn ọ̀rọ̀ tuntun àti èdè àṣà orí ìkànnì láìsí ìṣòro — kódà ní ọ̀nà tí wọ́n ṣe máa ń kọ wọ́n gan-an — níwọ̀n ìgbà tí gbogbo ìránṣẹ́ náà bá ṣì ṣeé yéni ní èdè Ítálì; bí ọ̀rọ̀ tàbí apá kan bá lè ṣòro láti yéni látinú àyíká ọ̀rọ̀, fi àlàyé kúkúrú tàbí ìtumọ̀ kún un. Dípò bẹ́ẹ̀, yẹra fún ìkékúrú ìfọ̀rọ̀wérọ̀: kọ “comunque” àti “perché” ní kíkún, kì í ṣe “cmq” tàbí “xké” (kódà kì í ṣe “xke” pẹ̀lú). Àwọn àmì àti ìkékúrú tó jẹ́ ìwọ̀n àṣà bíi “km” àti “kg” dára púpọ̀, kí o sì lo àmì ìdádúró níbi tó yẹ.",
     "r_comm_part_b3": "Kó èrò kan náà tàbí ìdáhùn kan náà jọ sínú ìfiránṣẹ́ kan ṣoṣo: tí o bá fẹ́ tún nǹkan ṣe tàbí fi kún un, ṣàtúnṣe ìfiránṣẹ́ tí o ti ránṣẹ́ tẹ́lẹ̀. Síbẹ̀, o lè rán ọ̀pọ̀ ìfiránṣẹ́ tẹ̀lé ara wọn tí o bá yí kókó ọ̀rọ̀ tàbí ẹni tí o ń bá sọ̀rọ̀ padà.",
     "r_comm_part_b4": "Má ṣe pa ìfiránṣẹ́ rẹ́ láìsí ìdí pàtàkì, kí ìjíròrò má bàa dàrú.",
     "r_comm_part_title": "Ìkópa létòlétò",

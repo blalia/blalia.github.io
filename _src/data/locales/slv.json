@@ -31,7 +31,7 @@
     "og_description": "Skupnosti, Skupinski klepeti in Uči se in vadi italijanščino: trije prostori na Telegramu za pristno spoznavanje in srečanja v živo.",
     "p1": "Spoznati nove ljudi ni vedno preprosto. Preseliš se v drugo mesto zaradi službe ali študija, prideš iz druge države ali pa si preprosto želiš družbe za malo klepeta, sprehod ali večerjo.",
     "p10": "Ko iz klepeta zraste želja po srečanju v živo, je naslednji korak Skupnost: tam se organizirajo srečanja.",
-    "p11": "V Skupnostih in Skupinskih klepetih se govori italijansko. Kaj pa, če se italijanščine šele učiš? Za to obstaja poseben prostor.",
+    "p11": "V Skupnostih in Skupinskih klepetih se piše in govori italijansko: besede iz drugih jezikov so v redu, če sporočilo ostane razumljivo, izogibaj pa se klepetalnim okrajšavam, kot sta „cmq“ in „xké“. Kaj pa, če se italijanščine šele učiš? Za to obstaja prav temu namenjen prostor.",
     "p12": "{strong_open}Uči se in vadi italijanščino{strong_close} je Skupnost za vse, ki se želijo učiti ali vaditi italijanščino, odprta pa je tudi za tiste, ki italijansko že govorijo in želijo pomagati. Postavljaš lahko vprašanja in vadiš vsakdanji pogovor v svojem ritmu. Tisti, ki italijanščino že obvladajo, pa lahko priskočijo na pomoč in ob tem spoznajo nove ljudi.",
     "p13": "Za vsakogar, ki si želi spoznati nove ljudi: za Italijane in tujce, v Italiji ali v tujini. Ni ti treba živeti v Italiji, poleg tega si lahko hkrati del več prostorov, na primer ene splošne Skupnosti, ene ali več regijskih Skupnosti in enega Skupinskega klepeta za začetek.",
     "p14": "Vse Skupnosti in Skupinski klepeti so zbrani v enem samem seznamu na Telegramu. Izberi prostor, ki ti je najbližji, in naredi prvi korak.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Raje samo neobvezno klepetaš? Razišči 23 javnih Skupinskih klepetov",
     "switch_to_comm": "Želiš organizirati srečanja v živo? Razišči 24 zasebnih Skupnosti",
     "tab_all": "Vsi (47)",
-    "groups_lang_note": "V vseh Skupnostih in Skupinskih klepetih se pogovarjamo v italijanščini. Če se je še učiš, začni pri {learn_link}."
+    "groups_lang_note": "V vseh Skupnostih in Skupinskih klepetih se piše in govori italijansko: besede iz drugih jezikov so v redu, če sporočilo ostane razumljivo, vendar se izogibaj klepetalnim okrajšavam, kot sta „cmq“ in „xké“. Če se je še učiš, začni pri {learn_link}."
   },
   "rules": {
     "common_account_text": "Pridruži se izključno s svojim osebnim računom Telegram. Poslovni, komercialni, blagovni ali deljeni računi več oseb niso dovoljeni. Če isti račun uporabljaš tako zasebno kot službeno, naj komercialna plat ne bo neposredno izpostavljena (v imenu, na sliki in v opisu); če si v dvomih, najprej piši na {contact_link} za podporo.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Javne skupine v italijanščini, katerih sporočila je mogoče brati tudi brez pridružitve, namenjene sproščenemu klepetu in sklepanju novih spletnih poznanstev.",
     "r_chat_part_b1": "Predstavitev ni obvezna: če se odločiš povedati svoje ime, uporabi svoje uradno ali izbrano ime, ne pa okrajšav, vzdevkov ali psevdonimov.",
     "r_chat_part_b2": "Da tvoj račun ne bo videti neaktiven ali samodejen, ob vstopu pošlji vsaj eno sporočilo in ne ostajaj tiho dlje kot nekaj tednov.",
-    "r_chat_part_b3": "Piši v italijanščini, izogibaj se nepotrebnim okrajšavam (razen običajnih, kot so „km“, „kg“ ipd.) in uporabljaj ločila, kjer so potrebna.",
+    "r_chat_part_b3": "Piši in govori v italijanščini. Brez težav lahko uporabljaš besede ali izraze iz drugih jezikov, neologizme in izraze iz spletnega žargona — tudi v izvirnem zapisu — dokler sporočilo kot celota ostane razumljivo v italijanščini; če bi bil kakšen izraz ali del besedila iz konteksta težje razumljiv, dodaj kratko razlago ali prevod. Izogibaj pa se klepetalnim okrajšavam: napiši v celoti „comunque“ in „perché“, ne „cmq“ ali „xké“ (niti „xke“). Povsem v redu so standardni simboli in okrajšave, kot sta „km“ in „kg“, ter uporabljaj ločila, kjer so potrebna.",
     "r_chat_part_title": "Neobvezna predstavitev in sodelovanje",
     "r_chat_scope_p": "Skupinski klepeti so namenjeni lahkotnemu pogovoru. Srečanj v živo tu ne organiziramo: ko si zaželiš druženja v živo, uporabi eno od Skupnosti.",
     "r_chat_scope_title": "Samo spletni klepet",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Obvezna predstavitev",
     "r_comm_lead": "Zasebne in moderirane skupine v italijanščini za pristno spoznavanje ter organiziranje srečanj, dejavnosti, prevozov, nastanitev, dela, rabljenih stvari in študija.",
     "r_comm_part_b1": "Sodeluj, predlagaj, odgovarjaj in pomagaj spoštljivo ter kulturno.",
-    "r_comm_part_b2": "Piši v italijanščini, izogibaj se nepotrebnim okrajšavam (razen običajnih, kot so „km“, „kg“ ipd.) in uporabljaj ločila, kjer so potrebna.",
+    "r_comm_part_b2": "Piši in govori v italijanščini. Brez težav lahko uporabljaš besede ali izraze iz drugih jezikov, neologizme in izraze iz spletnega žargona — tudi v izvirnem zapisu — dokler sporočilo kot celota ostane razumljivo v italijanščini; če bi bil kakšen izraz ali del besedila iz konteksta težje razumljiv, dodaj kratko razlago ali prevod. Izogibaj pa se klepetalnim okrajšavam: napiši v celoti „comunque“ in „perché“, ne „cmq“ ali „xké“ (niti „xke“). Povsem v redu so standardni simboli in okrajšave, kot sta „km“ in „kg“, ter uporabljaj ločila, kjer so potrebna.",
     "r_comm_part_b3": "Eno misel ali odgovor združi v eno sporočilo: če moraš kaj popraviti ali dodati, uredi že poslano sporočilo. Še vedno pa lahko pošlješ več zaporednih sporočil, če zamenjaš temo ali sogovornika.",
     "r_comm_part_b4": "Ne briši sporočil brez pomembnega razloga, da pogovori ne postanejo nepregledni.",
     "r_comm_part_title": "Urejeno sodelovanje",

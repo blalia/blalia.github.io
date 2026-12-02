@@ -31,7 +31,7 @@
     "og_description": "Lichaba, Lipuisano tsa Sehlopha le Ithute ’me u itloaetse Setaliana: libaka tse tharo ho Telegram tsa ho tsebana le ho kopana e le kannete.",
     "p1": "Ho tseba batho ba bacha ha ho bobebe kamehla. U fallela motseng o mocha ka lebaka la mosebetsi kapa lithuto, u fihla u tsoa naheng e ’ngoe, kapa u mpa u batla botsoalle bakeng sa ho qoqa hanyane, ho otlolla maoto, kapa ho ja lijo tsa mantsiboea hammoho.",
     "p10": "Ha moqoqo o tsosa takatso ea ho bonana, mohato o latelang ke Sechaba: ke moo likopano li hlophisoang teng.",
-    "p11": "Ka har’a Lichaba le Lipuisanong tsa Sehlopha ho buuoa Setaliana. Empa ho thoe’ng haeba u ntse u ithuta Setaliana? Ho na le sebaka se etselitsoeng seo ka ho khetheha.",
+    "p11": "Ka har’a Lichaba le Lipuisanong tsa Sehlopha ho ngoloa ’me ho buuoa Setaliana: mantsoe a lipuo tse ling a lokile haeba molaetsa o lula o utloisiseha, ho qoba likhutsufatso tsa moqoqo tse kang “cmq” le “xké”. Empa ho thoe’ng haeba u ntse u ithuta Setaliana? Ho na le sebaka se etselitsoeng seo ka ho khetheha.",
     "p12": "{strong_open}Ithute ’me u itloaetse Setaliana{strong_close} ke Sechaba sa ba batlang ho ithuta kapa ho itloaetsa Setaliana, se bulehetseng le ba buang Setaliana ba batlang ho thusa. U ka botsa lipotso ’me ua itloaetsa moqoqo oa letsatsi le letsatsi, ka lebelo la hau. ’Me ba seng ba bua Setaliana ba ka fana ka thuso, ha ba ntse ba etsa metsoalle e mecha tseleng.",
     "p13": "Ke ea mang kapa mang ea batlang ho tseba batho ba bacha: Mataliana le batho ba tsoang linaheng tse ling, Itali kapa ka ntle ho eona. Ha ho hlokahale hore u lule Itali, ’me u ka ba karolo ea libaka tse ngata ka nako e le ’ngoe, mohlala Sechaba se akaretsang, Sechaba se le seng kapa tse ngata tsa libaka le Puisano ea Sehlopha ho qala.",
     "p14": "Lichaba tsohle le Lipuisano tsa Sehlopha li bokelletsoe lethathamong le le leng ho Telegram. Khetha sebaka se u tšoanelang haholo ’me u nke mohato oa pele.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Na u khetha ho qoqa feela ntle le tlamo? Hlahloba Lipuisano tsa Sehlopha tsa sechaba tse 23",
     "switch_to_comm": "Na u batla ho hlophisa likopano tsa sebele? Hlahloba Lichaba tsa lekunutu tse 24",
     "tab_all": "Tsohle (47)",
-    "groups_lang_note": "Lichabeng tsohle le Lipuisanong tsa Sehlopha tsohle ho buuoa Setaliana. Haeba u ntse u ithuta sona, qala ka {learn_link}."
+    "groups_lang_note": "Lichabeng tsohle le Lipuisanong tsa Sehlopha tsohle ho ngoloa ’me ho buuoa Setaliana: mantsoe a lipuo tse ling a lokile haeba molaetsa o lula o utloisiseha, empa qoba likhutsufatso tsa moqoqo tse kang “cmq” le “xké”. Haeba u ntse u ithuta sona, qala ka {learn_link}."
   },
   "rules": {
     "common_account_text": "Kena feela ka akhaonto ea hau ea Telegram ea botho. Liakhaonto tsa likhoebo, tsa mabenkele, tsa mabitso a khoebo kapa tse arolelanoang ke batho ba bangata ha li lumelloe. Haeba u sebelisa akhaonto e le ’ngoe bophelong ba hau ba botho le mosebetsing, etsa hore tšupiso ea khoebo e se ke ea hlaka ka kotloloho (lebitsong, setšoantšong le ho bio); haeba u na le lipelaelo, ngolla {contact_link} pele bakeng sa thuso.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Lihlopha tsa sechaba ka Setaliana, tseo melaetsa ea tsona e ka baloang esita le ntle le ho kena, tse etselitsoeng ho qoqa ka bolokolohi le ho tseba batho ba bacha inthaneteng.",
     "r_chat_part_b1": "Ho itsebisa ke boikhethelo: haeba u khetha ho bolela lebitso la hau, sebelisa lebitso la hau la semmuso kapa leo u le khethileng, eseng likhutsufatso, mabitso a bosoasoi kapa mabitso a iqapetsoeng.",
     "r_chat_part_b2": "Ho qoba ho shebahala eka u akhaonto e sa sebetseng kapa e iketsang, romela bonyane molaetsa o le mong ha u kena ’me u se ke oa thola nako e fetang libeke tse ’maloa.",
-    "r_chat_part_b3": "Ngola ka Setaliana, qoba likhutsufatso tse sa hlokahaleng (ntle le tse tloaelehileng tse kang “km”, “kg”, jj.) ’me u sebelise matšoao a puo moo ho hlokahalang.",
+    "r_chat_part_b3": "Ngola ’me u bue ka Setaliana. U ka sebelisa ka bolokolohi mantsoe kapa lipolelo tsa lipuo tse ling, mantsoe a macha le mantsoe a puo ea inthanete — le ka mongolo oa ona oa pele — hafeela molaetsa ka kakaretso o lula o utloisiseha ka Setaliana; haeba lentsoe kapa karolo e itseng e ka ’na ea se ke ea utloisiseha ho latela moelelo, kenya tlhaloso e khutšoanyane kapa phetolelo. Qoba feela likhutsufatso tsa moqoqo: ngola ka botlalo “comunque” le “perché”, eseng “cmq” kapa “xké” (leha e le “xke”). Matšoao le likhutsufatso tse tloaelehileng tse kang “km” le “kg” li lokile haholo, ’me u sebelise matšoao a puo moo ho hlokahalang.",
     "r_chat_part_title": "Ho itsebisa ka boikhethelo le ho nka karolo",
     "r_chat_scope_p": "Lipuisano tsa Sehlopha li etselitsoe ho qoqa habobebe. Ha ho hlophisoe likopano tsa sefahleho le sefahleho: ha takatso ea ho kopana e hlaha, sebelisa Sechaba.",
     "r_chat_scope_title": "Ho qoqa inthaneteng feela",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Ho itsebisa ho hlokahala",
     "r_comm_lead": "Lihlopha tsa lekunutu le tse laoloang ka Setaliana tsa ho tsebana e le kannete le ho hlophisa likopano, liketsahalo, lipalangoang tse arolelanoang, bolulo, mosebetsi, ’maraka oa thepa e sebelisitsoeng le lithuto.",
     "r_comm_part_b1": "Nka karolo, fana ka litlhahiso, araba ’me u thuse ka tlhompho le boitšoaro bo botle.",
-    "r_comm_part_b2": "Ngola ka Setaliana, qoba likhutsufatso tse sa hlokahaleng (ntle le tse tloaelehileng tse kang “km”, “kg”, jj.) ’me u sebelise matšoao a puo moo ho hlokahalang.",
+    "r_comm_part_b2": "Ngola ’me u bue ka Setaliana. U ka sebelisa ka bolokolohi mantsoe kapa lipolelo tsa lipuo tse ling, mantsoe a macha le mantsoe a puo ea inthanete — le ka mongolo oa ona oa pele — hafeela molaetsa ka kakaretso o lula o utloisiseha ka Setaliana; haeba lentsoe kapa karolo e itseng e ka ’na ea se ke ea utloisiseha ho latela moelelo, kenya tlhaloso e khutšoanyane kapa phetolelo. Qoba feela likhutsufatso tsa moqoqo: ngola ka botlalo “comunque” le “perché”, eseng “cmq” kapa “xké” (leha e le “xke”). Matšoao le likhutsufatso tse tloaelehileng tse kang “km” le “kg” li lokile haholo, ’me u sebelise matšoao a puo moo ho hlokahalang.",
     "r_comm_part_b3": "Kopanya mohopolo o le mong kapa karabo e le ’ngoe molaetseng o le mong: haeba u hloka ho lokisa kapa ho eketsa ho hong, fetola molaetsa oo u seng u o rometse. Leha ho le joalo, u ka romela melaetsa e mengata e latellanang haeba u fetola sehlooho kapa motho eo u buang le eena.",
     "r_comm_part_b4": "U se ke oa hlakola melaetsa ntle le lebaka la bohlokoa, e le hore lipuisano li se ke tsa ferekana.",
     "r_comm_part_title": "Ho nka karolo ka tlhophiso",

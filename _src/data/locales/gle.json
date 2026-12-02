@@ -31,7 +31,7 @@
     "og_description": "Pobail, Comhráite Grúpa agus Foghlaim agus cleacht an Iodáilis: trí spás ar Telegram chun aithne a chur ar a chéile agus bualadh le chéile i ndáiríre.",
     "p1": "Ní bhíonn sé éasca i gcónaí aithne a chur ar dhaoine nua. Bogann tú go cathair eile don obair nó don staidéar, tagann tú ó thír eile, nó ní bhíonn uait ach cuideachta le haghaidh cúpla focal, siúlóide nó dinnéir.",
     "p10": "Nuair a fhásann fonn bualadh le chéile as comhrá, is é an chéad chéim eile Pobal: is ann a eagraítear an teacht le chéile.",
-    "p11": "Labhraítear Iodáilis sna Pobail agus sna Comhráite Grúpa. Agus cad má tá tú fós ag foghlaim na hIodáilise? Tá spás ann atá ceaptha chuige sin go sonrach.",
+    "p11": "Scríobhtar agus labhraítear Iodáilis sna Pobail agus sna Comhráite Grúpa: tá focail ó theangacha eile ceart go leor má fhanann an teachtaireacht intuigthe, ach seachain giorrúcháin comhrá ar nós “cmq” agus “xké”. Agus cad má tá tú fós ag foghlaim na hIodáilise? Tá spás ann atá ceaptha chuige sin go sonrach.",
     "p12": "Is é {strong_open}Foghlaim agus cleacht an Iodáilis{strong_close} an Pobal dóibh siúd ar mian leo an Iodáilis a fhoghlaim nó a chleachtadh, agus tá sé oscailte freisin do chainteoirí Iodáilise ar mian leo cabhrú. Is féidir leat ceisteanna a chur agus comhrá laethúil a chleachtadh ar do luas féin. Agus is féidir leo siúd a labhraíonn Iodáilis cheana féin lámh chúnta a thabhairt, agus aithne a chur ar dhaoine nua ar an mbealach.",
     "p13": "Do dhuine ar bith ar mian leis aithne a chur ar dhaoine nua: Iodálaigh agus daoine ón gcoigríoch, san Iodáil nó thar lear. Ní gá cónaí san Iodáil, agus is féidir leat bheith mar bhall de roinnt spásanna ag an am céanna, mar shampla Pobal ginearálta, Pobal réigiúnach amháin nó níos mó agus Comhrá Grúpa chun tosú.",
     "p14": "Tá na Pobail agus na Comhráite Grúpa go léir bailithe le chéile in aon innéacs amháin ar Telegram. Roghnaigh an spás is fearr a oireann duit agus tóg an chéad chéim.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "An fearr leat comhrá éadrom amháin? Taiscéal na 23 Comhráite Grúpa poiblí",
     "switch_to_comm": "Ar mhaith leat cruinnithe i bpearsa a eagrú? Taiscéal na 24 Pobail phríobháideacha",
     "tab_all": "Gach ceann (47)",
-    "groups_lang_note": "Labhraítear Iodáilis sna Pobail agus sna Comhráite Grúpa go léir. Má tá tú fós á foghlaim, tosaigh le {learn_link}."
+    "groups_lang_note": "Scríobhtar agus labhraítear Iodáilis sna Pobail agus sna Comhráite Grúpa go léir: tá focail ó theangacha eile ceart go leor má fhanann an teachtaireacht intuigthe, ach seachain giorrúcháin comhrá ar nós “cmq” agus “xké”. Má tá tú fós á foghlaim, tosaigh le {learn_link}."
   },
   "rules": {
     "common_account_text": "Bí páirteach le do chuntas pearsanta Telegram amháin. Ní cheadaítear cuntais chomhlachtaí, ghnóthaí, bhrandaí ná cuntais a roinntear idir roinnt daoine. Má úsáideann tú an cuntas céanna don saol príobháideach agus don obair, déan tagairt neamhdhíreach don ghné tráchtála (san ainm, sa ghrianghraf agus sa bheathaisnéis); má bhíonn amhras ort, scríobh chuig {contact_link} ar dtús chun tacaíocht a fháil.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Grúpaí poiblí as Iodáilis, ar féidir a dteachtaireachtaí a léamh fiú gan dul isteach iontu, atá ceaptha chun comhrá a dhéanamh go saor agus aithne a chur ar dhaoine nua ar líne.",
     "r_chat_part_b1": "Tá an réamhrá roghnach: má roghnaíonn tú d’ainm a thabhairt, úsáid d’ainm oifigiúil nó d’ainm roghnaithe, ní giorrúcháin, leasainmneacha ná ainmneacha bréige.",
     "r_chat_part_b2": "Ionas nach mbeidh cuma chuntais neamhghníomhaigh nó uathoibríoch ort, seol teachtaireacht amháin ar a laghad ar dhul isteach duit agus ná fan ciúin ar feadh níos mó ná cúpla seachtain.",
-    "r_chat_part_b3": "Scríobh in Iodáilis, seachain giorrúcháin gan ghá (seachas cinn chaighdeánacha ar nós “km”, “kg”, srl.) agus úsáid poncaíocht nuair is gá.",
+    "r_chat_part_b3": "Scríobh agus labhair in Iodáilis. Is féidir leat focail nó nathanna ó theangacha eile, nuafhocail agus téarmaí béarlagair ar líne a úsáid go réidh — fiú ina litriú bunaidh — chomh fada is a fhanann an teachtaireacht ina hiomláine intuigthe in Iodáilis; má tá baol ann nach dtuigfear téarma nó píosa ón gcomhthéacs, cuir míniú gearr nó aistriúchán leis. Seachain giorrúcháin comhrá, áfach: scríobh “comunque” agus “perché” amach go hiomlán, ní “cmq” ná “xké” (ná “xke” ach oiread). Tá siombailí agus giorrúcháin chaighdeánacha, ar nós “km” agus “kg”, breá ar fad, agus úsáid poncaíocht nuair is gá.",
     "r_chat_part_title": "Réamhrá roghnach agus rannpháirtíocht",
     "r_chat_scope_p": "Tá na Comhráite Grúpa ann chun comhrá éadrom a dhéanamh. Ní eagraítear cruinnithe beo iontu: nuair a bhíonn fonn oraibh bualadh le chéile, úsáid Pobal.",
     "r_chat_scope_title": "Comhrá ar líne amháin",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Réamhrá éigeantach",
     "r_comm_lead": "Grúpaí príobháideacha modhnaithe as Iodáilis chun aithne cheart a chur ar a chéile agus chun cruinnithe, gníomhaíochtaí, síobanna, lóistín, obair, earraí athláimhe agus staidéar a eagrú.",
     "r_comm_part_b1": "Glac páirt, mol smaointe, freagair agus cuidigh le daoine le meas agus le sibhialtacht.",
-    "r_comm_part_b2": "Scríobh in Iodáilis, seachain giorrúcháin gan ghá (seachas cinn chaighdeánacha ar nós “km”, “kg”, srl.) agus úsáid poncaíocht nuair is gá.",
+    "r_comm_part_b2": "Scríobh agus labhair in Iodáilis. Is féidir leat focail nó nathanna ó theangacha eile, nuafhocail agus téarmaí béarlagair ar líne a úsáid go réidh — fiú ina litriú bunaidh — chomh fada is a fhanann an teachtaireacht ina hiomláine intuigthe in Iodáilis; má tá baol ann nach dtuigfear téarma nó píosa ón gcomhthéacs, cuir míniú gearr nó aistriúchán leis. Seachain giorrúcháin comhrá, áfach: scríobh “comunque” agus “perché” amach go hiomlán, ní “cmq” ná “xké” (ná “xke” ach oiread). Tá siombailí agus giorrúcháin chaighdeánacha, ar nós “km” agus “kg”, breá ar fad, agus úsáid poncaíocht nuair is gá.",
     "r_comm_part_b3": "Bailigh an smaoineamh céanna nó an freagra céanna i dteachtaireacht amháin: más gá duit rud éigin a cheartú nó a chur leis, cuir in eagar an teachtaireacht atá seolta cheana. Is féidir leat roinnt teachtaireachtaí i ndiaidh a chéile a sheoladh má athraíonn tú an t-ábhar nó an faighteoir.",
     "r_comm_part_b4": "Ná scrios teachtaireachtaí gan chúis thábhachtach, ionas nach mbeidh na comhráite mí-eagraithe.",
     "r_comm_part_title": "Rannpháirtíocht eagraithe",

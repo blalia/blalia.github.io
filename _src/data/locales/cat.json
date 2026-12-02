@@ -31,7 +31,7 @@
     "og_description": "Comunitats, Xats de Grup i Aprèn i practica l’italià: tres espais a Telegram per conèixer-se i trobar-se de debò.",
     "p1": "Conèixer gent nova no sempre és fàcil. Canvies de ciutat per feina o per estudis, arribes d’un altre país o simplement tens ganes de companyia per fer petar la xerrada, fer un tomb o anar a sopar.",
     "p10": "Quan d’una xerrada en neixen ganes de veure’s, el pas següent és una Comunitat: és allà on s’organitzen les trobades.",
-    "p11": "A les Comunitats i als Xats de Grup s’hi parla italià. I si encara l’estàs aprenent? Hi ha un espai pensat expressament per a això.",
+    "p11": "A les Comunitats i als Xats de Grup s’hi escriu i s’hi parla en italià: les paraules d’altres idiomes estan bé si el missatge continua sent comprensible, evitant abreviatures de xat com «cmq» i «xké». I si encara estàs aprenent l’italià? Hi ha un espai pensat expressament per a això.",
     "p12": "{strong_open}Aprèn i practica l’italià{strong_close} és la Comunitat per a qui vol aprendre o practicar l’italià, oberta també a qui ja el parla i vol donar un cop de mà. Pots fer preguntes i practicar la conversa del dia a dia, al teu ritme. I qui ja parla italià pot ajudar i fer noves amistats pel camí.",
     "p13": "Per a qualsevol persona que tingui ganes de conèixer gent nova: italianes i estrangeres, a Itàlia o a l’estranger. No cal viure a Itàlia, i pots formar part de diversos espais alhora, per exemple una Comunitat generalista, una o més Comunitats regionals i un Xat de Grup per començar.",
     "p14": "Totes les Comunitats i els Xats de Grup estan recollits en un únic índex a Telegram. Tria l’espai que s’assembli més a tu i fes el primer pas.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Prefereixes només xerrar sense compromís? Explora els 23 Xats de Grup públics",
     "switch_to_comm": "Vols organitzar trobades presencials? Explora les 24 Comunitats privades",
     "tab_all": "Tots (47)",
-    "groups_lang_note": "A totes les Comunitats i Xats de Grup es parla en italià. Si encara l’estàs aprenent, comença per {learn_link}."
+    "groups_lang_note": "A totes les Comunitats i Xats de Grup s’hi escriu i s’hi parla en italià: les paraules d’altres idiomes estan bé si el missatge continua sent comprensible, però evita abreviatures de xat com «cmq» i «xké». Si encara l’estàs aprenent, comença per {learn_link}."
   },
   "rules": {
     "common_account_text": "Entra-hi exclusivament amb el teu compte personal de Telegram. No s’admeten comptes d’empresa, de negocis, de marques ni compartits entre diverses persones. Si fas servir el mateix compte tant per a la vida privada com per a la feina, fes que la referència comercial no sigui directa (al nom, a la foto i a la bio); si tens dubtes, escriu primer a {contact_link} per rebre ajuda.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Grups públics en italià, amb missatges que es poden llegir fins i tot sense unir-s’hi, pensats per xerrar lliurement i conèixer gent nova en línia.",
     "r_chat_part_b1": "La presentació és opcional: si decideixes dir el teu nom, fes servir el teu nom legal o triat, no abreviatures, sobrenoms ni pseudònims.",
     "r_chat_part_b2": "Per no semblar un compte inactiu o automàtic, envia almenys un missatge en entrar i no estiguis en silenci més d’unes quantes setmanes.",
-    "r_chat_part_b3": "Escriu en italià, evita abreviatures innecessàries (tret de les estàndard com «km», «kg», etc.) i fes servir la puntuació quan calgui.",
+    "r_chat_part_b3": "Escriu i parla en italià. Pots fer servir tranquil·lament paraules o expressions d’altres idiomes, neologismes i termes de l’argot d’internet — fins i tot en la seva grafia original — sempre que el missatge en conjunt continuï sent comprensible en italià; si un terme o un fragment corre el risc de no entendre’s pel context, afegeix-hi una breu explicació o traducció. Evita, en canvi, les abreviatures de xat: escriu sencers «comunque» i «perché», no «cmq» ni «xké» (tampoc «xke»). Els símbols i les abreviatures estàndard, com «km» i «kg», són perfectes, i fes servir la puntuació quan calgui.",
     "r_chat_part_title": "Presentació opcional i participació",
     "r_chat_scope_p": "Els Xats de Grup serveixen per conversar de manera distesa. No s’hi organitzen trobades presencials: quan vingui de gust veure’s en persona, fes servir una Comunitat.",
     "r_chat_scope_title": "Només xerrades en línia",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Presentació obligatòria",
     "r_comm_lead": "Grups privats i moderats en italià per conèixer-se de debò i organitzar trobades, activitats, trajectes compartits, allotjament, feina, mercadet de segona mà i estudis.",
     "r_comm_part_b1": "Participa, proposa, respon i ajuda amb respecte i civisme.",
-    "r_comm_part_b2": "Escriu en italià, evita abreviatures innecessàries (tret de les estàndard com «km», «kg», etc.) i fes servir la puntuació quan calgui.",
+    "r_comm_part_b2": "Escriu i parla en italià. Pots fer servir tranquil·lament paraules o expressions d’altres idiomes, neologismes i termes de l’argot d’internet — fins i tot en la seva grafia original — sempre que el missatge en conjunt continuï sent comprensible en italià; si un terme o un fragment corre el risc de no entendre’s pel context, afegeix-hi una breu explicació o traducció. Evita, en canvi, les abreviatures de xat: escriu sencers «comunque» i «perché», no «cmq» ni «xké» (tampoc «xke»). Els símbols i les abreviatures estàndard, com «km» i «kg», són perfectes, i fes servir la puntuació quan calgui.",
     "r_comm_part_b3": "Agrupa una mateixa idea o resposta en un sol missatge: si has de corregir o afegir alguna cosa, edita el missatge ja enviat. Pots enviar diversos missatges seguits si canvies de tema o de destinatari.",
     "r_comm_part_b4": "No eliminis missatges sense un motiu important, per no desendreçar les converses.",
     "r_comm_part_title": "Participació ordenada",

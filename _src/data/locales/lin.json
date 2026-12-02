@@ -31,7 +31,7 @@
     "og_description": "Lingomba, Masolo ya Etuluku mpe Yekola mpe salela Liitaliano: bisika misato na Telegram mpo na koyebana mpe kokutana solo.",
     "p1": "Koyebana na bato ya sika ezalaka ntango nyonso pete te. Moto abongolaka engumba mpo na mosala to kelasi, autaka na mboka mosusu, to kaka azali na mposa ya baninga mpo na kosolola mwa moke, kotambola, to kolya elongo na mpokwa.",
     "p10": "Ntango mposa ya kokutana ebimi uta na lisolo moko, litambe oyo elandi ezali Lingomba: ezali kuna nde bokutani ebongisamaka.",
-    "p11": "Na kati ya Mangomba mpe Masolo ya Etuluku, bato balobaka Liitaliano. Bongo soki ozali naino koyekola Liitaliano? Ezali na esika moko ebongisami kaka mpo na yango.",
+    "p11": "Na kati ya Mangomba mpe Masolo ya Etuluku, bato bakomaka mpe balobaka Liitaliano: maloba ya minɔkɔ mosusu ezali malamu soki nsango ekobi koyokana malamu, kasi bokima bokuse ya chat lokola «cmq» mpe «xké». Bongo soki ozali naino koyekola Liitaliano? Ezali na esika moko ebongisami kaka mpo na yango.",
     "p12": "{strong_open}Yekola mpe salela Liitaliano{strong_close} ezali Lingomba mpo na baoyo balingi koyekola to kosalela Liitaliano, efungwami mpe mpo na baoyo balobaka Liitaliano mpe balingi kosalisa. Okoki kotuna mituna mpe komeka masolo ya mokolo na mokolo, na ndenge na yo moko. Mpe baoyo balobaka Liitaliano kala bakoki kopesa maboko, mpe koyebana na baninga ya sika na nzela yango.",
     "p13": "Mpo na moto nyonso oyo azali na mposa ya koyebana na bato ya sika: bato ya Italia mpe bapaya, na mboka Italia to na mikili ya bapaya. Esengeli kofanda na mboka Italia te, mpe okoki kozala na bisika mingi na mbala moko, ndakisa Lingomba moko ya bato nyonso, Lingomba moko to mingi ya bituka mpe Masolo ya Etuluku moko mpo na kobanda.",
     "p14": "Mangomba mpe Masolo ya Etuluku nyonso esangisami na molongo moko na Telegram. Pona esika oyo ekokani na yo mingi mpe sala litambe ya liboso.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Olingi kaka kosolola kozanga mokumba? Tala Masolo ya Etuluku 23 ya bato nyonso",
     "switch_to_comm": "Olingi kobongisa bokutani na miso? Tala Mangomba 24 ya sekele",
     "tab_all": "Nyonso (47)",
-    "groups_lang_note": "Na Mangomba mpe Masolo ya Etuluku nyonso, tolobaka Liitaliano. Soki ozali naino koyekola yango, banda na {learn_link}."
+    "groups_lang_note": "Na Mangomba mpe Masolo ya Etuluku nyonso, tokomaka mpe tolobaka Liitaliano: maloba ya minɔkɔ mosusu ezali malamu soki nsango ekobi koyokana malamu, kasi kima bokuse ya chat lokola «cmq» mpe «xké». Soki ozali naino koyekola yango, banda na {learn_link}."
   },
   "rules": {
     "common_account_text": "Kota kaka na konti na yo moko ya Telegram. Bakonti ya kompani, ya mombongo, ya mariki to oyo bato mingi basalelaka elongo epesameli nzela te. Soki osalelaka konti moko mpo na bomoi na yo mpe mosala, kotisa te makambo ya mombongo polele (na kombo, na foto mpe na bio); soki ozali na ntembe, koma liboso na {contact_link} mpo na kozwa lisalisi.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Bituluku ya polele na Liitaliano, oyo bansango na yango ekoki kotangama ata soki okoti te, ebongisami mpo na kosolola na bonsomi mpe koyebana na bato ya sika na internet.",
     "r_chat_part_b1": "Komilakisa ezali na bolingi na yo: soki oponi koloba kombo na yo, salela kombo na yo ya solo to oyo oponi, kasi kombo mokuse, kombo ya lisano to kombo ya lokuta te.",
     "r_chat_part_b2": "Mpo omonana te lokola konti oyo esalaka te to ya masini, tinda ata nsango moko ntango okoti mpe kofanda nye te koleka baposo moke.",
-    "r_chat_part_b3": "Koma na Liitaliano, kima bokuse ya pamba (longola kaka oyo eyebani mingi lokola «km», «kg», b.n.b.) mpe salela bilembo ya bokomi esika esengeli.",
+    "r_chat_part_b3": "Koma mpe loba na Liitaliano. Okoki kosalela kozanga kobanga maloba to maloba ya minɔkɔ mosusu, maloba ya sika mpe maloba ya internet — ata na ndenge ekomamaka na ebandeli — soki kaka nsango mobimba ekobi koyokana na Liitaliano; soki liloba to eteni moko ekoki koyokana te na kolanda makambo ezali kati, bakisa ndimbola ya mokuse to bobongoli. Kima nde bokuse ya chat: koma na bolai «comunque» mpe «perché», kasi te «cmq» to «xké» (ata mpe «xke» te). Bilembo mpe bokuse oyo eyebani mingi, lokola «km» mpe «kg», ezali malamu mpenza, mpe salela bilembo ya bokomi esika esengeli.",
     "r_chat_part_title": "Komilakisa na bolingi na yo mpe kosolola",
     "r_chat_scope_p": "Masolo ya Etuluku ezali mpo na kosolola na esengo mpe kozanga mindondo. Babongisaka bokutani ya solo te: ntango mposa ya kokutana eyei, salela Lingomba.",
     "r_chat_scope_title": "Kaka masolo na internet",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Komilakisa ezali mobeko",
     "r_comm_lead": "Bituluku ya nkuku mpe oyo ekambami na Liitaliano mpo na koyebana mpenza mpe kobongisa bokutani, makambo ya kosala, mobembo elongo, esika ya kofanda, mosala, zando ya biloko ya kala mpe boyekoli.",
     "r_comm_part_b1": "Pesa makanisi, yanola mpe sunga basusu na limemia mpe boboto.",
-    "r_comm_part_b2": "Koma na Liitaliano, kima bokuse ya pamba (longola kaka oyo eyebani mingi lokola «km», «kg», b.n.b.) mpe salela bilembo ya bokomi esika esengeli.",
+    "r_comm_part_b2": "Koma mpe loba na Liitaliano. Okoki kosalela kozanga kobanga maloba to maloba ya minɔkɔ mosusu, maloba ya sika mpe maloba ya internet — ata na ndenge ekomamaka na ebandeli — soki kaka nsango mobimba ekobi koyokana na Liitaliano; soki liloba to eteni moko ekoki koyokana te na kolanda makambo ezali kati, bakisa ndimbola ya mokuse to bobongoli. Kima nde bokuse ya chat: koma na bolai «comunque» mpe «perché», kasi te «cmq» to «xké» (ata mpe «xke» te). Bilembo mpe bokuse oyo eyebani mingi, lokola «km» mpe «kg», ezali malamu mpenza, mpe salela bilembo ya bokomi esika esengeli.",
     "r_comm_part_b3": "Sangisa likanisi moko to eyano moko na nsango moko: soki osengeli kobongisa to kobakisa eloko, bongisa nsango oyo otindaki kala. Kasi okoki kotinda bansango mingi na molongo soki obongoli lisolo to moto oyo ozali kosolola na ye.",
     "r_comm_part_b4": "Kolongola bansango te kozanga ntina ya solo, mpo masolo ebeba te.",
     "r_comm_part_title": "Kosolola na molongo",

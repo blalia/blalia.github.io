@@ -31,7 +31,7 @@
     "og_description": "Communities, Gruppenchats und Italienisch lernen und üben: drei Bereiche auf Telegram, um sich kennenzulernen und wirklich zu treffen.",
     "p1": "Neue Leute kennenzulernen ist nicht immer leicht. Man zieht für Job oder Studium in eine neue Stadt, kommt aus einem anderen Land oder hat einfach Lust auf Gesellschaft für ein nettes Gespräch, einen Spaziergang oder ein Abendessen.",
     "p10": "Wenn aus einem Gespräch die Lust entsteht, sich persönlich zu sehen, ist der nächste Schritt eine Community: Dort werden die Treffen organisiert.",
-    "p11": "In den Communities und Gruppenchats wird Italienisch gesprochen. Und wenn du Italienisch noch lernst? Dafür gibt es einen eigenen Bereich.",
+    "p11": "In den Communities und Gruppenchats wird auf Italienisch geschrieben und gesprochen: Wörter aus anderen Sprachen sind in Ordnung, solange die Nachricht verständlich bleibt – vermeide dabei Chat-Abkürzungen wie „cmq“ und „xké“. Und wenn du Italienisch noch lernst? Dafür gibt es einen eigenen Bereich.",
     "p12": "{strong_open}Italienisch lernen und üben{strong_close} ist die Community für alle, die Italienisch lernen oder anwenden möchten, und steht auch denen offen, die bereits Italienisch sprechen und helfen wollen. Du kannst Fragen stellen und im Alltag in deinem eigenen Tempo üben. Und wer schon Italienisch spricht, kann unter die Arme greifen und ganz nebenbei neue Leute kennenlernen.",
     "p13": "Für alle, die Lust haben, neue Leute kennenzulernen: aus Italien und dem Ausland, egal ob in Italien oder außerhalb. Du musst nicht in Italien leben, und du kannst gleichzeitig in mehreren Bereichen dabei sein, zum Beispiel in einer allgemeinen Community, einer oder mehreren regionalen Communities und einem Gruppenchat für den Anfang.",
     "p14": "Alle Communities und Gruppenchats sind in einem einzigen Verzeichnis auf Telegram gesammelt. Such dir den Bereich aus, der am besten zu dir passt, und mach den ersten Schritt.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Möchtest du lieber einfach unverbindlich plaudern? Entdecke die 23 öffentlichen Gruppenchats",
     "switch_to_comm": "Möchtest du persönliche Treffen organisieren? Entdecke die 24 privaten Communities",
     "tab_all": "Alle (47)",
-    "groups_lang_note": "In allen Communities und Gruppenchats wird Italienisch gesprochen. Wenn du es noch lernst, starte mit {learn_link}."
+    "groups_lang_note": "In allen Communities und Gruppenchats wird auf Italienisch geschrieben und gesprochen: Wörter aus anderen Sprachen sind in Ordnung, solange die Nachricht verständlich bleibt, aber vermeide Chat-Abkürzungen wie „cmq“ und „xké“. Wenn du es noch lernst, starte mit {learn_link}."
   },
   "rules": {
     "common_account_text": "Tritt ausschließlich mit deinem persönlichen Telegram-Konto bei. Unternehmens-, Geschäfts-, Marken- oder gemeinsam genutzte Konten sind nicht erlaubt. Wenn du dasselbe Konto sowohl privat als auch beruflich nutzt, halte geschäftliche Hinweise indirekt (im Namen, Profilbild und in der Bio); im Zweifel schreib zuerst an {contact_link}, wir helfen dir gern weiter.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Öffentliche Gruppen auf Italienisch, deren Nachrichten auch ohne Beitritt lesbar sind, gedacht zum freien Plaudern und um online neue Leute kennenzulernen.",
     "r_chat_part_b1": "Eine Vorstellung ist freiwillig: Wenn du deinen Namen nennst, verwende deinen amtlichen oder selbst gewählten Vornamen – keine Abkürzungen, Spitznamen oder Pseudonyme.",
     "r_chat_part_b2": "Damit du nicht wie ein inaktives oder automatisiertes Konto wirkst, schick beim Beitritt mindestens eine Nachricht und bleib nicht länger als ein paar Wochen still.",
-    "r_chat_part_b3": "Schreib auf Italienisch, vermeide unnötige Abkürzungen (außer gängigen wie „km“, „kg“ usw.) und nutze Satzzeichen, wo sie nötig sind.",
+    "r_chat_part_b3": "Schreib und sprich auf Italienisch. Du kannst gerne Wörter oder Ausdrücke aus anderen Sprachen, Neologismen und Begriffe aus dem Netzjargon verwenden – auch in ihrer Originalschreibweise –, solange deine Nachricht insgesamt auf Italienisch verständlich bleibt; falls ein Begriff oder eine Stelle aus dem Zusammenhang heraus schwer zu verstehen ist, füge eine kurze Erklärung oder Übersetzung hinzu. Vermeide dagegen Chat-Abkürzungen: Schreib „comunque“ und „perché“ aus, nicht „cmq“ oder „xké“ (und auch nicht „xke“). Standard-Symbole und -Abkürzungen wie „km“ und „kg“ sind völlig in Ordnung, und nutze Satzzeichen, wo sie nötig sind.",
     "r_chat_part_title": "Freiwillige Vorstellung und Teilnahme",
     "r_chat_scope_p": "Die Gruppenchats sind für lockere Gespräche da. Persönliche Treffen werden hier nicht organisiert: Wenn du Lust hast, euch persönlich zu treffen, nutze eine Community.",
     "r_chat_scope_title": "Nur zum Online-Plaudern",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Verpflichtende Vorstellung",
     "r_comm_lead": "Private und moderierte Gruppen auf Italienisch, um sich wirklich kennenzulernen und Treffen, Aktivitäten, Mitfahrgelegenheiten, Unterkünfte, Arbeit, Secondhand-Artikel und Studium zu organisieren.",
     "r_comm_part_b1": "Mach mit, bring Ideen ein, antworte und hilf anderen mit Respekt und Höflichkeit.",
-    "r_comm_part_b2": "Schreib auf Italienisch, vermeide unnötige Abkürzungen (außer gängigen wie „km“, „kg“ usw.) und nutze Satzzeichen, wo sie nötig sind.",
+    "r_comm_part_b2": "Schreib und sprich auf Italienisch. Du kannst gerne Wörter oder Ausdrücke aus anderen Sprachen, Neologismen und Begriffe aus dem Netzjargon verwenden – auch in ihrer Originalschreibweise –, solange deine Nachricht insgesamt auf Italienisch verständlich bleibt; falls ein Begriff oder eine Stelle aus dem Zusammenhang heraus schwer zu verstehen ist, füge eine kurze Erklärung oder Übersetzung hinzu. Vermeide dagegen Chat-Abkürzungen: Schreib „comunque“ und „perché“ aus, nicht „cmq“ oder „xké“ (und auch nicht „xke“). Standard-Symbole und -Abkürzungen wie „km“ und „kg“ sind völlig in Ordnung, und nutze Satzzeichen, wo sie nötig sind.",
     "r_comm_part_b3": "Fasse einen Gedanken oder eine Antwort in einer einzigen Nachricht zusammen: Wenn du etwas korrigieren oder ergänzen willst, bearbeite deine bereits gesendete Nachricht. Mehrere Nachrichten hintereinander sind natürlich okay, wenn du das Thema oder die angesprochene Person wechselst.",
     "r_comm_part_b4": "Lösche keine Nachrichten ohne wichtigen Grund, damit die Gespräche übersichtlich bleiben.",
     "r_comm_part_title": "Übersichtliche Teilnahme",

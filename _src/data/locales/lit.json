@@ -31,7 +31,7 @@
     "og_description": "Bendruomenės, Grupiniai pokalbiai ir Mokykis ir praktikuok italų kalbą: trys erdvės „Telegram“ platformoje tikroms pažintims ir gyviems susitikimams.",
     "p1": "Susipažinti su naujais žmonėmis ne visada lengva. Persikeli į kitą miestą dėl darbo ar studijų, atvyksti iš kitos šalies arba tiesiog pasiilgsti kompanijos – paplepėti, pasivaikščioti, kartu pavakarieniauti.",
     "p10": "Kai iš pokalbio gimsta noras pasimatyti gyvai, kitas žingsnis – Bendruomenė: būtent ten organizuojami susitikimai.",
-    "p11": "Bendruomenėse ir Grupiniuose pokalbiuose bendraujama itališkai. O jei italų kalbą dar tik mokaisi? Tam sukurta atskira erdvė.",
+    "p11": "Bendruomenėse ir Grupiniuose pokalbiuose rašoma ir kalbama itališkai: kitų kalbų žodžiai tinka, jei žinutė lieka suprantama, tačiau venk pokalbių trumpinių, tokių kaip „cmq“ ir „xké“. O jei italų kalbą dar tik mokaisi? Tam yra specialiai sukurta erdvė.",
     "p12": "{strong_open}Mokykis ir praktikuok italų kalbą{strong_close} – tai Bendruomenė tiems, kurie nori mokytis ar praktikuoti italų kalbą, atvira ir itališkai kalbantiems žmonėms, norintiems padėti. Gali užduoti klausimus ir praktikuoti kasdienius pokalbius savo tempu. O tie, kurie jau moka itališkai, gali ištiesti pagalbos ranką ir pakeliui užmegzti naujų pažinčių.",
     "p13": "Kiekvienam, kas nori susipažinti su naujais žmonėmis: italams ir užsieniečiams, gyvenantiems Italijoje ar užsienyje. Nebūtina gyventi Italijoje, o dalyvauti gali keliose erdvėse vienu metu – pavyzdžiui, vienoje bendrojoje Bendruomenėje, vienoje ar keliose regioninėse Bendruomenėse ir pradžiai viename Grupiniame pokalbyje.",
     "p14": "Visos Bendruomenės ir Grupiniai pokalbiai surinkti viename kataloge „Telegram“ platformoje. Išsirink labiausiai tau tinkančią erdvę ir ženk pirmą žingsnį.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Nori tiesiog neįpareigojančiai pasikalbėti? Naršyk 23 viešus Grupinius pokalbius",
     "switch_to_comm": "Nori organizuoti susitikimus gyvai? Naršyk 24 privačias Bendruomenes",
     "tab_all": "Visos (47)",
-    "groups_lang_note": "Visose Bendruomenėse ir Grupiniuose pokalbiuose bendraujama italų kalba. Jei dar tik jos mokaisi, pradėk nuo {learn_link}."
+    "groups_lang_note": "Visose Bendruomenėse ir Grupiniuose pokalbiuose rašoma ir kalbama itališkai: kitų kalbų žodžiai tinka, jei žinutė lieka suprantama, bet venk pokalbių trumpinių, tokių kaip „cmq“ ir „xké“. Jei dar tik mokaisi, pradėk nuo {learn_link}."
   },
   "rules": {
     "common_account_text": "Prisijunk tik su savo asmenine „Telegram“ paskyra. Įmonių, verslo, prekių ženklų ar kelių žmonių bendrai naudojamos paskyros neleidžiamos. Jei tą pačią paskyrą naudoji ir asmeniniam gyvenimui, ir darbui, padaryk taip, kad komercinis ryšys nebūtų tiesioginis (varde, nuotraukoje ir aprašyme); jei abejoji, pirmiausia parašyk {contact_link}, kad gautum pagalbos.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Viešos grupės italų kalba, kurių žinutes galima skaityti net neprisijungus, skirtos laisvai šnekučiuotis ir užmegzti naujas pažintis internetu.",
     "r_chat_part_b1": "Prisistatymas nėra privalomas: jei nusprendi pasakyti savo vardą, naudok savo oficialų arba pasirinktą vardą, o ne trumpinius, pravardes ar pseudonimus.",
     "r_chat_part_b2": "Kad paskyra neatrodytų neaktyvi ar automatinė, kai prisijungsi, parašyk bent vieną žinutę ir netylėk ilgiau nei kelias savaites.",
-    "r_chat_part_b3": "Rašyk itališkai, venk nereikalingų sutrumpinimų (išskyrus įprastus, pvz., „km“, „kg“ ir pan.) ir naudok skyrybą ten, kur jos reikia.",
+    "r_chat_part_b3": "Rašyk ir kalbėk itališkai. Drąsiai gali vartoti kitų kalbų žodžius ar posakius, naujadarus ir interneto žargono terminus — net ir jų originalia rašyba — jei tik visa žinutė išlieka suprantama itališkai; jei kuris nors žodis ar vieta iš konteksto gali būti neaiškūs, pridėk trumpą paaiškinimą arba vertimą. Tačiau venk pokalbių trumpinių: rašyk visą žodį „comunque“ ir „perché“, o ne „cmq“ ar „xké“ (ir ne „xke“). Puikiai tinka įprasti simboliai ir standartiniai sutrumpinimai, tokie kaip „km“ ir „kg“, taip pat naudok skyrybą ten, kur jos reikia.",
     "r_chat_part_title": "Neprivalomas prisistatymas ir dalyvavimas",
     "r_chat_scope_p": "Grupiniai pokalbiai skirti lengvam ir neįpareigojančiam bendravimui. Gyvi susitikimai čia neorganizuojami: kai norisi susitikti gyvai, naudokis Bendruomene.",
     "r_chat_scope_title": "Tik pokalbiai internetu",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Privalomas prisistatymas",
     "r_comm_lead": "Privačios ir moderuojamos grupės italų kalba, skirtos iš tiesų susipažinti ir organizuoti susitikimus, veiklas, pavėžėjimus, apgyvendinimą, darbą, naudotus daiktus ir studijas.",
     "r_comm_part_b1": "Dalyvauk, siūlyk, atsakyk ir padėk pagarbiai bei kultūringai.",
-    "r_comm_part_b2": "Rašyk itališkai, venk nereikalingų sutrumpinimų (išskyrus įprastus, pvz., „km“, „kg“ ir pan.) ir naudok skyrybą ten, kur jos reikia.",
+    "r_comm_part_b2": "Rašyk ir kalbėk itališkai. Drąsiai gali vartoti kitų kalbų žodžius ar posakius, naujadarus ir interneto žargono terminus — net ir jų originalia rašyba — jei tik visa žinutė išlieka suprantama itališkai; jei kuris nors žodis ar vieta iš konteksto gali būti neaiškūs, pridėk trumpą paaiškinimą arba vertimą. Tačiau venk pokalbių trumpinių: rašyk visą žodį „comunque“ ir „perché“, o ne „cmq“ ar „xké“ (ir ne „xke“). Puikiai tinka įprasti simboliai ir standartiniai sutrumpinimai, tokie kaip „km“ ir „kg“, taip pat naudok skyrybą ten, kur jos reikia.",
     "r_comm_part_b3": "Vieną mintį ar atsakymą sutalpink į vieną žinutę: jei reikia ką nors pataisyti ar papildyti, redaguok jau išsiųstą žinutę. Vis dėlto gali siųsti kelias žinutes iš eilės, jei keiti temą ar pašnekovą.",
     "r_comm_part_b4": "Netrink žinučių be svarbios priežasties, kad pokalbiai netaptų netvarkingi.",
     "r_comm_part_title": "Tvarkingas dalyvavimas",

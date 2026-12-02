@@ -31,7 +31,7 @@
     "og_description": "Mga Komunidad, mga Chat sa Grupo ug Kat-on ug Praktis og Initalyano: tulo ka luna sa Telegram aron magkailhanay ug magkita gyud sa personal.",
     "p1": "Dili kanunay sayon ang pagpakig-ila-ila og bag-ong mga tawo. Mobalhin ka og siyudad tungod sa trabaho o pagtuon, gikan ka sa laing nasod, o gusto lang gyud ka og kauban para sa gamayng estorya, paglakaw-lakaw, o panihapon.",
     "p10": "Kon gikan sa usa ka estoryahanay moturok ang gana nga magkita, ang sunod nga lakang mao ang usa ka Komunidad: didto giorganisar ang mga panagkita.",
-    "p11": "Sa mga Komunidad ug mga Chat sa Grupo, Initalyano ang gigamit sa panag-estorya. Unsaon man kon nagkat-on pa lang ka og Initalyano? Naa nay luna nga giandam gyud para niana.",
+    "p11": "Sa mga Komunidad ug mga Chat sa Grupo, Initalyano ang gamit sa pagsulat ug pag-estorya: okay ra ang mga pulong gikan sa ubang pinulongan basta masabtan gihapon ang mensahe, likayi lang ang mga pagpamubo sa chat sama sa «cmq» ug «xké». Unsaon man kon nagkat-on pa lang ka og Initalyano? Naa nay luna nga giandam gyud para niana.",
     "p12": "Ang {strong_open}Kat-on ug Praktis og Initalyano{strong_close} mao ang Komunidad para sa mga gustong makat-on o magpraktis og Initalyano, ug bukas usab kini para sa mga kahibalo na mosulti og Initalyano ug ganahang motabang. Makapangutana ka ug makapraktis sa adlaw-adlaw nga panag-estorya, sa imong kaugalingong lakang. Ug kadtong kahibalo na og Initalyano makatabang samtang makaila usab og bag-ong mga higala.",
     "p13": "Para sa bisan kinsa nga ganahang makaila og bag-ong mga tawo: mga Italyano man o langyaw, naa sa Italya o naa sa gawas sa nasod. Dili kinahanglan nga nagpuyo ka sa Italya, ug mahimo kang moapil sa daghang luna sa samang higayon — pananglitan usa ka pangkinatibuk-ang Komunidad, usa o daghan pang rehiyonal nga Komunidad ug usa ka Chat sa Grupo aron makasugod.",
     "p14": "Ang tanang mga Komunidad ug mga Chat sa Grupo nahipos sa usa lang ka listahan sa Telegram. Pilia ang luna nga labing mohaom kanimo ug himoa ang unang lakang.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Gusto lang makig-estorya nga walay obligasyon? Susiha ang 23 ka publikong Mga Chat sa Grupo",
     "switch_to_comm": "Gusto mag-organisar og personal nga panagkita? Susiha ang 24 ka pribadong Mga Komunidad",
     "tab_all": "Tanan (47)",
-    "groups_lang_note": "Initalyano ang gigamit nga pinulongan sa tanang Komunidad ug Chat sa Grupo. Kon nagkat-on ka pa niini, pagsugod sa {learn_link}."
+    "groups_lang_note": "Sa tanang Komunidad ug Chat sa Grupo, Initalyano ang gamit sa pagsulat ug pag-estorya: okay ra ang mga pulong gikan sa ubang pinulongan basta masabtan gihapon ang mensahe, pero likayi ang mga pagpamubo sa chat sama sa «cmq» ug «xké». Kon nagkat-on ka pa niini, pagsugod sa {learn_link}."
   },
   "rules": {
     "common_account_text": "Sulod gamit lamang ang imong personal nga Telegram account. Dili tugotan ang mga account sa kompanya, negosyo, brand, o giambitan sa daghang tawo. Kon pareho ra nga account ang imong gigamit sa personal nga kinabuhi ug sa trabaho, ayaw himoa nga direkta ang paghisgot sa negosyo (sa ngalan, litrato, ug bio); kon naa kay pagduhaduha, pag-message una sa {contact_link} aron matabangan ka.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Mga publikong grupo sa pinulongang Initalyano diin mabasa ang mga mensahe bisan og dili pa moapil, gihimo aron gawasnong mag-estoryahanay ug makaila og bag-ong mga kaila online.",
     "r_chat_part_b1": "Opsyonal ang pagpaila: kon mopili ka nga isulti ang imong ngalan, gamita ang imong tinuod o gipiling ngalan, dili mga pagpamubo, angga, o alyas.",
     "r_chat_part_b2": "Aron dili ka tan-awon nga dili aktibo o awtomatikong account, pagpadala og labing menos usa ka mensahe pagsulod nimo ug ayaw pagpakahilom og sobra sa pipila ka semana.",
-    "r_chat_part_b3": "Pagsulat sa Initalyano, likayi ang walay pulos nga mga pagpamubo (gawas sa mga standard sama sa «km», «kg», ug uban pa), ug gamita ang mga punctuation mark kon gikinahanglan.",
+    "r_chat_part_b3": "Pagsulat ug pag-estorya sa Initalyano. Makagamit ka og mga pulong o ekspresyon gikan sa ubang pinulongan, mga bag-ong pulong, ug mga termino sa online slang — bisan sa ilang orihinal nga espeling — basta ang tibuok mensahe masabtan gihapon sa Initalyano; kon naay risgo nga dili masabtan ang usa ka termino o bahin gikan sa konteksto, pagdugang og mubo nga pagpasabot o hubad. Likayi hinuon ang mga pagpamubo sa chat: isulat sa tibuok ang «comunque» ug «perché», dili «cmq» o «xké» (bisan «xke» dili sab). Maayo kaayo ang mga standard nga simbolo ug pagpamubo, sama sa «km» ug «kg», ug gamita ang mga punctuation mark kon gikinahanglan.",
     "r_chat_part_title": "Opsyonal nga pagpaila ug pag-apil",
     "r_chat_scope_p": "Ang Mga Chat sa Grupo para sa gaan nga pag-estoryahanay. Dili mag-organisar og personal nga panagkita dinhi: kon gusto nang magkita sa personal, gamit og Komunidad.",
     "r_chat_scope_title": "Online nga estorya lang",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Kinahanglang magpaila",
     "r_comm_lead": "Mga pribado ug gimoderar nga grupo sa pinulongang Initalyano aron tinuoray nga magkailhanay ug mag-organisar og mga panagtapok, kalihokan, pag-ambit og sakay, kapuy-an, trabaho, merkado sa segunda-mano, ug pagtuon.",
     "r_comm_part_b1": "Pag-apil, paghatag og sugyot, pagtubag, ug pagtabang nga may pagtahod ug maayong pamatasan.",
-    "r_comm_part_b2": "Pagsulat sa Initalyano, likayi ang walay pulos nga mga pagpamubo (gawas sa mga standard sama sa «km», «kg», ug uban pa), ug gamita ang mga punctuation mark kon gikinahanglan.",
+    "r_comm_part_b2": "Pagsulat ug pag-estorya sa Initalyano. Makagamit ka og mga pulong o ekspresyon gikan sa ubang pinulongan, mga bag-ong pulong, ug mga termino sa online slang — bisan sa ilang orihinal nga espeling — basta ang tibuok mensahe masabtan gihapon sa Initalyano; kon naay risgo nga dili masabtan ang usa ka termino o bahin gikan sa konteksto, pagdugang og mubo nga pagpasabot o hubad. Likayi hinuon ang mga pagpamubo sa chat: isulat sa tibuok ang «comunque» ug «perché», dili «cmq» o «xké» (bisan «xke» dili sab). Maayo kaayo ang mga standard nga simbolo ug pagpamubo, sama sa «km» ug «kg», ug gamita ang mga punctuation mark kon gikinahanglan.",
     "r_comm_part_b3": "Tingoba ang usa ka hunahuna o tubag sa usa lang ka mensahe: kon naa kay usbon o idugang, i-edit ang mensahe nga napada na. Mahimo gihapon kang magpadala og sunodsunod nga mensahe kon mag-ilis ka og topiko o kaestorya.",
     "r_comm_part_b4": "Ayaw pag-delete og mga mensahe kon walay importanteng rason, aron dili magubot ang panag-estorya.",
     "r_comm_part_title": "Hapsay nga pag-apil",

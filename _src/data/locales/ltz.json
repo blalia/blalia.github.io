@@ -31,7 +31,7 @@
     "og_description": "Gemeinschaften, Gruppechats an Italienesch léieren a praktizéieren: dräi Raim op Telegram, fir sech kennenzeléieren a sech wierklech ze treffen.",
     "p1": "Nei Leit kennenzeléieren ass net ëmmer einfach. Et wiesselt een d’Stad fir d’Aarbecht oder de Studium, et kënnt een aus engem anere Land, oder et huet een einfach Loscht op Gesellschaft fir e bëssen ze klaafen, e Spadséiergang oder en Iessen.",
     "p10": "Wann aus engem Gespréich d’Loscht entsteet, sech ze gesinn, ass de nächste Schrëtt eng Gemeinschaft: do ginn d’Treffen organiséiert.",
-    "p11": "An de Gemeinschaften an an de Gruppechats gëtt Italienesch geschwat. A wann s du nach dobäi bass, Italienesch ze léieren? Dofir gëtt et en eegene Raum.",
+    "p11": "An de Gemeinschaften an an de Gruppechats gëtt op Italienesch geschriwwen a geschwat: Begrëffer aus anere Sprooche sinn an der Rei, wann de Message verständlech bleift, mee vermeit Chat-Ofkierzunge wéi «cmq» an «xké». A wann s du nach dobäi bass, Italienesch ze léieren? Dofir gëtt et en eegene Raum.",
     "p12": "{strong_open}Italienesch léieren a praktizéieren{strong_close} ass d’Gemeinschaft fir jiddwereen, deen Italienesch léieren oder praktizéiere wëll, a si ass och op fir Leit, déi Italienesch schwätzen an hëllefe wëllen. Du kanns Froe stellen an d’Alldagsgespréich üben, an dengem eegenen Tempo. A wie scho gutt Italienesch schwätzt, kann hëllefen an dobäi nei Leit kenneléieren.",
     "p13": "Fir jiddwereen, dee Loscht huet, nei Leit kennenzeléieren: italieenesch an auslännesch Leit, an Italien oder am Ausland. Du muss net an Italien wunnen, an du kanns gläichzäiteg a méi Raim dobäi sinn, zum Beispill an enger genereller Gemeinschaft, an enger oder méi regionale Gemeinschaften an an engem Gruppechat fir unzefänken.",
     "p14": "All d’Gemeinschaften an d’Gruppechats sinn an engem eenzegen Index op Telegram gesammelt. Wiel de Raum, deen am beschte bei dech passt, a maach den éischte Schrëtt.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Wëlls du léiwer just onverbindlech plauderen? Entdeck déi 23 ëffentlech Gruppechats",
     "switch_to_comm": "Wëlls du Treffen am richtege Liewen organiséieren? Entdeck déi 24 privat Gemeinschaften",
     "tab_all": "All (47)",
-    "groups_lang_note": "An alle Gemeinschaften a Gruppechats gëtt Italienesch geschwat. Wann s du et nach léiers, fänk mat {learn_link} un."
+    "groups_lang_note": "An alle Gemeinschaften a Gruppechats gëtt op Italienesch geschriwwen a geschwat: Begrëffer aus anere Sprooche sinn an der Rei, wann de Message verständlech bleift, mee vermeit Chat-Ofkierzunge wéi «cmq» an «xké». Wann s du et nach léiers, fänk mat {learn_link} un."
   },
   "rules": {
     "common_account_text": "Komm ausschliisslech mat dengem perséinlechen Telegram-Kont eran. Firmen-, Geschäfts-, Marken- oder gemeinsam genotzte Konte sinn net erlaabt. Wanns de dee selwechte Kont privat a berufflech benotz, da maach keng direkt kommerziell Hiwäiser (am Numm, op der Foto an an der Bio); wanns de der net sécher bass, schreif fir d’éischt un {contact_link}, fir Hëllef ze kréien.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Ëffentlech Gruppen op Italienesch, deenen hir Messagen een och liese kann, ouni bäizetrieden, geduecht fir fräi ze chatten an online nei Leit kennenzeléieren.",
     "r_chat_part_b1": "D’Virstellung ass fakultativ: wanns de däin Numm nenne wëlls, benotz däin offiziellen oder gewielten Numm, keng Ofkierzungen, Spëtznimm oder Pseudonymmer.",
     "r_chat_part_b2": "Fir net wéi en inaktiven oder automatesche Kont ze wierken, schéck beim Bäitrëtt op d’mannst e Message a bleif net méi wéi e puer Woche roueg.",
-    "r_chat_part_b3": "Schreif op Italieenesch, vermeit onnéideg Ofkierzungen (ausser Standardofkierzunge wéi «km», «kg», asw.) a benotz d’Interpunktioun wou se néideg ass.",
+    "r_chat_part_b3": "Schreif a schwätz op Italienesch. Du kanns roueg Wierder oder Ausdréck aus anere Sproochen, Neologismen a Begrëffer aus dem Online-Jargon benotzen — och an hirer Originalschreifweis — soulaang de Message am Ganzen op Italienesch verständlech bleift; wann e Begrëff oder en Abschnitt aus dem Kontext riskéiert net verstanen ze ginn, da setz eng kuerz Erklärung oder Iwwersetzung dobäi. Vermeit dogéint Chat-Ofkierzungen: schreif «comunque» a «perché» ganz aus, net «cmq» oder «xké» (och net «xke»). Standard-Symboler an -Ofkierzunge wéi «km» a «kg» si perfekt, a benotz d’Interpunktioun wou se néideg ass.",
     "r_chat_part_title": "Fakultativ Virstellung a Participatioun",
     "r_chat_scope_p": "D’Gruppechats sinn do fir locker ze poteren. Et gi keng perséinlech Treffen organiséiert: wann d’Loscht opkënnt sech ze gesinn, benotz eng Gemeinschaft.",
     "r_chat_scope_title": "Nëmmen online schwätzen",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Obligatoresch Virstellung",
     "r_comm_lead": "Privat a moderéiert Gruppen op Italienesch, fir sech richteg kennenzeléieren an Treffen, Aktivitéiten, Matfuergeleeënheeten, Wunnen, Aarbecht, Floumaart a Studium ze organiséieren.",
     "r_comm_part_b1": "Maach mat, schlo Saache vir, äntwert an hëllef mat Respekt an Ustand.",
-    "r_comm_part_b2": "Schreif op Italieenesch, vermeit onnéideg Ofkierzungen (ausser Standardofkierzunge wéi «km», «kg», asw.) a benotz d’Interpunktioun wou se néideg ass.",
+    "r_comm_part_b2": "Schreif a schwätz op Italienesch. Du kanns roueg Wierder oder Ausdréck aus anere Sproochen, Neologismen a Begrëffer aus dem Online-Jargon benotzen — och an hirer Originalschreifweis — soulaang de Message am Ganzen op Italienesch verständlech bleift; wann e Begrëff oder en Abschnitt aus dem Kontext riskéiert net verstanen ze ginn, da setz eng kuerz Erklärung oder Iwwersetzung dobäi. Vermeit dogéint Chat-Ofkierzungen: schreif «comunque» a «perché» ganz aus, net «cmq» oder «xké» (och net «xke»). Standard-Symboler an -Ofkierzunge wéi «km» a «kg» si perfekt, a benotz d’Interpunktioun wou se néideg ass.",
     "r_comm_part_b3": "Sammel de selwechte Gedanken oder déi selwecht Äntwert an engem eenzege Message: wanns de eppes verbesseren oder derbäisetze muss, änner de Message, deens de scho geschéckt hues. Du kanns awer méi Messagen hannertenee schécken, wanns de d’Thema oder den Empfänger wiessels.",
     "r_comm_part_b4": "Läsch keng Messagen ouni wichtege Grond, fir datt d’Gespréicher net duerchernee ginn.",
     "r_comm_part_title": "Uerdentlech Participatioun",

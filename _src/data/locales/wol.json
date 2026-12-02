@@ -31,7 +31,7 @@
     "og_description": "Mbooloo yi, Waxtaanu Kurél yi ak Jàng te tàggatu ci italiyeŋ: ñetti bérab ci Telegram ngir xamante te daje dëgg.",
     "p1": "Xam nit ñu bees du yomb saa su nekk. Dañuy soppi dëkk ngir liggéey walla jàng, ñëw juge ci beneen réew, walla rekk am bëgg-bëggu ànd ak kenn ngir waxtaan tuuti, doxantu walla reerandoo.",
     "p10": "Bu waxtaan indiwee bëgg-bëggu gisante ci kanam, jéego bi ci topp mooy Mbooloo: foofu lañuy tërale ndaje yi.",
-    "p11": "Ci Mbooloo yi ak ci Waxtaanu Kurél yi, italiyeŋ lañuy wax. Waaye su fekkee yaa ngi jàng italiyeŋ ba tey nag? Am na bérab bu ñu defar ngir loolu rekk.",
+    "p11": "Ci Mbooloo yi ak ci Waxtaanu Kurél yi, ci italiyeŋ lañuy bind te di wax: baati yeneen làkk yi baax nañu su fekkee bataaxal bi dina leer ba tey, te ñu moytu wàññi baati waxtaan yu mel ni «cmq» ak «xké». Waaye su fekkee yaa ngi jàng italiyeŋ ba tey nag? Am na bérab bu ñu defar ngir loolu rekk.",
     "p12": "{strong_open}Jàng te tàggatu ci italiyeŋ{strong_close} mooy Mbooloo gi ñu jagleel ñi bëgg a jàng walla tàggatu ci italiyeŋ, te ubbeeku itam ngir ñi wax italiyeŋ te bëgg a dimbali. Mën nga laaj ay laaj te tàggatu ci waxtaanu bés bu nekk, ci sa doxin. Te ñi xam italiyeŋ ba noppi mën nañu joxe loxo, di xam nit ñu bees ci yoon wi.",
     "p13": "Képp ku bëgg a xam nit ñu bees: Italiyeŋ ak ñi juge feneen, ci Itaali walla bitim réew. Soxlawul nga dëkk Itaali, te mën nga bokk ci ay bérab yu bari ci benn jamono, misaal benn Mbooloo bu yaatu, benn walla ay Mbooloo yu diiwaan ak benn Waxtaanu Kurél ngir tàmbali.",
     "p14": "Mbooloo yépp ak Waxtaanu Kurél yépp dañu leen dajale ci benn lim ci Telegram. Tànnal bérab bi la gëna nurool te def jéego bu njëkk bi.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Danga gën a bëgg rekk waxtaan ci jàmm? Seetal 23 Waxtaanu Kurél yi ubbiku",
     "switch_to_comm": "Bëgg nga nos ndaje kanam ak kanam? Seetal 24 Mbooloo yi am sutura",
     "tab_all": "Yépp (47)",
-    "groups_lang_note": "Ci Mbooloo yi ak Waxtaanu Kurél yi yépp, italiyeŋ lañuy wax. Soo koy jàng ba léegi, tàmbali ci {learn_link}."
+    "groups_lang_note": "Ci Mbooloo yi ak Waxtaanu Kurél yi yépp, ci italiyeŋ lañuy bind te di wax: baati yeneen làkk yi baax nañu su fekkee bataaxal bi dina leer ba tey, waaye moytul wàññi baati waxtaan yu mel ni «cmq» ak «xké». Soo koy jàng ba léegi, tàmbali ci {learn_link}."
   },
   "rules": {
     "common_account_text": "Dugg ci ak sa kontu Telegram bu bopp rekk. Ñu ngi tere kontu këri liggéey, yu jaay ak jënd, yu màndarga walla kontu yi nit ñu bari di bokk. Su fekkee sa kontu bopp nga di jëfandikoo itam ci liggéey, bul feeñal lu jëm ci jaay ak jënd ci anam gu leer (ci sa tur, sa nataal ak sa bio); su la amee xel ñaar, bindal jëkk {contact_link} ngir am ndimbal.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Ay kurél yu ubbiku ci làkku italiyeŋ, yoo xam ne mënees na jàng seeni bataaxal te du jar ngay dugg, yu ñu defar ngir waxtaan ci noflay ak xamoo ak nit ñu bees ci internet.",
     "r_chat_part_b1": "Xamle sa bopp du lu ñu la digal: soo tànnee wax sa tur, jëfandikool sa turu dëgg walla tur wi nga tànn, bañ ay wàññi-tur, turu fo walla turu kàcc.",
     "r_chat_part_b2": "Ngir bañ a mel ni kontu bu yënguwul walla bu robot, yónneel bu néew benn bataaxal boo duggee te bul noppi ba mu weesu ay ayu-bés yu néew.",
-    "r_chat_part_b3": "Bindal ci italiyeŋ, moytul wàññi baat yi te du jar (ba mu des yi ñépp di jëfandikoo mel ni «km», «kg», añs.) te jëfandikoo màndargay mbind yi fa mu ware.",
+    "r_chat_part_b3": "Bindal te wax ci italiyeŋ. Mën nga jëfandikoo ci jàmm ay baat walla ay kàddu yu jóge ci yeneen làkk, ay baat yu bees ak waxi internet — sax ci seen mbindum cosaan — su fekkee bataaxal bi ci boppam dina leer ci italiyeŋ; su amee baat walla benn xaaj bu mën a ñàkk leer ci biir waxtaan bi, yokkal ab leeral bu gàtt walla tekki. Waaye moytul wàññi baati waxtaan: bindal ci mat «comunque» ak «perché», du «cmq» walla «xké» (du sax «xke»). Màndarga yi ak wàññi baat yi ñépp di jëfandikoo, mel ni «km» ak «kg», baax nañu lool, te jëfandikoo màndargay mbind yi fa mu ware.",
     "r_chat_part_title": "Xamle sa bopp lu sa coobare la ak bokk ci",
     "r_chat_scope_p": "Waxtaanu Kurél yi ñu ngi fi ngir waxtaan ci noflaay. Duñu fa nos ay ndaje yu kanam ak kanam: saa boo bëggee gisante dëgg-dëgg, jëfandikool ab Mbooloo.",
     "r_chat_scope_title": "Waxtaan ci internet rekk",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Fàww nga xamle sa bopp",
     "r_comm_lead": "Ay kurél yu sutura te ñu koy saytu ci làkku italiyeŋ, ngir xamoo bu wóor ak waajal ay ndaje, ay yëngu-yëngu, bokk yoon, dëkkuwaay, liggéey, jaayu yëf yu ñu jëfandikoo ak njàng.",
     "r_comm_part_b1": "Bokk ci, joxe ay xalaat, tontu te dimbali ci kersa ak teggin.",
-    "r_comm_part_b2": "Bindal ci italiyeŋ, moytul wàññi baat yi te du jar (ba mu des yi ñépp di jëfandikoo mel ni «km», «kg», añs.) te jëfandikoo màndargay mbind yi fa mu ware.",
+    "r_comm_part_b2": "Bindal te wax ci italiyeŋ. Mën nga jëfandikoo ci jàmm ay baat walla ay kàddu yu jóge ci yeneen làkk, ay baat yu bees ak waxi internet — sax ci seen mbindum cosaan — su fekkee bataaxal bi ci boppam dina leer ci italiyeŋ; su amee baat walla benn xaaj bu mën a ñàkk leer ci biir waxtaan bi, yokkal ab leeral bu gàtt walla tekki. Waaye moytul wàññi baati waxtaan: bindal ci mat «comunque» ak «perché», du «cmq» walla «xké» (du sax «xke»). Màndarga yi ak wàññi baat yi ñépp di jëfandikoo, mel ni «km» ak «kg», baax nañu lool, te jëfandikoo màndargay mbind yi fa mu ware.",
     "r_comm_part_b3": "Dajaleel benn xalaat walla benn tontu ci benn bataaxal rekk: boo soxlaa jubanti walla dolli dara, soppil bataaxal bi nga yónnee ba noppi. Waaye man ngaa yónnee bataaxal yu bari yu toftaloo soo soppee waxtaan wi walla nit ki ngay waxal.",
     "r_comm_part_b4": "Bul far ay bataaxal te amul ngànt mu mag, ngir bañ waxtaan yi di jaxasoo.",
     "r_comm_part_title": "Bokk ci anam gu nosu",

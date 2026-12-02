@@ -31,7 +31,7 @@
     "og_description": "Komuniti, Sembang Kumpulan dan Belajar dan berlatih bahasa Itali: tiga ruang di Telegram untuk saling mengenali dan benar-benar bertemu.",
     "p1": "Mengenali orang baharu bukan selalu mudah. Kadang-kadang kita berpindah bandar kerana kerja atau pengajian, datang dari negara lain, atau sekadar inginkan teman untuk berbual santai, bersiar-siar atau makan malam bersama.",
     "p10": "Apabila daripada perbualan timbul keinginan untuk berjumpa, langkah seterusnya ialah menyertai Komuniti: di sanalah pertemuan dianjurkan.",
-    "p11": "Di dalam Komuniti dan Sembang Kumpulan, bahasa yang digunakan ialah bahasa Itali. Bagaimana pula jika anda masih belajar bahasa Itali? Ada ruang yang dicipta khas untuk itu.",
+    "p11": "Di dalam Komuniti dan Sembang Kumpulan, kita menulis dan bertutur dalam bahasa Itali: istilah daripada bahasa lain boleh digunakan selagi mesej kekal difahami, sambil mengelakkan singkatan sembang seperti “cmq” dan “xké”. Bagaimana pula jika anda masih belajar bahasa Itali? Ada ruang yang dicipta khas untuk itu.",
     "p12": "{strong_open}Belajar dan berlatih bahasa Itali{strong_close} ialah Komuniti untuk sesiapa yang ingin belajar atau berlatih bahasa Itali, dan turut terbuka kepada penutur bahasa Itali yang ingin membantu. Anda boleh bertanya soalan dan berlatih perbualan harian mengikut rentak sendiri. Mereka yang sudah fasih pula dapat menghulurkan bantuan sambil berkenalan dengan rakan baharu.",
     "p13": "Untuk sesiapa sahaja yang ingin mengenali orang baharu: warga Itali mahupun warga asing, di Itali atau di luar negara. Anda tidak perlu menetap di Itali, dan anda boleh menyertai beberapa ruang serentak — contohnya satu Komuniti umum, satu atau lebih Komuniti wilayah, serta satu Sembang Kumpulan untuk bermula.",
     "p14": "Semua Komuniti dan Sembang Kumpulan dihimpunkan dalam satu indeks tunggal di Telegram. Pilih ruang yang paling serasi dengan anda dan ambil langkah pertama.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Lebih suka bersembang santai tanpa komitmen? Terokai 23 Sembang Kumpulan awam",
     "switch_to_comm": "Ingin menganjurkan pertemuan secara bersemuka? Terokai 24 Komuniti peribadi",
     "tab_all": "Semua (47)",
-    "groups_lang_note": "Dalam semua Komuniti dan Sembang Kumpulan, perbualan dijalankan dalam bahasa Itali. Jika anda masih mempelajarinya, mulakan dengan {learn_link}."
+    "groups_lang_note": "Dalam semua Komuniti dan Sembang Kumpulan, penulisan dan perbualan dijalankan dalam bahasa Itali: istilah daripada bahasa lain boleh digunakan selagi mesej kekal mudah difahami, tetapi elakkan singkatan sembang seperti “cmq” dan “xké”. Jika anda masih mempelajarinya, mulakan dengan {learn_link}."
   },
   "rules": {
     "common_account_text": "Sertai hanya menggunakan akaun Telegram peribadi anda. Akaun syarikat, perniagaan, jenama atau akaun yang dikongsi oleh beberapa orang tidak dibenarkan. Jika anda menggunakan akaun yang sama untuk urusan peribadi dan kerja, elakkan rujukan komersial secara langsung (pada nama, gambar dan bio); jika ragu-ragu, hubungi {contact_link} terlebih dahulu untuk bantuan.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Kumpulan awam dalam bahasa Itali yang mesejnya boleh dibaca walaupun tanpa menyertainya, direka untuk bersembang dengan santai dan mencari kenalan baharu secara dalam talian.",
     "r_chat_part_b1": "Pengenalan diri adalah pilihan: jika anda memilih untuk menyebut nama, gunakan nama sebenar atau nama pilihan anda, bukan singkatan, nama panggilan atau nama samaran.",
     "r_chat_part_b2": "Supaya tidak kelihatan seperti akaun tidak aktif atau automatik, hantar sekurang-kurangnya satu mesej semasa masuk dan jangan berdiam diri lebih daripada beberapa minggu.",
-    "r_chat_part_b3": "Tulis dalam bahasa Itali, elakkan singkatan yang tidak perlu (kecuali yang biasa seperti “km”, “kg”, dll.) dan gunakan tanda baca apabila perlu.",
+    "r_chat_part_b3": "Tulis dan bertuturlah dalam bahasa Itali. Anda bebas menggunakan kata atau ungkapan daripada bahasa lain, neologisme dan istilah slanga dalam talian — termasuk dalam ejaan asalnya — selagi keseluruhan mesej kekal difahami dalam bahasa Itali; jika ada istilah atau bahagian yang berisiko kurang jelas daripada konteks, tambahkan penjelasan ringkas atau terjemahan. Sebaliknya, elakkan singkatan sembang: tulis sepenuhnya “comunque” dan “perché”, bukan “cmq” atau “xké” (apatah lagi “xke”). Simbol dan singkatan standard seperti “km” dan “kg” amat dialu-alukan, dan gunakan tanda baca di mana perlu.",
     "r_chat_part_title": "Pengenalan pilihan dan penyertaan",
     "r_chat_scope_p": "Sembang Kumpulan bertujuan untuk berbual santai. Pertemuan bersemuka tidak diatur di sini: apabila timbul keinginan untuk berjumpa, gunakan Komuniti.",
     "r_chat_scope_title": "Sembang dalam talian sahaja",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Pengenalan diri wajib",
     "r_comm_lead": "Kumpulan peribadi dan dikawal selia dalam bahasa Itali untuk berkenalan secara serius serta mengatur pertemuan, aktiviti, kongsi kenderaan, penginapan, pekerjaan, barangan terpakai dan pengajian.",
     "r_comm_part_b1": "Sertai, cadangkan, balas dan bantu dengan hormat serta beradab.",
-    "r_comm_part_b2": "Tulis dalam bahasa Itali, elakkan singkatan yang tidak perlu (kecuali yang biasa seperti “km”, “kg”, dll.) dan gunakan tanda baca apabila perlu.",
+    "r_comm_part_b2": "Tulis dan bertuturlah dalam bahasa Itali. Anda bebas menggunakan kata atau ungkapan daripada bahasa lain, neologisme dan istilah slanga dalam talian — termasuk dalam ejaan asalnya — selagi keseluruhan mesej kekal difahami dalam bahasa Itali; jika ada istilah atau bahagian yang berisiko kurang jelas daripada konteks, tambahkan penjelasan ringkas atau terjemahan. Sebaliknya, elakkan singkatan sembang: tulis sepenuhnya “comunque” dan “perché”, bukan “cmq” atau “xké” (apatah lagi “xke”). Simbol dan singkatan standard seperti “km” dan “kg” amat dialu-alukan, dan gunakan tanda baca di mana perlu.",
     "r_comm_part_b3": "Kumpulkan satu idea atau jawapan yang sama dalam satu mesej: jika perlu membetulkan atau menambah sesuatu, sunting mesej yang telah dihantar. Anda tetap boleh menghantar beberapa mesej berturut-turut jika menukar topik atau penerima.",
     "r_comm_part_b4": "Jangan padam mesej tanpa sebab yang penting agar perbualan tidak menjadi kelam-kabut.",
     "r_comm_part_title": "Penyertaan yang teratur",

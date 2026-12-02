@@ -31,7 +31,7 @@
     "og_description": "Ọgbakọ, Mkparịta Ụka Ìgwè na Mụta ma Na-asụ Asụsụ Ịtali: ebe atọ n’elu Telegram iji mata ibe unu ma zụkọọ n’ezie.",
     "p1": "Ịmata ndị ọhụrụ anaghị adị mfe mgbe niile. Mmadụ nwere ike ịkwaga obodo ọhụrụ maka ọrụ ma ọ bụ agụmakwụkwọ, si mba ọzọ bịa, ma ọ bụ naanị chọọ enyi maka obere mkparịta ụka, ijegharị, ma ọ bụ nri abalị.",
     "p10": "Mgbe ọchịchọ izute ibe unu si na mkparịta ụka pụta, nzọụkwụ ọzọ bụ Ọgbakọ: ebe ahụ ka a na-ahazi nzụkọ.",
-    "p11": "N’ime Ọgbakọ na Mkparịta Ụka Ìgwè, a na-asụ asụsụ Ịtali. Gịnị ma ọ bụrụ na ị ka na-amụ asụsụ Ịtali? E nwere ebe e mere kpọmkwem maka nke ahụ.",
+    "p11": "N’ime Ọgbakọ na Mkparịta Ụka Ìgwè, a na-ede ma na-asụ asụsụ Ịtali: okwu sitere n’asụsụ ndị ọzọ dị mma ma ọ bụrụhaala na ozi ahụ ka nwere nghọta, ma zere mkpụmkpụ okwu mkparịta ụka dị ka “cmq” na “xké”. Gịnị ma ọ bụrụ na ị ka na-amụ asụsụ Ịtali? E nwere ebe e mere kpọmkwem maka nke ahụ.",
     "p12": "{strong_open}Mụta ma Na-asụ Asụsụ Ịtali{strong_close} bụ Ọgbakọ maka ndị chọrọ ịmụ ma ọ bụ ịsụ asụsụ Ịtali, nke mepere emepe maka ndị na-asụ asụsụ Ịtali chọrọ inye aka. Ị nwere ike ịjụ ajụjụ ma mụọ mkparịta ụka nke kwa ụbọchị, n’ọsọ nke gị. Ndị na-asụlarị asụsụ Ịtali nwekwara ike inye aka, na-amata ndị ọhụrụ ka ha na-eme ya.",
     "p13": "Maka onye ọ bụla chọrọ ịmata ndị ọhụrụ: ndị Ịtali na ndị mba ọzọ, n’Ịtali ma ọ bụ na mba ofesi. Ọ dịghị mkpa ibi n’Ịtali, ma ị nwere ike ịbụ akụkụ nke ọtụtụ ebe n’otu oge, dịka ọmụmaatụ otu Ọgbakọ izugbe, otu Ọgbakọ mpaghara ma ọ bụ karịa na otu Mkparịta Ụka Ìgwè iji malite.",
     "p14": "A chịkọtara Ọgbakọ na Mkparịta Ụka Ìgwè niile n’otu ndepụta n’elu Telegram. Họrọ ebe kacha yie gị ma mee nzọụkwụ mbụ.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Ị chọrọ naanị ịkparịta ụka n’enweghị nrụgide? Chọpụta Mkparịta Ụka Ìgwè 23 nke ọha",
     "switch_to_comm": "Ị chọrọ ịhazi nzukọ ihu na ihu? Chọpụta Ọgbakọ 24 nke onwe",
     "tab_all": "Niile (47)",
-    "groups_lang_note": "N’ime Ọgbakọ na Mkparịta Ụka Ìgwè niile, a na-asụ asụsụ Ịtali. Ọ bụrụ na ị ka na-amụ ya, malite na {learn_link}."
+    "groups_lang_note": "N’ime Ọgbakọ na Mkparịta Ụka Ìgwè niile, a na-ede ma na-asụ asụsụ Ịtali: okwu sitere n’asụsụ ndị ọzọ dị mma ma ọ bụrụhaala na ozi ahụ ka nwere nghọta, ma zere mkpụmkpụ okwu mkparịta ụka dị ka “cmq” na “xké”. Ọ bụrụ na ị ka na-amụ ya, malite na {learn_link}."
   },
   "rules": {
     "common_account_text": "Banye naanị na akaụntụ Telegram nke onwe gị. Anaghị anabata akaụntụ ụlọ ọrụ, nke azụmahịa, nke akara ahịa ma ọ bụ nke ọtụtụ mmadụ na-ekekọrịta. Ọ bụrụ na ị na-eji otu akaụntụ ahụ maka ndụ onwe gị na ọrụ, emela ka akụkụ azụmahịa pụta ìhè ozugbo (n’aha, na foto na na bio); ọ bụrụ na ị nwere obi abụọ, buru ụzọ degara {contact_link} ozi maka enyemaka.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Otu ọha n’asụsụ Ịtali, nke a pụrụ ịgụ ozi ha ọbụna n’esonyeghị, e mere maka mkparịta ụka n’enweghị ihe mgbochi na izute ndị ọhụrụ n’ịntanetị.",
     "r_chat_part_b1": "Nkwupụta onwe bụ nhọrọ: ọ bụrụ na ị họọrọ ikwu aha gị, jiri aha gị n’ezie ma ọ bụ aha ị họọrọ maka onwe gị, ọ bụghị mkpụmkpụ aha, aha otutu ma ọ bụ aha ụgha.",
     "r_chat_part_b2": "Ka ị ghara iyi akaụntụ na-adịghị arụ ọrụ ma ọ bụ nke na-arụ ọrụ n’onwe ya, ziga opekata mpe otu ozi mgbe ị banyere ma agbala nkịtị karịa izu ole na ole.",
-    "r_chat_part_b3": "Dee n’asụsụ Ịtali, zere mkpụmkpụ okwu na-adịghị mkpa (ma ewezuga ndị a nabatara dị ka “km”, “kg”, wdg.) ma jiri akara edemede ebe ọ dị mkpa.",
+    "r_chat_part_b3": "Dee ma kwuo okwu n’asụsụ Ịtali. Ị nwere ike iji okwu ma ọ bụ ahịrịokwu sitere n’asụsụ ndị ọzọ, okwu ọhụrụ na asụsụ mkparịta ụka ịntanetị mee ihe n’enweghị nsogbu — ọbụna n’ụdị e si ede ha na mbụ — ma ọ bụrụhaala na ozi ahụ n’ozuzu ya ka nwere nghọta n’asụsụ Ịtali; ọ bụrụ na okwu ma ọ bụ akụkụ ụfọdụ nwere ike ọ gaghị edo anya site n’ọnọdụ okwu ahụ, tinye nkọwa dị mkpirikpi ma ọ bụ ntụgharị asụsụ. Kama nke ahụ, zere mkpụmkpụ okwu mkparịta ụka: dee “comunque” na “perché” n’uju, ọ bụghị “cmq” ma ọ bụ “xké” (ọbụna “xke” adịghị mma). Akara na mkpụmkpụ okwu a nabatara dị ka “km” na “kg” dị mma nke ukwuu, ma jiri akara edemede ebe ọ dị mkpa.",
     "r_chat_part_title": "Nkwupụta onwe nke nhọrọ na isonye",
     "r_chat_scope_p": "Mkparịta Ụka Ìgwè bụ maka ikwurịta okwu n’ụzọ dị mfe. Anaghị ahazi nzụkọ ihu na ihu ebe a: mgbe ọchịchọ izute pụtara, jiri otu Ọgbakọ.",
     "r_chat_scope_title": "Naanị mkparịta ụka n’ịntanetị",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Nkwupụta onwe bụ iwu",
     "r_comm_lead": "Otu nzuzo a na-elekọta n’asụsụ Ịtali iji mata ibe unu n’ezie na ịhazi nzụkọ, mmemme, njem ọnụ, ebe obibi, ọrụ, ahịa ihe e jirila mee ihe na ọmụmụ ihe.",
     "r_comm_part_b1": "Sonye, tụọ aro, zaa ma nyere ndị ọzọ aka na nkwanye ùgwù na àgwà ọma.",
-    "r_comm_part_b2": "Dee n’asụsụ Ịtali, zere mkpụmkpụ okwu na-adịghị mkpa (ma ewezuga ndị a nabatara dị ka “km”, “kg”, wdg.) ma jiri akara edemede ebe ọ dị mkpa.",
+    "r_comm_part_b2": "Dee ma kwuo okwu n’asụsụ Ịtali. Ị nwere ike iji okwu ma ọ bụ ahịrịokwu sitere n’asụsụ ndị ọzọ, okwu ọhụrụ na asụsụ mkparịta ụka ịntanetị mee ihe n’enweghị nsogbu — ọbụna n’ụdị e si ede ha na mbụ — ma ọ bụrụhaala na ozi ahụ n’ozuzu ya ka nwere nghọta n’asụsụ Ịtali; ọ bụrụ na okwu ma ọ bụ akụkụ ụfọdụ nwere ike ọ gaghị edo anya site n’ọnọdụ okwu ahụ, tinye nkọwa dị mkpirikpi ma ọ bụ ntụgharị asụsụ. Kama nke ahụ, zere mkpụmkpụ okwu mkparịta ụka: dee “comunque” na “perché” n’uju, ọ bụghị “cmq” ma ọ bụ “xké” (ọbụna “xke” adịghị mma). Akara na mkpụmkpụ okwu a nabatara dị ka “km” na “kg” dị mma nke ukwuu, ma jiri akara edemede ebe ọ dị mkpa.",
     "r_comm_part_b3": "Chịkọta otu echiche ma ọ bụ otu azịza n’otu ozi: ọ bụrụ na ịchọrọ idozi ma ọ bụ tinye ihe, dezie ozi i zitaralarị. Otú ọ dị, ị nwere ike iziga ọtụtụ ozi n’usoro ma ọ bụrụ na ị gbanwee isiokwu ma ọ bụ onye ị na-agwa okwu.",
     "r_comm_part_b4": "Ehichapụla ozi na-enweghị ezigbo ihe kpatara ya, ka mkparịta ụka ghara ịgba aghara.",
     "r_comm_part_title": "Isonye n’usoro",

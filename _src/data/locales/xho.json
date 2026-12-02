@@ -31,7 +31,7 @@
     "og_description": "Amaqela Oluntu, Iincoko Zeqela kunye ne-Funda uze uziqhelanise nesiTaliyane: iindawo ezintathu ku-Telegram zokwazana nokudibana ngokwenene.",
     "p1": "Ukwazana nabantu abatsha akusoloko kulula. Ufudukela kwesinye isixeko ngenxa yomsebenzi okanye izifundo, ufika usuka kwelinye ilizwe, okanye ufuna nje umhlobo wokuncokola naye, ukuhambahamba, okanye ukutya isidlo sangokuhlwa.",
     "p10": "Xa umnqweno wokudibana uvela encokweni, inyathelo elilandelayo liQela Loluntu: kulapho kulungiselelwa khona iintlanganiso.",
-    "p11": "KuMaqela Oluntu nakwiIncoko Zeqela kuthethwa isiTaliyane. Kuthekani ukuba usafunda isiTaliyane? Kukho indawo eyenzelwe oko ngqo.",
+    "p11": "KuMaqela Oluntu nakwiIncoko Zeqela kubhalwa kwaye kuthethwa isiTaliyane: amagama ezinye iilwimi alungile ukuba umyalezo usaqondakala, kodwa phepha izifinyezo zokuncokola ezinjengo-«cmq» no-«xké». Kuthekani ukuba usafunda isiTaliyane? Kukho indawo eyenzelwe oko ngqo.",
     "p12": "{strong_open}Funda uze uziqhelanise nesiTaliyane{strong_close} liQela Loluntu labo bafuna ukufunda okanye ukuziqhelanisa nesiTaliyane, elivulekele nabo bathetha isiTaliyane abafuna ukunceda. Ungabuza imibuzo uze uziqhelanise nencoko yemihla ngemihla, ngesantya sakho. Nabo sele bethetha isiTaliyane banokunceda, besazana nabantu abatsha endleleni.",
     "p13": "Yeyomntu wonke ofuna ukwazana nabantu abatsha: abantu base-Itali nabasemzini, e-Itali okanye kwamanye amazwe. Akufuneki uhlale e-Itali, kwaye ungaba yinxalenye yeendawo ezininzi ngaxeshanye, umzekelo Iqela Loluntu lomntu wonke, Iqela Loluntu elinye okanye amaninzi emimandla kunye Nencoko Yeqela ukuqala.",
     "p14": "Onke Amaqela Oluntu neeNcoko Zeqela ziqokelelwe kuluhlu olunye ku-Telegram. Khetha indawo ehambelana nawe kakhulu uze uthathe inyathelo lokuqala.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Ungathanda nje ukuncokola ngokukhululekileyo? Jonga Iincoko Zeqela ezisesidlangalaleni ezingama-23",
     "switch_to_comm": "Ufuna ukulungiselela ukudibana ngokobuqu? Jonga Amaqela Oluntu abucala angama-24",
     "tab_all": "Zonke (47)",
-    "groups_lang_note": "Kuwo onke Amaqela Oluntu nakuzo zonke Iincoko Zeqela kuthethwa isiTaliyane. Ukuba usasifunda, qala ku-{learn_link}."
+    "groups_lang_note": "Kuwo onke Amaqela Oluntu nakuzo zonke Iincoko Zeqela kubhalwa kwaye kuthethwa isiTaliyane: amagama ezinye iilwimi alungile ukuba umyalezo usaqondakala, kodwa phepha izifinyezo zokuncokola ezinjengo-«cmq» no-«xké». Ukuba usasifunda, qala ku-{learn_link}."
   },
   "rules": {
     "common_account_text": "Ngena nge-akhawunti yakho yobuqu ye-Telegram kuphela. Ii-akhawunti zeenkampani, zamashishini, zeemveliso okanye ezisetyenziswa ngabantu abaninzi azivumelekanga. Ukuba usebenzisa i-akhawunti enye ebomini bakho babucala nasemsebenzini, qinisekisa ukuba unxulumano lwezorhwebo aluboniswa ngokuthe ngqo (egameni, efotweni naku-bio); ukuba uyathandabuza, bhalela u-{contact_link} kuqala ukuze ufumane uncedo.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Amaqela kawonke-wonke esiTaliyane, apho imiyalezo yawo ifundeka nangaphandle kokujoyina, ayilelwe ukuncokola ngokukhululekileyo nokwazana nabantu abatsha kwi-intanethi.",
     "r_chat_part_b1": "Ukuzazisa akuyonyanzelo: ukuba ukhetha ukuchaza igama lakho, sebenzisa igama lakho elisemthethweni okanye olikhethileyo, hayi izifinyezo, iziteketiso okanye amagama okuzifihla.",
     "r_chat_part_b2": "Ukuze ungabonakali njenge-akhawunti engasebenziyo okanye ezenzekelayo, thumela ubuncinane umyalezo omnye xa ungena kwaye ungahlali uthule ngaphezu kweeveki ezimbalwa.",
-    "r_chat_part_b3": "Bhala ngesiTaliyane, uphephe izifinyezo ezingeyomfuneko (ngaphandle kweziqhelekileyo ezinjengo-«km», «kg», njl.) kwaye usebenzise iimpawu zokubhala apho kuyimfuneko.",
+    "r_chat_part_b3": "Bhala kwaye uthethe ngesiTaliyane. Ungasebenzisa ngokukhululekileyo amagama okanye amabinzana ezinye iilwimi, amagama amatsha kunye namagama olwimi lwe-intanethi — nakwindlela yawo yentsusa yokubhalwa — logama nje umyalezo wonke usaqondakala ngesiTaliyane; ukuba igama okanye icandelo elithile lisenokungaqondakali ngokwento ekuthethwa ngayo, yongeza ingcaciso emfutshane okanye uguqulelo. Endaweni yoko, phepha izifinyezo zokuncokola: bhala ngokupheleleyo u-«comunque» no-«perché», hayi u-«cmq» okanye u-«xké» (kunye no-«xke» noko). Iimpawu nezifinyezo eziqhelekileyo, ezinjengo-«km» no-«kg», zilungile kakhulu, kwaye usebenzise iimpawu zokubhala apho kuyimfuneko.",
     "r_chat_part_title": "Ukuzazisa okunganyanzeliswayo nokuthatha inxaxheba",
     "r_chat_scope_p": "Iincoko Zeqela zenzelwe ukuncokola ngokukhululekileyo. Ukudibana ngokwenyama akucwangciswa apha: xa uba nomnqweno wokudibana, sebenzisa Iqela Loluntu.",
     "r_chat_scope_title": "Ukuncokola kwi-intanethi kuphela",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Ukuzazisa okunyanzeliswayo",
     "r_comm_lead": "Amaqela abucala alawulwayo esiTaliyane okwazana ngokwenene nokuququzelela iintlanganiso, iinkqubo, ukukhwela kunye, indawo yokuhlala, umsebenzi, imarike yezinto ezisetyenzisiweyo nezifundo.",
     "r_comm_part_b1": "Thatha inxaxheba, phakamisa izimvo, phendula kwaye uncede ngentlonipho nembeko.",
-    "r_comm_part_b2": "Bhala ngesiTaliyane, uphephe izifinyezo ezingeyomfuneko (ngaphandle kweziqhelekileyo ezinjengo-«km», «kg», njl.) kwaye usebenzise iimpawu zokubhala apho kuyimfuneko.",
+    "r_comm_part_b2": "Bhala kwaye uthethe ngesiTaliyane. Ungasebenzisa ngokukhululekileyo amagama okanye amabinzana ezinye iilwimi, amagama amatsha kunye namagama olwimi lwe-intanethi — nakwindlela yawo yentsusa yokubhalwa — logama nje umyalezo wonke usaqondakala ngesiTaliyane; ukuba igama okanye icandelo elithile lisenokungaqondakali ngokwento ekuthethwa ngayo, yongeza ingcaciso emfutshane okanye uguqulelo. Endaweni yoko, phepha izifinyezo zokuncokola: bhala ngokupheleleyo u-«comunque» no-«perché», hayi u-«cmq» okanye u-«xké» (kunye no-«xke» noko). Iimpawu nezifinyezo eziqhelekileyo, ezinjengo-«km» no-«kg», zilungile kakhulu, kwaye usebenzise iimpawu zokubhala apho kuyimfuneko.",
     "r_comm_part_b3": "Qokelela ingcamango enye okanye impendulo enye kumyalezo omnye: ukuba kufuneka ulungise okanye wongeze into, hlela umyalezo osele uwuthumele. Nangona kunjalo, ungathumela imiyalezo elandelelanayo ukuba utshintsha isihloko okanye umntu othetha naye.",
     "r_comm_part_b4": "Ungayicimi imiyalezo ngaphandle kwesizathu esibalulekileyo, ukuze iincoko zingadubadubeki.",
     "r_comm_part_title": "Ukuthatha inxaxheba ngokucwangcisekileyo",

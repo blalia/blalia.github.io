@@ -31,7 +31,7 @@
     "og_description": "Ebibiina, Guluupu z’Okunyumya ne Yiga era Weegezeemu Oluyitale: ebifo bisatu ku Telegram eby’okumanyagana n’okusisinkana ddala.",
     "p1": "Okumanya abantu abapya si kyangu buli kiseera. Oyinza okukyusa ekibuga olw’omulimu oba okusoma, okujja okuva mu ggwanga eddala, oba okwagala obwagazi omuntu ow’okunyumya naye katono, okutambulako oba okulya ekyeggulo.",
     "p10": "Emboozi bw’ereeta obwagazi bw’okulabagana, eddaala eriddako kiba Kibiina: eyo gye bategekera okusisinkana.",
-    "p11": "Mu Bibiina ne mu Guluupu z’Okunyumya boogera Oluyitale. Ate bwe kiba nga Oluyitale okyaluyiga? Waliwo ekifo ekyategekebwa mu bugenderevu olw’ekyo.",
+    "p11": "Mu Bibiina ne mu Guluupu z’Okunyumya bawandiika era boogera Oluyitale: ebigambo by’ennimi endala bikola singa obubaka busigala nga butegeerekeka, nga weewala obufunze bwa ssaati nga «cmq» ne «xké». Ate bwe kiba nga Oluyitale okyaluyiga? Waliwo ekifo ekyategekebwa mu bugenderevu olw’ekyo.",
     "p12": "{strong_open}Yiga era Weegezeemu Oluyitale{strong_close} kye Kibiina eky’abo abaagala okuyiga oba okwegezaamu mu Luyitale, era kiggule n’eri abo aboogera Oluyitale ne baagala okuyamba. Osobola okubuuza ebibuuzo n’okwegezaamu mu mboozi eza buli lunaku, ku sipiidi yo. Era abo abamanyi edda Oluyitale basobola okudduukirira, ate ne bafuna emikwano emipya mu kkubo.",
     "p13": "Ya buli muntu yenna ayagala okumanya abantu abapya: Abayitale n’abagwira, mu Yitale oba ebweru w’eggwanga. Tekyetaagisa kubeera mu Yitale, era osobola okubeera mu bifo ebisukka mu kimu omulundi gumu, okugeza Ekibiina kya bonna kimu, Ekibiina ky’ekitundu kimu oba ebisukkawo ne Guluupu y’Okunyumya emu okutandika.",
     "p14": "Ebibiina byonna ne Guluupu z’Okunyumya zonna bikuŋŋaanyiziddwa mu lukalala lumu ku Telegram. Londa ekifo ekikusingira okukutuukira obulungi okube ekigere ekisooka.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Oyagala kunyumya bunyumya mu ddembe? Kebera Guluupu z’Okunyumya 23 ez’olukale",
     "switch_to_comm": "Oyagala okutegeka okusisinkana maaso ku maaso? Kebera Ebibiina 24 eby’ekyama",
     "tab_all": "Byonna (47)",
-    "groups_lang_note": "Mu Bibiina byonna ne mu Guluupu z’Okunyumya zonna, twogera Oluyitale. Bw’oba okyaluyiga, tandikira ku {learn_link}."
+    "groups_lang_note": "Mu Bibiina byonna ne mu Guluupu z’Okunyumya zonna, tuwandiika era twogera Oluyitale: ebigambo by’ennimi endala bikola singa obubaka busigala nga butegeerekeka, naye weewale obufunze bwa ssaati nga «cmq» ne «xké». Bw’oba okyaluyiga, tandikira ku {learn_link}."
   },
   "rules": {
     "common_account_text": "Yingira n’akawunti yo eya Telegram ey’obuntu yokka. Akawunti z’amakampuni, ez’ebyobusuubuzi, eza brand oba ezigabanibwa abantu abasukka mu omu tezikkirizibwa. Bw’oba okozesa akawunti y’emu mu bulamu obwabulijjo ne ku mulimu, kakasa nti teraga butereevu bya busuubuzi (mu linnya, ku kifaananyi ne mu bio); bw’oba toli mukakafu, sooka owandiikire {contact_link} ofune obuyambi.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Guluupu ez’olukale mu Luyitale, obubaka bwazo nga busobola okusomebwa ne bw’oba toyingiddemu, ezikoleddwa okunyumya mu ddembe n’okufuna emikwano emipya ku yintaneeti.",
     "r_chat_part_b1": "Okweyanjula kwa kyeyagalire: bw’osalawo okwogera erinnya lyo, kozesa erinnya lyo ettuufu oba lye weerondera, si bufunze, mannya ga lusaago oba ag’ekyama.",
     "r_chat_part_b2": "Obutalabika nga akawunti etakola oba eya kompyuta, weereza waakiri obubaka bumu ng’oyingira era tosirika kumala wiiki nnyingi.",
-    "r_chat_part_b3": "Wandiika mu Luyitale, weewale obufunze obutali bukulu (okuggyako obwabulijjo nga «km», «kg», n’ebirala) era kozesa obubonero bw’empandiika we bwetaagisa.",
+    "r_chat_part_b3": "Wandiika era yogera mu Luyitale. Osobola okukozesa emirembe ebigambo oba enjogera z’ennimi endala, ebigambo ebipya n’olulimi lw’oku yintaneeti — ne mu mpandiika yaabyo entuufu — kasita obubaka bwonna okutwalira awamu busigala nga butegeerekeka mu Luyitale; singa ekigambo oba ekitundu ekimu kiyinza obutategeerekeka okuva ku biriwo, gattako okunnyonnyola okutono oba okuvvuunula. Kyokka weewale obufunze bwa ssaati: wandiika mu bujjuvu «comunque» ne «perché», so si «cmq» oba «xké» (newaakubadde «xke»). Obubonero n’obufunze obwabulijjo nga «km» ne «kg» birungi nnyo, era kozesa obubonero bw’empandiika we bwetaagisa.",
     "r_chat_part_title": "Okweyanjula kwa kyeyagalire n’okwetabaamu",
     "r_chat_scope_p": "Guluupu z’Okunyumya zaakunyuma mboozi za bwangu. Tezitegekerwamu kusisinkana maaso ku maaso: bw’owulira oyagala okulabagana, kozesa Ekibiina.",
     "r_chat_scope_title": "Okunyumya ku yintaneeti kwokka",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Okweyanjula kwa tteeka",
     "r_comm_lead": "Guluupu ez’ekyama era ezirabirirwa mu Luyitale ez’okumanyagana ddala n’okutegeka okusisinkana, ebikolebwa, entambula ez’awamu, obusulo, emirimu, akatale k’ebintu ebikozeseddwa n’okusoma.",
     "r_comm_part_b1": "Wetabeemu, leeta ebirowoozo, ddamu era yamba n’ekitiibwa n’obuntubulamu.",
-    "r_comm_part_b2": "Wandiika mu Luyitale, weewale obufunze obutali bukulu (okuggyako obwabulijjo nga «km», «kg», n’ebirala) era kozesa obubonero bw’empandiika we bwetaagisa.",
+    "r_comm_part_b2": "Wandiika era yogera mu Luyitale. Osobola okukozesa emirembe ebigambo oba enjogera z’ennimi endala, ebigambo ebipya n’olulimi lw’oku yintaneeti — ne mu mpandiika yaabyo entuufu — kasita obubaka bwonna okutwalira awamu busigala nga butegeerekeka mu Luyitale; singa ekigambo oba ekitundu ekimu kiyinza obutategeerekeka okuva ku biriwo, gattako okunnyonnyola okutono oba okuvvuunula. Kyokka weewale obufunze bwa ssaati: wandiika mu bujjuvu «comunque» ne «perché», so si «cmq» oba «xké» (newaakubadde «xke»). Obubonero n’obufunze obwabulijjo nga «km» ne «kg» birungi nnyo, era kozesa obubonero bw’empandiika we bwetaagisa.",
     "r_comm_part_b3": "Kuŋŋaanya ekirowoozo kimu oba okuddamu kumu mu bubaka bumu: bw’oba oyagala okutereeza oba okwongerako ekintu, kyusa obubaka bwe wamaze okuweereza. Kyokka osobola okuweereza obubaka obuwera obuddiŋŋana singa okyusa omulamwa oba omuntu gw’oyogera naye.",
     "r_comm_part_b4": "Tosangula bubaka awatali nsonga nkulu, emboozi zireme kutabuka.",
     "r_comm_part_title": "Okwetabaamu mu ntegeka",

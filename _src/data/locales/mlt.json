@@ -31,7 +31,7 @@
     "og_description": "Komunitajiet, Chats ta’ Grupp u Tgħallem u pprattika t-Taljan: tliet spazji fuq Telegram biex issiru tafu lil xulxin u tiltaqgħu tassew.",
     "p1": "Li ssir taf nies ġodda mhux dejjem faċli. Tibdel il-belt għax-xogħol jew għall-istudju, tiġi minn pajjiż ieħor, jew sempliċement tixtieq ftit kumpanija għal erba’ kelmiet, mixja jew ikla flimkien.",
     "p10": "Meta minn xi erba’ kelmiet tinbet ix-xewqa li taraw lil xulxin, il-pass li jmiss huwa Komunità: huwa hemm li jiġu organizzati l-laqgħat.",
-    "p11": "Fil-Komunitajiet u fil-Chats ta’ Grupp in-nies jitkellmu bit-Taljan. U jekk għadek qed titgħallem it-Taljan? Hemm spazju maħsub apposta.",
+    "p11": "Fil-Komunitajiet u fil-Chats ta’ Grupp in-nies jiktbu u jitkellmu bit-Taljan: kliem minn lingwi oħra huwa tajjeb jekk il-messaġġ jibqa’ jinftiehem, billi jiġu evitati abbrevjazzjonijiet taċ-chat bħal “cmq” u “xké”. U jekk għadek qed titgħallem it-Taljan? Hemm spazju maħsub apposta.",
     "p12": "{strong_open}Tgħallem u pprattika t-Taljan{strong_close} hija l-Komunità għal min irid jitgħallem jew jipprattika t-Taljan, miftuħa wkoll għal min jitkellem bit-Taljan u jrid jgħin. Tista’ tistaqsi mistoqsijiet u titħarreġ fil-konversazzjoni ta’ kuljum, bir-ritmu tiegħek. U min diġà jitkellem bit-Taljan jista’ jagħti daqqa t’id, waqt li jsir jaf nies ġodda.",
     "p13": "Għal kull min għandu xewqa jsir jaf nies ġodda: Taljani u barranin, fl-Italja jew barra mill-pajjiż. M’hemmx bżonn li tgħix l-Italja, u tista’ tagħmel parti minn diversi spazji fl-istess ħin, pereżempju Komunità ġenerali, Komunità reġjonali waħda jew aktar u Chat ta’ Grupp biex tibda.",
     "p14": "Il-Komunitajiet u l-Chats ta’ Grupp kollha huma miġbura f’indiċi wieħed fuq Telegram. Agħżel l-ispazju li l-aktar jixbhek u agħmel l-ewwel pass.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Tippreferi sempliċement titkellem mingħajr impenn? Esplora t-23 Chat ta’ Grupp pubbliċi",
     "switch_to_comm": "Trid torganizza laqgħat wiċċ imb wiċċ? Esplora l-24 Komunità privati",
     "tab_all": "Kollha (47)",
-    "groups_lang_note": "Fil-Komunitajiet u ċ-Chats ta’ Grupp kollha nitkellmu bit-Taljan. Jekk għadek qed titgħallmu, ibda minn {learn_link}."
+    "groups_lang_note": "Fil-Komunitajiet u ċ-Chats ta’ Grupp kollha niktbu u nitkellmu bit-Taljan: kliem minn lingwi oħra huwa tajjeb jekk il-messaġġ jibqa’ jinftiehem, imma evita abbrevjazzjonijiet taċ-chat bħal “cmq” u “xké”. Jekk għadek qed titgħallmu, ibda minn {learn_link}."
   },
   "rules": {
     "common_account_text": "Idħol biss bil-kont personali tiegħek ta’ Telegram. Kontijiet ta’ kumpaniji, negozji, ditti jew maqsuma bejn aktar minn persuna waħda mhumiex permessi. Jekk tuża l-istess kont kemm għall-ħajja privata kif ukoll għax-xogħol, agħmel ir-referenza kummerċjali mhux diretta (fl-isem, fir-ritratt u fil-bijo); f’każ ta’ dubju, ikteb l-ewwel lil {contact_link} biex tirċievi appoġġ.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Gruppi pubbliċi bit-Taljan, li l-messaġġi tagħhom jistgħu jinqraw anke mingħajr ma tingħaqad, maħsuba biex titkellem b’mod ħieles u ssir taf nies ġodda onlajn.",
     "r_chat_part_b1": "Il-preżentazzjoni hija fakultattiva: jekk tagħżel li tgħid ismek, uża ismek uffiċjali jew magħżul, mhux tqassir, laqmijiet jew psewdonimi.",
     "r_chat_part_b2": "Biex ma tidhirx bħala kont inattiv jew awtomatiku, ibgħat mill-inqas messaġġ wieħed meta tidħol u tibqax sieket għal aktar minn ftit ġimgħat.",
-    "r_chat_part_b3": "Ikteb bit-Taljan, evita abbrevjazzjonijiet żejda (ħlief dawk standard bħal “km”, “kg”, eċċ.) u uża l-punteġġjatura fejn meħtieġ.",
+    "r_chat_part_b3": "Ikteb u tkellem bit-Taljan. Tista’ tuża bla problemi kliem jew espressjonijiet minn lingwi oħra, neoloġiżmi u termini tal-ġargon online — anke bil-kitba oriġinali tagħhom — sakemm il-messaġġ kollu kemm hu jibqa’ jinftiehem bit-Taljan; jekk xi terminu jew silta tirriskja li ma tinftehimx mill-kuntest, żid spjegazzjoni jew traduzzjoni qasira. Minflok, evita l-abbrevjazzjonijiet taċ-chat: ikteb sħaħ “comunque” u “perché”, mhux “cmq” jew “xké” (lanqas “xke”). Simboli u abbrevjazzjonijiet standard, bħal “km” u “kg”, huma tajbin ħafna, u uża l-punteġġjatura fejn meħtieġ.",
     "r_chat_part_title": "Preżentazzjoni fakultattiva u parteċipazzjoni",
     "r_chat_scope_p": "Iċ-Chats ta’ Grupp iservu biex titkellem b’mod ħafif. Ma jiġux organizzati laqgħat fil-ħajja reali: meta tħoss ix-xewqa li tiltaqa’ ma’ xi ħadd, uża Komunità.",
     "r_chat_scope_title": "Chattjar onlajn biss",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Preżentazzjoni obbligatorja",
     "r_comm_lead": "Gruppi privati u moderati bit-Taljan biex issiru tafu lil xulxin tassew u torganizzaw laqgħat, attivitajiet, rikbiet, akkomodazzjoni, xogħol, oġġetti użati u studju.",
     "r_comm_part_b1": "Ipparteċipa, ipproponi, irrispondi u għin b’rispett u ċiviltà.",
-    "r_comm_part_b2": "Ikteb bit-Taljan, evita abbrevjazzjonijiet żejda (ħlief dawk standard bħal “km”, “kg”, eċċ.) u uża l-punteġġjatura fejn meħtieġ.",
+    "r_comm_part_b2": "Ikteb u tkellem bit-Taljan. Tista’ tuża bla problemi kliem jew espressjonijiet minn lingwi oħra, neoloġiżmi u termini tal-ġargon online — anke bil-kitba oriġinali tagħhom — sakemm il-messaġġ kollu kemm hu jibqa’ jinftiehem bit-Taljan; jekk xi terminu jew silta tirriskja li ma tinftehimx mill-kuntest, żid spjegazzjoni jew traduzzjoni qasira. Minflok, evita l-abbrevjazzjonijiet taċ-chat: ikteb sħaħ “comunque” u “perché”, mhux “cmq” jew “xké” (lanqas “xke”). Simboli u abbrevjazzjonijiet standard, bħal “km” u “kg”, huma tajbin ħafna, u uża l-punteġġjatura fejn meħtieġ.",
     "r_comm_part_b3": "Iġbor l-istess ħsieb jew l-istess tweġiba f’messaġġ wieħed: jekk trid tikkoreġi jew iżżid xi ħaġa, editja l-messaġġ li diġà bgħatt. Xorta tista’ tibgħat aktar minn messaġġ wieħed wara xulxin jekk tibdel is-suġġett jew lil min qed tikteb.",
     "r_comm_part_b4": "Tħassarx messaġġi mingħajr raġuni importanti, biex il-konversazzjonijiet ma jsirux imħarbta.",
     "r_comm_part_title": "Parteċipazzjoni ordnata",

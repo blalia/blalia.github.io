@@ -31,7 +31,7 @@
     "og_description": "Komunitetet, Bisedat në Grup dhe Mëso dhe praktiko italishten: tri hapësira në Telegram për t’u njohur dhe për t’u takuar vërtet.",
     "p1": "Të njohësh njerëz të rinj nuk është gjithmonë e lehtë. Ndërron qytet për punë ose studime, vjen nga një vend tjetër, ose thjesht ke qejf shoqëri për dy fjalë, një shëtitje a një darkë.",
     "p10": "Kur nga një bisedë lind dëshira për t’u parë nga afër, hapi i radhës është një Komunitet: aty organizohen takimet.",
-    "p11": "Në Komunitete dhe në Bisedat në Grup flitet italisht. Po nëse italishten je ende duke e mësuar? Ka një hapësirë të menduar enkas për këtë.",
+    "p11": "Në Komunitete dhe në Bisedat në Grup shkruhet dhe flitet italisht: fjalët nga gjuhë të tjera janë në rregull nëse mesazhi mbetet i kuptueshëm, duke shmangur shkurtimet e bisedave si «cmq» dhe «xké». Po nëse italishten je ende duke e mësuar? Ka një hapësirë të menduar enkas për këtë.",
     "p12": "{strong_open}Mëso dhe praktiko italishten{strong_close} është Komuniteti për ata që duan ta mësojnë ose ta praktikojnë italishten, i hapur edhe për ata që flasin italisht dhe duan të ndihmojnë. Mund të bësh pyetje dhe të ushtrohesh në bisedën e përditshme, me ritmin tënd. Dhe ata që e flasin tashmë italishten mund të japin një dorë, duke bërë njohje të reja gjatë rrugës.",
     "p13": "Për këdo që ka dëshirë të njohë njerëz të rinj: italianë dhe të huaj, në Itali apo jashtë saj. Nuk ke pse të jetosh në Itali, dhe mund të jesh pjesë e disa hapësirave njëkohësisht, për shembull një Komunitet i përgjithshëm, një ose më shumë Komunitete rajonale dhe një Bisedë në Grup për ta nisur.",
     "p14": "Të gjitha Komunitetet dhe Bisedat në Grup janë mbledhur në një indeks të vetëm në Telegram. Zgjidh hapësirën që të përshtatet më shumë dhe hidh hapin e parë.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Preferon vetëm të bisedosh lirshëm pa angazhim? Eksploro 23 Bisedat publike në Grup",
     "switch_to_comm": "Dëshiron të organizosh takime nga afër? Eksploro 24 Komunitetet private",
     "tab_all": "Të gjitha (47)",
-    "groups_lang_note": "Në të gjitha Komunitetet dhe Bisedat në Grup flitet italisht. Nëse je ende duke e mësuar, fillo nga {learn_link}."
+    "groups_lang_note": "Në të gjitha Komunitetet dhe Bisedat në Grup shkruhet dhe flitet italisht: fjalët nga gjuhë të tjera janë në rregull nëse mesazhi mbetet i kuptueshëm, por shmang shkurtimet e bisedave si «cmq» dhe «xké». Nëse je ende duke e mësuar, fillo nga {learn_link}."
   },
   "rules": {
     "common_account_text": "Hyr vetëm me llogarinë tënde personale të Telegram. Nuk lejohen llogari biznesi, aktivitetesh tregtare, markash ose llogari të përbashkëta mes disa personave. Nëse përdor të njëjtën llogari si në jetën private ashtu edhe për punë, shmang referencat e drejtpërdrejta tregtare (në emër, foto dhe bio); nëse ke dyshime, shkruaj më parë te {contact_link} për mbështetje.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Grupe publike në gjuhën italiane, mesazhet e të cilave mund të lexohen edhe pa u bashkuar, të menduara për të biseduar lirshëm dhe për të krijuar njohje të reja online.",
     "r_chat_part_b1": "Prezantimi është opsional: nëse zgjedh të thuash emrin tënd, përdor emrin tënd ligjor ose të zgjedhur, jo shkurtime, nofka apo pseudonime.",
     "r_chat_part_b2": "Që të mos dukesh si llogari joaktive ose automatike, dërgo të paktën një mesazh kur hyn dhe mos qëndro në heshtje për më shumë se disa javë.",
-    "r_chat_part_b3": "Shkruaj në italisht, shmang shkurtimet e panevojshme (përveç atyre standarde si «km», «kg», etj.) dhe përdor shenjat e pikësimit aty ku duhen.",
+    "r_chat_part_b3": "Shkruaj dhe fol italisht. Mund të përdorësh lirisht fjalë ose shprehje nga gjuhë të tjera, neologjizma dhe terma të zhargonit online — madje edhe në drejtshkrimin e tyre origjinal — me kusht që mesazhi në tërësi të mbetet i kuptueshëm në italisht; nëse një term ose një pjesë rrezikon të mos kuptohet nga konteksti, shto një shpjegim të shkurtër ose përkthim. Shmang, megjithatë, shkurtimet e bisedave: shkruaj të plota «comunque» dhe «perché», jo «cmq» apo «xké» (as «xke»). Simbolet dhe shkurtimet standarde, si «km» dhe «kg», janë krejt në rregull, dhe përdor shenjat e pikësimit aty ku duhen.",
     "r_chat_part_title": "Prezantim opsional dhe pjesëmarrje",
     "r_chat_scope_p": "Bisedat në Grup shërbejnë për të biseduar me lehtësi. Këtu nuk organizohen takime ballë për ballë: kur lind dëshira për t’u takuar, përdor një Komunitet.",
     "r_chat_scope_title": "Vetëm biseda online",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Prezantim i detyrueshëm",
     "r_comm_lead": "Grupe private dhe të moderuara në gjuhën italiane për t’u njohur vërtet dhe për të organizuar takime, aktivitete, udhëtime të përbashkëta, strehim, punë, sende të përdorura dhe studime.",
     "r_comm_part_b1": "Merr pjesë, propozo, përgjigju dhe ndihmo me respekt e qytetari.",
-    "r_comm_part_b2": "Shkruaj në italisht, shmang shkurtimet e panevojshme (përveç atyre standarde si «km», «kg», etj.) dhe përdor shenjat e pikësimit aty ku duhen.",
+    "r_comm_part_b2": "Shkruaj dhe fol italisht. Mund të përdorësh lirisht fjalë ose shprehje nga gjuhë të tjera, neologjizma dhe terma të zhargonit online — madje edhe në drejtshkrimin e tyre origjinal — me kusht që mesazhi në tërësi të mbetet i kuptueshëm në italisht; nëse një term ose një pjesë rrezikon të mos kuptohet nga konteksti, shto një shpjegim të shkurtër ose përkthim. Shmang, megjithatë, shkurtimet e bisedave: shkruaj të plota «comunque» dhe «perché», jo «cmq» apo «xké» (as «xke»). Simbolet dhe shkurtimet standarde, si «km» dhe «kg», janë krejt në rregull, dhe përdor shenjat e pikësimit aty ku duhen.",
     "r_comm_part_b3": "Mblidhe të njëjtin mendim ose të njëjtën përgjigje në një mesazh të vetëm: nëse duhet të korrigjosh ose të shtosh diçka, modifiko mesazhin e dërguar tashmë. Gjithsesi mund të dërgosh disa mesazhe radhazi nëse ndryshon temë ose bashkëbisedues.",
     "r_comm_part_b4": "Mos fshi mesazhe pa një arsye të rëndësishme, për të mos i bërë bisedat të çrregullta.",
     "r_comm_part_title": "Pjesëmarrje e rregullt",

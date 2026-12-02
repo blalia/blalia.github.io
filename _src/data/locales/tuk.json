@@ -31,7 +31,7 @@
     "og_description": "Jemgyýetler, Topar çatlary we Italýan dilini öwren we tejribe et: tanyşmak we hakykatdanam duşuşmak üçin Telegramdaky üç giňişlik.",
     "p1": "Täze adamlar bilen tanyşmak hemişe aňsat bolmaýar. Iş ýa-da okuw sebäpli başga şähere göçýärsiň, başga ýurtdan gelýärsiň ýa-da ýöne iki agyz gürrüňleşmek, gezelenç etmek, agşamlyk naharyny iýmek üçin ýoldaş gözleýärsiň.",
     "p10": "Söhbetdeşlikden duşuşmak islegi dörände, indiki ädim — Jemgyýet: duşuşyklar hut şol ýerde guralýar.",
-    "p11": "Jemgyýetlerde we Topar çatlarynda italýan dilinde gürleşilýär. Eger italýan dilini heniz öwrenýän bolsaň näme? Muňa ýörite niýetlenen giňişlik bar.",
+    "p11": "Jemgyýetlerde we Topar çatlarynda italýan dilinde ýazylýar we gürleşilýär: habar düşnükli bolup galsa, beýleki dilleriň sözlerini ulanmak bolýar, ýöne «cmq» we «xké» ýaly çat gysgaltmalaryndan gaça durmaly. Eger italýan dilini heniz öwrenýän bolsaň näme? Muňa ýörite niýetlenen giňişlik bar.",
     "p12": "{strong_open}Italýan dilini öwren we tejribe et{strong_close} — italýan dilini öwrenmek ýa-da tejribe etmek isleýänler üçin Jemgyýet bolup, italýança gürleýän we kömek etmek isleýänler üçin hem açykdyr. Sen sorag berip, gündelik gepleşigi öz depginiňde türgenleşdirip bilersiň. Italýan dilini eýýäm bilýänler bolsa kömek edip, şol bir wagtyň özünde täze adamlar bilen tanyşyp bilerler.",
     "p13": "Täze adamlar bilen tanyşmak isleýän her bir adam üçin: italýanlar we daşary ýurtlular, Italiýada ýa-da daşary ýurtda. Italiýada ýaşamak hökmany däl we bir wagtyň özünde birnäçe giňişligiň agzasy bolup bilersiň — meselem, başlangyç üçin bir umumy Jemgyýet, bir ýa-da birnäçe sebit Jemgyýeti we bir Topar çaty.",
     "p14": "Ähli Jemgyýetler we Topar çatlary Telegramda ýeke-täk sanawda jemlenen. Özüňe iň laýyk gelýän giňişligi saýla we ilkinji ädimi ät.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Diňe arkaýyn söhbetdeşlik etmegi halaýarsyňyzmy? 23 açyk Topar çatyny gözden geçiriň",
     "switch_to_comm": "Ýüzbe-ýüz duşuşyklar guramak isleýärsiňizmi? 24 ýapyk Jemgyýeti gözden geçiriň",
     "tab_all": "Ählisi (47)",
-    "groups_lang_note": "Ähli Jemgyýetlerde we Topar çatlarynda italýan dilinde gürleşilýär. Eger ony henizem öwrenýän bolsaňyz, {learn_link} bilen başlaň."
+    "groups_lang_note": "Ähli Jemgyýetlerde we Topar çatlarynda italýan dilinde ýazylýar we gürleşilýär: habar düşnükli bolup galsa, beýleki dilleriň sözlerini ulanmak bolýar, ýöne «cmq» we «xké» ýaly çat gysgaltmalaryndan gaça duruň. Eger ony henizem öwrenýän bolsaňyz, {learn_link} bilen başlaň."
   },
   "rules": {
     "common_account_text": "Diňe öz şahsy Telegram hasabyň bilen goşul. Kompaniýa, täjirçilik, brend ýa-da birnäçe adamyň bilelikde ulanýan hasaplaryna rugsat berilmeýär. Eger şol bir hasaby hem şahsy durmuşyňda, hem işiňde ulanýan bolsaň, täjirçilik tarapyny göni görkezme (adyňda, suratyňda we bioňda); ikirjiňlenýän bolsaň, kömek almak üçin ilki {contact_link} bilen habarlaş.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Erkin söhbetdeşlik etmek we onlaýn täze tanyşlyklar açmak üçin döredilen, goşulman hem habarlaryny okap bolýan italýan dilindäki açyk toparlar.",
     "r_chat_part_b1": "Tanyşdyryş hökmany däl: adyňy aýtmak isleseň, gysgaltma, lakam ýa-da tahallus däl-de, resmi ýa-da saýlan adyňy ulan.",
     "r_chat_part_b2": "Işjeň däl ýa-da awtomatik hasap ýaly görünmezlik üçin, goşulanyňda azyndan bir habar iber we birnäçe hepdeden artyk dymyp oturma.",
-    "r_chat_part_b3": "Italýan dilinde ýaz, gereksiz gysgaltmalardan gaça dur («km», «kg» we ş.m. standart gysgaltmalardan başga) hem-de dyngy belgilerini gerek ýerinde ulan.",
+    "r_chat_part_b3": "Italýan dilinde ýaz we gürle. Habaryň umumy manysy italýan dilinde düşnükli bolup galsa, beýleki dilleriň sözlerini ýa-da aňlatmalaryny, täze dörän sözleri we onlaýn žargonyny — hatda asyl ýazuw görnüşinde hem — arkaýyn ulanyp bilersiň; eger bir söz ýa-da bölek kontekstden düşnüksiz bolup galjak bolsa, gysgaça düşündiriş ýa-da terjime goş. Muňa derek çat gysgaltmalaryndan gaça dur: «cmq» ýa-da «xké» däl-de (hatda «xke» hem däl), dolulygyna «comunque» we «perché» diýip ýaz. «km» we «kg» ýaly standart nyşanlar we gysgaltmalar örän amatlydyr hem-de dyngy belgilerini gerek ýerinde ulan.",
     "r_chat_part_title": "Islege görä tanyşdyryş we gatnaşyk",
     "r_chat_scope_p": "Topar çatlary ýeňil we erkin gürrüňdeşlik üçindir. Olarda ýüzbe-ýüz duşuşyklar gurnalmaýar: görüşmek islegi dörände, Jemgyýetleriň birini ulan.",
     "r_chat_scope_title": "Diňe onlaýn söhbetdeşlik",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Hökmany tanyşdyryş",
     "r_comm_lead": "Hakykatdanam tanyşmak hem-de duşuşyklary, çäreleri, bilelikdäki ýolagçylyklary, ýaşaýyş jaýyny, işi, ulanylan harytlar bazaryny we okuwy guramak üçin italýan dilindäki ýapyk we gözegçilik edilýän toparlar.",
     "r_comm_part_b1": "Hormat we medeniýet bilen gatnaş, teklip et, jogap ber we kömek et.",
-    "r_comm_part_b2": "Italýan dilinde ýaz, gereksiz gysgaltmalardan gaça dur («km», «kg» we ş.m. standart gysgaltmalardan başga) hem-de dyngy belgilerini gerek ýerinde ulan.",
+    "r_comm_part_b2": "Italýan dilinde ýaz we gürle. Habaryň umumy manysy italýan dilinde düşnükli bolup galsa, beýleki dilleriň sözlerini ýa-da aňlatmalaryny, täze dörän sözleri we onlaýn žargonyny — hatda asyl ýazuw görnüşinde hem — arkaýyn ulanyp bilersiň; eger bir söz ýa-da bölek kontekstden düşnüksiz bolup galjak bolsa, gysgaça düşündiriş ýa-da terjime goş. Muňa derek çat gysgaltmalaryndan gaça dur: «cmq» ýa-da «xké» däl-de (hatda «xke» hem däl), dolulygyna «comunque» we «perché» diýip ýaz. «km» we «kg» ýaly standart nyşanlar we gysgaltmalar örän amatlydyr hem-de dyngy belgilerini gerek ýerinde ulan.",
     "r_comm_part_b3": "Bir pikiri ýa-da bir jogaby ýekeje habara jemle: bir zady düzetmeli ýa-da goşmaly bolsaň, eýýäm iberilen habary üýtget. Şeýle-de bolsa, temany ýa-da ýüzlenýän adamyňy üýtgedýän bolsaň, yzygiderli birnäçe habar iberip bilersiň.",
     "r_comm_part_b4": "Söhbetleri bulaşdyrmazlyk üçin möhüm sebäpsiz habarlary pozma.",
     "r_comm_part_title": "Tertipli gatnaşyk",

@@ -31,7 +31,7 @@
     "og_description": "Kopienas, Grupas čati un Mācies un praktizē itāļu valodu: trīs telpas Telegram vidē, lai patiesi iepazītos un satiktos klātienē.",
     "p1": "Iepazīt jaunus cilvēkus ne vienmēr ir viegli. Tu pārcelies uz citu pilsētu darba vai studiju dēļ, atbrauc no citas valsts vai vienkārši vēlies kompāniju pāris sarunām, pastaigai vai vakariņām.",
     "p10": "Kad no sarunas rodas vēlme satikties klātienē, nākamais solis ir Kopiena: tieši tur tiek organizētas tikšanās.",
-    "p11": "Kopienās un Grupas čatos sazinās itāliski. Bet ja tu itāļu valodu vēl tikai mācies? Tam ir izveidota īpaša telpa.",
+    "p11": "Kopienās un Grupas čatos raksta un runā itāliski: citu valodu vārdi der, ja ziņa paliek saprotama, taču izvairies no čata saīsinājumiem, piemēram, „cmq“ un „xké“. Bet ja tu itāļu valodu vēl tikai mācies? Tam ir izveidota īpaša telpa.",
     "p12": "{strong_open}Mācies un praktizē itāļu valodu{strong_close} ir Kopiena tiem, kuri vēlas mācīties vai praktizēt itāļu valodu, un tā ir atvērta arī itāliski runājošajiem, kuri vēlas palīdzēt. Tu vari uzdot jautājumus un trenēt ikdienas sarunas savā tempā. Savukārt tie, kuri jau runā itāliski, var sniegt palīdzīgu roku un pa ceļam iepazīt jaunus cilvēkus.",
     "p13": "Ikvienam, kurš vēlas iepazīt jaunus cilvēkus: itāļiem un ārzemniekiem, Itālijā vai ārzemēs. Tev nav jādzīvo Itālijā, un tu vari būt vairākās telpās vienlaikus – piemēram, vienā vispārīgā Kopienā, vienā vai vairākās reģionālās Kopienās un sākumam arī vienā Grupas čatā.",
     "p14": "Visas Kopienas un Grupas čati ir apkopoti vienā sarakstā Telegram vidē. Izvēlies telpu, kas tev šķiet vistuvākā, un sper pirmo soli.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Vēlies vienkārši nepiespiesti papļāpāt? Apskati 23 publiskos Grupas čatus",
     "switch_to_comm": "Vēlies organizēt tikšanās klātienē? Apskati 24 privātās Kopienas",
     "tab_all": "Visas (47)",
-    "groups_lang_note": "Visās Kopienās un Grupas čatos saziņa notiek itāļu valodā. Ja tu to vēl tikai mācies, sāc ar {learn_link}."
+    "groups_lang_note": "Visās Kopienās un Grupas čatos raksta un runā itāliski: citu valodu vārdi der, ja ziņa paliek saprotama, bet izvairies no čata saīsinājumiem, piemēram, „cmq“ un „xké“. Ja tu to vēl tikai mācies, sāc ar {learn_link}."
   },
   "rules": {
     "common_account_text": "Pievienojies tikai ar savu personīgo Telegram kontu. Uzņēmumu, komerciāli, zīmolu vai vairāku cilvēku kopīgi lietoti konti nav atļauti. Ja to pašu kontu izmanto gan privātajai dzīvei, gan darbam, padari komerciālo saistību netiešu (vārdā, fotoattēlā un profila aprakstā); šaubu gadījumā vispirms uzraksti {contact_link}, lai saņemtu palīdzību.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Publiskas grupas itāļu valodā, kuru ziņojumus var lasīt arī nepievienojoties, veidotas, lai brīvi tērzētu un iepazītos ar jauniem cilvēkiem tiešsaistē.",
     "r_chat_part_b1": "Iepazīstināšana nav obligāta: ja izvēlies nosaukt savu vārdu, izmanto savu oficiālo vai izvēlēto vārdu, nevis saīsinājumus, iesaukas vai pseidonīmus.",
     "r_chat_part_b2": "Lai konts neizskatītos neaktīvs vai automātisks, pēc pievienošanās nosūti vismaz vienu ziņu un neklusē ilgāk par dažām nedēļām.",
-    "r_chat_part_b3": "Raksti itāliski, izvairies no liekiem saīsinājumiem (izņemot standarta, piemēram, „km“, „kg“ u. tml.) un lieto pieturzīmes, kur nepieciešams.",
+    "r_chat_part_b3": "Raksti un runā itāliski. Droši vari izmantot citu valodu vārdus vai izteicienus, jaunvārdus un tiešsaistes žargona terminus — arī to oriģinālajā rakstībā — ja vien ziņa kopumā paliek saprotama itāļu valodā; ja kāds termins vai fragments no konteksta var nebūt skaidrs, pievieno īsu skaidrojumu vai tulkojumu. Savukārt izvairies no čata saīsinājumiem: raksti pilnībā „comunque“ un „perché“, nevis „cmq“ vai „xké“ (pat ne „xke“). Lieliski der standarta simboli un saīsinājumi, piemēram, „km“ un „kg“, un lieto pieturzīmes, kur nepieciešams.",
     "r_chat_part_title": "Brīvprātīga iepazīstināšana un dalība",
     "r_chat_scope_p": "Grupas čati ir domāti vieglai un brīvai pļāpāšanai. Tikšanās klātienē šeit netiek organizētas: kad rodas vēlme satikties dzīvē, izmanto kādu no Kopienām.",
     "r_chat_scope_title": "Tikai sarunas tiešsaistē",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Obligāta iepazīstināšana",
     "r_comm_lead": "Privātas un moderētas grupas itāļu valodā, lai patiesi iepazītos un organizētu tikšanās, aktivitātes, kopbraucienus, mājokli, darbu, lietotas mantas un mācības.",
     "r_comm_part_b1": "Piedalies, ierosini, atbildi un palīdzi pieklājīgi un ar cieņu.",
-    "r_comm_part_b2": "Raksti itāliski, izvairies no liekiem saīsinājumiem (izņemot standarta, piemēram, „km“, „kg“ u. tml.) un lieto pieturzīmes, kur nepieciešams.",
+    "r_comm_part_b2": "Raksti un runā itāliski. Droši vari izmantot citu valodu vārdus vai izteicienus, jaunvārdus un tiešsaistes žargona terminus — arī to oriģinālajā rakstībā — ja vien ziņa kopumā paliek saprotama itāļu valodā; ja kāds termins vai fragments no konteksta var nebūt skaidrs, pievieno īsu skaidrojumu vai tulkojumu. Savukārt izvairies no čata saīsinājumiem: raksti pilnībā „comunque“ un „perché“, nevis „cmq“ vai „xké“ (pat ne „xke“). Lieliski der standarta simboli un saīsinājumi, piemēram, „km“ un „kg“, un lieto pieturzīmes, kur nepieciešams.",
     "r_comm_part_b3": "Apvieno vienu domu vai atbildi vienā ziņā: ja kaut kas jālabo vai jāpievieno, rediģē jau nosūtīto ziņu. Tomēr droši vari sūtīt vairākas ziņas pēc kārtas, ja maini tēmu vai sarunu biedru.",
     "r_comm_part_b4": "Nedzēs ziņas bez svarīga iemesla, lai sarunas nekļūtu juceklīgas.",
     "r_comm_part_title": "Sakārtota dalība",

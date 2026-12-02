@@ -31,7 +31,7 @@
     "og_description": "Al’ummomi, Rukunonin Hira da Koyi da Gwada Italiyanci: wurare uku a kan Telegram don sanin juna da haɗuwa da gaske.",
     "p1": "Sanin sababbin mutane ba koyaushe yake da sauƙi ba. Mutum kan sauya gari saboda aiki ko karatu, ya zo daga wata ƙasa, ko kawai ya ji yana son abokan hira don ɗan taɗi, yawo, ko cin abincin dare tare.",
     "p10": "Idan daga hira aka ji sha’awar haɗuwa a zahiri, mataki na gaba shi ne Al’umma: a can ne ake shirya haɗuwa.",
-    "p11": "A cikin Al’ummomi da Rukunonin Hira ana magana da Italiyanci. Idan har yanzu kana koyon Italiyanci fa? Akwai wani wuri da aka tanada musamman don haka.",
+    "p11": "A cikin Al’ummomi da Rukunonin Hira ana rubutu da magana da Italiyanci: kalmomin wasu harsuna suna da kyau matukar saƙon yana fita da ma’ana, amma a guji gajarta kalmomin hira kamar “cmq” da “xké”. Idan har yanzu kana koyon Italiyanci fa? Akwai wani wuri da aka tanada musamman don haka.",
     "p12": "{strong_open}Koyi da Gwada Italiyanci{strong_close} ita ce Al’umma ga masu son koyo ko gwada Italiyanci, wadda ke buɗe kuma ga masu jin Italiyanci da suke son taimakawa. Za ka iya yin tambayoyi da yin gwajin hirar yau da kullum, daidai da saurinka. Su kuma waɗanda suka riga suka iya Italiyanci za su iya taimakawa, tare da sanin sababbin mutane a hanyar.",
     "p13": "Domin duk wanda yake son sanin sababbin mutane: ’yan Italiya da baƙi, a Italiya ko a ƙasashen waje. Ba dole ba ne ka zama mazaunin Italiya, kuma za ka iya shiga wurare da yawa a lokaci guda, misali Al’umma ta gamayya, Al’umma ta yanki ɗaya ko fiye da Rukunin Hira don farawa.",
     "p14": "An tattara dukkan Al’ummomi da Rukunonin Hira a cikin jeri guda a kan Telegram. Zaɓi wurin da ya fi dacewa da kai sannan ka ɗauki matakin farko.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Kana son yin hira kawai ba tare da wata wahala ba? Binciki Rukunonin Hira 23 na jama’a",
     "switch_to_comm": "Kana son shirya haɗuwa ta zahiri? Binciki Al’ummomi 24 na sirri",
     "tab_all": "Duka (47)",
-    "groups_lang_note": "A cikin dukkan Al’ummomi da Rukunonin Hira ana magana da Italiyanci. Idan har yanzu kana koyon yaren, fara daga {learn_link}."
+    "groups_lang_note": "A cikin dukkan Al’ummomi da Rukunonin Hira ana rubutu da magana da Italiyanci: kalmomin wasu harsuna suna da kyau matukar saƙon yana fita da ma’ana, amma ka guji gajarta kalmomin hira kamar “cmq” da “xké”. Idan har yanzu kana koyon yaren, fara daga {learn_link}."
   },
   "rules": {
     "common_account_text": "Shiga da asusun Telegram ɗinka na kanka kawai. Ba a yarda da asusun kamfani, na kasuwanci, na tambari ko wanda mutane da yawa ke amfani da shi tare ba. Idan kana amfani da asusu ɗaya don rayuwarka ta yau da kullum da kuma aiki, kada ka nuna alamar kasuwanci kai tsaye (a suna, hoto ko bayanin kanka); idan kana da shakku, fara rubutawa {contact_link} don samun tallafi.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Rukunoni na jama’a cikin harshen Italiyanci, waɗanda za a iya karanta saƙonninsu ko ba tare da shiga ba, da aka tsara don yin hira cikin ’yanci da sanin sababbin mutane a yanar gizo.",
     "r_chat_part_b1": "Gabatar da kai na zaɓi ne: idan ka zaɓi faɗar sunanka, yi amfani da sunanka na asali ko wanda ka zaɓa don kanka, ba gajarta suna, laƙabi ko sunan karya ba.",
     "r_chat_part_b2": "Domin kada ka yi kama da asusun da ba ya aiki ko na atomatik, tura a ƙalla saƙo ɗaya da zarar ka shiga kuma kada ka yi shiru fiye da ’yan makonni.",
-    "r_chat_part_b3": "Yi rubutu da Italiyanci, guji gajarta kalmomi ba dole ba (banda na al’ada kamar “km”, “kg”, da sauransu) kuma yi amfani da alamomin rubutu inda ya dace.",
+    "r_chat_part_b3": "Yi rubutu da magana da Italiyanci. Kana iya amfani da kalmomi ko jimloli na wasu harsuna, sababbin kalmomi da kalmomin shafukan sada zumunta — ko da a rubutunsu na asali — matukar saƙon gaba ɗaya yana fita a fahimce cikin Italiyanci; idan wata kalma ko wani sashe na iya zama da wuyar fahimta daga cikin jumlar, ƙara taƙaitaccen bayani ko fassara. A maimakon haka, ka guji gajarta kalmomin hira: rubuta “comunque” da “perché” gaba ɗaya, ba “cmq” ko “xké” ba (ko ma “xke”). Alamomi da gajerun kalmomi na al’ada kamar “km” da “kg” suna da kyau sosai, kuma ka yi amfani da alamomin rubutu inda ya dace.",
     "r_chat_part_title": "Gabatar da kai na zaɓi da shiga hira",
     "r_chat_scope_p": "Rukunonin Hira na yin hira ne cikin nishaɗi. Ba a shirya haɗuwa a zahiri a ciki: idan sha’awar haɗuwa ta taso, yi amfani da ɗaya daga cikin Al’ummomi.",
     "r_chat_scope_title": "Hira a yanar gizo kawai",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Gabatar da kai wajibi ne",
     "r_comm_lead": "Rukunoni na sirri da ake kula da su cikin harshen Italiyanci, don sanin juna da gaske da kuma shirya haɗuwa, ayyuka, raba tafiya, masauki, aiki, kasuwar kayan amfani da karatu.",
     "r_comm_part_b1": "Shiga, kawo shawara, amsa kuma ka taimaka da girmamawa da ladabi.",
-    "r_comm_part_b2": "Yi rubutu da Italiyanci, guji gajarta kalmomi ba dole ba (banda na al’ada kamar “km”, “kg”, da sauransu) kuma yi amfani da alamomin rubutu inda ya dace.",
+    "r_comm_part_b2": "Yi rubutu da magana da Italiyanci. Kana iya amfani da kalmomi ko jimloli na wasu harsuna, sababbin kalmomi da kalmomin shafukan sada zumunta — ko da a rubutunsu na asali — matukar saƙon gaba ɗaya yana fita a fahimce cikin Italiyanci; idan wata kalma ko wani sashe na iya zama da wuyar fahimta daga cikin jumlar, ƙara taƙaitaccen bayani ko fassara. A maimakon haka, ka guji gajarta kalmomin hira: rubuta “comunque” da “perché” gaba ɗaya, ba “cmq” ko “xké” ba (ko ma “xke”). Alamomi da gajerun kalmomi na al’ada kamar “km” da “kg” suna da kyau sosai, kuma ka yi amfani da alamomin rubutu inda ya dace.",
     "r_comm_part_b3": "Haɗa ra’ayi ɗaya ko amsa ɗaya a cikin saƙo guda: idan kana son gyara ko ƙara wani abu, gyara saƙon da ka riga ka tura. Kana iya tura saƙonni da yawa a jere idan ka canza batu ko wanda kake magana da shi.",
     "r_comm_part_b4": "Kada ka goge saƙonni ba tare da wani muhimmin dalili ba, domin kada tattaunawa ta hargitse.",
     "r_comm_part_title": "Shiga cikin tattaunawa cikin tsari",

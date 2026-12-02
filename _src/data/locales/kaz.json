@@ -31,7 +31,7 @@
     "og_description": "Qauymdastyqtar, Toptyq chattar jäne İtalyan tilin üiren jäne jattyq: tanysyp, şynymen kezdesuge arnalğan Telegram-dağy üş keñistik.",
     "p1": "Jaña adamdarmen tanysu ärdaiym oñai bola bermeidi. Jūmys ne oqu üşin basqa qalağa köşesiñ, özge elden kelesiñ nemese jai ğana birge äñgimelesuge, seruen qūruğa ne keşki as işuge serik izdeisiñ.",
     "p10": "Äñgimeden keiin şynymen kezdeskiñ kelse, kelesi qadam — Qauymdastyq: kezdesuler däl sonda ūiymdastyrylady.",
-    "p11": "Qauymdastyqtar men Toptyq chattarda italyan tilinde söilesedi. Al italyan tilin endi ğana üirenip jürseñ şe? Oğan arnaiy jasalğan keñistik bar.",
+    "p11": "Qauymdastyqtar men Toptyq chattarda italyan tilinde jazylady jäne söilesedi: habarlama tüsinikti bolyp qalsa, basqa tilderdegi sözderdi de qoldanuğa bolady, tek «cmq» jäne «xké» siyaqty chat qysqartularynan aulaq bolu kerek. Al italyan tilin endi ğana üirenip jürseñ şe? Oğan arnaiy jasalğan keñistik bar.",
     "p12": "{strong_open}İtalyan tilin üiren jäne jattyq{strong_close} — italyan tilin üirengisi nemese täjiribeden ötkizgisi keletinderge arnalğan Qauymdastyq, sondai-aq italyanşa söileitin jäne kömekteskisi keletinderge de aşyq. Öz qarqynyñmen sūraqtar qoiyp, kündelikti äñgimelesudi jattyqtyra alasyñ. Al italyan tilin būrynnan biletinder qol ūşyn berip, jolda jaña dostar taba alady.",
     "p13": "Jaña adamdarmen tanysqysy keletin ärkimge: İtaliyada nemese şetelde tūratyn italiyalyqtar men şeteldikterge. İtaliyada tūru mindetti emes, bir uaqytta birneşe keñistikke qosyluyña bolady — mysaly, bir jalpy Qauymdastyqqa, bir nemese birneşe aimaqtyq Qauymdastyqqa jäne bastau üşin bir Toptyq chatqa.",
     "p14": "Barlyq Qauymdastyqtar men Toptyq chattar Telegram-dağy bir tizimde jinaqtalğan. Öziñe eñ jaqyn keñistikti tañda da, alğaşqy qadam jasa.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Eş mindettemesiz tek äŋgimeleskiŋiz kele me? 23 aşyq Toptyq chatty qaraŋyz",
     "switch_to_comm": "Jüzbe-jüz kezdesuler ūiymdastyrğyŋyz kele me? 24 jabyq Qauymdastyqty qaraŋyz",
     "tab_all": "Barlyğy (47)",
-    "groups_lang_note": "Barlyq Qauymdastyqtar men Toptyq chattarda italyan tilinde söilesedi. Eger ony äli üirenip jürseñiz, {learn_link} arqyly bastañyz."
+    "groups_lang_note": "Barlyq Qauymdastyqtar men Toptyq chattarda italyan tilinde jazylady jäne söilesedi: habarlama tüsinikti bolyp qalsa, basqa tilderdegi sözderdi de qoldanuğa bolady, biraq «cmq» jäne «xké» siyaqty chat qysqartularynan aulaq bolyñyz. Eger ony äli üirenip jürseñiz, {learn_link} arqyly bastañyz."
   },
   "rules": {
     "common_account_text": "Tek öz jeke Telegram akkauntyñmen kir. Kompaniyalardyñ, kommertsiyalyq qyzmetterdiñ, brendterdiñ nemese birneşe adam ortaq qoldanatyn akkaunttarğa rūqsat etilmeidi. Eger bir akkauntty jeke ömirde de, jūmysta da qoldansañ, kommertsiyalyq siltemeni (atyñda, suretiñde jäne bioda) tikelei körsetpe; kümäniñ bolsa, qoldau alu üşin aldymen {contact_link} arqyly jaz.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Habarlamalaryn qosylmai-aq oquğa bolatyn, erkin äñgimelesuge jäne onlain jaña tanystar tabuğa arnalğan italyan tilindegi aşyq toptar.",
     "r_chat_part_b1": "Tanystyru mindetti emes: eger atyñdy aitudy şeşseñ, qysqartular, laqap attar nemese bürkenşik attardy emes, resmi nemese tañdağan esimiñdi qoldan.",
     "r_chat_part_b2": "Belsendi emes nemese avtomatty akkaunt bolyp körinbeu üşin kirgen kezde keminde bir habarlama jiber jäne birneşe aptadan artyq ünsiz qalma.",
-    "r_chat_part_b3": "İtalyan tilinde jaz, qajetsiz qysqartulardan aulaq bol («km», «kg» siyaqty standarttylarynan basqa) jäne qajet jerde tynys belgilerin qoldan.",
+    "r_chat_part_b3": "İtalyan tilinde jaz jäne söile. Basqa tilderdegi sözder men tirkesterdi, neologizmderdi jäne onlain-jargon terminderin — tipti tüpnūsqa jazyluynda da — erkin qoldana alasyñ, tek habarlama tūtas alğanda italyan tilinde tüsinikti bolyp qalsyn; eger qandai da bir termin nemese üzik kontekstten tüsiniksiz bolu qaupi bolsa, qysqaşa tüsindirme nemese audarma qos. Onyñ ornyna chat qysqartularynan aulaq bol: «comunque» jäne «perché» sözderin tolyq jaz, «cmq» nemese «xké» (tipti «xke» de) emes. «km» jäne «kg» siyaqty standart belgiler men qysqartular äbden jaramdy, jäne qajet jerde tynys belgilerin qoldan.",
     "r_chat_part_title": "Erkin tanystyru jäne qatysu",
     "r_chat_scope_p": "Toptyq chattar jeñil äñgime-düken qūruğa arnalğan. Mūnda tiri kezdesuler ūiymdastyrylmaidy: jüzdeskiñ kelse, Qauymdastyqty qoldan.",
     "r_chat_scope_title": "Tek onlain äñgime",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Mindetti tanystyru",
     "r_comm_lead": "Bir-birimen jaqyn tanysu jäne kezdesuler, is-şaralar, birlesken saparlar, turğyn üi, jumys, qoldanylğan zattar bazary men oqudy uiymdastyru üşin arnalğan italyan tilindegi jabyq äri moderatsiyalanatyn toptar.",
     "r_comm_part_b1": "Qūrmetpen jäne mädenietti türde qatys, ūsynys jasa, jauap ber jäne kömektes.",
-    "r_comm_part_b2": "İtalyan tilinde jaz, qajetsiz qysqartulardan aulaq bol («km», «kg» siyaqty standarttylarynan basqa) jäne qajet jerde tynys belgilerin qoldan.",
+    "r_comm_part_b2": "İtalyan tilinde jaz jäne söile. Basqa tilderdegi sözder men tirkesterdi, neologizmderdi jäne onlain-jargon terminderin — tipti tüpnūsqa jazyluynda da — erkin qoldana alasyñ, tek habarlama tūtas alğanda italyan tilinde tüsinikti bolyp qalsyn; eger qandai da bir termin nemese üzik kontekstten tüsiniksiz bolu qaupi bolsa, qysqaşa tüsindirme nemese audarma qos. Onyñ ornyna chat qysqartularynan aulaq bol: «comunque» jäne «perché» sözderin tolyq jaz, «cmq» nemese «xké» (tipti «xke» de) emes. «km» jäne «kg» siyaqty standart belgiler men qysqartular äbden jaramdy, jäne qajet jerde tynys belgilerin qoldan.",
     "r_comm_part_b3": "Bir oidy nemese bir jauapty bir habarlamağa jinaqta: birdeñe tüzetu nemese qosu kerek bolsa, jiberilgen habarlamany öñde. Taqyrypty nemese adresatty auystyrsañ, qatarynan birneşe habarlama jibere alasyñ.",
     "r_comm_part_b4": "Äñgimelerdi şatastyrmau üşin mañyzdy sebep bolmasa habarlamalardy öşirme.",
     "r_comm_part_title": "Tärtipti qatysu",

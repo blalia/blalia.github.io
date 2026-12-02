@@ -31,7 +31,7 @@
     "og_description": "Közösségek, Csoportos csevegések és Tanulj és gyakorolj olaszul: három tér a Telegramon, hogy valóban megismerjétek egymást és találkozzatok.",
     "p1": "Új embereket megismerni nem mindig könnyű. Új városba költözöl munka vagy tanulás miatt, másik országból érkezel, vagy egyszerűen csak társaságra vágysz egy jó beszélgetéshez, egy sétához vagy egy vacsorához.",
     "p10": "Ha egy jó beszélgetésből kedvet kaptok ahhoz, hogy élőben is találkozzatok, a következő lépés egy Közösség: ott szerveződnek a találkozók.",
-    "p11": "A Közösségekben és a Csoportos csevegésekben olaszul folyik a beszélgetés. És ha még csak most tanulsz olaszul? Erre is van egy külön kialakított tér.",
+    "p11": "A Közösségekben és a Csoportos csevegésekben olaszul írunk és beszélünk: más nyelvekből származó kifejezések is beleférnek, ha az üzenet érthető marad, kerülve az olyan chat-rövidítéseket, mint a „cmq” és az „xké”. És ha még csak most tanulsz olaszul? Erre is van egy külön kialakított tér.",
     "p12": "A {strong_open}Tanulj és gyakorolj olaszul{strong_close} az a Közösség, amely azoknak szól, akik olaszul szeretnének tanulni vagy gyakorolni — és nyitott azok előtt is, akik már beszélnek olaszul és szívesen segítenek. Kérdezhetsz és gyakorolhatod a mindennapi társalgást, a saját tempódban. Akik pedig már beszélnek olaszul, segítő kezet nyújthatnak, miközben új ismeretségeket kötnek.",
     "p13": "Mindenkinek, akinek kedve van új embereket megismerni: olaszoknak és külföldieknek, Olaszországban vagy külföldön. Nem kell Olaszországban élned, és egyszerre több térnek is tagja lehetsz — például egy általános Közösségnek, egy vagy több regionális Közösségnek, és kezdésnek egy Csoportos csevegésnek.",
     "p14": "Az összes Közösséget és Csoportos csevegést egyetlen jegyzékben találod meg a Telegramon. Válaszd ki azt a teret, amelyik a leginkább illik hozzád, és tedd meg az első lépést.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Inkább csak kötetlenül beszélgetnél? Fedezd fel a 23 nyilvános Csoportos csevegést",
     "switch_to_comm": "Szeretnél élő találkozókat szervezni? Fedezd fel a 24 privát Közösséget",
     "tab_all": "Összes (47)",
-    "groups_lang_note": "Minden Közösségben és Csoportos csevegésben olaszul beszélünk. Ha még csak tanulod a nyelvet, kezdj itt: {learn_link}."
+    "groups_lang_note": "Minden Közösségben és Csoportos csevegésben olaszul írunk és beszélünk: más nyelvekből származó kifejezések is beleférnek, ha az üzenet érthető marad, de kerüld az olyan chat-rövidítéseket, mint a „cmq” és az „xké”. Ha még csak tanulod a nyelvet, kezdj itt: {learn_link}."
   },
   "rules": {
     "common_account_text": "Kizárólag a saját személyes Telegram-fiókoddal csatlakozz. Céges, üzleti, márka- vagy több ember által megosztott fiókok nem engedélyezettek. Ha ugyanazt a fiókot használod magánéletben és munkához is, ügyelj arra, hogy a kereskedelmi jelleg ne legyen közvetlen (a nevedben, a fotódon és a bemutatkozásodban); ha bizonytalan vagy, írj előbb ide: {contact_link}, szívesen segítünk.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Nyilvános olasz nyelvű csoportok, amelyek üzenetei csatlakozás nélkül is olvashatók, kötetlen beszélgetésre és új online ismeretségek kötésére.",
     "r_chat_part_b1": "A bemutatkozás nem kötelező: ha úgy döntesz, megadod a neved, a hivatalos vagy választott keresztnevedet használd, ne rövidítéseket, beceneveket vagy álneveket.",
     "r_chat_part_b2": "Hogy a fiókod ne tűnjön inaktívnak vagy automatizáltnak, belépéskor küldj legalább egy üzenetet, és ne maradj csendben néhány hétnél tovább.",
-    "r_chat_part_b3": "Írj olaszul, kerüld a felesleges rövidítéseket (kivéve az olyan megszokottakat, mint a „km”, „kg” stb.), és használj írásjeleket, ahol szükséges.",
+    "r_chat_part_b3": "Írj és beszélj olaszul. Nyugodtan használhatsz más nyelvekből átvett szavakat vagy kifejezéseket, neologizmusokat és online szlenget — akár az eredeti írásmódjukkal is —, amíg az üzenet egésze olaszul érthető marad; ha egy kifejezés vagy részlet a szövegkörnyezetből nem biztos, hogy érthető, fűzz hozzá egy rövid magyarázatot vagy fordítást. Kerüld viszont a chat-rövidítéseket: írd ki teljesen a „comunque” és a „perché” szavakat, ne írj „cmq”-t vagy „xké”-t („xke”-t sem). A megszokott jelek és rövidítések, mint a „km” és a „kg”, teljesen rendben vannak, és használj írásjeleket, ahol szükséges.",
     "r_chat_part_title": "Nem kötelező bemutatkozás és részvétel",
     "r_chat_scope_p": "A Csoportos csevegések könnyed beszélgetésre szolgálnak. Élő találkozókat itt nem szervezünk: ha kedvet kaptok a találkozáshoz, használjatok egy Közösséget.",
     "r_chat_scope_title": "Csak online beszélgetés",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Kötelező bemutatkozás",
     "r_comm_lead": "Zárt és moderált olasz nyelvű csoportok valódi ismerkedéshez, valamint találkozók, programok, telekocsi, lakhatás, munka, használt holmik és tanulás szervezéséhez.",
     "r_comm_part_b1": "Vegyél részt, tegyél javaslatokat, válaszolj és segíts tisztelettel és kulturáltan.",
-    "r_comm_part_b2": "Írj olaszul, kerüld a felesleges rövidítéseket (kivéve az olyan megszokottakat, mint a „km”, „kg” stb.), és használj írásjeleket, ahol szükséges.",
+    "r_comm_part_b2": "Írj és beszélj olaszul. Nyugodtan használhatsz más nyelvekből átvett szavakat vagy kifejezéseket, neologizmusokat és online szlenget — akár az eredeti írásmódjukkal is —, amíg az üzenet egésze olaszul érthető marad; ha egy kifejezés vagy részlet a szövegkörnyezetből nem biztos, hogy érthető, fűzz hozzá egy rövid magyarázatot vagy fordítást. Kerüld viszont a chat-rövidítéseket: írd ki teljesen a „comunque” és a „perché” szavakat, ne írj „cmq”-t vagy „xké”-t („xke”-t sem). A megszokott jelek és rövidítések, mint a „km” és a „kg”, teljesen rendben vannak, és használj írásjeleket, ahol szükséges.",
     "r_comm_part_b3": "Foglald egyetlen üzenetbe ugyanazt a gondolatot vagy választ: ha valamit javítanál vagy hozzátennél, szerkeszd a már elküldött üzenetet. Természetesen küldhetsz több üzenetet egymás után, ha témát vagy címzettet váltasz.",
     "r_comm_part_b4": "Ne törölj üzeneteket nyomós ok nélkül, hogy a beszélgetések átláthatók maradjanak.",
     "r_comm_part_title": "Rendezett részvétel",

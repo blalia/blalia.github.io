@@ -31,7 +31,7 @@
     "og_description": "Comunidades, Chats de Grupo e Aprende e pratica italiano: três espaços no Telegram para se conhecerem e se encontrarem a sério.",
     "p1": "Conhecer pessoas novas nem sempre é fácil. Muda-se de cidade por trabalho ou estudos, chega-se de outro país ou simplesmente apetece companhia para dois dedos de conversa, um passeio ou um jantar.",
     "p10": "Quando de uma conversa nasce a vontade de se verem pessoalmente, o passo seguinte é uma Comunidade: é lá que se organizam os encontros.",
-    "p11": "Nas Comunidades e nos Chats de Grupo fala-se italiano. E se ainda estás a aprender italiano? Há um espaço pensado de propósito para isso.",
+    "p11": "Nas Comunidades e nos Chats de Grupo escreve-se e fala-se em italiano: termos de outras línguas são bem-vindos se a mensagem continuar compreensível, evitando abreviaturas de chat como «cmq» e «xké». E se ainda estás a aprender italiano? Há um espaço pensado de propósito para isso.",
     "p12": "{strong_open}Aprende e pratica italiano{strong_close} é a Comunidade para quem quer aprender ou praticar italiano, aberta também a quem fala italiano e quer ajudar. Podes tirar dúvidas e treinar a conversa do dia a dia, ao teu ritmo. E quem já fala italiano pode dar uma ajuda, conhecendo pessoas novas pelo caminho.",
     "p13": "Para qualquer pessoa que tenha vontade de conhecer gente nova: italianas e estrangeiras, em Itália ou no estrangeiro. Não precisas de viver em Itália e podes fazer parte de vários espaços ao mesmo tempo, por exemplo uma Comunidade generalista, uma ou mais Comunidades regionais e um Chat de Grupo para começar.",
     "p14": "Todas as Comunidades e todos os Chats de Grupo estão reunidos num único índice no Telegram. Escolhe o espaço que mais combina contigo e dá o primeiro passo.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Preferes apenas conversar sem compromisso? Explora os 23 Chats de Grupo públicos",
     "switch_to_comm": "Queres organizar encontros presenciais? Explora as 24 Comunidades privadas",
     "tab_all": "Todos (47)",
-    "groups_lang_note": "Em todas as Comunidades e Chats de Grupo fala-se em italiano. Se ainda o estás a aprender, começa por {learn_link}."
+    "groups_lang_note": "Em todas as Comunidades e Chats de Grupo escreve-se e fala-se em italiano: termos de outras línguas são bem-vindos se a mensagem continuar compreensível, mas evita abreviaturas de chat como «cmq» e «xké». Se ainda o estás a aprender, começa por {learn_link}."
   },
   "rules": {
     "common_account_text": "Entra exclusivamente com a tua conta pessoal do Telegram. Não são permitidas contas de empresas, negócios, marcas nem partilhadas por várias pessoas. Se usas a mesma conta na vida privada e no trabalho, mantém indireta qualquer referência comercial (no nome, na foto e na bio); em caso de dúvida, escreve primeiro para {contact_link} para receberes apoio.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Grupos públicos em língua italiana, cujas mensagens podem ser lidas mesmo sem entrar, pensados para conversar à vontade e conhecer novas pessoas online.",
     "r_chat_part_b1": "A apresentação é opcional: se optares por dizer o teu nome, usa o teu nome próprio legal ou escolhido, não abreviaturas, alcunhas nem pseudónimos.",
     "r_chat_part_b2": "Para não pareceres uma conta inativa ou automática, envia pelo menos uma mensagem ao entrar e não fiques em silêncio por mais de algumas semanas.",
-    "r_chat_part_b3": "Escreve em italiano, evita abreviaturas desnecessárias (exceto as habituais como «km», «kg», etc.) e usa pontuação quando for preciso.",
+    "r_chat_part_b3": "Escreve e fala em italiano. Podes usar à vontade palavras ou expressões de outras línguas, neologismos e termos da gíria online — mesmo na sua grafia original — desde que a mensagem no seu conjunto continue compreensível em italiano; se um termo ou uma passagem correr o risco de não se perceber pelo contexto, acrescenta uma breve explicação ou tradução. Evita, por outro lado, as abreviaturas de chat: escreve por extenso «comunque» e «perché», não «cmq» nem «xké» (nem sequer «xke»). Os símbolos e abreviaturas padrão, como «km» e «kg», estão ótimos, e usa pontuação quando for preciso.",
     "r_chat_part_title": "Apresentação opcional e participação",
     "r_chat_scope_p": "Os Chats de Grupo servem para conversar descontraidamente. Não se organizam encontros presenciais: quando surgir vontade de se encontrarem, usa uma Comunidade.",
     "r_chat_scope_title": "Apenas conversas online",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Apresentação obrigatória",
     "r_comm_lead": "Grupos privados e moderados em língua italiana para se conhecerem a sério e organizarem encontros, atividades, boleias, alojamento, trabalho, artigos em segunda mão e estudos.",
     "r_comm_part_b1": "Participa, propõe, responde e ajuda com respeito e civismo.",
-    "r_comm_part_b2": "Escreve em italiano, evita abreviaturas desnecessárias (exceto as habituais como «km», «kg», etc.) e usa pontuação quando for preciso.",
+    "r_comm_part_b2": "Escreve e fala em italiano. Podes usar à vontade palavras ou expressões de outras línguas, neologismos e termos da gíria online — mesmo na sua grafia original — desde que a mensagem no seu conjunto continue compreensível em italiano; se um termo ou uma passagem correr o risco de não se perceber pelo contexto, acrescenta uma breve explicação ou tradução. Evita, por outro lado, as abreviaturas de chat: escreve por extenso «comunque» e «perché», não «cmq» nem «xké» (nem sequer «xke»). Os símbolos e abreviaturas padrão, como «km» e «kg», estão ótimos, e usa pontuação quando for preciso.",
     "r_comm_part_b3": "Reúne a mesma ideia ou resposta numa só mensagem: se precisares de corrigir ou acrescentar algo, edita a mensagem já enviada. Podes, claro, enviar várias mensagens seguidas se mudares de assunto ou de destinatário.",
     "r_comm_part_b4": "Não apagues mensagens sem um motivo importante, para não desorganizar as conversas.",
     "r_comm_part_title": "Participação organizada",

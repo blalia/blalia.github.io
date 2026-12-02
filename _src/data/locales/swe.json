@@ -31,7 +31,7 @@
     "og_description": "Gemenskaper, Gruppchattar och Lär dig och öva italienska: tre rum på Telegram för att lära känna varandra och träffas på riktigt.",
     "p1": "Att lära känna nya människor är inte alltid så lätt. Man flyttar till en ny stad för jobb eller studier, kommer från ett annat land, eller känner helt enkelt för lite sällskap – för en pratstund, en promenad eller en middag.",
     "p10": "När en pratstund väcker lusten att ses är nästa steg en Gemenskap – det är där träffarna ordnas.",
-    "p11": "I Gemenskaperna och Gruppchattarna pratar man italienska. Men om du fortfarande håller på att lära dig språket? Då finns det en plats skapad just för det.",
+    "p11": "I Gemenskaperna och Gruppchattarna skriver och pratar man på italienska: ord från andra språk går bra så länge meddelandet förblir begripligt, men undvik chattförkortningar som ”cmq” och ”xké”. Och om du fortfarande håller på att lära dig italienska? Då finns det en plats skapad just för det.",
     "p12": "{strong_open}Lär dig och öva italienska{strong_close} är Gemenskapen för dig som vill lära dig eller öva på italienska, och den är också öppen för dig som redan kan italienska och vill hjälpa till. Du kan ställa frågor och träna på vardagliga samtal i din egen takt. Och du som redan pratar italienska kan sträcka ut en hand – och lära känna nya människor på vägen.",
     "p13": "För alla som har lust att lära känna nya människor – italienare och utlänningar, i Italien eller utomlands. Du behöver inte bo i Italien, och du kan vara med i flera grupper samtidigt, till exempel en allmän Gemenskap, en eller flera regionala Gemenskaper och en Gruppchatt för att komma igång.",
     "p14": "Alla Gemenskaper och Gruppchattar finns samlade i ett enda register på Telegram. Välj den plats som passar dig bäst och ta det första steget.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Föredrar du att bara småprata kravlöst? Utforska de 23 offentliga Gruppchattarna",
     "switch_to_comm": "Vill du ordna träffar i verkligheten? Utforska de 24 privata Gemenskaperna",
     "tab_all": "Alla (47)",
-    "groups_lang_note": "I alla Gemenskaper och Gruppchattar talas italienska. Om du fortfarande håller på att lära dig, börja med {learn_link}."
+    "groups_lang_note": "I alla Gemenskaper och Gruppchattar skriver och pratar man på italienska: ord från andra språk går bra så länge meddelandet förblir begripligt, men undvik chattförkortningar som ”cmq” och ”xké”. Om du fortfarande håller på att lära dig, börja med {learn_link}."
   },
   "rules": {
     "common_account_text": "Gå bara med via ditt personliga Telegram-konto. Företagskonton, kommersiella konton, varumärkeskonton eller konton som delas mellan flera personer är inte tillåtna. Om du använder samma konto både privat och i jobbet, se till att den kommersiella kopplingen inte är direkt (i namn, profilbild och bio). Är du osäker? Skriv gärna till {contact_link} först så hjälper vi dig.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Offentliga italienskspråkiga grupper vars meddelanden kan läsas även utan att gå med, tänkta för fritt småprat och nya bekantskaper online.",
     "r_chat_part_b1": "Presentationen är valfri: om du väljer att uppge ditt namn, använd ditt folkbokförda eller valda namn — inte förkortningar, smeknamn eller pseudonymer.",
     "r_chat_part_b2": "För att inte verka som ett inaktivt eller automatiserat konto, skicka minst ett meddelande när du går med och var inte tyst längre än några veckor.",
-    "r_chat_part_b3": "Skriv på italienska, undvik onödiga förkortningar (förutom vanliga som ”km”, ”kg” osv.) och använd skiljetecken där det behövs.",
+    "r_chat_part_b3": "Skriv och prata på italienska. Du får gärna använda ord eller uttryck från andra språk, nyord och nätslang – även med sin ursprungliga stavning – så länge meddelandet som helhet går att förstå på italienska; om ett ord eller en del riskerar att inte framgå av sammanhanget, lägg till en kort förklaring eller översättning. Undvik däremot chattförkortningar: skriv ut ”comunque” och ”perché”, inte ”cmq” eller ”xké” (inte heller ”xke”). Vanliga symboler och standardförkortningar, som ”km” och ”kg”, går alldeles utmärkt, och använd skiljetecken där det behövs.",
     "r_chat_part_title": "Valfri presentation och deltagande",
     "r_chat_scope_p": "Gruppchattar är till för lättsamma samtal. Här ordnas inga träffar i verkligheten: när ni vill ses på riktigt, använd en Gemenskap.",
     "r_chat_scope_title": "Bara onlinechatt",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Obligatorisk presentation",
     "r_comm_lead": "Privata och modererade italienskspråkiga grupper för att lära känna varandra på riktigt och ordna träffar, aktiviteter, samåkning, boende, arbete, begagnade saker och studier.",
     "r_comm_part_b1": "Delta, föreslå, svara och hjälp till med respekt och god ton.",
-    "r_comm_part_b2": "Skriv på italienska, undvik onödiga förkortningar (förutom vanliga som ”km”, ”kg” osv.) och använd skiljetecken där det behövs.",
+    "r_comm_part_b2": "Skriv och prata på italienska. Du får gärna använda ord eller uttryck från andra språk, nyord och nätslang – även med sin ursprungliga stavning – så länge meddelandet som helhet går att förstå på italienska; om ett ord eller en del riskerar att inte framgå av sammanhanget, lägg till en kort förklaring eller översättning. Undvik däremot chattförkortningar: skriv ut ”comunque” och ”perché”, inte ”cmq” eller ”xké” (inte heller ”xke”). Vanliga symboler och standardförkortningar, som ”km” och ”kg”, går alldeles utmärkt, och använd skiljetecken där det behövs.",
     "r_comm_part_b3": "Samla en och samma tanke eller ett och samma svar i ett enda meddelande: behöver du rätta eller lägga till något, redigera meddelandet du redan skickat. Du kan däremot skicka flera meddelanden i rad om du byter ämne eller vänder dig till någon annan.",
     "r_comm_part_b4": "Radera inte meddelanden utan en viktig anledning, så att samtalen inte blir röriga.",
     "r_comm_part_title": "Ordningsamt deltagande",

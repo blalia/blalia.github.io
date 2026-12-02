@@ -31,7 +31,7 @@
     "og_description": "Komunity, Skupinové chaty a Uč sa a precvičuj taliančinu: tri priestory na Telegrame, kde sa ľudia naozaj spoznajú a stretnú.",
     "p1": "Spoznať nových ľudí nebýva vždy jednoduché. Človek sa presťahuje do nového mesta za prácou alebo štúdiom, príde z inej krajiny, alebo má jednoducho chuť na spoločnosť – trochu sa porozprávať, ísť na prechádzku či na večeru.",
     "p10": "Keď z rozhovoru vznikne chuť vidieť sa naživo, ďalším krokom je Komunita: práve tam sa organizujú stretnutia.",
-    "p11": "V Komunitách a Skupinových chatoch sa hovorí po taliansky. A čo ak sa taliančinu ešte len učíš? Je tu priestor vytvorený presne na to.",
+    "p11": "V Komunitách a Skupinových chatoch sa píše a hovorí po taliansky: výrazy z iných jazykov sú v poriadku, ak správa zostane zrozumiteľná, pričom sa vyhýbaj chatovým skratkám ako „cmq“ a „xké“. A čo ak sa taliančinu ešte len učíš? Je tu priestor vytvorený presne na to.",
     "p12": "{strong_open}Uč sa a precvičuj taliančinu{strong_close} je Komunita pre každého, kto sa chce učiť alebo precvičovať taliančinu, otvorená aj pre tých, ktorí po taliansky hovoria a chcú pomôcť. Môžeš sa pýtať a precvičovať si každodennú konverzáciu vlastným tempom. A kto už po taliansky vie, môže podať pomocnú ruku a popri tom spoznať nových ľudí.",
     "p13": "Pre každého, kto má chuť spoznať nových ľudí: pre Talianov aj cudzincov, v Taliansku aj v zahraničí. Nemusíš bývať v Taliansku a môžeš byť súčasťou viacerých priestorov naraz, napríklad jednej všeobecnej Komunity, jednej či viacerých regionálnych Komunít a Skupinového chatu na začiatok.",
     "p14": "Všetky Komunity a Skupinové chaty nájdeš pohromade v jednom prehľade na Telegrame. Vyber si priestor, ktorý je ti najbližší, a urob prvý krok.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Chceš sa len nezáväzne porozprávať? Preskúmaj 23 verejných Skupinových chatov",
     "switch_to_comm": "Chceš organizovať stretnutia naživo? Preskúmaj 24 súkromných Komunít",
     "tab_all": "Všetky (47)",
-    "groups_lang_note": "Vo všetkých Komunitách a Skupinových chatoch sa hovorí po taliansky. Ak sa taliančinu ešte len učíš, začni tu: {learn_link}."
+    "groups_lang_note": "Vo všetkých Komunitách a Skupinových chatoch sa píše a hovorí po taliansky: výrazy z iných jazykov sú v poriadku, ak správa zostane zrozumiteľná, no vyhýbaj sa chatovým skratkám ako „cmq“ a „xké“. Ak sa taliančinu ešte len učíš, začni tu: {learn_link}."
   },
   "rules": {
     "common_account_text": "Vstupuj výhradne so svojím osobným telegramovým účtom. Firemné, komerčné, značkové ani zdieľané účty viacerých osôb nie sú povolené. Ak používaš rovnaký účet v súkromí aj v práci, nezobrazuj obchodnú stránku priamo (v mene, na fotke ani v popise profilu); ak máš pochybnosti, napíš najprv na {contact_link} a radi ti pomôžeme.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Verejné skupiny v taliančine, ktorých správy sa dajú čítať aj bez pripojenia, určené na voľné rozprávanie a nové online známosti.",
     "r_chat_part_b1": "Predstavenie je dobrovoľné: ak sa rozhodneš prezradiť svoje meno, použi svoje úradné alebo zvolené meno, nie skratky, prezývky ani pseudonymy.",
     "r_chat_part_b2": "Aby tvoj účet nepôsobil ako neaktívny alebo automatický, po vstupe pošli aspoň jednu správu a nezostávaj ticho dlhšie než pár týždňov.",
-    "r_chat_part_b3": "Píš po taliansky, vyhýbaj sa zbytočným skratkám (okrem bežných ako „km“, „kg“ a pod.) a používaj interpunkciu tam, kde treba.",
+    "r_chat_part_b3": "Píš a hovor po taliansky. Pokojne môžeš používať slová alebo výrazy z iných jazykov, neologizmy a výrazy z online slangu – aj v ich pôvodnom pravopise –, pokiaľ správa ako celok zostane po taliansky zrozumiteľná; ak by nejaký výraz alebo časť nemuseli byť z kontextu jasné, pridaj krátke vysvetlenie alebo preklad. Vyhýbaj sa však chatovým skratkám: píš celé „comunque“ a „perché“, nie „cmq“ či „xké“ (ani „xke“). Bežné symboly a štandardné skratky ako „km“ a „kg“ sú úplne v poriadku a používaj interpunkciu tam, kde treba.",
     "r_chat_part_title": "Voliteľné predstavenie a účasť",
     "r_chat_scope_p": "Skupinové chaty slúžia na ľahkú a neformálnu konverzáciu. Osobné stretnutia sa tu neorganizujú: keď dostaneš chuť stretnúť sa naživo, využi niektorú z Komunít.",
     "r_chat_scope_title": "Len online pokec",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Povinné predstavenie",
     "r_comm_lead": "Súkromné a moderované skupiny v taliančine na skutočné zoznámenie a organizovanie stretnutí, aktivít, spolujázd, ubytovania, práce, vecí z druhej ruky a štúdia.",
     "r_comm_part_b1": "Zapájaj sa, navrhuj, odpovedaj a pomáhaj slušne a s rešpektom.",
-    "r_comm_part_b2": "Píš po taliansky, vyhýbaj sa zbytočným skratkám (okrem bežných ako „km“, „kg“ a pod.) a používaj interpunkciu tam, kde treba.",
+    "r_comm_part_b2": "Píš a hovor po taliansky. Pokojne môžeš používať slová alebo výrazy z iných jazykov, neologizmy a výrazy z online slangu – aj v ich pôvodnom pravopise –, pokiaľ správa ako celok zostane po taliansky zrozumiteľná; ak by nejaký výraz alebo časť nemuseli byť z kontextu jasné, pridaj krátke vysvetlenie alebo preklad. Vyhýbaj sa však chatovým skratkám: píš celé „comunque“ a „perché“, nie „cmq“ či „xké“ (ani „xke“). Bežné symboly a štandardné skratky ako „km“ a „kg“ sú úplne v poriadku a používaj interpunkciu tam, kde treba.",
     "r_comm_part_b3": "Jednu myšlienku alebo odpoveď zhrň do jednej správy: ak potrebuješ niečo opraviť alebo doplniť, uprav už odoslanú správu. Pokojne však pošli viac správ za sebou, ak meníš tému alebo adresáta.",
     "r_comm_part_b4": "Nemaž správy bez vážneho dôvodu, aby konverzácie zostali prehľadné.",
     "r_comm_part_title": "Prehľadné zapájanie sa",

@@ -29,7 +29,7 @@
     "p9": "Sono 23: tre generaliste e venti regionali.",
     "p10": "Quando da una chiacchiera nasce la voglia di vedersi, il passo successivo è una Community: è lì che si organizzano gli incontri.",
     "h2_learn_italian": "Impara e pratica l’italiano",
-    "p11": "Nelle Community e nelle Chat di Gruppo si parla italiano. E se l’italiano lo stai ancora imparando? C’è uno spazio pensato apposta.",
+    "p11": "Nelle Community e nelle Chat di Gruppo si scrive e si parla in italiano: termini di altre lingue vanno bene se il messaggio resta comprensibile, evitando abbreviazioni da chat come «cmq» e «xké». E se l’italiano lo stai ancora imparando? C’è uno spazio pensato apposta.",
     "p12": "{strong_open}Impara e pratica l’italiano{strong_close} è la Community per chi vuole imparare o praticare l’italiano, aperta anche a chi parla italiano e vuole aiutare. Puoi fare domande ed esercitarti nella conversazione di tutti i giorni, al tuo ritmo. E chi l’italiano lo parla già può dare una mano, facendo nuove conoscenze lungo la strada.",
     "h2_summary": "In breve",
     "dt_community": "Community",
@@ -98,7 +98,7 @@
     "cta_open_telegram": "Apri su Telegram",
     "switch_to_chat": "Preferisci solo chiacchierare senza impegno? Esplora le 23 Chat di Gruppo pubbliche",
     "switch_to_comm": "Vuoi organizzare incontri dal vivo? Esplora le 24 Community private",
-    "groups_lang_note": "In tutte le Community e Chat di Gruppo si parla in italiano. Se lo stai ancora imparando, parti da {learn_link}."
+    "groups_lang_note": "In tutte le Community e Chat di Gruppo si scrive e si parla in italiano: termini di altre lingue vanno bene se il messaggio resta comprensibile, ma evita abbreviazioni da chat come «cmq» e «xké». Se lo stai ancora imparando, parti da {learn_link}."
   },
   "rules": {
     "nav_home": "Home",
@@ -133,7 +133,7 @@
     "r_comm_profile_b3": "Bio e username: lo username è facoltativo; la bio è libera, senza spam, riferimenti commerciali diretti o contenuti irrispettosi.",
     "r_comm_part_title": "Partecipazione ordinata",
     "r_comm_part_b1": "Partecipa, proponi, rispondi e aiuta con rispetto e civiltà.",
-    "r_comm_part_b2": "Scrivi in italiano, evita abbreviazioni inutili (tranne quelle standard come «km», «kg», ecc.) e usa la punteggiatura dove serve.",
+    "r_comm_part_b2": "Scrivi e parla in italiano. Puoi usare tranquillamente parole o espressioni di altre lingue, neologismi e termini del gergo online — anche nella loro grafia originale — purché il messaggio nel suo insieme resti comprensibile in italiano; se un termine o un passaggio rischia di non capirsi dal contesto, aggiungi una breve spiegazione o traduzione. Evita invece le abbreviazioni da chat: scrivi per esteso «comunque» e «perché», non «cmq» o «xké» (nemmeno «xke»). Vanno benissimo i simboli e le abbreviazioni standard, come «km» e «kg», e usa la punteggiatura dove serve.",
     "r_comm_part_b3": "Raccogli uno stesso pensiero o una stessa risposta in un unico messaggio: se devi correggere o aggiungere qualcosa, modifica il messaggio già inviato. Puoi comunque inviare più messaggi consecutivi se cambi argomento o destinatario.",
     "r_comm_part_b4": "Non eliminare messaggi senza un motivo importante, per non rendere disordinate le conversazioni.",
     "r_chat_h2": "Chat di Gruppo pubbliche",
@@ -143,7 +143,7 @@
     "r_chat_part_title": "Presentazione facoltativa e partecipazione",
     "r_chat_part_b1": "La presentazione è facoltativa: se scegli di dire il tuo nome, usa il tuo nome anagrafico o elettivo, non abbreviazioni, soprannomi o pseudonimi.",
     "r_chat_part_b2": "Per non sembrare un account inattivo o automatico, invia almeno un messaggio al tuo ingresso e non restare in silenzio per più di qualche settimana.",
-    "r_chat_part_b3": "Scrivi in italiano, evita abbreviazioni inutili (tranne quelle standard come «km», «kg», ecc.) e usa la punteggiatura dove serve.",
+    "r_chat_part_b3": "Scrivi e parla in italiano. Puoi usare tranquillamente parole o espressioni di altre lingue, neologismi e termini del gergo online — anche nella loro grafia originale — purché il messaggio nel suo insieme resti comprensibile in italiano; se un termine o un passaggio rischia di non capirsi dal contesto, aggiungi una breve spiegazione o traduzione. Evita invece le abbreviazioni da chat: scrivi per esteso «comunque» e «perché», non «cmq» o «xké» (nemmeno «xke»). Vanno benissimo i simboli e le abbreviazioni standard, come «km» e «kg», e usa la punteggiatura dove serve.",
     "r_learn_h2": "Impara e pratica l’italiano",
     "r_learn_lead": "La Community dedicata a chi vuole imparare o praticare la lingua italiana, aperta anche a chi parla italiano e vuole dare una mano.",
     "r_learn_core_title": "Le 4 regole essenziali",

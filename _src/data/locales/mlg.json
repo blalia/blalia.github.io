@@ -31,7 +31,7 @@
     "og_description": "Fiarahamonina, Resaka an-tarika ary Mianatra sy mampihatra teny italiana: toerana telo ao amin’ny Telegram hifankahalalana sy hihaonana marina.",
     "p1": "Tsy mora foana ny mifankahalala amin’olona vaovao. Mifindra tanàna noho ny asa na fianarana ianao, tonga avy any amin’ny firenena hafa, na te hahita namana fotsiny hiresadresahana, hitsangantsanganana, na hiara-misakafo hariva.",
     "p10": "Rehefa miteraka faniriana hihaona mivantana ny resadresaka, dia ny Fiarahamonina no dingana manaraka: ao no ikarakarana ny fihaonana.",
-    "p11": "Teny italiana no ampiasaina ao amin’ny Fiarahamonina sy ny Resaka an-tarika. Ary ahoana raha mbola mianatra teny italiana ianao? Misy toerana natao manokana ho an’izany.",
+    "p11": "Teny italiana no anoratana sy itenenana ao amin’ny Fiarahamonina sy ny Resaka an-tarika: tsy maninona ny teny avy amin’ny fiteny hafa raha mbola azon’ny olona ny hafatra, fa alaviro ny fanafohezana amin’ny chat toy ny “cmq” sy “xké”. Ary ahoana raha mbola mianatra teny italiana ianao? Misy toerana natao manokana ho an’izany.",
     "p12": "Ny {strong_open}Mianatra sy mampihatra teny italiana{strong_close} dia Fiarahamonina ho an’izay te hianatra na hampihatra ny teny italiana, misokatra ihany koa ho an’izay mahay teny italiana ka te hanampy. Afaka mametraka fanontaniana sy mizatra miresaka andavanandro ianao, araka ny hafainganam-pandehanao. Ary ireo efa mahay teny italiana dia afaka manome tanana sady mahazo namana vaovao eny an-dalana.",
     "p13": "Ho an’izay rehetra te hifankahalala amin’olona vaovao: Italiana sy vahiny, any Italia na any ivelany. Tsy mila mipetraka any Italia ianao, ary afaka miditra amin’ny toerana maromaro miaraka, ohatra Fiarahamonina ankapobeny iray, Fiarahamonina isam-paritra iray na maromaro ary Resaka an-tarika iray hanombohana.",
     "p14": "Natambatra ao amin’ny lisitra tokana ao amin’ny Telegram daholo ny Fiarahamonina sy ny Resaka an-tarika rehetra. Fidio ny toerana mifanaraka aminao indrindra ary ataovy ny dingana voalohany.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Aleonao miresadresaka fotsiny tsy misy adidy ve? Jereo ireo Resaka an-tarika ampahibemaso 23",
     "switch_to_comm": "Te handamina fihaonana mivantana ve ianao? Jereo ireo Fiarahamonina manokana 24",
     "tab_all": "Rehetra (47)",
-    "groups_lang_note": "Ao amin’ny Fiarahamonina sy Resaka an-tarika rehetra dia teny italiana no itenenana. Raha mbola mianatra azy ianao, manomboha ao amin’ny {learn_link}."
+    "groups_lang_note": "Ao amin’ny Fiarahamonina sy Resaka an-tarika rehetra dia teny italiana no anoratana sy itenenana: tsy maninona ny teny avy amin’ny fiteny hafa raha mbola azon’ny olona ny hafatra, fa halaviro ny fanafohezana amin’ny chat toy ny “cmq” sy “xké”. Raha mbola mianatra azy ianao, manomboha ao amin’ny {learn_link}."
   },
   "rules": {
     "common_account_text": "Ny kaonty Telegram manokana anao ihany no ampiasaina hidirana. Tsy ekena ny kaontin’orinasa, varotra, marika na kaonty iarahan’ny olona maromaro mampiasa. Raha kaonty iray ihany no ampiasainao amin’ny fiainana manokana sy amin’ny asa, dia aza atao mivantana ny firesahana ny lafiny ara-barotra (eo amin’ny anarana, sary ary bio); raha misy fisalasalana, manorata mialoha amin’ny {contact_link} raha mila fanampiana.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Vondrona ho an’ny daholobe amin’ny teny italiana, izay azo vakiana ny hafatra ao anatiny na tsy miditra aza, natao hiresahana malalaka sy hifankahalalana amin’olona vaovao an-tserasera.",
     "r_chat_part_b1": "Safidy ny fampahafantarana ny tena: raha misafidy ny hilaza ny anaranao ianao, ampiasao ny anaranao ara-panjakana na ny anarana nofidinao, fa tsy fanafohezana, anaram-bosotra na solon’anarana.",
     "r_chat_part_b2": "Mba tsy ho toy ny kaonty tsy mavitrika na mandeha ho azy, mandefasa hafatra iray farafahakeliny rehefa miditra ary aza mangina mihoatra ny herinandro vitsivitsy.",
-    "r_chat_part_b3": "Manorata amin’ny teny italiana, fadio ny fanafohezana tsy ilaina (afa-tsy ireo mahazatra toy ny “km”, “kg”, sns.) ary ampiasao ny mari-tsoratra rehefa ilaina.",
+    "r_chat_part_b3": "Manorata sy mitenena amin’ny teny italiana. Azonao ampiasaina am-pilaminana ny teny na fiteny avy amin’ny fiteny hafa, ny teny vao noforonina ary ny teny fampiasa amin’ny internet — eny fa na dia amin’ny fanoratana azy tany am-boalohany aza — raha mbola azon’ny olona amin’ny teny italiana ny hafatra amin’ny ankapobeny; raha misy teny na andalana mety tsy ho azo avy amin’ny zava-misy manodidina, dia manampia fanazavana fohy na fandikan-teny. Halaviro kosa ny fanafohezana amin’ny chat: soraty feno hoe “comunque” sy “perché”, fa tsy “cmq” na “xké” (na “xke” aza). Tsara avokoa ireo marika sy fanafohezana mahazatra toy ny “km” sy “kg”, ary ampiasao ny mari-tsoratra rehefa ilaina.",
     "r_chat_part_title": "Fampahafantarana tsy an-tery sy fandraisana anjara",
     "r_chat_scope_p": "Natao hiresahana maivamaivana ny Resaka an-tarika. Tsy mikarakara fihaonana mivantana eto: rehefa te hihaona mivantana dia mampiasà Fiarahamonina.",
     "r_chat_scope_title": "Resaka an-tserasera ihany",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Fampahafantarana tsy maintsy atao",
     "r_comm_lead": "Vondrona manokana sy voaara-maso amin’ny teny italiana mba hifankahalalana marina sy hikarakarana fihaonana, hetsika, fifampizarana fiara, trano fonenana, asa, tsena kely fivarotana entana efa niasa ary fianarana.",
     "r_comm_part_b1": "Mandraisa anjara, manomeza soso-kevitra, mamalia ary manampia am-panajana sy am-pahamendrehana.",
-    "r_comm_part_b2": "Manorata amin’ny teny italiana, fadio ny fanafohezana tsy ilaina (afa-tsy ireo mahazatra toy ny “km”, “kg”, sns.) ary ampiasao ny mari-tsoratra rehefa ilaina.",
+    "r_comm_part_b2": "Manorata sy mitenena amin’ny teny italiana. Azonao ampiasaina am-pilaminana ny teny na fiteny avy amin’ny fiteny hafa, ny teny vao noforonina ary ny teny fampiasa amin’ny internet — eny fa na dia amin’ny fanoratana azy tany am-boalohany aza — raha mbola azon’ny olona amin’ny teny italiana ny hafatra amin’ny ankapobeny; raha misy teny na andalana mety tsy ho azo avy amin’ny zava-misy manodidina, dia manampia fanazavana fohy na fandikan-teny. Halaviro kosa ny fanafohezana amin’ny chat: soraty feno hoe “comunque” sy “perché”, fa tsy “cmq” na “xké” (na “xke” aza). Tsara avokoa ireo marika sy fanafohezana mahazatra toy ny “km” sy “kg”, ary ampiasao ny mari-tsoratra rehefa ilaina.",
     "r_comm_part_b3": "Atambaro ao anaty hafatra iray ny hevitra iray na valiny iray: raha mila manitsy na manampy zavatra ianao, ahitsio ny hafatra efa nalefa. Azonao atao kosa ny mandefa hafatra maromaro mifanesy raha manova lohahevitra na olona iresahana ianao.",
     "r_comm_part_b4": "Aza mamafa hafatra raha tsy misy antony lehibe, mba tsy hampikorontana ny resaka.",
     "r_comm_part_title": "Fandraisana anjara milamina",

@@ -31,7 +31,7 @@
     "og_description": "Komunitateak, Talde-txatak eta Ikasi eta praktikatu italiera: Telegramen dauden hiru gune, elkar ezagutzeko eta benetan elkartzeko.",
     "p1": "Jende berria ezagutzea ez da beti erraza. Lana edo ikasketak direla eta hiriz aldatzen gara, beste herrialde batetik iristen gara, edo besterik gabe konpainia nahi izaten dugu pixka bat hitz egiteko, paseatzeko edo afaltzeko.",
     "p10": "Solasaldi batetik elkar ikusteko gogoa sortzen denean, hurrengo urratsa Komunitate bat da: han antolatzen dira topaketak.",
-    "p11": "Komunitateetan eta Talde-txatetan italieraz hitz egiten da. Eta italiera oraindik ikasten ari bazara? Horretarako berariaz pentsatutako gune bat dago.",
+    "p11": "Komunitateetan eta Talde-txatetan italieraz idazten eta hitz egiten da: beste hizkuntza batzuetako hitzak ondo daude mezua ulergarria bada, «cmq» eta «xké» bezalako txat-laburdurak saihestuz. Eta italiera oraindik ikasten ari bazara? Horretarako berariaz pentsatutako gune bat dago.",
     "p12": "{strong_open}Ikasi eta praktikatu italiera{strong_close} italiera ikasi edo praktikatu nahi dutenentzako Komunitatea da, eta italieraz dakiten eta lagundu nahi dutenentzat ere irekita dago. Galderak egin ditzakezu eta eguneroko elkarrizketak praktikatu, zure erritmora. Eta italieraz dagoeneko badakienak lagundu egin dezake, bidean jende berria ezagutuz.",
     "p13": "Jende berria ezagutzeko gogoa duen edonorentzat: italiarrentzat zein atzerritarrentzat, Italian edo atzerrian. Ez duzu Italian bizi beharrik, eta hainbat gunetan egon zaitezke aldi berean; adibidez, Komunitate orokor batean, eskualdeko Komunitate batean edo gehiagotan, eta hasteko Talde-txat batean.",
     "p14": "Komunitate eta Talde-txat guztiak Telegramen dagoen aurkibide bakar batean bilduta daude. Aukeratu zurekin gehien bat datorren gunea eta eman lehen urratsa.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Konpromisorik gabe hitz egin nahi duzu bakarrik? Arakatu 23 Talde-txat publikoak",
     "switch_to_comm": "Aurrez aurreko topaketak antolatu nahi dituzu? Arakatu 24 Komunitate pribatuak",
     "tab_all": "Guztiak (47)",
-    "groups_lang_note": "Komunitate eta Talde-txat guztietan italieraz hitz egiten da. Oraindik ikasten ari bazara, hasi hemendik: {learn_link}."
+    "groups_lang_note": "Komunitate eta Talde-txat guztietan italieraz idazten eta hitz egiten da: beste hizkuntza batzuetako hitzak ondo daude mezua ulergarria bada, baina saihestu «cmq» eta «xké» bezalako txat-laburdurak. Oraindik ikasten ari bazara, hasi hemendik: {learn_link}."
   },
   "rules": {
     "common_account_text": "Sartu soilik zure Telegrameko kontu pertsonalarekin. Ez dira onartzen enpresa-, negozio- edo marka-kontuak, ezta hainbat pertsonaren artean partekatutako kontuak ere. Kontu bera bizitza pribaturako zein lanerako erabiltzen baduzu, ez egin zuzeneko erreferentzia komertzialik (izenean, argazkian eta biografian); zalantzarik baduzu, idatzi lehenengo {contact_link} kontura laguntza jasotzeko.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Italierazko talde publikoak, sartu gabe ere mezuak irakur daitezkeenak, askatasunez berriketan aritzeko eta sarean jende berria ezagutzeko pentsatuak.",
     "r_chat_part_b1": "Aurkezpena aukerakoa da: zure izena esatea erabakitzen baduzu, erabili zure izen ofiziala edo aukeratutako izena, ez laburdurarik, ezizenik edo izengoitirik.",
     "r_chat_part_b2": "Kontu inaktibo edo automatiko bat ez emateko, bidali gutxienez mezu bat sartzean eta ez geratu isilik aste batzuk baino gehiago.",
-    "r_chat_part_b3": "Idatzi italieraz, saihestu beharrezkoak ez diren laburdurak («km», «kg» eta antzeko estandarrak izan ezik) eta erabili puntuazioa behar denean.",
+    "r_chat_part_b3": "Idatzi eta hitz egin italieraz. Lasai erabil ditzakezu beste hizkuntza batzuetako hitzak edo esamoldeak, neologismoak eta sareko jergako terminoak — baita jatorrizko grafian ere — mezua bere osotasunean italieraz ulergarria den bitartean; hitz edo pasarte bat testuinguruagatik ez ulertzeko arriskua badago, gehitu azalpen labur bat edo itzulpen bat. Saihestu, aldiz, txat-laburdurak: idatzi osorik «comunque» eta «perché», ez «cmq» edo «xké» (ezta «xke» ere). «km» eta «kg» bezalako ikur eta laburdura estandarrak oso ondo daude, eta erabili puntuazioa behar denean.",
     "r_chat_part_title": "Aukerako aurkezpena eta parte-hartzea",
     "r_chat_scope_p": "Talde-txatak lasai hitz egiteko dira. Ez da aurrez aurreko topaketarik antolatzen: elkar ikusteko gogoa sortzen denean, erabili Komunitate bat.",
     "r_chat_scope_title": "Sarean solasean aritzeko soilik",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Derrigorrezko aurkezpena",
     "r_comm_lead": "Italierazko talde pribatu eta moderatuak, benetan elkar ezagutzeko eta topaketak, jarduerak, partekatutako bidaiak, ostatua, lana, bigarren eskuko azoka eta ikasketak antolatzeko.",
     "r_comm_part_b1": "Parte hartu, proposatu, erantzun eta lagundu errespetuz eta gizalegez.",
-    "r_comm_part_b2": "Idatzi italieraz, saihestu beharrezkoak ez diren laburdurak («km», «kg» eta antzeko estandarrak izan ezik) eta erabili puntuazioa behar denean.",
+    "r_comm_part_b2": "Idatzi eta hitz egin italieraz. Lasai erabil ditzakezu beste hizkuntza batzuetako hitzak edo esamoldeak, neologismoak eta sareko jergako terminoak — baita jatorrizko grafian ere — mezua bere osotasunean italieraz ulergarria den bitartean; hitz edo pasarte bat testuinguruagatik ez ulertzeko arriskua badago, gehitu azalpen labur bat edo itzulpen bat. Saihestu, aldiz, txat-laburdurak: idatzi osorik «comunque» eta «perché», ez «cmq» edo «xké» (ezta «xke» ere). «km» eta «kg» bezalako ikur eta laburdura estandarrak oso ondo daude, eta erabili puntuazioa behar denean.",
     "r_comm_part_b3": "Bildu ideia edo erantzun bera mezu bakar batean: zerbait zuzendu edo gehitu behar baduzu, editatu dagoeneko bidalitako mezua. Hala ere, hainbat mezu jarraian bidal ditzakezu gaia edo hartzailea aldatzen baduzu.",
     "r_comm_part_b4": "Ez ezabatu mezuak arrazoi garrantzitsurik gabe, elkarrizketak ez nahasteko.",
     "r_comm_part_title": "Parte-hartze txukuna",

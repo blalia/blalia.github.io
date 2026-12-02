@@ -31,7 +31,7 @@
     "og_description": "Yhteisöt, Ryhmächatit ja Opi ja harjoittele italiaa: kolme tilaa Telegramissa tutustumiseen ja oikeisiin tapaamisiin.",
     "p1": "Uusiin ihmisiin tutustuminen ei ole aina helppoa. Kaupunki vaihtuu työn tai opiskelun vuoksi, saapuu toisesta maasta tai kaipaa vain seuraa pieneen jutteluun, kävelylle tai illalliselle.",
     "p10": "Kun juttelusta syntyy halu nähdä kasvotusten, seuraava askel on Yhteisö – siellä tapaamiset järjestetään.",
-    "p11": "Yhteisöissä ja Ryhmächateissa puhutaan italiaa. Entä jos vasta opettelet italiaa? Sitä varten on oma tilansa.",
+    "p11": "Yhteisöissä ja Ryhmächateissa kirjoitetaan ja puhutaan italiaa: muunkieliset sanat käyvät hyvin, jos viesti pysyy ymmärrettävänä, kunhan chattilyhenteitä kuten ”cmq” ja ”xké” vältetään. Entä jos vasta opettelet italiaa? Sitä varten on oma tilansa.",
     "p12": "{strong_open}Opi ja harjoittele italiaa{strong_close} on Yhteisö sinulle, joka haluat oppia tai harjoitella italiaa – ja se on avoin myös italiaa puhuville, jotka haluavat auttaa. Voit kysyä neuvoa ja harjoitella arkipäivän keskustelua omaan tahtiisi. Ja ne, jotka jo osaavat italiaa, voivat ojentaa auttavan käden ja tutustua samalla uusiin ihmisiin.",
     "p13": "Kaikille, jotka haluavat tutustua uusiin ihmisiin – niin italialaisille kuin ulkomaalaisille, Italiassa tai ulkomailla. Sinun ei tarvitse asua Italiassa, ja voit olla mukana useammassa tilassa yhtä aikaa: esimerkiksi yhdessä yleisessä Yhteisössä, yhdessä tai useammassa alueellisessa Yhteisössä ja aluksi yhdessä Ryhmächatissa.",
     "p14": "Kaikki Yhteisöt ja Ryhmächatit on koottu yhteen hakemistoon Telegramissa. Valitse tila, joka tuntuu eniten omaltasi, ja ota ensimmäinen askel.",
@@ -98,7 +98,7 @@
     "switch_to_chat": "Haluatko vain jutella rennosti? Tutustu 23 julkiseen Ryhmächattiin",
     "switch_to_comm": "Haluatko järjestää livetapaamisia? Tutustu 24 yksityiseen Yhteisöön",
     "tab_all": "Kaikki (47)",
-    "groups_lang_note": "Kaikissa Yhteisöissä ja Ryhmächateissa puhutaan italiaa. Jos opettelet sitä vielä, aloita tästä: {learn_link}."
+    "groups_lang_note": "Kaikissa Yhteisöissä ja Ryhmächateissa kirjoitetaan ja puhutaan italiaa: muunkieliset sanat käyvät hyvin, jos viesti pysyy ymmärrettävänä, mutta vältä chattilyhenteitä kuten ”cmq” ja ”xké”. Jos opettelet sitä vielä, aloita tästä: {learn_link}."
   },
   "rules": {
     "common_account_text": "Liity ainoastaan omalla henkilökohtaisella Telegram-tililläsi. Yritys-, kaupalliset tai bränditilit sekä useamman henkilön kesken jaetut tilit eivät ole sallittuja. Jos käytät samaa tiliä sekä yksityiselämässä että työssä, tee viittaus kaupalliseen puoleen epäsuoraksi (nimessä, kuvassa ja esittelytekstissä); jos olet epävarma, laita ensin viestiä tilille {contact_link}, niin autamme mielellämme.",
@@ -116,7 +116,7 @@
     "r_chat_lead": "Julkisia italiankielisiä ryhmiä, joiden viestejä voi lukea liittymättäkin, vapaaseen jutusteluun ja uusiin tuttavuuksiin verkossa.",
     "r_chat_part_b1": "Esittäytyminen on vapaaehtoista: jos päätät kertoa nimesi, käytä virallista tai valitsemaasi nimeä — älä lyhenteitä, lempinimiä tai nimimerkkejä.",
     "r_chat_part_b2": "Jottet vaikuta passiiviselta tai automaattiselta tililtä, lähetä vähintään yksi viesti liityttyäsi äläkä pysy hiljaa muutamaa viikkoa pidempään.",
-    "r_chat_part_b3": "Kirjoita italiaksi, vältä turhia lyhenteitä (lukuun ottamatta yleisiä kuten ”km”, ”kg” jne.) ja käytä välimerkkejä tarpeen mukaan.",
+    "r_chat_part_b3": "Kirjoita ja puhu italiaa. Voit huoletta käyttää muiden kielten sanoja tai ilmauksia, uudissanoja ja nettislangia – myös niiden alkuperäisessä kirjoitusasussa – kunhan viesti kokonaisuutena pysyy italiaksi ymmärrettävänä; jos jokin termi tai kohta saattaa jäädä asiayhteydestä epäselväksi, lisää lyhyt selitys tai käännös. Vältä sen sijaan chattilyhenteitä: kirjoita ”comunque” ja ”perché” kokonaan, älä ”cmq” tai ”xké” (äläkä ”xke”). Tavalliset symbolit ja yleiset lyhenteet, kuten ”km” ja ”kg”, ovat täysin ok, ja käytä välimerkkejä tarpeen mukaan.",
     "r_chat_part_title": "Vapaaehtoinen esittäytyminen ja osallistuminen",
     "r_chat_scope_p": "Ryhmächatit on tarkoitettu kevyeen jutusteluun. Niissä ei järjestetä tapaamisia livenä: kun herää halu tavata kasvotusten, käytä Yhteisöä.",
     "r_chat_scope_title": "Vain netissä juttelua",
@@ -128,7 +128,7 @@
     "r_comm_intro_title": "Pakollinen esittäytyminen",
     "r_comm_lead": "Yksityisiä ja moderoituja italiankielisiä ryhmiä, joissa tutustutaan aidosti ja järjestetään tapaamisia, aktiviteetteja, kimppakyytejä, majoitusta, työtä, käytettyjä tavaroita ja opiskelua.",
     "r_comm_part_b1": "Osallistu, ehdota, vastaa ja auta kunnioittavasti ja asiallisesti.",
-    "r_comm_part_b2": "Kirjoita italiaksi, vältä turhia lyhenteitä (lukuun ottamatta yleisiä kuten ”km”, ”kg” jne.) ja käytä välimerkkejä tarpeen mukaan.",
+    "r_comm_part_b2": "Kirjoita ja puhu italiaa. Voit huoletta käyttää muiden kielten sanoja tai ilmauksia, uudissanoja ja nettislangia – myös niiden alkuperäisessä kirjoitusasussa – kunhan viesti kokonaisuutena pysyy italiaksi ymmärrettävänä; jos jokin termi tai kohta saattaa jäädä asiayhteydestä epäselväksi, lisää lyhyt selitys tai käännös. Vältä sen sijaan chattilyhenteitä: kirjoita ”comunque” ja ”perché” kokonaan, älä ”cmq” tai ”xké” (äläkä ”xke”). Tavalliset symbolit ja yleiset lyhenteet, kuten ”km” ja ”kg”, ovat täysin ok, ja käytä välimerkkejä tarpeen mukaan.",
     "r_comm_part_b3": "Kokoa sama ajatus tai vastaus yhteen viestiin: jos haluat korjata tai lisätä jotain, muokkaa jo lähettämääsi viestiä. Voit kuitenkin lähettää useamman viestin peräkkäin, jos vaihdat aihetta tai vastaanottajaa.",
     "r_comm_part_b4": "Älä poista viestejä ilman tärkeää syytä, jotta keskustelut pysyvät selkeinä.",
     "r_comm_part_title": "Siisti osallistuminen",
