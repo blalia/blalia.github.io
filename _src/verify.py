@@ -41,6 +41,9 @@ class PageValidator(HTMLParser):
         self.lang_script_found = False
         self.groups_script_found = False
         self.rules_script_found = False
+        self.inclusion_script_found = False
+        self.access_tab_hidden = False
+        self.access_panel_hidden = False
         self.logo_href = None
         self.cta_href = None
         self.nav_links = []
@@ -79,6 +82,10 @@ class PageValidator(HTMLParser):
         elif tag == "button":
             if "aria-label" in attr_dict:
                 self.meta_contents.append(attr_dict["aria-label"])
+            if attr_dict.get("data-tab") == "accessibilita":
+                self.access_tab_hidden = "hidden" in attr_dict
+        elif tag == "section" and attr_dict.get("data-panel") == "accessibilita":
+            self.access_panel_hidden = "hidden" in attr_dict
         elif tag == "source" and "srcset" in attr_dict:
             self.local_refs.append(attr_dict["srcset"])
         elif tag == "img" and "src" in attr_dict:
@@ -91,6 +98,8 @@ class PageValidator(HTMLParser):
                 self.groups_script_found = True
             if attr_dict["src"].endswith("rules.js") and "defer" in attr_dict:
                 self.rules_script_found = True
+            if attr_dict["src"].endswith("inclusione.js") and "defer" in attr_dict:
+                self.inclusion_script_found = True
         elif tag == "select" and attr_dict.get("id") == "lang-select":
             self.lang_select_found = True
             if "aria-label" in attr_dict:
@@ -176,7 +185,9 @@ def check_page(
         for _, url in v.hreflangs:
             if expected_page and not url.endswith("/" + expected_page):
                 errs.append(f"Bad {expected_page} hreflang URL: {url}")
-            if not expected_page and (url.endswith("/gruppi/") or url.endswith("/regole/")):
+            if not expected_page and (
+                url.endswith("/gruppi/") or url.endswith("/regole/") or url.endswith("/inclusione/")
+            ):
                 errs.append(f"Bad home hreflang URL: {url}")
 
     if not v.ai_note_found:
@@ -199,13 +210,16 @@ def check_page(
 
     if expected_page == "":
         expected_cta = "gruppi/"
-        expected_nav = [("./", "page"), ("gruppi/", None), ("regole/", None)]
+        expected_nav = [("./", "page"), ("gruppi/", None), ("regole/", None), ("inclusione/", None)]
     elif expected_page == "gruppi/":
         expected_cta = "https://t.me/Gruppi"
-        expected_nav = [("../", None), ("./", "page"), ("../regole/", None)]
+        expected_nav = [("../", None), ("./", "page"), ("../regole/", None), ("../inclusione/", None)]
+    elif expected_page == "regole/":
+        expected_cta = "../gruppi/"
+        expected_nav = [("../", None), ("../gruppi/", None), ("./", "page"), ("../inclusione/", None)]
     else:
         expected_cta = "../gruppi/"
-        expected_nav = [("../", None), ("../gruppi/", None), ("./", "page")]
+        expected_nav = [("../", None), ("../gruppi/", None), ("../regole/", None), ("./", "page")]
 
     if v.cta_href != expected_cta:
         errs.append(f"topbar__cta href={v.cta_href!r}, expected {expected_cta!r}")
@@ -223,6 +237,14 @@ def check_page(
             errs.append("Missing <script src='...rules.js' defer>")
         if not v.has_privacy_link:
             errs.append("Missing tg://settings/privacy link")
+
+    if expected_page == "inclusione/":
+        if not v.inclusion_script_found:
+            errs.append("Missing <script src='...inclusione.js' defer>")
+        if not v.access_tab_hidden:
+            errs.append("Tab accessibilita should be hidden")
+        if not v.access_panel_hidden:
+            errs.append("Panel accessibilita should be hidden")
 
     all_visible = "\n".join(v.text_chunks + v.meta_contents)
     if "'" in all_visible:
@@ -248,6 +270,7 @@ def main() -> None:
         ("index.html", ("it", "ltr", "", "", True, "../")),
         ("gruppi/index.html", ("it", "ltr", "../", "gruppi/", True, "./")),
         ("regole/index.html", ("it", "ltr", "../", "regole/", True, "./")),
+        ("inclusione/index.html", ("it", "ltr", "../", "inclusione/", False, None)),
     ]:
         errs = check_page(SITE_DIR / rel, *args)
         if errs:
@@ -262,13 +285,14 @@ def main() -> None:
             (f"{iso3}/index.html", "../", "", "../"),
             (f"{iso3}/gruppi/index.html", "../../", "gruppi/", "../../gruppi/"),
             (f"{iso3}/regole/index.html", "../../", "regole/", "../../regole/"),
+            (f"{iso3}/inclusione/index.html", "../../", "inclusione/", "../../inclusione/"),
         ]:
             p = SITE_DIR / rel
             errs = ["Missing file"] if not p.exists() else check_page(p, bcp47, d, root_p, page_s, False, ai_h)
             if errs:
                 all_errors[rel] = errs
 
-    expected_dirs = {l["iso3"] for l in LANGUAGES} | {"gruppi", "regole", "_src"}
+    expected_dirs = {l["iso3"] for l in LANGUAGES} | {"gruppi", "regole", "inclusione", "_src"}
     actual_dirs = {d.name for d in SITE_DIR.iterdir() if d.is_dir() and not d.name.startswith(".")}
     extra_dirs = actual_dirs - expected_dirs
     missing_dirs = expected_dirs - actual_dirs
@@ -284,8 +308,9 @@ def main() -> None:
 
     assert (SITE_DIR / "groups.js").exists(), "groups.js missing"
     assert (SITE_DIR / "rules.js").exists(), "rules.js missing"
+    assert (SITE_DIR / "inclusione.js").exists(), "inclusione.js missing"
 
-    print(f"Verificati 309 file HTML (103 Home + 103 Gruppi + 103 Regole) + lang.js + groups.js + rules.js.")
+    print(f"Verificati 412 file HTML (103 Home + 103 Gruppi + 103 Regole + 103 Inclusione) + lang.js + groups.js + rules.js + inclusione.js.")
     print(f"Cartelle root: {len(actual_dirs)} (mancanti: {len(missing_dirs)}, impreviste: {len(extra_dirs)})")
     print(f"File con errori: {len(all_errors)}")
     for k, v in all_errors.items():

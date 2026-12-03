@@ -7,12 +7,12 @@ Il sito è composto da file HTML statici puri (senza Jekyll, grazie a `.nojekyll
 - `_src/templates/` — **inclusioni HTML condivise**:
   - `head.html`: `<head>`, meta tag, Open Graph, `hreflang` e foglio di stile.
   - `topbar.html`: logo, menu di navigazione segmentato, selettore lingua, CTA e banner suggerimento lingua.
-  - `footer.html`: navigazione rapida, link `@RegoleGruppi`/`@ParlaConBlalia` e inclusione `lang.js` / `groups.js` / `rules.js`.
-  - `home.html`, `groups.html` e `rules.html`: struttura della Home, della directory Gruppi e della pagina Regole.
+  - `footer.html`: navigazione rapida, link `@RegoleGruppi`/`@ParlaConBlalia` e inclusione `lang.js` / `groups.js` / `rules.js` / `inclusione.js`.
+  - `home.html`, `groups.html`, `rules.html` e `inclusione.html`: struttura della Home, della directory Gruppi, della pagina Regole e delle guide di Inclusione.
 - `_src/data/groups.json` — elenco unico delle **24 Community** e delle **23 Chat di Gruppo** (link Telegram, nomi e province).
 - `_src/data/languages.json` — matrice delle 102 lingue tradotte (ordine canonico Blalia, `iso3`, `bcp47`, `dir`).
-- `_src/data/locales/<iso3>.json` — 103 file (uno per lingua, a partire da `ita.json`) con tutte le stringhe di `ui`, `home`, `groups` e `rules`.
-- `_src/build.py` — rigenera `lang.js` e tutte le **309 pagine HTML**.
+- `_src/data/locales/<iso3>.json` — 103 file (uno per lingua, a partire da `ita.json`) con tutte le stringhe di `ui`, `home`, `groups`, `rules` e `inclusione`.
+- `_src/build.py` — rigenera `lang.js` e tutte le **412 pagine HTML**.
 - `_src/verify.py` — verifica struttura HTML, 47 link Telegram, `hreflang`, asset relativi, RTL e apostrofi tipografici (`’`).
 - `_src/watch.py` — watcher locale che rigenera e verifica automaticamente ogni volta che salvi un file in `_src/`.
 

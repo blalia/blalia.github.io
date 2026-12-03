@@ -6,6 +6,7 @@ Legge i template HTML in _src/templates/ e i dati in _src/data/, generando:
 - 103 pagine Home (index.html + <iso3>/index.html)
 - 103 pagine Gruppi (gruppi/index.html + <iso3>/gruppi/index.html)
 - 103 pagine Regole (regole/index.html + <iso3>/regole/index.html)
+- 103 pagine Inclusione (inclusione/index.html + <iso3>/inclusione/index.html)
 """
 
 import html
@@ -29,6 +30,7 @@ TPL_FOOTER = (TEMPLATES_DIR / "footer.html").read_text(encoding="utf-8").rstrip(
 TPL_HOME = (TEMPLATES_DIR / "home.html").read_text(encoding="utf-8")
 TPL_GROUPS = (TEMPLATES_DIR / "groups.html").read_text(encoding="utf-8")
 TPL_RULES = (TEMPLATES_DIR / "rules.html").read_text(encoding="utf-8")
+TPL_INCLUSION = (TEMPLATES_DIR / "inclusione.html").read_text(encoding="utf-8")
 
 ITALIAN_LANG = {
     "native": "Italiano",
@@ -100,6 +102,55 @@ def render_contact_and_admin(s: str, is_rtl: bool) -> str:
         .replace("{contact_link}", contact_a)
         .replace("{admin_tag}", admin_code)
     )
+
+
+def render_rich_text(s: str, is_rtl: bool) -> str:
+    dir_attr = ' dir="ltr"' if is_rtl else ""
+    contact_a = f'<a href="https://t.me/ParlaConBlalia"{dir_attr}>@ParlaConBlalia</a>'
+    admin_code = f'<code class="inline-code"{dir_attr}>@admin</code>'
+    return (
+        esc_text(s)
+        .replace("{strong_open}", "<strong>")
+        .replace("{strong_close}", "</strong>")
+        .replace("{em_open}", "<em>")
+        .replace("{em_close}", "</em>")
+        .replace("{contact_link}", contact_a)
+        .replace("{admin_tag}", admin_code)
+    )
+
+
+def render_source_link(s: str, href: str) -> str:
+    return (
+        esc_text(s)
+        .replace("{strong_open}", "<strong>")
+        .replace("{strong_close}", "</strong>")
+        .replace("{link_open}", f'<a href="{esc_attr(href)}" rel="noopener">')
+        .replace("{link_close}", "</a>")
+    )
+
+
+def render_source_two_links(s: str, href1: str, href2: str) -> str:
+    return (
+        esc_text(s)
+        .replace("{strong_open}", "<strong>")
+        .replace("{strong_close}", "</strong>")
+        .replace("{link1_open}", f'<a href="{esc_attr(href1)}" rel="noopener">')
+        .replace("{link1_close}", "</a>")
+        .replace("{link2_open}", f'<a href="{esc_attr(href2)}" rel="noopener">')
+        .replace("{link2_close}", "</a>")
+    )
+
+
+def render_inclusion_ai_note(inc: dict[str, str], is_italian: bool, is_rtl: bool) -> str:
+    if is_italian:
+        body = render_rich_text(inc["ai_note_it"], is_rtl)
+    else:
+        body = (
+            esc_text(inc["ai_note_translated"])
+            .replace("{link_open}", '<a href="../../inclusione/" hreflang="it">')
+            .replace("{link_close}", "</a>")
+        )
+    return f'      <aside class="ai-note">\n        <p>{body}</p>\n      </aside>'
 
 
 def render_privacy_link(s: str) -> str:
@@ -309,6 +360,7 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
     home = loc["home"]
     groups = loc["groups"]
     rules = loc["rules"]
+    inc = loc["inclusione"]
     ui = loc["ui"]
 
     if active_page == "home":
@@ -317,7 +369,7 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         og_desc = home["og_description"]
         og_type = "article"
         extra_scripts = ""
-        home_href, groups_href, rules_href = "./", "gruppi/", "regole/"
+        home_href, groups_href, rules_href, inclusion_href = "./", "gruppi/", "regole/", "inclusione/"
         cta_href = "gruppi/"
     elif active_page == "groups":
         title = groups["groups_title"]
@@ -325,15 +377,23 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         og_desc = groups["groups_og_description"]
         og_type = "website"
         extra_scripts = f'\n<script src="{root_prefix}groups.js" defer></script>'
-        home_href, groups_href, rules_href = "../", "./", "../regole/"
+        home_href, groups_href, rules_href, inclusion_href = "../", "./", "../regole/", "../inclusione/"
         cta_href = "https://t.me/Gruppi"
-    else:
+    elif active_page == "rules":
         title = rules["rules_title"]
         meta_desc = rules["rules_meta_description"]
         og_desc = rules["rules_og_description"]
         og_type = "article"
         extra_scripts = f'\n<script src="{root_prefix}rules.js" defer></script>'
-        home_href, groups_href, rules_href = "../", "../gruppi/", "./"
+        home_href, groups_href, rules_href, inclusion_href = "../", "../gruppi/", "./", "../inclusione/"
+        cta_href = "../gruppi/"
+    else:
+        title = inc["inc_title"]
+        meta_desc = inc["inc_meta_description"]
+        og_desc = inc["inc_og_description"]
+        og_type = "article"
+        extra_scripts = f'\n<script src="{root_prefix}inclusione.js" defer></script>'
+        home_href, groups_href, rules_href, inclusion_href = "../", "../gruppi/", "../regole/", "./"
         cta_href = "../gruppi/"
 
     head_html = render_template(TPL_HEAD, {
@@ -359,6 +419,9 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         "rules_href": rules_href,
         "rules_current": ' aria-current="page"' if active_page == "rules" else "",
         "nav_rules": esc_text(rules["nav_rules"]),
+        "inclusion_href": inclusion_href,
+        "inclusion_current": ' aria-current="page"' if active_page == "inclusione" else "",
+        "nav_inclusion": esc_text(inc["nav_inclusion"]),
         "lang_label": esc_attr(ui["lang_label"]),
         "iso_value": esc_attr(lang["iso3"]),
         "native_name": esc_text(lang["native"]),
@@ -374,6 +437,8 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         "nav_groups": esc_text(groups["nav_groups"]),
         "rules_href": rules_href,
         "nav_rules": esc_text(rules["nav_rules"]),
+        "inclusion_href": inclusion_href,
+        "nav_inclusion": esc_text(inc["nav_inclusion"]),
         "footer_links": render_footer_links(home["footer_links"], is_rtl),
         "footer_since": esc_text(home["footer_since"]),
         "root_prefix": root_prefix,
@@ -653,6 +718,79 @@ def render_rules_page(lang: dict, loc: dict, hreflang_block: str) -> str:
     })
 
 
+def render_inclusion_page(lang: dict, loc: dict, hreflang_block: str) -> str:
+    is_italian = bool(lang.get("is_italian"))
+    is_rtl = lang["dir"] == "rtl"
+    root_prefix = "../" if is_italian else "../../"
+    inc = loc["inclusione"]
+
+    head_html, topbar_html, footer_html = render_common_partials(
+        lang, loc, "inclusione", root_prefix, hreflang_block
+    )
+
+    rich_keys = [
+        "g_dim_1", "g_dim_2", "g_dim_3", "g_dim_4", "g_dim_5", "g_dim_note", "g_dim_closing",
+        "g_s1_b1", "g_s1_b2",
+        "g_s2_cis", "g_s2_trans", "g_s2_nb", "g_s2_nb_agender", "g_s2_nb_fluid",
+        "g_s2_nb_multi", "g_s2_nb_demi", "g_s2_nb_queer", "g_s2_cult",
+        "g_s3_p", "g_s3_mfa", "g_s3_gnc", "g_s3_femboy", "g_s3_tomboy", "g_s3_bf", "g_s3_cd", "g_s3_drag",
+        "g_s4_p1", "g_s4_social", "g_s4_med", "g_s4_legal", "g_s4_dysphoria", "g_s4_euphoria", "g_s4_tf_tm",
+        "g_s5_p", "g_s5_etero", "g_s5_omo", "g_s5_flex", "g_s5_bi", "g_s5_pan", "g_s5_omni_poli",
+        "g_s5_abro", "g_s5_andro_gine", "g_s5_sapio", "g_s5_allo", "g_s5_ace_head", "g_s5_ace",
+        "g_s5_demi", "g_s5_gray_ace", "g_s5_allorom", "g_s5_aro_head", "g_s5_aro",
+        "g_s5_demirom", "g_s5_gray_rom", "g_s5_aroace",
+        "g_s6_estetica", "g_s6_sensuale", "g_s6_platonica", "g_s6_intellettuale", "g_s6_p2",
+        "g_s7_mono", "g_s7_enm", "g_s7_poli", "g_s7_aperta", "g_s7_anarchia", "g_s7_qpr",
+        "g_s8_lgbtqia", "g_s8_queer", "g_s8_questioning", "g_s8_ally",
+        "g_faq_a1", "g_faq_a2", "g_faq_a3", "g_faq_a4", "g_faq_a5", "g_faq_a6", "g_faq_a7", "g_faq_a8",
+        "g_lang_p", "g_lang_b1", "g_lang_b2", "g_lang_b3",
+        "g_blalia_b1", "g_blalia_b2", "g_blalia_b3", "g_blalia_b4",
+        "g_blalia_b5", "g_blalia_b6", "g_blalia_b7", "g_blalia_b8",
+        "a_p2",
+    ]
+    plain_keys = [
+        "inc_h1", "inc_subtitle", "inc_tab_gender", "inc_tab_access",
+        "g_h2", "g_why_title", "g_why_p1", "g_why_p2", "g_method_title", "g_method_p",
+        "g_dim_title", "g_dim_p1", "g_s1_title", "g_s2_title", "g_s2_p", "g_s3_title",
+        "g_s4_title", "g_s4_p2", "g_s5_title", "g_s5_sex_h4", "g_s5_rom_h4",
+        "g_s6_title", "g_s6_p1", "g_s7_title", "g_s7_p", "g_s8_title", "g_s8_p",
+        "g_s8_other_title", "g_s8_other_p", "g_faq_title",
+        "g_faq_q1", "g_faq_q2", "g_faq_q3", "g_faq_q4", "g_faq_q5", "g_faq_q6", "g_faq_q7", "g_faq_q8",
+        "g_lang_title", "g_blalia_title", "g_blalia_p",
+        "g_src_title", "g_src_p1", "g_src_note", "g_src_it_h4", "g_src_int_h4",
+        "a_h2", "a_badge", "a_p1", "inc_cta_text", "inc_cta_btn",
+    ]
+
+    ctx = {
+        "bcp47": lang["bcp47"],
+        "dir": lang["dir"],
+        "root_prefix": root_prefix,
+        "head": head_html,
+        "topbar": topbar_html,
+        "footer": footer_html,
+        "ai_note_block": render_inclusion_ai_note(inc, is_italian, is_rtl),
+        "inc_filter_label": esc_attr(inc["inc_filter_label"]),
+        "g_src_it_1": render_source_link(inc["g_src_it_1"], "https://www.infotrans.it/it-schede-8-glossario_transgender"),
+        "g_src_it_2": render_source_link(inc["g_src_it_2"], "https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf"),
+        "g_src_it_3": render_source_link(inc["g_src_it_3"], "https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018"),
+        "g_src_int_1": render_source_link(inc["g_src_int_1"], "https://www.nationalacademies.org/read/26424/chapter/3"),
+        "g_src_int_2": render_source_link(inc["g_src_int_2"], "https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria"),
+        "g_src_int_3": render_source_two_links(
+            inc["g_src_int_3"],
+            "https://www.aromanticism.org/it/termini-base",
+            "https://www.aromanticism.org/en/attraction-relationship-terms",
+        ),
+        "g_src_int_4": render_source_link(inc["g_src_int_4"], "https://www.ihs.gov/lgbt/twospirit/"),
+        "dir_arrow": "←" if is_rtl else "→",
+    }
+    for k in rich_keys:
+        ctx[k] = render_rich_text(inc[k], is_rtl)
+    for k in plain_keys:
+        ctx[k] = esc_text(inc[k])
+
+    return render_template(TPL_INCLUSION, ctx)
+
+
 def main() -> None:
     locales: dict[str, dict] = {"": load_locale("")}
     for lang in LANGUAGES:
@@ -666,11 +804,12 @@ def main() -> None:
     home_hreflang = build_hreflang_block("")
     groups_hreflang = build_hreflang_block("gruppi/")
     rules_hreflang = build_hreflang_block("regole/")
+    inclusion_hreflang = build_hreflang_block("inclusione/")
 
     lang_js = build_lang_js(locales)
     (SITE_DIR / "lang.js").write_text(lang_js, encoding="utf-8", newline="\n")
 
-    # Italiano (root + /gruppi/ + /regole/)
+    # Italiano (root + /gruppi/ + /regole/ + /inclusione/)
     (SITE_DIR / "index.html").write_text(
         render_home_page(ITALIAN_LANG, locales[""], home_hreflang),
         encoding="utf-8",
@@ -679,6 +818,7 @@ def main() -> None:
     for slug, fn, hl in [
         ("gruppi", render_groups_page, groups_hreflang),
         ("regole", render_rules_page, rules_hreflang),
+        ("inclusione", render_inclusion_page, inclusion_hreflang),
     ]:
         d = SITE_DIR / slug
         d.mkdir(parents=True, exist_ok=True)
@@ -704,6 +844,7 @@ def main() -> None:
         for slug, fn, hl in [
             ("gruppi", render_groups_page, groups_hreflang),
             ("regole", render_rules_page, rules_hreflang),
+            ("inclusione", render_inclusion_page, inclusion_hreflang),
         ]:
             d = lang_dir / slug
             d.mkdir(parents=True, exist_ok=True)
@@ -714,7 +855,7 @@ def main() -> None:
             )
 
     print(
-        f"Build completata: lang.js ({len(lang_js.encode('utf-8'))} byte) + 309 pagine HTML (103 Home + 103 Gruppi + 103 Regole)."
+        f"Build completata: lang.js ({len(lang_js.encode('utf-8'))} byte) + 412 pagine HTML (103 Home + 103 Gruppi + 103 Regole + 103 Inclusione)."
     )
 
 
