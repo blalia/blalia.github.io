@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="{{bcp47}}" dir="{{dir}}" data-root="{{root_prefix}}" data-page="inclusione/">
+{{head}}
+<body>
+
+{{topbar}}
+
+<main>
+  <div class="directory" data-inclusion>
+
+    <header class="directory__head">
+{{ai_note_block}}
+      <h1>{{inc_h1}}</h1>
+      <p class="subtitle">{{inc_subtitle}}</p>
+    </header>
+
+    <div class="dir-controls dir-controls--rules">
+      <div class="dir-tabs" role="group" aria-label="{{inc_filter_label}}">
+        <button type="button" class="dir-tab" data-tab="genere" aria-pressed="true">{{inc_tab_gender}}</button>
+        <!-- Scheda 2 predisposta per il futuro: rimuovere l’attributo hidden qui e sul pannello corrispondente quando la guida sarà pronta. -->
+        <button type="button" class="dir-tab" data-tab="accessibilita" aria-pressed="false" hidden>{{inc_tab_access}}</button>
+      </div>
+    </div>
+
+    <section class="dir-panel" data-panel="genere" aria-labelledby="genere">
+      <div class="dir-panel__head">
+        <h2 id="genere">{{g_h2}}</h2>
+      </div>
+      <div class="rules-stack">
+        <div class="rule-card">
+          <h3>{{g_why_title}}</h3>
+          <p>{{g_why_p1}}</p>
+          <p>{{g_why_p2}}</p>
+          <div class="guide-callout">
+            <h4>{{g_method_title}}</h4>
+            <p>{{g_method_p}}</p>
+          </div>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_dim_title}}</h3>
+          <p>{{g_dim_p1}}</p>
+          <ol>
+            <li>{{g_dim_1}}</li>
+            <li>{{g_dim_2}}</li>
+            <li>{{g_dim_3}}</li>
+            <li>{{g_dim_4}}</li>
+            <li>{{g_dim_5}}</li>
+          </ol>
+          <p class="guide-note">{{g_dim_note}}</p>
+          <p>{{g_dim_closing}}</p>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s1_title}}</h3>
+          <ul>
+            <li>{{g_s1_b1}}</li>
+            <li>{{g_s1_b2}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s2_title}}</h3>
+          <p>{{g_s2_p}}</p>
+          <ul>
+            <li>{{g_s2_cis}}</li>
+            <li>{{g_s2_trans}}</li>
+            <li>{{g_s2_nb}}
+              <ul>
+                <li>{{g_s2_nb_agender}}</li>
+                <li>{{g_s2_nb_fluid}}</li>
+                <li>{{g_s2_nb_multi}}</li>
+                <li>{{g_s2_nb_demi}}</li>
+                <li>{{g_s2_nb_queer}}</li>
+              </ul>
+            </li>
+            <li>{{g_s2_cult}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s3_title}}</h3>
+          <p>{{g_s3_p}}</p>
+          <ul>
+            <li>{{g_s3_mfa}}</li>
+            <li>{{g_s3_gnc}}</li>
+            <li>{{g_s3_femboy}}</li>
+            <li>{{g_s3_tomboy}}</li>
+            <li>{{g_s3_bf}}</li>
+            <li>{{g_s3_cd}}</li>
+            <li>{{g_s3_drag}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s4_title}}</h3>
+          <p>{{g_s4_p1}}</p>
+          <ul>
+            <li>{{g_s4_social}}</li>
+            <li>{{g_s4_med}}</li>
+            <li>{{g_s4_legal}}</li>
+          </ul>
+          <p>{{g_s4_p2}}</p>
+          <ul>
+            <li>{{g_s4_dysphoria}}</li>
+            <li>{{g_s4_euphoria}}</li>
+            <li>{{g_s4_tf_tm}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s5_title}}</h3>
+          <p>{{g_s5_p}}</p>
+          <h4>{{g_s5_sex_h4}}</h4>
+          <ul>
+            <li>{{g_s5_etero}}</li>
+            <li>{{g_s5_omo}}</li>
+            <li>{{g_s5_flex}}</li>
+            <li>{{g_s5_bi}}</li>
+            <li>{{g_s5_pan}}</li>
+            <li>{{g_s5_omni_poli}}</li>
+            <li>{{g_s5_abro}}</li>
+            <li>{{g_s5_andro_gine}}</li>
+            <li>{{g_s5_sapio}}</li>
+            <li>{{g_s5_allo}}</li>
+            <li>{{g_s5_ace_head}}
+              <ul>
+                <li>{{g_s5_ace}}</li>
+                <li>{{g_s5_demi}}</li>
+                <li>{{g_s5_gray_ace}}</li>
+              </ul>
+            </li>
+          </ul>
+          <h4>{{g_s5_rom_h4}}</h4>
+          <ul>
+            <li>{{g_s5_allorom}}</li>
+            <li>{{g_s5_aro_head}}
+              <ul>
+                <li>{{g_s5_aro}}</li>
+                <li>{{g_s5_demirom}}</li>
+                <li>{{g_s5_gray_rom}}</li>
+              </ul>
+            </li>
+            <li>{{g_s5_aroace}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s6_title}}</h3>
+          <p>{{g_s6_p1}}</p>
+          <ul>
+            <li>{{g_s6_estetica}}</li>
+            <li>{{g_s6_sensuale}}</li>
+            <li>{{g_s6_platonica}}</li>
+            <li>{{g_s6_intellettuale}}</li>
+          </ul>
+          <p>{{g_s6_p2}}</p>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s7_title}}</h3>
+          <p>{{g_s7_p}}</p>
+          <ul>
+            <li>{{g_s7_mono}}</li>
+            <li>{{g_s7_enm}}
+              <ul>
+                <li>{{g_s7_poli}}</li>
+                <li>{{g_s7_aperta}}</li>
+              </ul>
+            </li>
+            <li>{{g_s7_anarchia}}</li>
+            <li>{{g_s7_qpr}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_s8_title}}</h3>
+          <p>{{g_s8_p}}</p>
+          <ul>
+            <li>{{g_s8_lgbtqia}}</li>
+            <li>{{g_s8_queer}}</li>
+            <li>{{g_s8_questioning}}</li>
+            <li>{{g_s8_ally}}</li>
+          </ul>
+          <div class="guide-callout">
+            <h4>{{g_s8_other_title}}</h4>
+            <p>{{g_s8_other_p}}</p>
+          </div>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_faq_title}}</h3>
+          <dl class="faq-list">
+            <div>
+              <dt>{{g_faq_q1}}</dt>
+              <dd>{{g_faq_a1}}</dd>
+            </div>
+            <div>
+              <dt>{{g_faq_q2}}</dt>
+              <dd>{{g_faq_a2}}</dd>
+            </div>
+            <div>
+              <dt>{{g_faq_q3}}</dt>
+              <dd>{{g_faq_a3}}</dd>
+            </div>
+            <div>
+              <dt>{{g_faq_q4}}</dt>
+              <dd>{{g_faq_a4}}</dd>
+            </div>
+            <div>
+              <dt>{{g_faq_q5}}</dt>
+              <dd>{{g_faq_a5}}</dd>
+            </div>
+            <div>
+              <dt>{{g_faq_q6}}</dt>
+              <dd>{{g_faq_a6}}</dd>
+            </div>
+            <div>
+              <dt>{{g_faq_q7}}</dt>
+              <dd>{{g_faq_a7}}</dd>
+            </div>
+            <div>
+              <dt>{{g_faq_q8}}</dt>
+              <dd>{{g_faq_a8}}</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_lang_title}}</h3>
+          <p>{{g_lang_p}}</p>
+          <ul>
+            <li>{{g_lang_b1}}</li>
+            <li>{{g_lang_b2}}</li>
+            <li>{{g_lang_b3}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card">
+          <h3>{{g_blalia_title}}</h3>
+          <p>{{g_blalia_p}}</p>
+          <ul>
+            <li>{{g_blalia_b1}}</li>
+            <li>{{g_blalia_b2}}</li>
+            <li>{{g_blalia_b3}}</li>
+            <li>{{g_blalia_b4}}</li>
+            <li>{{g_blalia_b5}}</li>
+            <li>{{g_blalia_b6}}</li>
+            <li>{{g_blalia_b7}}</li>
+            <li>{{g_blalia_b8}}</li>
+          </ul>
+        </div>
+
+        <div class="rule-card sources-card">
+          <h3>{{g_src_title}}</h3>
+          <p>{{g_src_p1}}</p>
+          <p class="sources-note">{{g_src_note}}</p>
+          <h4>{{g_src_it_h4}}</h4>
+          <ul class="sources-list">
+            <li>{{g_src_it_1}}</li>
+            <li>{{g_src_it_2}}</li>
+            <li>{{g_src_it_3}}</li>
+          </ul>
+          <h4>{{g_src_int_h4}}</h4>
+          <ul class="sources-list">
+            <li>{{g_src_int_1}}</li>
+            <li>{{g_src_int_2}}</li>
+            <li>{{g_src_int_3}}</li>
+            <li>{{g_src_int_4}}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="dir-panel" data-panel="accessibilita" aria-labelledby="accessibilita" hidden>
+      <div class="dir-panel__head">
+        <h2 id="accessibilita">{{a_h2}}</h2>
+      </div>
+      <div class="rules-stack">
+        <div class="rule-card">
+          <p class="guide-badge">{{a_badge}}</p>
+          <p>{{a_p1}}</p>
+          <p>{{a_p2}}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules-cta">
+      <p>{{inc_cta_text}}</p>
+      <a class="btn" href="../gruppi/">{{inc_cta_btn}} <span aria-hidden="true">{{dir_arrow}}</span></a>
+    </section>
+
+  </div>
+</main>
+
+{{footer}}
+</body>
+</html>
