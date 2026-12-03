@@ -307,7 +307,7 @@
     "g_blalia_b7": "{strong_open}Žádná povinnost se škatulkovat.{strong_close} V síti Blalia nikdo nemusí prohlašovat svou orientaci ani identitu, ani „vysvětlovat“ a obhajovat, kým je.",
     "g_blalia_b8": "{strong_open}Tým správců je tu vždy.{strong_close} Pokud ti je nějaký komentář nebo chování nepříjemné, můžeš na to upozornit odpovědí s {admin_tag} ve skupině nebo napsat soukromě týmu správců či na {contact_link}.",
     "g_src_title": "Zdroje a redakční transparentnost",
-    "g_src_p1": "Průvodce vznikl s podporou nástrojů umělé inteligence (ChatGPT a Gemini) na základě níže uvedených zdrojů. Poslední aktualizace: 3. prosince 2026.",
+    "g_src_p1": "Průvodce vznikl s podporou nástrojů umělé inteligence na základě níže uvedených zdrojů.",
     "g_src_note": "Uvedené zdroje sloužily jako podklad pro informační přesnost průvodce; jejich zmínka neznamená, že by uvedené instituce projekt Blalia schvalovaly nebo zaštiťovaly.",
     "g_src_it_h4": "Italské zdroje",
     "g_src_it_1": "{strong_open}InfoTrans (Istituto Superiore di Sanità a UNAR){strong_close} — {link_open}Identità di genere: glossario{link_close} (italský institucionální zdroj o identitě, vyjádření, orientacích, VSC a potvrzení genderu; konzultováno 3. prosince 2026).",
