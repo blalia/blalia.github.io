@@ -1070,6 +1070,7 @@ hr::before {
 }
 
 .rule-card p:last-child { margin-block-end: 0; }
+.rule-card ul + p { margin-block-start: .75rem; }
 
 .rule-card ul,
 .rule-card ol {

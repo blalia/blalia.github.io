@@ -608,6 +608,7 @@ def render_rules_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "r_comm_intro_b1": esc_text(rules["r_comm_intro_b1"]),
         "r_comm_intro_b2": esc_text(rules["r_comm_intro_b2"]),
         "r_comm_intro_b3": esc_text(rules["r_comm_intro_b3"]),
+        "r_comm_intro_note": esc_text(rules["r_comm_intro_note"]),
         "r_comm_profile_title": esc_text(rules["r_comm_profile_title"]),
         "r_comm_profile_p": esc_text(rules["r_comm_profile_p"]),
         "r_comm_profile_b1": render_privacy_link(rules["r_comm_profile_b1"]),
