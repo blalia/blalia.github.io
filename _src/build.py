@@ -97,10 +97,23 @@ def render_contact_and_admin(s: str, is_rtl: bool) -> str:
     dir_attr = ' dir="ltr"' if is_rtl else ""
     contact_a = f'<a href="https://t.me/ParlaConBlalia"{dir_attr}>@ParlaConBlalia</a>'
     admin_code = f'<code class="inline-code"{dir_attr}>@admin</code>'
+    report_code = f'<code class="inline-code"{dir_attr}>/report</code>'
+    bot_a = f'<a href="https://t.me/blaliabot"{dir_attr}>@blaliabot</a>'
+    appeal_code = f'<code class="inline-code"{dir_attr}>/ricorso</code>'
+    chat_cmds = " · ".join(
+        f'<code class="inline-code"{dir_attr}>{cmd}</code>'
+        for cmd in ("#regole", "#gruppi", "#inclusione", "#aiuto")
+    )
+    faq_a = f'<a href="https://t.me/domandefrequenti"{dir_attr}>@domandefrequenti</a>'
     return (
         esc_text(s)
         .replace("{contact_link}", contact_a)
         .replace("{admin_tag}", admin_code)
+        .replace("{report_cmd}", report_code)
+        .replace("{bot_link}", bot_a)
+        .replace("{appeal_cmd}", appeal_code)
+        .replace("{chat_commands}", chat_cmds)
+        .replace("{faq_link}", faq_a)
     )
 
 
@@ -661,6 +674,7 @@ def render_rules_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "common_spam_text": esc_text(rules["common_spam_text"]),
         "common_staff_title": esc_text(rules["common_staff_title"]),
         "common_staff_text": render_contact_and_admin(rules["common_staff_text"], is_rtl),
+        "common_staff_tools": render_contact_and_admin(rules["common_staff_tools"], is_rtl),
         "rules_filter_label": esc_attr(rules["rules_filter_label"]),
         "dt_community": esc_text(home["dt_community"]),
         "dt_group_chat": esc_text(home["dt_group_chat"]),
