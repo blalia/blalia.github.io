@@ -656,7 +656,7 @@ def render_rules_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "common_account_title": esc_text(rules["common_account_title"]),
         "common_account_text": render_contact_and_admin(rules["common_account_text"], is_rtl),
         "common_respect_title": esc_text(rules["common_respect_title"]),
-        "common_respect_text": esc_text(rules["common_respect_text"]),
+        "common_respect_text": render_rules_page_link(rules["common_respect_text"], "../inclusione/"),
         "common_spam_title": esc_text(rules["common_spam_title"]),
         "common_spam_text": esc_text(rules["common_spam_text"]),
         "common_staff_title": esc_text(rules["common_staff_title"]),
