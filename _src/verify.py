@@ -49,6 +49,8 @@ class PageValidator(HTMLParser):
         self.nav_links = []
         self.group_card_urls = []
         self.has_privacy_link = False
+        self.has_bot_link = False
+        self.has_faq_link = False
         self.in_ai_note = False
         self.in_nav = False
         self.text_chunks = []
@@ -128,6 +130,10 @@ class PageValidator(HTMLParser):
                 self.group_card_urls.append(href)
             if href == "tg://settings/privacy":
                 self.has_privacy_link = True
+            if href == "https://t.me/blaliabot":
+                self.has_bot_link = True
+            if href == "https://t.me/domandefrequenti":
+                self.has_faq_link = True
             if self.in_nav:
                 self.nav_links.append((href, attr_dict.get("aria-current")))
             if not href.startswith("http") and not href.startswith("#") and not href.startswith("tg://"):
@@ -237,6 +243,10 @@ def check_page(
             errs.append("Missing <script src='...rules.js' defer>")
         if not v.has_privacy_link:
             errs.append("Missing tg://settings/privacy link")
+        if not v.has_bot_link:
+            errs.append("Missing https://t.me/blaliabot link")
+        if not v.has_faq_link:
+            errs.append("Missing https://t.me/domandefrequenti link")
 
     if expected_page == "inclusione/":
         if not v.inclusion_script_found:
