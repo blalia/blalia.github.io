@@ -302,7 +302,7 @@ def main() -> None:
             if errs:
                 all_errors[rel] = errs
 
-    expected_dirs = {l["iso3"] for l in LANGUAGES} | {"gruppi", "regole", "inclusione", "_src"}
+    expected_dirs = {l["iso3"] for l in LANGUAGES} | {"gruppi", "regole", "inclusione", "privacy", "_src"}
     actual_dirs = {d.name for d in SITE_DIR.iterdir() if d.is_dir() and not d.name.startswith(".")}
     extra_dirs = actual_dirs - expected_dirs
     missing_dirs = expected_dirs - actual_dirs
