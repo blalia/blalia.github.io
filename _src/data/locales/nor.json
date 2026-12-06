@@ -106,7 +106,7 @@
     "common_h2": "Gjelder i alle rom",
     "common_respect_text": "Delta med høflighet, respekt og folkeskikk. Følg alltid italiensk lov og Telegrams brukervilkår. Blalia er åpen for heterofile og LGBTQIA+-personer: hvis du vil vite mer, les {link_open}guiden om inkludering{link_close}.",
     "common_respect_title": "Respekt og lovlighet",
-    "common_spam_text": "Ikke del spam, lenker eller invitasjoner utenfor Fellesskapene eller Gruppechattene, og heller ikke farlig, ulovlig eller respektløst innhold — verken i meldinger eller i profilen din. Blalia er ikke en reklametavle: ta alltid kontakt med teamet først hvis du har et forslag om promotering.",
+    "common_spam_text": "Ikke del spam, lenker eller invitasjoner til steder utenfor Fellesskapene eller Gruppechattene, og heller ikke farlig, ulovlig eller respektløst innhold — verken i meldinger eller i profilen din. Blalia er ikke en reklametavle: ta alltid kontakt med teamet først hvis du har et forslag om promotering.",
     "common_spam_title": "Ingen spam eller uautorisert reklame",
     "common_staff_text": "Teamet er her for å holde rommene ryddige og hyggelige. Svar på en melding med {admin_tag} eller {report_cmd} for å rapportere den, eller send en privat melding til teamet eller {contact_link} hvis du lurer på noe eller trenger hjelp. Hvis du har blitt blokkert og ønsker å klage, send en privat melding til {bot_link} ({appeal_cmd}).",
     "common_staff_tools": "Nyttige kommandoer i chatten: {chat_commands}. For vanlige spørsmål, se {faq_link}.",

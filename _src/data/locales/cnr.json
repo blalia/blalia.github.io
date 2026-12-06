@@ -106,7 +106,7 @@
     "common_h2": "Važe u svim prostorima",
     "common_respect_text": "Učestvuj pristojno, s poštovanjem i kulturno. Uvijek poštuj italijanski zakon i uslove korišćenja Telegrama. Blalia je otvorena za strejt i LGBTQIA+ osobe: ako želiš da saznaš više, pročitaj {link_open}vodič za inkluziju{link_close}.",
     "common_respect_title": "Poštovanje i zakonitost",
-    "common_spam_text": "Ne dijeli spam, linkove ili pozivnice van Zajednica ili Grupnih četova, niti opasan, nezakonit ili uvredljiv sadržaj — ni u porukama ni na profilu. Prostori Blalia nijesu oglasna tabla: za svaki promotivni predlog prvo se javi timu.",
+    "common_spam_text": "Ne dijeli spam, linkove ili pozivnice koje vode van Zajednica ili Grupnih četova, niti opasan, nezakonit ili uvredljiv sadržaj — ni u porukama ni na profilu. Prostori Blalia nijesu oglasna tabla: za svaki promotivni predlog prvo se javi timu.",
     "common_spam_title": "Bez spama i nedozvoljene promocije",
     "common_staff_text": "Tim ti je na raspolaganju kako bi prostori ostali uredni i prijatni. Odgovori na poruku sa {admin_tag} ili {report_cmd} da je prijaviš, ili piši privatno timu ili na {contact_link} ako imaš nedoumica ili ti treba podrška. Ako si dobio blokadu i želiš da podneseš žalbu, piši privatno botu {bot_link} ({appeal_cmd}).",
     "common_staff_tools": "Korisne komande u četu: {chat_commands}. Za česta pitanja pogledaj {faq_link}.",

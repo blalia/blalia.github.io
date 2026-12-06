@@ -106,7 +106,7 @@
     "common_h2": "Kehtivad kõikides ruumides",
     "common_respect_text": "Osale viisakalt, lugupidavalt ja heatahtlikult. Järgi alati Itaalia seadusi ja Telegrami kasutustingimusi. Blalia on avatud heteroseksuaalsetele ja LGBTQIA+ inimestele: kui soovid rohkem teada saada, loe {link_open}kaasatuse juhendit{link_close}.",
     "common_respect_title": "Lugupidamine ja seaduslikkus",
-    "common_spam_text": "Ära jaga spämmi, väliseid linke ega kutseid väljaspool Kogukondi või Grupivestlusi, samuti ohtlikku, ebaseaduslikku või lugupidamatut sisu — ei sõnumites ega profiilil. Blalia ruumid ei ole reklaamtahvel: mis tahes reklaamiettepaneku korral räägi enne meeskonnaga.",
+    "common_spam_text": "Ära jaga spämmi, Kogukondade või Grupivestluste väliseid linke ega kutseid, samuti ohtlikku, ebaseaduslikku või lugupidamatut sisu — ei sõnumites ega profiilil. Blalia ruumid ei ole reklaamtahvel: mis tahes reklaamiettepaneku korral räägi enne meeskonnaga.",
     "common_spam_title": "Ei spämmile ega loata reklaamile",
     "common_staff_text": "Meeskond on sinu jaoks olemas, et hoida ruumid korras ja sõbralikuna. Vasta sõnumile märkega {admin_tag} või {report_cmd}, et sellest teada anda, või kirjuta privaatselt meeskonnale või kontole {contact_link}, kui sul on küsimusi või vajad abi. Kui said blokeeringu ja soovid esitada vaide, kirjuta privaatselt botile {bot_link} ({appeal_cmd}).",
     "common_staff_tools": "Kasulikud käsud vestluses: {chat_commands}. Korduma kippuvad küsimused leiad siit: {faq_link}.",
