@@ -44,7 +44,7 @@
         <ul>
           <li><strong><code>@blaliabot</code>:</strong> bot di moderazione, benvenuto, gestione segnalazioni e ricorsi per i gruppi di Blalia.</li>
           <li><strong><code>@blalia_bot</code>:</strong> bot di servizio che risponde ai comandi rapidi nei gruppi.</li>
-          <li><strong>23 bot territoriali e generalisti serverless su Telegram Cloud:</strong> <code>@abruzzoblaliabot</code> … <code>@venetoblaliabot</code>, <code>@theclubblaliabot</code>, <code>@quasiquasiblaliabot</code> e <code>@italiablaliabot</code>.</li>
+          <li><strong>30 bot territoriali, generalisti e tematici serverless su Telegram Cloud:</strong> i 20 bot regionali (<code>@abruzzoblaliabot</code> … <code>@venetoblaliabot</code>), i 3 generalisti/nazionali (<code>@theclubblaliabot</code>, <code>@quasiquasiblaliabot</code>, <code>@italiablaliabot</code>) e i 7 bot tematici (<code>@alloggiblaliabot</code>, <code>@attivitablaliabot</code>, <code>@lavoroblaliabot</code>, <code>@mercatinoblaliabot</code>, <code>@mobilitablaliabot</code>, <code>@passaggiblaliabot</code>, <code>@studentiblaliabot</code>).</li>
           <li><strong>Bot di pubblicazione sui canali ufficiali:</strong> <code>@blaliapostbot</code> e relativo pool di pubblicazione programmata (<code>@blaliapost&lt;n&gt;bot</code>).</li>
         </ul>
       </section>
@@ -52,9 +52,9 @@
       <section class="rule-card">
         <h3>3. Dati trattati da ciascun bot</h3>
         <ul>
-          <li><strong><code>@blaliabot</code>:</strong> tratta l’identificativo numerico Telegram (<code>user_id</code>), l’eventuale username e il nome del profilo; le date di ingresso nei gruppi (per il periodo di prova); i provvedimenti di moderazione (ammonizioni, limitazioni, blocchi locali e globali); le segnalazioni inviate dai membri; i testi dei ricorsi inviati volontariamente in chat privata; i contatori aggregati di attività nei gruppi e i relativi log eventi sul canale riservato allo Staff.</li>
+          <li><strong><code>@blaliabot</code>:</strong> tratta l’identificativo numerico Telegram (<code>user_id</code>), l’eventuale username e il nome del profilo; un indice <code>username → user_id</code> costruito dagli aggiornamenti visibili nei gruppi moderati (fino alle <strong>20.000 voci</strong> più recenti) per risolvere gli username nei comandi di moderazione; le date di ingresso nei gruppi (utilizzate per statistiche di partecipazione e controlli all’ingresso legati ai blocchi globali, mentre l’eventuale periodo di prova è attualmente disattivato); i provvedimenti di moderazione (ammonizioni, limitazioni, blocchi locali e globali); l’indice delle reazioni lasciate nei gruppi (coppia chat/utente e ID dei messaggi, fino agli ultimi <strong>300 messaggi</strong> per persona e per chat, usato per ripulire le reazioni in caso di rimozione o blocco); le segnalazioni inviate dai membri; i testi dei ricorsi inviati volontariamente in chat privata; i dati di attività nei gruppi (per ogni persona e per ogni chat: nome del profilo e numero di messaggi inviati, inclusi nel report settimanale inviato sul canale riservato allo Staff con le persone più attive del periodo) e i log eventi di moderazione sul canale Staff.</li>
           <li><strong><code>@blalia_bot</code>:</strong> legge in tempo reale i messaggi nei gruppi al solo fine di riconoscere i comandi rapidi autorizzati, effettua una deduplica tecnica temporanea degli eventi e registra i log tecnici o d’uso Staff. Non costruisce profili utente.</li>
-          <li><strong>23 bot territoriali e generalisti serverless:</strong> elaborano in tempo reale esclusivamente comandi, pressioni sui pulsanti e query inline ricevuti su Telegram Cloud per mostrare le risposte richieste, senza memorizzare dati personali degli utenti in un database applicativo.</li>
+          <li><strong>30 bot territoriali, generalisti e tematici serverless:</strong> elaborano in tempo reale esclusivamente comandi in chat privata, pressioni sui pulsanti e query inline ricevuti su Telegram Cloud per mostrare menu informativi, modelli pronti di messaggio e collegamenti alle Community, alle Chat di Gruppo e ai canali tematici (alloggi, attività ed eventi, lavoro, mercatino, mobilità, passaggi e studenti), senza memorizzare dati personali degli utenti in un database applicativo.</li>
           <li><strong><code>@blaliapostbot</code> e pool:</strong> si limitano alla pubblicazione programmata sui canali ufficiali e non ricevono né memorizzano dati personali degli utenti.</li>
         </ul>
       </section>
@@ -73,7 +73,10 @@
       <section class="rule-card">
         <h3>5. Tempi di conservazione</h3>
         <ul>
-          <li><strong>Date di ingresso nei gruppi (periodo di prova):</strong> fino a <strong>30 giorni</strong>.</li>
+          <li><strong>Date di ingresso nei gruppi (statistiche e controlli di ingresso/blocchi globali):</strong> fino a <strong>30 giorni</strong> dall’ingresso registrato.</li>
+          <li><strong>Attività nei gruppi (nome e numero di messaggi per persona e per chat):</strong> fino a <strong>180 giorni</strong> dall’ultimo messaggio registrato (con azzeramento del contatore di periodo a ogni invio del report settimanale Staff).</li>
+          <li><strong>Indice <code>username → user_id</code>:</strong> conservazione limitata alle <strong>20.000 voci</strong> più recenti, con potatura periodica ogni ora delle voci più vecchie.</li>
+          <li><strong>Indice delle reazioni nei gruppi:</strong> fino agli ultimi <strong>300 messaggi</strong> per persona e per chat; la lista della coppia chat/utente viene eliminata quando scatta la pulizia delle reazioni su rimozione o blocco.</li>
           <li><strong>Ammonizioni (<code>warn</code>):</strong> fino a <strong>365 giorni</strong> dalla singola ammonizione.</li>
           <li><strong>Blocchi (ban locali e globali) e relativi ricorsi:</strong> per il tempo strettamente necessario alla tutela della sicurezza della rete, fino a eventuale revoca o sblocco.</li>
           <li><strong>Log applicativi di <code>@blaliabot</code>:</strong> rotazione settimanale, conservati fino a <strong>8 settimane</strong>.</li>
@@ -83,7 +86,7 @@
 
       <section class="rule-card">
         <h3>6. Luogo del trattamento, terze parti e Telegram</h3>
-        <p>I server che ospitano <code>@blaliabot</code>, <code>@blalia_bot</code> e i bot di pubblicazione risiedono su VPS situata nell’Unione Europea (infrastruttura OVH). I 23 bot territoriali e generalisti girano sull’infrastruttura Telegram Cloud.</p>
+        <p>I server che ospitano <code>@blaliabot</code>, <code>@blalia_bot</code> e i bot di pubblicazione risiedono su VPS situata nell’Unione Europea (infrastruttura OVH). I 30 bot territoriali, generalisti e tematici girano sull’infrastruttura Telegram Cloud.</p>
         <p>Nessun dato personale viene venduto, ceduto o condiviso con terze parti per scopi commerciali o pubblicitari.</p>
         <p>L’utilizzo dell’app Telegram e l’interazione tramite la piattaforma restano inoltre soggetti all’informativa sulla privacy autonoma di Telegram: <a href="https://telegram.org/privacy/eu">telegram.org/privacy/eu</a>.</p>
       </section>
@@ -97,7 +100,7 @@
 
       <section class="rule-card">
         <h3>8. Aggiornamenti</h3>
-        <p>Ultimo aggiornamento: 5 dicembre 2026.</p>
+        <p>Ultimo aggiornamento: 14 dicembre 2026.</p>
       </section>
     </div>
 
