@@ -801,7 +801,6 @@ a > code { color: inherit; }
 
 .article__head {
   margin-block-end: 2.5rem;
-  max-width: 68ch;
 }
 
 .article__head .subtitle {
@@ -814,7 +813,6 @@ a > code { color: inherit; }
   border-radius: var(--border-radius);
   background-color: var(--section-accent-bg);
   border: 1px solid var(--color-border-translucent);
-  max-width: 68ch;
 }
 
 .ai-note p {
@@ -845,7 +843,6 @@ a > code { color: inherit; }
 
 .article > p,
 .article > ul,
-.article > h2,
 .article > blockquote,
 .article > hr {
   max-width: 68ch;
@@ -1024,7 +1021,6 @@ hr {
 
 .directory__head {
   margin-block-end: 2.25rem;
-  max-width: 72ch;
 }
 
 .directory__head .subtitle { margin-top: 0.85rem; }
@@ -1231,7 +1227,6 @@ hr {
 
 .dir-panel__head {
   margin-block-end: 1.75rem;
-  max-width: 70ch;
 }
 
 .dir-panel__head h2 {
