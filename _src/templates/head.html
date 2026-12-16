@@ -5,10 +5,11 @@
   <meta name="description" content="{{meta_description}}">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="{{og_title}}">
   <meta property="og:description" content="{{og_description}}">
   <meta property="og:type" content="{{og_type}}">
 {{hreflang_block}}
-  <link rel="stylesheet" href="{{root_prefix}}style.css">
+  <link rel="preload" href="{{root_prefix}}font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{root_prefix}}style.css">{{cjk_css_link}}
 </head>

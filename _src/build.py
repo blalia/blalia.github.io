@@ -409,6 +409,7 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         home_href, groups_href, rules_href, inclusion_href = "../", "../gruppi/", "../regole/", "./"
         cta_href = "../gruppi/"
 
+    needs_cjk = lang["bcp47"].split("-")[0].lower() in ("zh", "yue", "ja", "ko")
     head_html = render_template(TPL_HEAD, {
         "title": esc_text(title),
         "meta_description": esc_attr(meta_desc),
@@ -417,6 +418,7 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         "og_type": og_type,
         "hreflang_block": hreflang_block,
         "root_prefix": root_prefix,
+        "cjk_css_link": f'\n  <link rel="stylesheet" href="{root_prefix}noto-cjk.css">' if needs_cjk else "",
     })
 
     topbar_html = render_template(TPL_TOPBAR, {
