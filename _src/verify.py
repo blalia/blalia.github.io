@@ -21,6 +21,38 @@ EXPECTED_GROUP_URLS = (
     + [r["chat_url"] for r in GROUPS_DATA["regions"]]
 )
 
+CANONICAL_COMMUNITY_URLS = {
+    "https://t.me/+B68U0jKyIo1lNGMy", "https://t.me/+TtR9Qvi3f_U5Mjky",
+    "https://t.me/+BzsrNFTV-5xhNzVi", "https://t.me/+JPk6EtTqyzozMzk0",
+    "https://t.me/+0lJiwusowThkMTcy", "https://t.me/+YzyY5c9HUrljYjJi",
+    "https://t.me/+VvyNAG4fMnw2ODky", "https://t.me/+NxP9tIw8Zho1OGMy",
+    "https://t.me/+w5NCSdvU_GYxNTcy", "https://t.me/+XwWRJkDvEnxiYjhi",
+    "https://t.me/+tb5lOtUKVt5jODJi", "https://t.me/+0spDk7AJ0x41N2Yy",
+    "https://t.me/+KqmmEZoT2hdjOWYy", "https://t.me/+tEtvpBWvTDRhZmZi",
+    "https://t.me/+7RVPJLsvvbJkZWUy", "https://t.me/+2ZRArYUMJec3NmYy",
+    "https://t.me/+b7lkgklUOdI3YmMy", "https://t.me/+CfwWV2QNdwgwOGRi",
+    "https://t.me/+oF5aYqYUsoU5YmFi", "https://t.me/+QZbLH2nNHk9hZDcy",
+    "https://t.me/+Hu7fCbtPJdthNjMy", "https://t.me/+bIIjsDr5YzgwOTdi",
+    "https://t.me/+jUDDF1Sb9KZiMWFi", "https://t.me/+SQxMs0zFhCUyOTky",
+}
+
+LEGACY_COMMUNITY_URLS = {
+    "https://t.me/+chXcd-weI9E5ZDgy", "https://t.me/+A1Y16b8Zxc5lOGVi",
+    "https://t.me/+_PeWwngM5Pk2ZGFi", "https://t.me/+2B-AG773k8djNGM0",
+    "https://t.me/+MojOXE-zp_o2Njky", "https://t.me/+bXLT6jsz9WIwODIy",
+    "https://t.me/+aiofEA7PB19jZmYy", "https://t.me/+6wpUeefAq0k4NzEy",
+    "https://t.me/+pG3tNkKK-4s4YmMy", "https://t.me/+H5VTXg_Zd-I1MDky",
+    "https://t.me/+KClvgaT4wvtjYjgy", "https://t.me/+aiYYZZ4S9gszMjEy",
+    "https://t.me/+A_v1YitTCqcxM2Ji", "https://t.me/+f9i2W73OLC4wNGM6",
+    "https://t.me/+X92ZZbjdUKNhNWQy", "https://t.me/+WrcOouiRXpc5ZmMy",
+    "https://t.me/+k6wDNxXMpclmYzg6", "https://t.me/+iXOQLdJz8X43M2Fi",
+    "https://t.me/+npVIpS_AfqtiMGMy", "https://t.me/+iwiN-Rqd9rs0MDZi",
+    "https://t.me/+OrX2Ku0lRVk3ODBi", "https://t.me/+wMOZHoZKaXk1NGYy",
+    "https://t.me/+-nqDVgubkTg0NTIy", "https://t.me/+x26jU6oLttgwMDFi",
+}
+
+BASE_URL = "https://blalia.github.io"
+
 VOID_TAGS = {"meta", "link", "source", "img", "hr", "br", "input"}
 
 
@@ -32,6 +64,14 @@ class PageValidator(HTMLParser):
         self.errors = []
         self.html_attrs = {}
         self.hreflangs = []
+        self.canonical_url = None
+        self.og_url = None
+        self.og_image = None
+        self.csp_content = None
+        self.robots_content = None
+        self.stylesheets = []
+        self.in_json_ld = False
+        self.json_ld_chunks = []
         self.local_refs = []
         self.ai_note_found = False
         self.ai_note_hidden = False
@@ -67,11 +107,26 @@ class PageValidator(HTMLParser):
         if tag == "html":
             self.html_attrs = attr_dict
         elif tag == "link":
-            if attr_dict.get("rel") == "alternate" and "hreflang" in attr_dict:
+            rel = attr_dict.get("rel", "")
+            if rel == "alternate" and "hreflang" in attr_dict:
                 self.hreflangs.append((attr_dict["hreflang"], attr_dict.get("href", "")))
-            elif attr_dict.get("rel") == "stylesheet":
+            elif rel == "canonical":
+                self.canonical_url = attr_dict.get("href", "")
+            elif rel == "stylesheet":
+                href = attr_dict.get("href", "")
+                self.stylesheets.append(href)
+                self.local_refs.append(href)
+            elif rel in ("icon", "apple-touch-icon"):
                 self.local_refs.append(attr_dict.get("href", ""))
         elif tag == "meta":
+            if attr_dict.get("http-equiv", "").lower() == "content-security-policy":
+                self.csp_content = attr_dict.get("content", "")
+            if attr_dict.get("name", "").lower() == "robots":
+                self.robots_content = attr_dict.get("content", "")
+            if attr_dict.get("property") == "og:url":
+                self.og_url = attr_dict.get("content", "")
+            if attr_dict.get("property") == "og:image":
+                self.og_image = attr_dict.get("content", "")
             if "content" in attr_dict and (
                 attr_dict.get("name") in ("description",)
                 or attr_dict.get("property") in ("og:title", "og:description")
@@ -92,16 +147,19 @@ class PageValidator(HTMLParser):
             self.local_refs.append(attr_dict["srcset"])
         elif tag == "img" and "src" in attr_dict:
             self.local_refs.append(attr_dict["src"])
-        elif tag == "script" and "src" in attr_dict:
-            self.local_refs.append(attr_dict["src"])
-            if attr_dict["src"].endswith("lang.js") and "defer" in attr_dict:
-                self.lang_script_found = True
-            if attr_dict["src"].endswith("groups.js") and "defer" in attr_dict:
-                self.groups_script_found = True
-            if attr_dict["src"].endswith("rules.js") and "defer" in attr_dict:
-                self.rules_script_found = True
-            if attr_dict["src"].endswith("inclusione.js") and "defer" in attr_dict:
-                self.inclusion_script_found = True
+        elif tag == "script":
+            if attr_dict.get("type") == "application/ld+json":
+                self.in_json_ld = True
+            elif "src" in attr_dict:
+                self.local_refs.append(attr_dict["src"])
+                if attr_dict["src"].endswith("lang.js") and "defer" in attr_dict:
+                    self.lang_script_found = True
+                if attr_dict["src"].endswith("groups.js") and "defer" in attr_dict:
+                    self.groups_script_found = True
+                if attr_dict["src"].endswith("rules.js") and "defer" in attr_dict:
+                    self.rules_script_found = True
+                if attr_dict["src"].endswith("inclusione.js") and "defer" in attr_dict:
+                    self.inclusion_script_found = True
         elif tag == "select" and attr_dict.get("id") == "lang-select":
             self.lang_select_found = True
             if "aria-label" in attr_dict:
@@ -136,12 +194,14 @@ class PageValidator(HTMLParser):
                 self.has_faq_link = True
             if self.in_nav:
                 self.nav_links.append((href, attr_dict.get("aria-current")))
-            if not href.startswith("http") and not href.startswith("#") and not href.startswith("tg://"):
+            if not href.startswith("http") and not href.startswith("#") and not href.startswith("tg://") and not href.startswith("mailto:"):
                 self.local_refs.append(href)
             if self.in_ai_note and attr_dict.get("hreflang") == "it":
                 self.ai_note_href = href
 
     def handle_endtag(self, tag):
+        if tag == "script" and self.in_json_ld:
+            self.in_json_ld = False
         if tag == "aside" and self.in_ai_note:
             self.in_ai_note = False
         if tag == "nav" and self.in_nav:
@@ -156,6 +216,9 @@ class PageValidator(HTMLParser):
             self.stack.pop()
 
     def handle_data(self, data):
+        if self.in_json_ld:
+            self.json_ld_chunks.append(data)
+            return
         self.text_chunks.append(data)
 
 
@@ -184,6 +247,44 @@ def check_page(
         errs.append(f"data-root={v.html_attrs.get('data-root')!r}, expected {expected_root!r}")
     if v.html_attrs.get("data-page") != expected_page:
         errs.append(f"data-page={v.html_attrs.get('data-page')!r}, expected {expected_page!r}")
+
+    expected_iso_prefix = "" if expected_lang == "it" else f"{path.relative_to(SITE_DIR).parts[0]}/"
+    expected_canonical = f"{BASE_URL}/{expected_iso_prefix}{expected_page}"
+    if v.canonical_url != expected_canonical:
+        errs.append(f"canonical={v.canonical_url!r}, expected {expected_canonical!r}")
+    if v.og_url != expected_canonical:
+        errs.append(f"og:url={v.og_url!r}, expected {expected_canonical!r}")
+    if v.og_image != f"{BASE_URL}/og-image.jpg":
+        errs.append(f"og:image={v.og_image!r}, expected {BASE_URL}/og-image.jpg")
+    if not v.csp_content:
+        errs.append("Missing <meta http-equiv='Content-Security-Policy'>")
+    elif "frame-ancestors" in v.csp_content.lower():
+        errs.append("frame-ancestors must not appear in <meta> CSP")
+    if not any(s.endswith("style.min.css") for s in v.stylesheets):
+        errs.append(f"Missing style.min.css in stylesheets: {v.stylesheets}")
+    has_intl_css = any(s.endswith("noto-intl.min.css") for s in v.stylesheets)
+    if expected_lang == "it" and has_intl_css:
+        errs.append("Italian page must not load noto-intl.min.css")
+    if expected_lang != "it" and not has_intl_css:
+        errs.append("Non-Italian page must load noto-intl.min.css")
+    needs_cjk = expected_lang.split("-")[0].lower() in ("zh", "yue", "ja", "ko")
+    has_cjk_css = any(s.endswith("noto-cjk.min.css") for s in v.stylesheets)
+    if needs_cjk and not has_cjk_css:
+        errs.append("CJK page must load noto-cjk.min.css")
+    if not needs_cjk and has_cjk_css:
+        errs.append("Non-CJK page must not load noto-cjk.min.css")
+    if not v.json_ld_chunks:
+        errs.append("Missing JSON-LD script")
+    else:
+        try:
+            ld = json.loads("".join(v.json_ld_chunks))
+            if not expected_page:
+                if "@graph" not in ld:
+                    errs.append("Home JSON-LD missing @graph")
+            elif ld.get("@type") != "BreadcrumbList":
+                errs.append(f"Subpage JSON-LD expected BreadcrumbList, got {ld.get('@type')!r}")
+        except json.JSONDecodeError as exc:
+            errs.append(f"Invalid JSON-LD: {exc}")
 
     if len(v.hreflangs) != 104:
         errs.append(f"Expected 104 hreflang links, found {len(v.hreflangs)}")
@@ -237,6 +338,9 @@ def check_page(
             errs.append("Missing <script src='...groups.js' defer>")
         if v.group_card_urls != EXPECTED_GROUP_URLS:
             errs.append(f"group_card_urls mismatch (got {len(v.group_card_urls)}, expected {len(EXPECTED_GROUP_URLS)})")
+        bad_legacy = [u for u in v.group_card_urls if u in LEGACY_COMMUNITY_URLS]
+        if bad_legacy:
+            errs.append(f"Legacy Community URLs found: {bad_legacy}")
 
     if expected_page == "regole/":
         if not v.rules_script_found:
@@ -259,8 +363,9 @@ def check_page(
     all_visible = "\n".join(v.text_chunks + v.meta_contents)
     if "'" in all_visible:
         errs.append("Straight apostrophe (') found in rendered text or meta/aria content")
-    if re.search(r"\{\{?[a-z0-9_]+\}?\}", all_visible):
-        errs.append(f"Unresolved placeholder found: {re.findall(r'\{\{?[a-z0-9_]+\}?\}', all_visible)}")
+    leftover = re.findall(r"\{\{?[a-z0-9_]+\}?\}", all_visible)
+    if leftover:
+        errs.append(f"Unresolved placeholder found: {leftover}")
 
     for ref in v.local_refs:
         clean_ref = ref.split("#", 1)[0]
@@ -320,7 +425,44 @@ def main() -> None:
     assert (SITE_DIR / "rules.js").exists(), "rules.js missing"
     assert (SITE_DIR / "inclusione.js").exists(), "inclusione.js missing"
 
-    print(f"Verificati 412 file HTML (103 Home + 103 Gruppi + 103 Regole + 103 Inclusione) + lang.js + groups.js + rules.js + inclusione.js.")
+    # Canonical Community URL checks on groups.json
+    groups_raw = (DATA_DIR / "groups.json").read_text(encoding="utf-8")
+    for old_url in LEGACY_COMMUNITY_URLS:
+        assert old_url not in groups_raw, f"Legacy URL still in groups.json: {old_url}"
+    for new_url in CANONICAL_COMMUNITY_URLS:
+        assert new_url in groups_raw, f"Canonical URL missing from groups.json: {new_url}"
+
+    # Minified CSS checks
+    for min_name in ("style.min.css", "noto-intl.min.css", "noto-cjk.min.css"):
+        p = SITE_DIR / min_name
+        assert p.exists(), f"{min_name} missing"
+        css_txt = p.read_text(encoding="utf-8")
+        assert css_txt.count("{") == css_txt.count("}"), f"Unbalanced braces in {min_name}"
+        if min_name == "style.min.css":
+            assert '"Source Sans 3 Fallback"' in css_txt, "style.min.css missing Source Sans 3 Fallback"
+
+    # Static privacy/index.html checks
+    priv_path = SITE_DIR / "privacy" / "index.html"
+    priv_v = PageValidator(priv_path)
+    priv_v.feed(priv_path.read_text(encoding="utf-8"))
+    priv_v.close()
+    priv_errs = list(priv_v.errors)
+    if priv_v.robots_content != "noindex, nofollow":
+        priv_errs.append(f"privacy robots={priv_v.robots_content!r}")
+    if not any(s.endswith("../style.min.css") for s in priv_v.stylesheets):
+        priv_errs.append(f"privacy stylesheets={priv_v.stylesheets!r}")
+    if not priv_v.csp_content or "frame-ancestors" in priv_v.csp_content.lower():
+        priv_errs.append("privacy CSP meta missing or contains frame-ancestors")
+    if "'" in "\n".join(priv_v.text_chunks + priv_v.meta_contents):
+        priv_errs.append("Straight apostrophe in privacy/index.html")
+    for ref in priv_v.local_refs:
+        target = (priv_path.parent / ref.split("#", 1)[0]).resolve()
+        if not target.exists():
+            priv_errs.append(f"Broken ref in privacy/index.html: {ref!r}")
+    if priv_errs:
+        all_errors["privacy/index.html"] = priv_errs
+
+    print(f"Verificati 412 file HTML (103 Home + 103 Gruppi + 103 Regole + 103 Inclusione) + privacy/index.html + CSS minificati + lang.js + groups.js + rules.js + inclusione.js.")
     print(f"Cartelle root: {len(actual_dirs)} (mancanti: {len(missing_dirs)}, impreviste: {len(extra_dirs)})")
     print(f"File con errori: {len(all_errors)}")
     for k, v in all_errors.items():

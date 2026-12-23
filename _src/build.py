@@ -52,6 +52,185 @@ def render_template(template: str, ctx: dict[str, str]) -> str:
     return out
 
 
+_CSS_TRIM_BEFORE = frozenset("{};,)")
+_CSS_TRIM_AFTER = frozenset("{};,:(")
+
+
+def _is_css_ident(ch: str) -> bool:
+    return bool(ch) and (ch.isascii() and (ch.isalnum() or ch in "_-"))
+
+
+def minify_css(src: str) -> str:
+    out: list[str] = []
+    i = 0
+    n = len(src)
+    last_was_space = False
+    last_sig = ""
+    last_non_ws_is_comment = False
+
+    def push_char(ch: str) -> None:
+        nonlocal last_was_space, last_sig, last_non_ws_is_comment
+        out.append(ch)
+        last_was_space = False
+        last_sig = ch
+        last_non_ws_is_comment = False
+
+    while i < n:
+        ch = src[i]
+        nxt = src[i + 1] if i + 1 < n else ""
+
+        if ch in ('"', "'"):
+            if last_was_space and last_sig not in _CSS_TRIM_AFTER:
+                out.append(" ")
+            quote = ch
+            s = [ch]
+            i += 1
+            while i < n:
+                c = src[i]
+                s.append(c)
+                if c == "\\" and i + 1 < n:
+                    i += 1
+                    s.append(src[i])
+                elif c == quote:
+                    i += 1
+                    break
+                i += 1
+            out.append("".join(s))
+            last_was_space = False
+            last_sig = quote
+            last_non_ws_is_comment = False
+            continue
+
+        if ch == "/" and nxt == "*":
+            end = src.find("*/", i + 2)
+            if end == -1:
+                raise ValueError("Unclosed CSS comment detected")
+            comment = src[i : end + 2]
+            if comment.startswith("/*!") or re.search(r"license|font awesome", comment, re.I):
+                if last_was_space and out and last_sig not in "{};":
+                    out.append(" ")
+                out.append(comment.replace("\r\n", "\n"))
+                last_was_space = False
+                last_sig = "/"
+                last_non_ws_is_comment = True
+            else:
+                next_char = src[end + 2] if end + 2 < n else ""
+                if (
+                    not last_was_space
+                    and not last_non_ws_is_comment
+                    and _is_css_ident(last_sig)
+                    and _is_css_ident(next_char)
+                ):
+                    last_was_space = True
+            i = end + 2
+            continue
+
+        if ch in " \t\n\r\f":
+            if out and last_sig not in _CSS_TRIM_AFTER:
+                last_was_space = True
+            i += 1
+            continue
+
+        if ch == "}" and last_sig == ";" and not last_non_ws_is_comment:
+            while out and out[-1] in (" ", ";"):
+                out.pop()
+            last_was_space = False
+            push_char("}")
+            i += 1
+            continue
+
+        if last_was_space:
+            if ch not in _CSS_TRIM_BEFORE and last_sig not in _CSS_TRIM_AFTER:
+                out.append(" ")
+            last_was_space = False
+
+        push_char(ch)
+        i += 1
+
+    return "".join(out).strip() + "\n"
+
+
+def check_css_braces(css: str, label: str) -> None:
+    depth = 0
+    i = 0
+    n = len(css)
+    while i < n:
+        ch = css[i]
+        nxt = css[i + 1] if i + 1 < n else ""
+        if ch in ('"', "'"):
+            q = ch
+            i += 1
+            while i < n:
+                if css[i] == "\\":
+                    i += 2
+                    continue
+                if css[i] == q:
+                    break
+                i += 1
+            i += 1
+            continue
+        if ch == "/" and nxt == "*":
+            end = css.find("*/", i + 2)
+            assert end != -1, f"{label}: commento CSS non chiuso"
+            i = end + 2
+            continue
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            assert depth >= 0, f"{label}: parentesi graffa chiusa in eccesso"
+        i += 1
+    assert depth == 0, f"{label}: parentesi graffe sbilanciate (depth={depth})"
+
+
+def build_json_ld(lang: dict, active_page: str, canonical_url: str, page_name: str, home_label: str) -> str:
+    lang_prefix = "" if lang.get("is_italian") else f"{lang['iso3']}/"
+    home_url = f"{BASE_URL}/{lang_prefix}"
+    if active_page == "home":
+        payload = {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Organization",
+                    "@id": f"{BASE_URL}/#organization",
+                    "name": "Blalia",
+                    "url": f"{BASE_URL}/",
+                    "foundingDate": "2016",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": f"{BASE_URL}/512.png",
+                        "width": 512,
+                        "height": 512,
+                    },
+                    "sameAs": [
+                        "https://blalia.net/",
+                        "https://t.me/Gruppi",
+                        "https://t.me/RegoleGruppi",
+                        "https://t.me/ParlaConBlalia",
+                    ],
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": f"{canonical_url}#website",
+                    "url": canonical_url,
+                    "name": "Blalia",
+                    "inLanguage": lang["bcp47"],
+                    "publisher": {"@id": f"{BASE_URL}/#organization"},
+                },
+            ],
+        }
+    else:
+        payload = {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": home_label, "item": home_url},
+                {"@type": "ListItem", "position": 2, "name": page_name, "item": canonical_url},
+            ],
+        }
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
 def esc_attr(s: str) -> str:
     return html.escape(s, quote=True)
 
@@ -409,16 +588,32 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         home_href, groups_href, rules_href, inclusion_href = "../", "../gruppi/", "../regole/", "./"
         cta_href = "../gruppi/"
 
+    is_italian = bool(lang.get("is_italian"))
+    lang_prefix = "" if is_italian else f"{lang['iso3']}/"
+    page_rel = (
+        ""
+        if active_page == "home"
+        else ("gruppi/" if active_page == "groups" else ("regole/" if active_page == "rules" else "inclusione/"))
+    )
+    canonical_url = f"{BASE_URL}/{lang_prefix}{page_rel}"
+    crumb_label = (
+        groups["nav_groups"]
+        if active_page == "groups"
+        else (rules["nav_rules"] if active_page == "rules" else inc["nav_inclusion"])
+    )
     needs_cjk = lang["bcp47"].split("-")[0].lower() in ("zh", "yue", "ja", "ko")
     head_html = render_template(TPL_HEAD, {
         "title": esc_text(title),
         "meta_description": esc_attr(meta_desc),
+        "canonical_url": esc_attr(canonical_url),
         "og_title": esc_attr(title),
         "og_description": esc_attr(og_desc),
         "og_type": og_type,
         "hreflang_block": hreflang_block,
         "root_prefix": root_prefix,
-        "cjk_css_link": f'\n  <link rel="stylesheet" href="{root_prefix}noto-cjk.css">' if needs_cjk else "",
+        "intl_css_link": f'\n  <link rel="stylesheet" href="{root_prefix}noto-intl.min.css">' if not is_italian else "",
+        "cjk_css_link": f'\n  <link rel="stylesheet" href="{root_prefix}noto-cjk.min.css">' if needs_cjk else "",
+        "json_ld": build_json_ld(lang, active_page, canonical_url, crumb_label, rules["nav_home"]),
     })
 
     topbar_html = render_template(TPL_TOPBAR, {
@@ -864,8 +1059,19 @@ def main() -> None:
                 newline="\n",
             )
 
+    css_stats = []
+    for css_name in ("style.css", "noto-intl.css", "noto-cjk.css"):
+        css_src = (SITE_DIR / css_name).read_text(encoding="utf-8")
+        css_min = minify_css(css_src)
+        min_name = css_name[:-4] + ".min.css"
+        check_css_braces(css_min, min_name)
+        if css_name == "style.css":
+            assert '"Source Sans 3 Fallback"' in css_min, "style.min.css missing Source Sans 3 Fallback"
+        (SITE_DIR / min_name).write_text(css_min, encoding="utf-8", newline="\n")
+        css_stats.append(f"{min_name}={len(css_min.encode('utf-8'))}B")
+
     print(
-        f"Build completata: lang.js ({len(lang_js.encode('utf-8'))} byte) + 412 pagine HTML (103 Home + 103 Gruppi + 103 Regole + 103 Inclusione)."
+        f"Build completata: CSS ({', '.join(css_stats)}) + lang.js ({len(lang_js.encode('utf-8'))} byte) + 412 pagine HTML (103 Home + 103 Gruppi + 103 Regole + 103 Inclusione)."
     )
 
 
