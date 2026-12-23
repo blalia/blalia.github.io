@@ -35,7 +35,7 @@ jobs:
       - name: Prepare clean artifact (exclude _src and dotfiles)
         run: |
           mkdir -p _site
-          cp .nojekyll style.css noto-cjk.css lang.js groups.js rules.js inclusione.js logo-blalia-bianco.svg logo-blalia-nero.svg index.html _site/
+          cp .nojekyll style.css style.min.css noto-intl.css noto-intl.min.css noto-cjk.css noto-cjk.min.css lang.js groups.js rules.js inclusione.js logo-blalia-bianco.svg logo-blalia-nero.svg favicon.ico 48.png apple-touch-icon.png 512.png og-image.jpg index.html _site/
           cp -r gruppi regole inclusione _site/
           for d in */; do
             name="${d%/}"
