@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Inklusion — Blalia</title>
   <meta name="description" content="Einfache und für alle offene Leitfäden zu Geschlecht, Identität, Orientierungen, Beziehungen und Inklusion in den Communities und Gruppenchats von Blalia auf Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/deu/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="Inklusion — Blalia">
   <meta property="og:description" content="Einfache und praxisnahe Leitfäden, um einander besser zu verstehen und die Communities, Gruppenchats und persönlichen Treffen von Blalia für alle Menschen einladend zu gestalten.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Inklusion — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inklusion — Blalia">
+  <meta name="twitter:description" content="Einfache und praxisnahe Leitfäden, um einander besser zu verstehen und die Communities, Gruppenchats und persönlichen Treffen von Blalia für alle Menschen einladend zu gestalten.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Inklusion — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://blalia.github.io/deu/"},{"@type":"ListItem","position":2,"name":"Inklusion","item":"https://blalia.github.io/deu/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/deu/inclusione/#article","headline":"Geschlecht, Identität, Orientierungen und Beziehungen","name":"Inklusion — Blalia","description":"Einfache und für alle offene Leitfäden zu Geschlecht, Identität, Orientierungen, Beziehungen und Inklusion in den Communities und Gruppenchats von Blalia auf Telegram.","inLanguage":"de","url":"https://blalia.github.io/deu/inclusione/","mainEntityOfPage":"https://blalia.github.io/deu/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/deu/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/deu/inclusione/#faq","url":"https://blalia.github.io/deu/inclusione/","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was ist der Unterschied zwischen einer Trans-Frau und einem Femboy?","acceptedAnswer":{"@type":"Answer","text":"Eine Trans-Frau identifiziert sich als Frau — unabhängig vom Aussehen oder eventuellen medizinischen Schritten. Ein Femboy bezeichnet sich selbst so und versteht sich meist als Junge/Mann (cis oder trans) oder als nichtbinäre Person mit einem traditionell femininen Ausdruck. Auch wenn ein Femboy sich für äußere Veränderungen oder eine Hormonbehandlung entscheiden kann, sind das weder notwendige noch typische Merkmale. Eine Trans-Frau gegen ihren Willen als Femboy zu bezeichnen, ist falsch."}},{"@type":"Question","name":"Kann ein Trans-Mann ein Femboy sein?","acceptedAnswer":{"@type":"Answer","text":"Ja: Ein Trans-Mann zu sein betrifft die Geschlechtsidentität, während Femboy den persönlichen Ausdruck beschreibt. Genau wie ein Cis-Mann eine feminine Ästhetik mögen kann, ohne aufzuhören ein Mann zu sein, gilt das Gleiche für einen Trans-Mann."}},{"@type":"Question","name":"Was ist der Unterschied zwischen einem Trans-Mann und einem Tomboy?","acceptedAnswer":{"@type":"Answer","text":"Ein Trans-Mann identifiziert sich als Mann — unabhängig vom Aussehen oder eventuellen medizinischen Schritten. Ein Tomboy ist ein Mädchen oder eine Frau (cis oder trans) — oder manchmal eine nichtbinäre Person — mit Stil, Verhalten oder Interessen, die traditionell mit Männlichkeit verknüpft sind, ohne dass dies eine männliche Identität oder eine bestimmte sexuelle Orientierung bedeutet."}},{"@type":"Question","name":"Kann eine Trans-Frau ein Tomboy sein?","acceptedAnswer":{"@type":"Answer","text":"Ja: Genau wie eine Cis-Frau einen traditionell eher maskulinen Stil oder entsprechende Interessen bevorzugen kann, ohne aufzuhören eine Frau zu sein, gilt das Gleiche für eine Trans-Frau. Geschlechtsidentität und persönlicher Ausdruck bleiben zwei getrennte Dimensionen."}},{"@type":"Question","name":"Muss eine nichtbinäre oder agender Person androgyn aussehen?","acceptedAnswer":{"@type":"Answer","text":"Nein. Eine nichtbinäre oder agender Person kann ein traditionell feminines, maskulines, androgynes oder wechselndes Erscheinungsbild haben — und geschlechtsaffirmierende Schritte gehen oder nicht —, ohne aufzuhören, nichtbinär oder agender zu sein."}},{"@type":"Question","name":"Wie funktionieren Orientierungen wie heterosexuell, schwul oder lesbisch für nichtbinäre oder agender Menschen?","acceptedAnswer":{"@type":"Answer","text":"Viele traditionelle Begriffe sind entstanden, als nur binär an Mann und Frau gedacht wurde. Wer nichtbinär oder agender ist, nutzt frei den Begriff, der sich am stimmigsten anfühlt (zum Beispiel queer, bisexuell, pansexuell, androsexuell oder gynosexuell — oder je nach eigenem Erleben schwul bzw. lesbisch), oder verzichtet ganz auf ein Label."}},{"@type":"Question","name":"Was ist der Unterschied zwischen bisexuell und pansexuell?","acceptedAnswer":{"@type":"Answer","text":"In der Praxis überschneiden sie sich stark. Meist beschreibt bisexuell Anziehung zu mehr als einem Geschlecht (nicht unbedingt auf dieselbe Art oder im gleichen Maß), während pansexuell Anziehung meint, bei der das Geschlecht nicht unbedingt ein entscheidendes Kriterium ist. Keine der beiden Bezeichnungen schließt Trans-Menschen (Trans-Männer sind Männer, Trans-Frauen sind Frauen) oder nichtbinäre Menschen aus: Jeder Mensch wählt das Wort, das am besten zu ihm passt."}},{"@type":"Question","name":"Wenn jemand asexuell oder aromantisch ist, möchte die Person dann keine Beziehungen?","acceptedAnswer":{"@type":"Answer","text":"Nicht unbedingt: Ein asexueller Mensch kann sich Liebe, emotionale Nähe und eine Partnerschaft wünschen; ein aromantischer Mensch kann sich tiefe Freundschaften, queerplatonische Beziehungen oder sexuelle Bindungen wünschen. Jeder Mensch erlebt das eigene Spektrum auf seine ganz eigene Art."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/deu/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://blalia.github.io/deu/"},{"@type":"ListItem","position":2,"name":"Inklusion","item":"https://blalia.github.io/deu/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Inklusion auf Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Jetzt beitreten</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Die Leitfäden auf dieser Seite wurden mithilfe künstlicher Intelligenz aus dem Italienischen erstellt und übersetzt und können Ungenauigkeiten enthalten. Im Zweifel gilt die <a href="../../inclusione/" hreflang="it">Originalversion auf Italienisch</a>.</p>
       </aside>
-      <h1>Inklusion auf Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Inklusion auf Blalia</h1>
       <p class="subtitle">Einfache, praxisnahe und für alle offene Leitfäden, um einander besser zu verstehen, Vorurteile abzubauen und die Communities, Gruppenchats und persönlichen Treffen für alle Menschen einladend zu gestalten.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Geschlecht, Identität, Orientierungen und Beziehungen</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Warum dieser Leitfaden</h3>
-          <p>Blalia ist dafür da, echte Menschen zu treffen, locker zu plaudern, neue Orte zu entdecken und im echten Leben Kontakte zu knüpfen. Gerade weil hier Menschen mit ganz unterschiedlichen Lebensgeschichten, Sensibilitäten und Lebenswegen zusammenkommen, begegnet man manchmal neuen Begriffen rund um Identität, Ausdrucksweise oder die Art, Zuneigung zu leben.</p>
-          <p>Dieser Leitfaden ist weder eine wissenschaftliche Abhandlung noch ein Test, den man bestehen müsste: Er ist eine verständlich geschriebene Orientierungshilfe — sowohl für alle, die sich Klarheit über Begriffe wünschen, von denen sie oft hören, als auch für alle, die von Anfang an wissen möchten, dass auf Blalia jeder Mensch ganz selbstverständlich und respektvoll willkommen ist.</p>
-          <div class="guide-callout">
-            <h4>Methodischer Hinweis</h4>
-            <p>Die Sprache rund um Identitäten und Orientierungen entwickelt sich im Laufe der Zeit weiter. Manche Begriffe stammen aus der wissenschaftlichen Fachliteratur, andere aus dem gesellschaftlichen und kulturellen Gebrauch. Die Definitionen in diesem Leitfaden dienen der allgemeinen Orientierung: Sie sind keine Diagnosen, keine starren Schubladen und keine Pflicht zur Selbstzuordnung. Sie helfen dabei, Menschen zu verstehen — nicht, sie gegen ihren Willen einzuordnen.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Der Ausgangspunkt: fünf verschiedene Dimensionen</h3>
-          <p>Ein Großteil der Verwirrung entsteht, wenn wir Dinge in denselben Topf werfen, die eigentlich getrennt betrachtet werden sollten. Zur klaren Orientierung nutzt dieser Leitfaden ein leicht verständliches Modell mit fünf Dimensionen: Sie können im Leben eines Menschen zusammenspielen, aber keine bestimmt automatisch die anderen.</p>
-          <ol>
-            <li><strong>Geschlechtsmerkmale und bei der Geburt zugewiesenes Geschlecht</strong> — die biologischen Merkmale (Chromosomen, Hormone, Keimdrüsen, Anatomie) sowie die Einordnung bei der Geburt.</li>
-            <li><strong>Geschlechtsidentität</strong> — das tiefe, innere Empfinden des eigenen Geschlechts.</li>
-            <li><strong>Geschlechtsausdruck</strong> — die Art und Weise, wie sich ein Mensch nach außen zeigt und ausdrückt (Kleidung, Aussehen, Stimme, Körpersprache).</li>
-            <li><strong>Sexuelle Orientierung</strong> — zu wem ein Mensch sich sexuell hingezogen fühlt.</li>
-            <li><strong>Romantische Orientierung</strong> — zu wem ein Mensch sich romantisch hingezogen fühlt.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Geschlecht, Identität, Orientierungen und Beziehungen">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Warum dieser Leitfaden</a></li>
+            <li><a href="#dimensioni">Der Ausgangspunkt: fünf verschiedene Dimensionen</a></li>
+            <li><a href="#sesso">1. Geschlecht und Geschlechtsmerkmale</a></li>
+            <li><a href="#identita">2. Geschlechtsidentität</a></li>
+            <li><a href="#espressione">3. Geschlechtsausdruck</a></li>
+            <li><a href="#affermazione">4. Geschlechtsangleichung und -affirmation</a></li>
+            <li><a href="#orientamenti">5. Sexuelle Orientierung und romantische Orientierung</a></li>
+            <li><a href="#altre-attrazioni">6. Weitere Formen der Anziehung</a></li>
+            <li><a href="#modelli-relazionali">7. Beziehungsmodelle</a></li>
+            <li><a href="#termini-trasversali">8. Übergreifende Begriffe und das Akronym LGBTQIA+</a></li>
+            <li><a href="#faq">Häufige Fragen, kurz geklärt</a></li>
+            <li><a href="#pronomi">Pronomen und die italienische Sprache: ganz natürlich zurechtfinden</a></li>
+            <li><a href="#su-blalia">Wie wir Inklusion auf Blalia leben</a></li>
+            <li><a href="#fonti">Quellen und redaktionelle Transparenz</a></li>
           </ol>
-          <p class="guide-note"><em>Eine hilfreiche Präzisierung:</em> In der psychologischen Fachliteratur wird sexuelle Orientierung oft weiter gefasst und schließt auch emotionale und identitätsbezogene Aspekte ein. Sexuelle und romantische Anziehung zu trennen (<em>Modell der getrennten Anziehung</em> oder <em>Split Attraction Model</em>) ist ein sehr nützliches Erklärungsmodell — besonders für das Verständnis des asexuellen und aromantischen Spektrums —, aber es ist für niemanden verpflichtend und sollte nicht mit dem Unterschied zwischen allgemeiner Zuneigung (wie Freundschaft oder familiärer Verbundenheit) und Romantik verwechselt werden.</p>
-          <p>Wer diese Dimensionen auseinanderhält, löst fast jede Unklarheit: <strong>Vom Körper oder Aussehen eines Menschen lässt sich weder automatisch ableiten, wer er innerlich ist, noch, wen er anziehend findet.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Geschlecht und Geschlechtsmerkmale</h3>
-          <ul>
-            <li><strong>Geschlechtsmerkmale und Zuweisung bei der Geburt:</strong> Zu den Geschlechtsmerkmalen gehören Chromosomen, Hormone, Keimdrüsen, die innere und äußere Anatomie sowie sekundäre Geschlechtsmerkmale, und sie können sich im Laufe des Lebens auch verändern. Bei der Geburt erfolgt meist eine Einordnung anhand der äußeren Genitalien: Die Abkürzungen <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) und <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) bezeichnen jeweils die männliche bzw. weibliche Zuweisung bei der Geburt, nicht die heutige Identität der Person.</li>
-            <li><strong>Intergeschlechtlichkeit — Variationen der Geschlechtsmerkmale:</strong> beschreibt Situationen, in denen ein Mensch mit Geschlechtsmerkmalen (chromosomal, hormonal, gonadal oder anatomisch) geboren wird, die nicht vollständig in die typischen binären Vorstellungen von männlich oder weiblich passen. Diese Variationen können bei der Geburt, in der Pubertät oder erst im Erwachsenenalter erkannt werden. Intergeschlechtlichkeit bedeutet nicht ein einziges „drittes Geschlecht“, ist keine sexuelle Orientierung und ist nicht dasselbe wie eine Transgender-Identität: Ein intergeschlechtlicher Mensch kann sich als cisgender, transgender oder nichtbinär verstehen.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Geschlechtsidentität</h3>
-          <p>Betrifft das Geschlecht, in dem sich ein Mensch innerlich wiederfindet — unabhängig vom bei der Geburt zugewiesenen Geschlecht, vom äußeren Erscheinungsbild oder von eventuellen medizinischen Schritten.</p>
-          <ul>
-            <li><strong>Cisgender (cis):</strong> Ein Mensch, dessen Geschlechtsidentität mit dem bei der Geburt zugewiesenen Geschlecht übereinstimmt.</li>
-            <li><strong>Transgender (trans):</strong> Oberbegriff für Menschen, deren Geschlechtsidentität sich von dem bei der Geburt zugewiesenen Geschlecht unterscheidet. Dazu gehören Trans-Männer (Menschen, denen bei der Geburt weiblich zugewiesen wurde und die sich als Männer verstehen), Trans-Frauen (Menschen, denen bei der Geburt männlich zugewiesen wurde und die sich als Frauen verstehen) und für viele auch nichtbinäre Menschen. Eine Trans-Identität hängt nicht davon ab, ob medizinische oder rechtliche Schritte unternommen wurden.</li>
-            <li><strong>Nichtbinär (<em>Non-binary</em>, umgangssprachlich <em>Enby</em>):</strong> Oberbegriff für Menschen, die sich nicht ausschließlich als Mann oder Frau einordnen. Er bezeichnet kein einheitliches „drittes Geschlecht in der Mitte“, sondern umfasst ganz unterschiedliche Erfahrungen: Menschen, die sich zwischen oder jenseits von männlich und weiblich fühlen, sich mehreren Geschlechtern zugehörig fühlen, eine im Laufe der Zeit fließende Identität erleben oder sich gar keinem Geschlecht zuordnen. Nicht alle nichtbinären Menschen verwenden das Label <em>trans</em> für sich, und um nichtbinär zu sein, braucht es weder medizinische Maßnahmen noch ein androgynes Aussehen. Unter diesem Dach finden sich verschiedene Selbstbezeichnungen:
-              <ul>
-                <li><strong>Agender:</strong> Menschen, die keine Geschlechtsidentität empfinden oder sich außerhalb des Konzepts von Geschlecht verorten.</li>
-                <li><strong>Genderfluid:</strong> Menschen, deren Geschlechtsidentität sich im Laufe der Zeit verändern oder fließen kann.</li>
-                <li><strong>Bigender / Polygender / Pangender:</strong> Menschen, die sich je nach eigener Selbstbeschreibung in zwei, mehreren oder einer sehr breiten Vielfalt von Geschlechtern wiederfinden.</li>
-                <li><strong>Demigender:</strong> Menschen, die eine teilweise Identifikation mit einem Geschlecht empfinden (männlich, weiblich oder nichtbinär; zum Beispiel <em>Demiboy</em> oder <em>Demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> Ein weit gefasster Oberbegriff, den Menschen nutzen, die sich außerhalb traditioneller Geschlechterkategorien bewegen.</li>
-              </ul>
-            </li>
-            <li><strong>Geschlechtsidentitäten und soziale Rollen in verschiedenen Kulturen:</strong> Die strenge Einteilung in nur zwei Geschlechter ist in der Menschheitsgeschichte nicht universell. Verschiedene Kulturen haben über die Zeit eigene Identitäten und soziale Rollen mit jeweils eigener Bedeutung entwickelt, die sich nicht einfach eins zu eins auf heutige westliche Kategorien übertragen lassen: zum Beispiel <strong>Two-Spirit</strong> (ein zeitgenössischer indigener nordamerikanischer Begriff, der auch Traditionen, soziale und spirituelle Rollen vieler indigener Nationen aufgreift und sich vom westlichen Konzept „nichtbinär“ unterscheidet), die <strong>Femminielli</strong> in der neapolitanischen Volkstradition und die <strong>Hijra</strong> in historischen Gemeinschaften des indischen Subkontinents.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Geschlechtsausdruck</h3>
-          <p>Betrifft, <strong>wie sich ein Mensch nach außen zeigt und ausdrückt</strong> — durch Kleidung, Stil, Aussehen, Stimme und Körpersprache (Elemente, die nicht immer auf einer vollständig bewussten Entscheidung beruhen). Vorstellungen von Männlichkeit und Weiblichkeit verändern sich je nach Kultur und Epoche, und der Geschlechtsausdruck legt weder automatisch die Identität noch die Orientierung fest.</p>
-          <ul>
-            <li><strong>Maskulin, feminin und androgyn:</strong> Die bekanntesten Ausdrucksformen; Androgynie verbindet oder überschreitet Merkmale, die traditionell mit Männlichkeit oder Weiblichkeit verknüpft sind, ohne automatisch eine nichtbinäre Identität zu bedeuten.</li>
-            <li><strong>Gender non-conforming (GNC):</strong> Menschen, die nicht den äußeren oder verhaltensbezogenen Erwartungen folgen, die traditionell mit ihrem Geschlecht verbunden werden (das gilt für cisgender, transgender und nichtbinäre Menschen).</li>
-            <li><strong>Femboy:</strong> Ein informeller Begriff (eine Selbstbezeichnung, keine klinische Kategorie), der vor allem von Jungen und Männern — ob cisgender oder transgender — mit einem traditionell femininen Ausdruck verwendet wird; manchmal nutzen ihn auch nichtbinäre Menschen. Ein feminisierter Körper oder eine eventuelle Hormonbehandlung bestimmen für sich allein nicht die Identität und sind für Femboys weder notwendig noch typisch.</li>
-            <li><strong>Tomboy:</strong> Ein Begriff, der traditionell Mädchen und Frauen — cisgender oder transgender — bezeichnet, deren Stil, Verhalten oder Interessen mit Männlichkeit verknüpft werden; manchmal übernehmen ihn auch nichtbinäre Menschen. <em>Femboy</em> und <em>Tomboy</em> haben unterschiedliche Verwendungsgeschichten, sind nicht exakt spiegelbildlich und sollten niemandem allein aufgrund des Aussehens von außen zugeschrieben werden.</li>
-            <li><strong>Butch und Femme:</strong> Begriffe, die vor allem in der lesbischen und queeren Kultur entstanden sind und heute auch von bisexuellen und nichtbinären Menschen genutzt werden; sie können über die Ästhetik hinaus (eher maskulin bzw. eher feminin) auch kulturelle Zugehörigkeit und Identität ausdrücken.</li>
-            <li><strong>Crossdresser:</strong> Menschen, die Kleidung tragen, die traditionell mit einem anderen Geschlecht als ihrem eigenen verbunden wird (nicht zwingend nur privat oder gelegentlich), ohne dass dies eine Transgender-Identität bedeutet.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> Eine künstlerische und performative Ausdrucksform, die den Geschlechtsausdruck erkundet und überhöht (auf der Bühne und darüber hinaus). <em>Queen</em>, <em>King</em> und <em>Thing</em> sind künstlerische Bezeichnungen, nicht zwangsläufig alltägliche Geschlechtsidentitäten.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Geschlechtsangleichung und -affirmation</h3>
-          <p>Als <strong>geschlechtsaffirmierenden Weg</strong> (oder Transition) bezeichnet man die persönlichen — und keineswegs verpflichtenden — Schritte, die manche transgender oder nichtbinäre Menschen gehen, um im Einklang mit ihrer Identität zu leben. Jeder Weg ist anders und kann eine oder mehrere Ebenen umfassen:</p>
-          <ul>
-            <li><strong>Soziale Transition:</strong> Einen selbstgewählten Namen und neue Pronomen verwenden oder das eigene Auftreten im Alltag verändern.</li>
-            <li><strong>Medizinische Transition:</strong> Mögliche medizinische Maßnahmen (wie Hormontherapie oder Operationen), die individuell gemeinsam mit medizinischem Fachpersonal entschieden werden.</li>
-            <li><strong>Rechtliche Transition:</strong> Die Änderung der offiziellen Angaben in Dokumenten und Registern nach den gesetzlich vorgesehenen Verfahren.</li>
-          </ul>
-          <p>Zwei Begriffe, die in diesem Zusammenhang hilfreich sind:</p>
-          <ul>
-            <li><strong>Geschlechtsdysphorie:</strong> Das klinisch relevante seelische Belastungsempfinden, das aus der Diskrepanz zwischen der Geschlechtsidentität und dem bei der Geburt zugewiesenen Geschlecht entstehen kann. Nicht alle Transgender-Personen erleben Dysphorie, und transgender zu sein ist an sich weder eine Krankheit noch eine Störung.</li>
-            <li><strong>Geschlechtseuphorie:</strong> Das Gefühl von Wohlbefinden, Erleichterung und Stimmigkeit, das ein Mensch erlebt, wenn das eigene Geschlecht gesehen und bejaht wird.</li>
-            <li><strong>Transfeminin und transmaskulin:</strong> Weitere Selbstbezeichnungen von (binären oder nichtbinären) Transgender-Personen, die sich dem weiblichen bzw. männlichen Spektrum nahe fühlen; sie sind keine Synonyme für <em>Femboy</em> oder <em>Tomboy</em>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Sexuelle Orientierung und romantische Orientierung</h3>
-          <p>Eine Orientierung beschreibt, <strong>zu wem man sich hingezogen fühlt</strong> — sie lässt sich nicht auf bisherige Handlungen oder frühere Beziehungen reduzieren und bezieht sich immer auf das <strong>Geschlecht</strong> von Menschen, nicht auf das bei der Geburt zugewiesene Geschlecht (ein heterosexueller Mann, der sich zu einer Trans-Frau hingezogen fühlt, bleibt zum Beispiel heterosexuell).</p>
-          <h4>Sexuelle Orientierung</h4>
-          <ul>
-            <li><strong>Heterosexuell:</strong> Anziehung zu Menschen eines anderen Geschlechts als dem eigenen.</li>
-            <li><strong>Homosexuell (Schwul / Lesbisch):</strong> Anziehung zu Menschen desselben Geschlechts.</li>
-            <li><strong>Heteroflexibel und Homoflexibel:</strong> Überwiegend heterosexuelle bzw. homosexuelle Anziehung mit möglicher gelegentlicher Anziehung zu anderen Geschlechtern.</li>
-            <li><strong>Bisexuell (Bi):</strong> Anziehung zu mehr als einem Geschlecht — nicht zwingend auf dieselbe Weise, im gleichen Ausmaß oder zur selben Zeit (setzt nicht unbedingt Anziehung zum eigenen Geschlecht voraus).</li>
-            <li><strong>Pansexuell (Pan):</strong> Anziehung zu Menschen, bei der das Geschlecht nicht unbedingt ein entscheidendes Kriterium ist.</li>
-            <li><strong>Omnisexuell und Polysexuell:</strong> <em>Omnisexuell</em> bezeichnet Anziehung zu allen Geschlechtern, wobei das Geschlecht durchaus eine Rolle spielen kann; <em>polysexuell</em> beschreibt nach gängigem Gebrauch Anziehung zu mehreren, aber nicht allen Geschlechtern. Die Begriffe <em>bi</em>, <em>pan</em>, <em>omni</em> und <em>poly</em> überschneiden sich stark: Jeder Mensch wählt das Wort, das dem eigenen Erleben am nächsten kommt.</li>
-            <li><strong>Abrosexuell:</strong> Eine fließende sexuelle Orientierung, die sich im Laufe der Zeit verändern oder schwanken kann (das ist weder Unentschlossenheit noch eine bewusste Entscheidung).</li>
-            <li><strong>Androsexuell und Gynosexuell:</strong> Begriffe zur Beschreibung einer Anziehung, die sich am Gegenüber orientiert — unabhängig vom Geschlecht der empfindenden Person. Der Gebrauch variiert: Manche meinen damit Anziehung zu Maskulinität bzw. Femininität an sich, andere zu Männern bzw. Frauen.</li>
-            <li><strong>Sapiosexuell:</strong> Ein informeller Begriff (keine klinische Kategorie), mit dem manche Menschen betonen, wie zentral Intellekt und geistiger Austausch für ihre Anziehung sind.</li>
-            <li><strong>Allosexuell:</strong> Menschen, die sich nicht dem asexuellen Spektrum zuordnen und sexuelle Anziehung empfinden.</li>
-            <li><strong>Asexuelles Spektrum (Ace):</strong>
-              <ul>
-                <li><strong>Asexuell:</strong> Geringe oder fehlende sexuelle Anziehung. Sie unterscheidet sich von Libido, sexuellem Verhalten, Enthaltsamkeit (die eine bewusste Entscheidung ist) sowie dem Wunsch nach Beziehungen oder Zuneigung.</li>
-                <li><strong>Demisexuell:</strong> Sexuelle Anziehung kann erst dann entstehen, wenn zuvor eine tiefe emotionale Bindung aufgebaut wurde (wobei eine emotionale Bindung sie nicht automatisch garantiert).</li>
-                <li><strong>Grau-asexuell (<em>Gray-ace</em>):</strong> Seltene, schwache oder an bestimmte Umstände gebundene sexuelle Anziehung.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Romantische Orientierung</h4>
-          <ul>
-            <li><strong>Alloromantisch:</strong> Menschen, die nicht zum aromantischen Spektrum gehören und romantische Anziehung empfinden (in verschiedenen Ausprägungen wie <em>heteroromantisch, homoromantisch, biromantisch, panromantisch, omniromantisch…</em>).</li>
-            <li><strong>Aromantisches Spektrum (Aro):</strong>
-              <ul>
-                <li><strong>Aromantisch:</strong> Geringe oder fehlende romantische Anziehung. Das bedeutet nicht, dass jemand keine Zuneigung empfinden kann, und steht tiefen Freundschaften oder anderen wichtigen Bindungen nicht im Weg.</li>
-                <li><strong>Demiromantisch:</strong> Romantische Anziehung kann erst nach einer tiefen emotionalen Bindung entstehen.</li>
-                <li><strong>Grau-romantisch:</strong> Seltene oder an bestimmte Bedingungen geknüpfte romantische Anziehung.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> Menschen, die sich sowohl im aromantischen als auch im asexuellen Spektrum verorten.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. Weitere Formen der Anziehung</h3>
-          <p>Neben sexueller und romantischer Anziehung finden es viele Menschen hilfreich, noch weitere Nuancen menschlicher Anziehung zu unterscheiden:</p>
-          <ul>
-            <li><strong>Ästhetische Anziehung:</strong> Wertschätzung für die Schönheit, das Aussehen oder den Stil eines Menschen, ohne dass damit ein romantisches oder sexuelles Verlangen verbunden ist.</li>
-            <li><strong>Sinnliche Anziehung:</strong> Wunsch nach körperlicher Nähe oder Berührung, die nicht unbedingt sexuell ist (zum Beispiel Umarmungen, Händchenhalten, Kuscheln).</li>
-            <li><strong>Platonische Anziehung:</strong> Wunsch, eine tiefe freundschaftliche oder persönliche Verbindung aufzubauen.</li>
-            <li><strong>Intellektuelle Verbundenheit:</strong> Starkes Interesse, das aus Gedankenaustausch, Neugier und gemeinsamen Gesprächen entsteht.</li>
-          </ul>
-          <p>Diese Unterscheidungen sind hilfreiche Beschreibungswerkzeuge, keine allgemeingültige psychologische Klassifikation. Und eine einfache Regel gilt immer: <strong>Keine Form von Wunsch oder Nähe ersetzt jemals das Einverständnis der anderen Person.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Beziehungsmodelle</h3>
-          <p>Dies sind weder Orientierungen noch Geschlechtsidentitäten, sondern beschreiben, wie Menschen ihre Beziehungen gestalten möchten — immer auf Grundlage von Offenheit und klaren Absprachen:</p>
-          <ul>
-            <li><strong>Monogamie:</strong> Zwischen zwei Menschen vereinbarte romantische und/oder sexuelle Exklusivität (keine Exklusivität für jede Form von Zuneigung wie etwa Freundschaften).</li>
-            <li><strong>Einvernehmliche / ethische Nicht-Monogamie (ENM):</strong> Oberbegriff für Beziehungen, in denen alle Beteiligten ausdrücklich die Möglichkeit weiterer intimer, romantischer oder sexueller Verbindungen vereinbaren. Das hat nichts mit Betrug zu tun. Dazu zählen unter anderem:
-              <ul>
-                <li><strong>Polyamorie:</strong> Die Möglichkeit, mehrere bewusste und einvernehmliche Liebesbeziehungen zu führen (kann auch als Beziehungsmodell oder persönliche Identität gelebt werden, selbst in Phasen, in denen man nicht gleichzeitig mehrere Partnerinnen oder Partner hat).</li>
-                <li><strong>Offene Beziehung:</strong> Ein Paar, das Spielräume für Kontakte zu anderen Menschen vereinbart — nach Grenzen, die von Paar zu Paar sehr unterschiedlich sind.</li>
-              </ul>
-            </li>
-            <li><strong>Beziehungsanarchie:</strong> Ein Ansatz, der bewusst auf Hierarchien oder vorgefertigte Muster zwischen Freundschaft, Liebe und Partnerschaft verzichtet und jede Bindung individuell gestaltet — ohne dass dies mangelnde Verbindlichkeit, Fürsorge oder Verantwortung bedeutet.</li>
-            <li><strong>Queerplatonische Beziehung (QPR):</strong> Eine nicht konventionell romantische Beziehung mit Formen von Intimität, Priorität oder Verbindlichkeit, die von den Beteiligten frei vereinbart werden; sie kann auch Gesten oder Elemente einschließen, die oft mit Romantik verbunden werden, ohne den Wert von Freundschaften herabzusetzen.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Übergreifende Begriffe und das Akronym LGBTQIA+</h3>
-          <p>Manche Begriffe gehören nicht nur zu einer einzigen Kategorie, sondern ziehen sich quer durch verschiedene Geschlechtsidentitäten, Orientierungen und Erfahrungen:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> Häufig verwendetes Akronym für <strong>L</strong>esbische, <strong>G</strong>ay (schwule), <strong>B</strong>isexuelle, <strong>T</strong>ransgender, <strong>Q</strong>ueere oder <strong>Q</strong>uestioning, <strong>I</strong>ntergeschlechtliche sowie <strong>A</strong>sexuelle (und in manchen Verwendungen <strong>A</strong>romantische und <strong>A</strong>gender) Menschen, wobei das <strong>+</strong> viele weitere Erfahrungen einschließt. Je nach Kontext können die Abkürzungen und Erweiterungen variieren.</li>
-            <li><strong>Queer:</strong> Ein offener Oberbegriff für Menschen, die sich nicht in traditionellen Kategorien wiederfinden oder keine starren Labels nutzen möchten — sowohl in Bezug auf Geschlecht als auch auf Orientierung. Historisch wurde das englische Wort auch abwertend gebraucht, später jedoch von vielen Menschen in der Community positiv zurückerobert; gerade wegen dieser Geschichte sollte es nur für Menschen verwendet werden, die sich selbst damit identifizieren.</li>
-            <li><strong>Questioning:</strong> Menschen, die ihre Geschlechtsidentität oder Orientierung noch erkunden und herausfinden.</li>
-            <li><strong>Ally (verbündete Person):</strong> Menschen, die zwar cisgender und heterosexuell sind, aber aktiv ein respektvolles und inklusives Klima für alle Identitäten unterstützen.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>Und all die anderen Nuancen?</h4>
-            <p>Sprache bleibt in Bewegung, und es gibt viele weitere Begriffe und Mikrolabels, mit denen sich ein Mensch beschreiben kann. Man muss sie nicht alle auswendig kennen: Der beste Kompass bleibt immer, respektvoll zuzuhören, wie sich dein Gegenüber selbst vorstellt.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Häufige Fragen, kurz geklärt</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Was ist der Unterschied zwischen einer Trans-Frau und einem Femboy?</dt>
-              <dd>Eine Trans-Frau identifiziert sich als <strong>Frau</strong> — unabhängig vom Aussehen oder eventuellen medizinischen Schritten. Ein <em>Femboy</em> bezeichnet sich selbst so und versteht sich meist als <strong>Junge/Mann</strong> (cis oder trans) oder als nichtbinäre Person mit einem traditionell femininen Ausdruck. Auch wenn ein Femboy sich für äußere Veränderungen oder eine Hormonbehandlung entscheiden kann, sind das weder notwendige noch typische Merkmale. Eine Trans-Frau gegen ihren Willen als <em>Femboy</em> zu bezeichnen, ist falsch.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Warum dieser Leitfaden</h3>
+            <p>Blalia ist dafür da, echte Menschen zu treffen, locker zu plaudern, neue Orte zu entdecken und im echten Leben Kontakte zu knüpfen. Gerade weil hier Menschen mit ganz unterschiedlichen Lebensgeschichten, Sensibilitäten und Lebenswegen zusammenkommen, begegnet man manchmal neuen Begriffen rund um Identität, Ausdrucksweise oder die Art, Zuneigung zu leben.</p>
+            <p>Dieser Leitfaden ist weder eine wissenschaftliche Abhandlung noch ein Test, den man bestehen müsste: Er ist eine verständlich geschriebene Orientierungshilfe — sowohl für alle, die sich Klarheit über Begriffe wünschen, von denen sie oft hören, als auch für alle, die von Anfang an wissen möchten, dass auf Blalia jeder Mensch ganz selbstverständlich und respektvoll willkommen ist.</p>
+            <div class="guide-callout">
+              <h4>Methodischer Hinweis</h4>
+              <p>Die Sprache rund um Identitäten und Orientierungen entwickelt sich im Laufe der Zeit weiter. Manche Begriffe stammen aus der wissenschaftlichen Fachliteratur, andere aus dem gesellschaftlichen und kulturellen Gebrauch. Die Definitionen in diesem Leitfaden dienen der allgemeinen Orientierung: Sie sind keine Diagnosen, keine starren Schubladen und keine Pflicht zur Selbstzuordnung. Sie helfen dabei, Menschen zu verstehen — nicht, sie gegen ihren Willen einzuordnen.</p>
             </div>
-            <div>
-              <dt>Kann ein Trans-Mann ein Femboy sein?</dt>
-              <dd>Ja: Ein Trans-Mann zu sein betrifft die Geschlechtsidentität, während <em>Femboy</em> den persönlichen Ausdruck beschreibt. Genau wie ein Cis-Mann eine feminine Ästhetik mögen kann, ohne aufzuhören ein Mann zu sein, gilt das Gleiche für einen Trans-Mann.</dd>
-            </div>
-            <div>
-              <dt>Was ist der Unterschied zwischen einem Trans-Mann und einem Tomboy?</dt>
-              <dd>Ein Trans-Mann identifiziert sich als <strong>Mann</strong> — unabhängig vom Aussehen oder eventuellen medizinischen Schritten. Ein <em>Tomboy</em> ist ein <strong>Mädchen oder eine Frau</strong> (cis oder trans) — oder manchmal eine nichtbinäre Person — mit Stil, Verhalten oder Interessen, die traditionell mit Männlichkeit verknüpft sind, ohne dass dies eine männliche Identität oder eine bestimmte sexuelle Orientierung bedeutet.</dd>
-            </div>
-            <div>
-              <dt>Kann eine Trans-Frau ein Tomboy sein?</dt>
-              <dd>Ja: Genau wie eine Cis-Frau einen traditionell eher maskulinen Stil oder entsprechende Interessen bevorzugen kann, ohne aufzuhören eine Frau zu sein, gilt das Gleiche für eine Trans-Frau. Geschlechtsidentität und persönlicher Ausdruck bleiben zwei getrennte Dimensionen.</dd>
-            </div>
-            <div>
-              <dt>Muss eine nichtbinäre oder agender Person androgyn aussehen?</dt>
-              <dd>Nein. Eine nichtbinäre oder <em>agender</em> Person kann ein traditionell feminines, maskulines, androgynes oder wechselndes Erscheinungsbild haben — und geschlechtsaffirmierende Schritte gehen oder nicht —, ohne aufzuhören, nichtbinär oder agender zu sein.</dd>
-            </div>
-            <div>
-              <dt>Wie funktionieren Orientierungen wie heterosexuell, schwul oder lesbisch für nichtbinäre oder agender Menschen?</dt>
-              <dd>Viele traditionelle Begriffe sind entstanden, als nur binär an Mann und Frau gedacht wurde. Wer nichtbinär oder agender ist, nutzt frei den Begriff, der sich am stimmigsten anfühlt (zum Beispiel <em>queer</em>, <em>bisexuell</em>, <em>pansexuell</em>, <em>androsexuell</em> oder <em>gynosexuell</em> — oder je nach eigenem Erleben <em>schwul</em> bzw. <em>lesbisch</em>), oder verzichtet ganz auf ein Label.</dd>
-            </div>
-            <div>
-              <dt>Was ist der Unterschied zwischen bisexuell und pansexuell?</dt>
-              <dd>In der Praxis überschneiden sie sich stark. Meist beschreibt <em>bisexuell</em> Anziehung zu mehr als einem Geschlecht (nicht unbedingt auf dieselbe Art oder im gleichen Maß), während <em>pansexuell</em> Anziehung meint, bei der das Geschlecht nicht unbedingt ein entscheidendes Kriterium ist. Keine der beiden Bezeichnungen schließt Trans-Menschen (Trans-Männer sind Männer, Trans-Frauen sind Frauen) oder nichtbinäre Menschen aus: Jeder Mensch wählt das Wort, das am besten zu ihm passt.</dd>
-            </div>
-            <div>
-              <dt>Wenn jemand asexuell oder aromantisch ist, möchte die Person dann keine Beziehungen?</dt>
-              <dd>Nicht unbedingt: Ein asexueller Mensch kann sich Liebe, emotionale Nähe und eine Partnerschaft wünschen; ein aromantischer Mensch kann sich tiefe Freundschaften, queerplatonische Beziehungen oder sexuelle Bindungen wünschen. Jeder Mensch erlebt das eigene Spektrum auf seine ganz eigene Art.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Pronomen und die italienische Sprache: ganz natürlich zurechtfinden</h3>
-          <p>Im Italienischen haben viele Adjektive und Partizipien ein grammatisches Geschlecht (<em>benvenuto / benvenuta</em>), weshalb man sich leicht fragt, wie man eine nichtbinäre, <em>agender</em> oder <em>genderfluid</em> Person richtig anspricht. Dafür reichen ein paar einfache Kniffe:</p>
-          <ul>
-            <li><strong>Richte dich immer nach den Angaben der Person:</strong> Manche nichtbinäre oder <em>agender</em> Menschen verwenden im Italienischen männliche, weibliche oder abwechselnd beide Formen und Pronomen; wer <em>genderfluid</em> ist, bevorzugt zu verschiedenen Zeiten vielleicht unterschiedliche Formen oder hat keine festen Vorgaben.</li>
-            <li><strong>Nutze den Namen und natürlich neutrale Formulierungen:</strong> Wenn jemand im Italienischen weder die männliche noch die weibliche Form nutzen möchte, bietet die Sprache viele spontane und elegante Lösungen — zum Beispiel direkt den Namen zu verwenden („chiediamo ad Alex“) oder neutrale Ausdrücke zu wählen („che piacere averti qui!“ statt „benvenuto/a“, „tutto pronto?“ statt „sei pronto/a?“, „grazie per la disponibilità“).</li>
-            <li><strong>Die sprachliche Linie von Blalia:</strong> Auf Blalia nutzen wir die Möglichkeiten des Standarditalienischen, um inklusiv, natürlich, klar und verständlich zu kommunizieren, und bevorzugen Formulierungen ohne unkonventionelle Sonderzeichen oder Endungen (wie das Sternchen oder das Schwa). So bleibt die Sprache sowohl geschrieben als auch gesprochen flüssig und respektiert zugleich die Identität jedes Menschen.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>Der Ausgangspunkt: fünf verschiedene Dimensionen</h3>
+            <p>Ein Großteil der Verwirrung entsteht, wenn wir Dinge in denselben Topf werfen, die eigentlich getrennt betrachtet werden sollten. Zur klaren Orientierung nutzt dieser Leitfaden ein leicht verständliches Modell mit fünf Dimensionen: Sie können im Leben eines Menschen zusammenspielen, aber keine bestimmt automatisch die anderen.</p>
+            <ol>
+              <li><strong>Geschlechtsmerkmale und bei der Geburt zugewiesenes Geschlecht</strong> — die biologischen Merkmale (Chromosomen, Hormone, Keimdrüsen, Anatomie) sowie die Einordnung bei der Geburt.</li>
+              <li><strong>Geschlechtsidentität</strong> — das tiefe, innere Empfinden des eigenen Geschlechts.</li>
+              <li><strong>Geschlechtsausdruck</strong> — die Art und Weise, wie sich ein Mensch nach außen zeigt und ausdrückt (Kleidung, Aussehen, Stimme, Körpersprache).</li>
+              <li><strong>Sexuelle Orientierung</strong> — zu wem ein Mensch sich sexuell hingezogen fühlt.</li>
+              <li><strong>Romantische Orientierung</strong> — zu wem ein Mensch sich romantisch hingezogen fühlt.</li>
+            </ol>
+            <p class="guide-note"><em>Eine hilfreiche Präzisierung:</em> In der psychologischen Fachliteratur wird sexuelle Orientierung oft weiter gefasst und schließt auch emotionale und identitätsbezogene Aspekte ein. Sexuelle und romantische Anziehung zu trennen (<em>Modell der getrennten Anziehung</em> oder <em>Split Attraction Model</em>) ist ein sehr nützliches Erklärungsmodell — besonders für das Verständnis des asexuellen und aromantischen Spektrums —, aber es ist für niemanden verpflichtend und sollte nicht mit dem Unterschied zwischen allgemeiner Zuneigung (wie Freundschaft oder familiärer Verbundenheit) und Romantik verwechselt werden.</p>
+            <p>Wer diese Dimensionen auseinanderhält, löst fast jede Unklarheit: <strong>Vom Körper oder Aussehen eines Menschen lässt sich weder automatisch ableiten, wer er innerlich ist, noch, wen er anziehend findet.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Wie wir Inklusion auf Blalia leben</h3>
-          <p>Über Worte hinaus zählt im Alltag in den Communities, Gruppenchats und bei persönlichen Treffen vor allem, wie wir miteinander umgehen:</p>
-          <ul>
-            <li><strong>Der selbstgewählte Name wird in den Communities und Gruppenchats respektiert.</strong> Nach den Regeln von Blalia kann man sich mit seinem Vornamen vorstellen — egal ob amtlich oder selbstgewählt, also dem Namen, mit dem man sich im echten Leben üblicherweise vorstellt, unabhängig von Identität, Geschlechtsausdruck oder persönlichen Wegen (im Unterschied zu Initialen, Spitznamen oder Pseudonymen). Der selbstgewählte Name gilt im sozialen Miteinander innerhalb der Communities und Gruppenchats — er ist keine rechtliche Namensänderung — und setzt keinerlei medizinische oder behördliche Schritte voraus. Wenn sich jemand mit einem bestimmten Namen und bestimmten Pronomen vorstellt, verwenden wir genau diese — niemals den früheren Namen gegen den Willen der Person (<em>Deadnaming</em>) und niemals ein falsches Geschlecht (<em>Misgendering</em>).</li>
-            <li><strong>Wir urteilen nicht nach dem Aussehen oder Profilfoto.</strong> Ein Foto, eine Stimme oder ein Kleidungsstil erzählen nicht alles über den Menschen vor uns: Überlassen wir es immer der Person selbst, von sich zu erzählen — ob und wann sie möchte.</li>
-            <li><strong>Interesse ja, Aufdringlichkeit nein.</strong> Freundlich nachzufragen, um einander besser zu verstehen, ist menschlich; intime Fragen zu Körper, Therapien, Eingriffen oder dem Privatleben sind es nicht, solange die Person das Thema nicht selbst anspricht. Einverständnis gilt immer — bei Gesten genauso wie bei Fragen.</li>
-            <li><strong>Kein Outing.</strong> Ein <em>Coming-out</em> ist eine freie, persönliche Entscheidung. Öffentlich oder gegenüber anderen Mitgliedern etwas über die Identität oder Orientierung einer anderen Person ohne deren Erlaubnis weiterzuerzählen (<em>Outing</em>), verletzt ihre Privatsphäre und ihr Vertrauen.</li>
-            <li><strong>Unabsichtliche Fehler können passieren.</strong> Es gibt einen großen Unterschied zwischen einem Versehen und bewusster Respektlosigkeit. Wenn dir aus Unachtsamkeit ein falsches Pronomen oder Wort herausrutscht: kurz und ehrlich entschuldigen, schnell korrigieren und entspannt weitermachen.</li>
-            <li><strong>Verbündet zu sein ist einfach.</strong> Auch wer cisgender und heterosexuell ist, trägt aktiv zu Inklusion bei: Es reicht, zu einer entspannten Atmosphäre beizutragen, die Identität anderer zu respektieren und unangebrachten Witzen keinen Raum zu geben.</li>
-            <li><strong>Keine Pflicht zur Selbstbeschreibung.</strong> Auf Blalia muss niemand die eigene Orientierung oder Identität offenlegen oder sich dafür „erklären“, wer man ist.</li>
-            <li><strong>Das Team ist immer für dich da.</strong> Wenn dir ein Kommentar oder Verhalten unangenehm ist, kannst du es melden, indem du in der Gruppe mit <code class="inline-code">@admin</code> antwortest, oder dem Team privat bzw. an <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> schreiben.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Geschlecht und Geschlechtsmerkmale</h3>
+            <ul>
+              <li><strong>Geschlechtsmerkmale und Zuweisung bei der Geburt:</strong> Zu den Geschlechtsmerkmalen gehören Chromosomen, Hormone, Keimdrüsen, die innere und äußere Anatomie sowie sekundäre Geschlechtsmerkmale, und sie können sich im Laufe des Lebens auch verändern. Bei der Geburt erfolgt meist eine Einordnung anhand der äußeren Genitalien: Die Abkürzungen <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) und <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) bezeichnen jeweils die männliche bzw. weibliche Zuweisung bei der Geburt, nicht die heutige Identität der Person.</li>
+              <li><strong>Intergeschlechtlichkeit — Variationen der Geschlechtsmerkmale:</strong> beschreibt Situationen, in denen ein Mensch mit Geschlechtsmerkmalen (chromosomal, hormonal, gonadal oder anatomisch) geboren wird, die nicht vollständig in die typischen binären Vorstellungen von männlich oder weiblich passen. Diese Variationen können bei der Geburt, in der Pubertät oder erst im Erwachsenenalter erkannt werden. Intergeschlechtlichkeit bedeutet nicht ein einziges „drittes Geschlecht“, ist keine sexuelle Orientierung und ist nicht dasselbe wie eine Transgender-Identität: Ein intergeschlechtlicher Mensch kann sich als cisgender, transgender oder nichtbinär verstehen.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Quellen und redaktionelle Transparenz</h3>
-          <p>Dieser Leitfaden wurde mithilfe künstlicher Intelligenz auf Grundlage der unten aufgeführten Quellen erstellt.</p>
-          <p class="sources-note">Die aufgeführten Quellen wurden herangezogen, um die allgemeinverständliche Genauigkeit dieses Leitfadens sicherzustellen; ihre Nennung bedeutet keine offizielle Unterstützung oder Schirmherrschaft der genannten Institutionen für Blalia.</p>
-          <h4>Italienische Quellen</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità e UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (italienische institutionelle Quelle zu Identität, Ausdruck, Orientierungen, Variationen der Geschlechtsmerkmale und geschlechtsaffirmierenden Wegen; abgerufen am 3. Dezember 2026).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (italienische Verbandsquelle zu sexueller und romantischer Orientierung, Bisexualität und Asexualität; abgerufen am 3. Dezember 2026).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (sprachwissenschaftliche Stellungnahme zu Standarditalienisch, Sternchen, Schwa und natürlichen inklusiven Lösungen; abgerufen am 3. Dezember 2026).</li>
-          </ul>
-          <h4>Internationale Quellen</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (wissenschaftlicher Konsensbericht zu Geschlecht, Geschlechtsidentität und sexueller Orientierung; abgerufen am 3. Dezember 2026).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinische Quelle zur Unterscheidung zwischen Identität, Dysphorie, Ausdruck und geschlechtsaffirmierenden Wegen; abgerufen am 3. Dezember 2026).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> und <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (Community-Quelle zum aromantischen Spektrum, weiteren Formen der Anziehung und queerplatonischen Beziehungen; abgerufen am 3. Dezember 2026).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (institutionelle Quelle zu indigenen nordamerikanischen Traditionen und kulturellen Rollen; abgerufen am 3. Dezember 2026).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Geschlechtsidentität</h3>
+            <p>Betrifft das Geschlecht, in dem sich ein Mensch innerlich wiederfindet — unabhängig vom bei der Geburt zugewiesenen Geschlecht, vom äußeren Erscheinungsbild oder von eventuellen medizinischen Schritten.</p>
+            <ul>
+              <li><strong>Cisgender (cis):</strong> Ein Mensch, dessen Geschlechtsidentität mit dem bei der Geburt zugewiesenen Geschlecht übereinstimmt.</li>
+              <li><strong>Transgender (trans):</strong> Oberbegriff für Menschen, deren Geschlechtsidentität sich von dem bei der Geburt zugewiesenen Geschlecht unterscheidet. Dazu gehören Trans-Männer (Menschen, denen bei der Geburt weiblich zugewiesen wurde und die sich als Männer verstehen), Trans-Frauen (Menschen, denen bei der Geburt männlich zugewiesen wurde und die sich als Frauen verstehen) und für viele auch nichtbinäre Menschen. Eine Trans-Identität hängt nicht davon ab, ob medizinische oder rechtliche Schritte unternommen wurden.</li>
+              <li><strong>Nichtbinär (<em>Non-binary</em>, umgangssprachlich <em>Enby</em>):</strong> Oberbegriff für Menschen, die sich nicht ausschließlich als Mann oder Frau einordnen. Er bezeichnet kein einheitliches „drittes Geschlecht in der Mitte“, sondern umfasst ganz unterschiedliche Erfahrungen: Menschen, die sich zwischen oder jenseits von männlich und weiblich fühlen, sich mehreren Geschlechtern zugehörig fühlen, eine im Laufe der Zeit fließende Identität erleben oder sich gar keinem Geschlecht zuordnen. Nicht alle nichtbinären Menschen verwenden das Label <em>trans</em> für sich, und um nichtbinär zu sein, braucht es weder medizinische Maßnahmen noch ein androgynes Aussehen. Unter diesem Dach finden sich verschiedene Selbstbezeichnungen:
+                <ul>
+                  <li><strong>Agender:</strong> Menschen, die keine Geschlechtsidentität empfinden oder sich außerhalb des Konzepts von Geschlecht verorten.</li>
+                  <li><strong>Genderfluid:</strong> Menschen, deren Geschlechtsidentität sich im Laufe der Zeit verändern oder fließen kann.</li>
+                  <li><strong>Bigender / Polygender / Pangender:</strong> Menschen, die sich je nach eigener Selbstbeschreibung in zwei, mehreren oder einer sehr breiten Vielfalt von Geschlechtern wiederfinden.</li>
+                  <li><strong>Demigender:</strong> Menschen, die eine teilweise Identifikation mit einem Geschlecht empfinden (männlich, weiblich oder nichtbinär; zum Beispiel <em>Demiboy</em> oder <em>Demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> Ein weit gefasster Oberbegriff, den Menschen nutzen, die sich außerhalb traditioneller Geschlechterkategorien bewegen.</li>
+                </ul>
+              </li>
+              <li><strong>Geschlechtsidentitäten und soziale Rollen in verschiedenen Kulturen:</strong> Die strenge Einteilung in nur zwei Geschlechter ist in der Menschheitsgeschichte nicht universell. Verschiedene Kulturen haben über die Zeit eigene Identitäten und soziale Rollen mit jeweils eigener Bedeutung entwickelt, die sich nicht einfach eins zu eins auf heutige westliche Kategorien übertragen lassen: zum Beispiel <strong>Two-Spirit</strong> (ein zeitgenössischer indigener nordamerikanischer Begriff, der auch Traditionen, soziale und spirituelle Rollen vieler indigener Nationen aufgreift und sich vom westlichen Konzept „nichtbinär“ unterscheidet), die <strong>Femminielli</strong> in der neapolitanischen Volkstradition und die <strong>Hijra</strong> in historischen Gemeinschaften des indischen Subkontinents.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Geschlechtsausdruck</h3>
+            <p>Betrifft, <strong>wie sich ein Mensch nach außen zeigt und ausdrückt</strong> — durch Kleidung, Stil, Aussehen, Stimme und Körpersprache (Elemente, die nicht immer auf einer vollständig bewussten Entscheidung beruhen). Vorstellungen von Männlichkeit und Weiblichkeit verändern sich je nach Kultur und Epoche, und der Geschlechtsausdruck legt weder automatisch die Identität noch die Orientierung fest.</p>
+            <ul>
+              <li><strong>Maskulin, feminin und androgyn:</strong> Die bekanntesten Ausdrucksformen; Androgynie verbindet oder überschreitet Merkmale, die traditionell mit Männlichkeit oder Weiblichkeit verknüpft sind, ohne automatisch eine nichtbinäre Identität zu bedeuten.</li>
+              <li><strong>Gender non-conforming (GNC):</strong> Menschen, die nicht den äußeren oder verhaltensbezogenen Erwartungen folgen, die traditionell mit ihrem Geschlecht verbunden werden (das gilt für cisgender, transgender und nichtbinäre Menschen).</li>
+              <li><strong>Femboy:</strong> Ein informeller Begriff (eine Selbstbezeichnung, keine klinische Kategorie), der vor allem von Jungen und Männern — ob cisgender oder transgender — mit einem traditionell femininen Ausdruck verwendet wird; manchmal nutzen ihn auch nichtbinäre Menschen. Ein feminisierter Körper oder eine eventuelle Hormonbehandlung bestimmen für sich allein nicht die Identität und sind für Femboys weder notwendig noch typisch.</li>
+              <li><strong>Tomboy:</strong> Ein Begriff, der traditionell Mädchen und Frauen — cisgender oder transgender — bezeichnet, deren Stil, Verhalten oder Interessen mit Männlichkeit verknüpft werden; manchmal übernehmen ihn auch nichtbinäre Menschen. <em>Femboy</em> und <em>Tomboy</em> haben unterschiedliche Verwendungsgeschichten, sind nicht exakt spiegelbildlich und sollten niemandem allein aufgrund des Aussehens von außen zugeschrieben werden.</li>
+              <li><strong>Butch und Femme:</strong> Begriffe, die vor allem in der lesbischen und queeren Kultur entstanden sind und heute auch von bisexuellen und nichtbinären Menschen genutzt werden; sie können über die Ästhetik hinaus (eher maskulin bzw. eher feminin) auch kulturelle Zugehörigkeit und Identität ausdrücken.</li>
+              <li><strong>Crossdresser:</strong> Menschen, die Kleidung tragen, die traditionell mit einem anderen Geschlecht als ihrem eigenen verbunden wird (nicht zwingend nur privat oder gelegentlich), ohne dass dies eine Transgender-Identität bedeutet.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> Eine künstlerische und performative Ausdrucksform, die den Geschlechtsausdruck erkundet und überhöht (auf der Bühne und darüber hinaus). <em>Queen</em>, <em>King</em> und <em>Thing</em> sind künstlerische Bezeichnungen, nicht zwangsläufig alltägliche Geschlechtsidentitäten.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Geschlechtsangleichung und -affirmation</h3>
+            <p>Als <strong>geschlechtsaffirmierenden Weg</strong> (oder Transition) bezeichnet man die persönlichen — und keineswegs verpflichtenden — Schritte, die manche transgender oder nichtbinäre Menschen gehen, um im Einklang mit ihrer Identität zu leben. Jeder Weg ist anders und kann eine oder mehrere Ebenen umfassen:</p>
+            <ul>
+              <li><strong>Soziale Transition:</strong> Einen selbstgewählten Namen und neue Pronomen verwenden oder das eigene Auftreten im Alltag verändern.</li>
+              <li><strong>Medizinische Transition:</strong> Mögliche medizinische Maßnahmen (wie Hormontherapie oder Operationen), die individuell gemeinsam mit medizinischem Fachpersonal entschieden werden.</li>
+              <li><strong>Rechtliche Transition:</strong> Die Änderung der offiziellen Angaben in Dokumenten und Registern nach den gesetzlich vorgesehenen Verfahren.</li>
+            </ul>
+            <p>Zwei Begriffe, die in diesem Zusammenhang hilfreich sind:</p>
+            <ul>
+              <li><strong>Geschlechtsdysphorie:</strong> Das klinisch relevante seelische Belastungsempfinden, das aus der Diskrepanz zwischen der Geschlechtsidentität und dem bei der Geburt zugewiesenen Geschlecht entstehen kann. Nicht alle Transgender-Personen erleben Dysphorie, und transgender zu sein ist an sich weder eine Krankheit noch eine Störung.</li>
+              <li><strong>Geschlechtseuphorie:</strong> Das Gefühl von Wohlbefinden, Erleichterung und Stimmigkeit, das ein Mensch erlebt, wenn das eigene Geschlecht gesehen und bejaht wird.</li>
+              <li><strong>Transfeminin und transmaskulin:</strong> Weitere Selbstbezeichnungen von (binären oder nichtbinären) Transgender-Personen, die sich dem weiblichen bzw. männlichen Spektrum nahe fühlen; sie sind keine Synonyme für <em>Femboy</em> oder <em>Tomboy</em>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Sexuelle Orientierung und romantische Orientierung</h3>
+            <p>Eine Orientierung beschreibt, <strong>zu wem man sich hingezogen fühlt</strong> — sie lässt sich nicht auf bisherige Handlungen oder frühere Beziehungen reduzieren und bezieht sich immer auf das <strong>Geschlecht</strong> von Menschen, nicht auf das bei der Geburt zugewiesene Geschlecht (ein heterosexueller Mann, der sich zu einer Trans-Frau hingezogen fühlt, bleibt zum Beispiel heterosexuell).</p>
+            <h4>Sexuelle Orientierung</h4>
+            <ul>
+              <li><strong>Heterosexuell:</strong> Anziehung zu Menschen eines anderen Geschlechts als dem eigenen.</li>
+              <li><strong>Homosexuell (Schwul / Lesbisch):</strong> Anziehung zu Menschen desselben Geschlechts.</li>
+              <li><strong>Heteroflexibel und Homoflexibel:</strong> Überwiegend heterosexuelle bzw. homosexuelle Anziehung mit möglicher gelegentlicher Anziehung zu anderen Geschlechtern.</li>
+              <li><strong>Bisexuell (Bi):</strong> Anziehung zu mehr als einem Geschlecht — nicht zwingend auf dieselbe Weise, im gleichen Ausmaß oder zur selben Zeit (setzt nicht unbedingt Anziehung zum eigenen Geschlecht voraus).</li>
+              <li><strong>Pansexuell (Pan):</strong> Anziehung zu Menschen, bei der das Geschlecht nicht unbedingt ein entscheidendes Kriterium ist.</li>
+              <li><strong>Omnisexuell und Polysexuell:</strong> <em>Omnisexuell</em> bezeichnet Anziehung zu allen Geschlechtern, wobei das Geschlecht durchaus eine Rolle spielen kann; <em>polysexuell</em> beschreibt nach gängigem Gebrauch Anziehung zu mehreren, aber nicht allen Geschlechtern. Die Begriffe <em>bi</em>, <em>pan</em>, <em>omni</em> und <em>poly</em> überschneiden sich stark: Jeder Mensch wählt das Wort, das dem eigenen Erleben am nächsten kommt.</li>
+              <li><strong>Abrosexuell:</strong> Eine fließende sexuelle Orientierung, die sich im Laufe der Zeit verändern oder schwanken kann (das ist weder Unentschlossenheit noch eine bewusste Entscheidung).</li>
+              <li><strong>Androsexuell und Gynosexuell:</strong> Begriffe zur Beschreibung einer Anziehung, die sich am Gegenüber orientiert — unabhängig vom Geschlecht der empfindenden Person. Der Gebrauch variiert: Manche meinen damit Anziehung zu Maskulinität bzw. Femininität an sich, andere zu Männern bzw. Frauen.</li>
+              <li><strong>Sapiosexuell:</strong> Ein informeller Begriff (keine klinische Kategorie), mit dem manche Menschen betonen, wie zentral Intellekt und geistiger Austausch für ihre Anziehung sind.</li>
+              <li><strong>Allosexuell:</strong> Menschen, die sich nicht dem asexuellen Spektrum zuordnen und sexuelle Anziehung empfinden.</li>
+              <li><strong>Asexuelles Spektrum (Ace):</strong>
+                <ul>
+                  <li><strong>Asexuell:</strong> Geringe oder fehlende sexuelle Anziehung. Sie unterscheidet sich von Libido, sexuellem Verhalten, Enthaltsamkeit (die eine bewusste Entscheidung ist) sowie dem Wunsch nach Beziehungen oder Zuneigung.</li>
+                  <li><strong>Demisexuell:</strong> Sexuelle Anziehung kann erst dann entstehen, wenn zuvor eine tiefe emotionale Bindung aufgebaut wurde (wobei eine emotionale Bindung sie nicht automatisch garantiert).</li>
+                  <li><strong>Grau-asexuell (<em>Gray-ace</em>):</strong> Seltene, schwache oder an bestimmte Umstände gebundene sexuelle Anziehung.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Romantische Orientierung</h4>
+            <ul>
+              <li><strong>Alloromantisch:</strong> Menschen, die nicht zum aromantischen Spektrum gehören und romantische Anziehung empfinden (in verschiedenen Ausprägungen wie <em>heteroromantisch, homoromantisch, biromantisch, panromantisch, omniromantisch…</em>).</li>
+              <li><strong>Aromantisches Spektrum (Aro):</strong>
+                <ul>
+                  <li><strong>Aromantisch:</strong> Geringe oder fehlende romantische Anziehung. Das bedeutet nicht, dass jemand keine Zuneigung empfinden kann, und steht tiefen Freundschaften oder anderen wichtigen Bindungen nicht im Weg.</li>
+                  <li><strong>Demiromantisch:</strong> Romantische Anziehung kann erst nach einer tiefen emotionalen Bindung entstehen.</li>
+                  <li><strong>Grau-romantisch:</strong> Seltene oder an bestimmte Bedingungen geknüpfte romantische Anziehung.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> Menschen, die sich sowohl im aromantischen als auch im asexuellen Spektrum verorten.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. Weitere Formen der Anziehung</h3>
+            <p>Neben sexueller und romantischer Anziehung finden es viele Menschen hilfreich, noch weitere Nuancen menschlicher Anziehung zu unterscheiden:</p>
+            <ul>
+              <li><strong>Ästhetische Anziehung:</strong> Wertschätzung für die Schönheit, das Aussehen oder den Stil eines Menschen, ohne dass damit ein romantisches oder sexuelles Verlangen verbunden ist.</li>
+              <li><strong>Sinnliche Anziehung:</strong> Wunsch nach körperlicher Nähe oder Berührung, die nicht unbedingt sexuell ist (zum Beispiel Umarmungen, Händchenhalten, Kuscheln).</li>
+              <li><strong>Platonische Anziehung:</strong> Wunsch, eine tiefe freundschaftliche oder persönliche Verbindung aufzubauen.</li>
+              <li><strong>Intellektuelle Verbundenheit:</strong> Starkes Interesse, das aus Gedankenaustausch, Neugier und gemeinsamen Gesprächen entsteht.</li>
+            </ul>
+            <p>Diese Unterscheidungen sind hilfreiche Beschreibungswerkzeuge, keine allgemeingültige psychologische Klassifikation. Und eine einfache Regel gilt immer: <strong>Keine Form von Wunsch oder Nähe ersetzt jemals das Einverständnis der anderen Person.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Beziehungsmodelle</h3>
+            <p>Dies sind weder Orientierungen noch Geschlechtsidentitäten, sondern beschreiben, wie Menschen ihre Beziehungen gestalten möchten — immer auf Grundlage von Offenheit und klaren Absprachen:</p>
+            <ul>
+              <li><strong>Monogamie:</strong> Zwischen zwei Menschen vereinbarte romantische und/oder sexuelle Exklusivität (keine Exklusivität für jede Form von Zuneigung wie etwa Freundschaften).</li>
+              <li><strong>Einvernehmliche / ethische Nicht-Monogamie (ENM):</strong> Oberbegriff für Beziehungen, in denen alle Beteiligten ausdrücklich die Möglichkeit weiterer intimer, romantischer oder sexueller Verbindungen vereinbaren. Das hat nichts mit Betrug zu tun. Dazu zählen unter anderem:
+                <ul>
+                  <li><strong>Polyamorie:</strong> Die Möglichkeit, mehrere bewusste und einvernehmliche Liebesbeziehungen zu führen (kann auch als Beziehungsmodell oder persönliche Identität gelebt werden, selbst in Phasen, in denen man nicht gleichzeitig mehrere Partnerinnen oder Partner hat).</li>
+                  <li><strong>Offene Beziehung:</strong> Ein Paar, das Spielräume für Kontakte zu anderen Menschen vereinbart — nach Grenzen, die von Paar zu Paar sehr unterschiedlich sind.</li>
+                </ul>
+              </li>
+              <li><strong>Beziehungsanarchie:</strong> Ein Ansatz, der bewusst auf Hierarchien oder vorgefertigte Muster zwischen Freundschaft, Liebe und Partnerschaft verzichtet und jede Bindung individuell gestaltet — ohne dass dies mangelnde Verbindlichkeit, Fürsorge oder Verantwortung bedeutet.</li>
+              <li><strong>Queerplatonische Beziehung (QPR):</strong> Eine nicht konventionell romantische Beziehung mit Formen von Intimität, Priorität oder Verbindlichkeit, die von den Beteiligten frei vereinbart werden; sie kann auch Gesten oder Elemente einschließen, die oft mit Romantik verbunden werden, ohne den Wert von Freundschaften herabzusetzen.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Übergreifende Begriffe und das Akronym LGBTQIA+</h3>
+            <p>Manche Begriffe gehören nicht nur zu einer einzigen Kategorie, sondern ziehen sich quer durch verschiedene Geschlechtsidentitäten, Orientierungen und Erfahrungen:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> Häufig verwendetes Akronym für <strong>L</strong>esbische, <strong>G</strong>ay (schwule), <strong>B</strong>isexuelle, <strong>T</strong>ransgender, <strong>Q</strong>ueere oder <strong>Q</strong>uestioning, <strong>I</strong>ntergeschlechtliche sowie <strong>A</strong>sexuelle (und in manchen Verwendungen <strong>A</strong>romantische und <strong>A</strong>gender) Menschen, wobei das <strong>+</strong> viele weitere Erfahrungen einschließt. Je nach Kontext können die Abkürzungen und Erweiterungen variieren.</li>
+              <li><strong>Queer:</strong> Ein offener Oberbegriff für Menschen, die sich nicht in traditionellen Kategorien wiederfinden oder keine starren Labels nutzen möchten — sowohl in Bezug auf Geschlecht als auch auf Orientierung. Historisch wurde das englische Wort auch abwertend gebraucht, später jedoch von vielen Menschen in der Community positiv zurückerobert; gerade wegen dieser Geschichte sollte es nur für Menschen verwendet werden, die sich selbst damit identifizieren.</li>
+              <li><strong>Questioning:</strong> Menschen, die ihre Geschlechtsidentität oder Orientierung noch erkunden und herausfinden.</li>
+              <li><strong>Ally (verbündete Person):</strong> Menschen, die zwar cisgender und heterosexuell sind, aber aktiv ein respektvolles und inklusives Klima für alle Identitäten unterstützen.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>Und all die anderen Nuancen?</h4>
+              <p>Sprache bleibt in Bewegung, und es gibt viele weitere Begriffe und Mikrolabels, mit denen sich ein Mensch beschreiben kann. Man muss sie nicht alle auswendig kennen: Der beste Kompass bleibt immer, respektvoll zuzuhören, wie sich dein Gegenüber selbst vorstellt.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Häufige Fragen, kurz geklärt</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Was ist der Unterschied zwischen einer Trans-Frau und einem Femboy?</span></summary>
+                <div class="faq-item__body"><p>Eine Trans-Frau identifiziert sich als <strong>Frau</strong> — unabhängig vom Aussehen oder eventuellen medizinischen Schritten. Ein <em>Femboy</em> bezeichnet sich selbst so und versteht sich meist als <strong>Junge/Mann</strong> (cis oder trans) oder als nichtbinäre Person mit einem traditionell femininen Ausdruck. Auch wenn ein Femboy sich für äußere Veränderungen oder eine Hormonbehandlung entscheiden kann, sind das weder notwendige noch typische Merkmale. Eine Trans-Frau gegen ihren Willen als <em>Femboy</em> zu bezeichnen, ist falsch.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kann ein Trans-Mann ein Femboy sein?</span></summary>
+                <div class="faq-item__body"><p>Ja: Ein Trans-Mann zu sein betrifft die Geschlechtsidentität, während <em>Femboy</em> den persönlichen Ausdruck beschreibt. Genau wie ein Cis-Mann eine feminine Ästhetik mögen kann, ohne aufzuhören ein Mann zu sein, gilt das Gleiche für einen Trans-Mann.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Was ist der Unterschied zwischen einem Trans-Mann und einem Tomboy?</span></summary>
+                <div class="faq-item__body"><p>Ein Trans-Mann identifiziert sich als <strong>Mann</strong> — unabhängig vom Aussehen oder eventuellen medizinischen Schritten. Ein <em>Tomboy</em> ist ein <strong>Mädchen oder eine Frau</strong> (cis oder trans) — oder manchmal eine nichtbinäre Person — mit Stil, Verhalten oder Interessen, die traditionell mit Männlichkeit verknüpft sind, ohne dass dies eine männliche Identität oder eine bestimmte sexuelle Orientierung bedeutet.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kann eine Trans-Frau ein Tomboy sein?</span></summary>
+                <div class="faq-item__body"><p>Ja: Genau wie eine Cis-Frau einen traditionell eher maskulinen Stil oder entsprechende Interessen bevorzugen kann, ohne aufzuhören eine Frau zu sein, gilt das Gleiche für eine Trans-Frau. Geschlechtsidentität und persönlicher Ausdruck bleiben zwei getrennte Dimensionen.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Muss eine nichtbinäre oder agender Person androgyn aussehen?</span></summary>
+                <div class="faq-item__body"><p>Nein. Eine nichtbinäre oder <em>agender</em> Person kann ein traditionell feminines, maskulines, androgynes oder wechselndes Erscheinungsbild haben — und geschlechtsaffirmierende Schritte gehen oder nicht —, ohne aufzuhören, nichtbinär oder agender zu sein.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wie funktionieren Orientierungen wie heterosexuell, schwul oder lesbisch für nichtbinäre oder agender Menschen?</span></summary>
+                <div class="faq-item__body"><p>Viele traditionelle Begriffe sind entstanden, als nur binär an Mann und Frau gedacht wurde. Wer nichtbinär oder agender ist, nutzt frei den Begriff, der sich am stimmigsten anfühlt (zum Beispiel <em>queer</em>, <em>bisexuell</em>, <em>pansexuell</em>, <em>androsexuell</em> oder <em>gynosexuell</em> — oder je nach eigenem Erleben <em>schwul</em> bzw. <em>lesbisch</em>), oder verzichtet ganz auf ein Label.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Was ist der Unterschied zwischen bisexuell und pansexuell?</span></summary>
+                <div class="faq-item__body"><p>In der Praxis überschneiden sie sich stark. Meist beschreibt <em>bisexuell</em> Anziehung zu mehr als einem Geschlecht (nicht unbedingt auf dieselbe Art oder im gleichen Maß), während <em>pansexuell</em> Anziehung meint, bei der das Geschlecht nicht unbedingt ein entscheidendes Kriterium ist. Keine der beiden Bezeichnungen schließt Trans-Menschen (Trans-Männer sind Männer, Trans-Frauen sind Frauen) oder nichtbinäre Menschen aus: Jeder Mensch wählt das Wort, das am besten zu ihm passt.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wenn jemand asexuell oder aromantisch ist, möchte die Person dann keine Beziehungen?</span></summary>
+                <div class="faq-item__body"><p>Nicht unbedingt: Ein asexueller Mensch kann sich Liebe, emotionale Nähe und eine Partnerschaft wünschen; ein aromantischer Mensch kann sich tiefe Freundschaften, queerplatonische Beziehungen oder sexuelle Bindungen wünschen. Jeder Mensch erlebt das eigene Spektrum auf seine ganz eigene Art.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Pronomen und die italienische Sprache: ganz natürlich zurechtfinden</h3>
+            <p>Im Italienischen haben viele Adjektive und Partizipien ein grammatisches Geschlecht (<em>benvenuto / benvenuta</em>), weshalb man sich leicht fragt, wie man eine nichtbinäre, <em>agender</em> oder <em>genderfluid</em> Person richtig anspricht. Dafür reichen ein paar einfache Kniffe:</p>
+            <ul>
+              <li><strong>Richte dich immer nach den Angaben der Person:</strong> Manche nichtbinäre oder <em>agender</em> Menschen verwenden im Italienischen männliche, weibliche oder abwechselnd beide Formen und Pronomen; wer <em>genderfluid</em> ist, bevorzugt zu verschiedenen Zeiten vielleicht unterschiedliche Formen oder hat keine festen Vorgaben.</li>
+              <li><strong>Nutze den Namen und natürlich neutrale Formulierungen:</strong> Wenn jemand im Italienischen weder die männliche noch die weibliche Form nutzen möchte, bietet die Sprache viele spontane und elegante Lösungen — zum Beispiel direkt den Namen zu verwenden („chiediamo ad Alex“) oder neutrale Ausdrücke zu wählen („che piacere averti qui!“ statt „benvenuto/a“, „tutto pronto?“ statt „sei pronto/a?“, „grazie per la disponibilità“).</li>
+              <li><strong>Die sprachliche Linie von Blalia:</strong> Auf Blalia nutzen wir die Möglichkeiten des Standarditalienischen, um inklusiv, natürlich, klar und verständlich zu kommunizieren, und bevorzugen Formulierungen ohne unkonventionelle Sonderzeichen oder Endungen (wie das Sternchen oder das Schwa). So bleibt die Sprache sowohl geschrieben als auch gesprochen flüssig und respektiert zugleich die Identität jedes Menschen.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Wie wir Inklusion auf Blalia leben</h3>
+            <p>Über Worte hinaus zählt im Alltag in den Communities, Gruppenchats und bei persönlichen Treffen vor allem, wie wir miteinander umgehen:</p>
+            <ul>
+              <li><strong>Der selbstgewählte Name wird in den Communities und Gruppenchats respektiert.</strong> Nach den Regeln von Blalia kann man sich mit seinem Vornamen vorstellen — egal ob amtlich oder selbstgewählt, also dem Namen, mit dem man sich im echten Leben üblicherweise vorstellt, unabhängig von Identität, Geschlechtsausdruck oder persönlichen Wegen (im Unterschied zu Initialen, Spitznamen oder Pseudonymen). Der selbstgewählte Name gilt im sozialen Miteinander innerhalb der Communities und Gruppenchats — er ist keine rechtliche Namensänderung — und setzt keinerlei medizinische oder behördliche Schritte voraus. Wenn sich jemand mit einem bestimmten Namen und bestimmten Pronomen vorstellt, verwenden wir genau diese — niemals den früheren Namen gegen den Willen der Person (<em>Deadnaming</em>) und niemals ein falsches Geschlecht (<em>Misgendering</em>).</li>
+              <li><strong>Wir urteilen nicht nach dem Aussehen oder Profilfoto.</strong> Ein Foto, eine Stimme oder ein Kleidungsstil erzählen nicht alles über den Menschen vor uns: Überlassen wir es immer der Person selbst, von sich zu erzählen — ob und wann sie möchte.</li>
+              <li><strong>Interesse ja, Aufdringlichkeit nein.</strong> Freundlich nachzufragen, um einander besser zu verstehen, ist menschlich; intime Fragen zu Körper, Therapien, Eingriffen oder dem Privatleben sind es nicht, solange die Person das Thema nicht selbst anspricht. Einverständnis gilt immer — bei Gesten genauso wie bei Fragen.</li>
+              <li><strong>Kein Outing.</strong> Ein <em>Coming-out</em> ist eine freie, persönliche Entscheidung. Öffentlich oder gegenüber anderen Mitgliedern etwas über die Identität oder Orientierung einer anderen Person ohne deren Erlaubnis weiterzuerzählen (<em>Outing</em>), verletzt ihre Privatsphäre und ihr Vertrauen.</li>
+              <li><strong>Unabsichtliche Fehler können passieren.</strong> Es gibt einen großen Unterschied zwischen einem Versehen und bewusster Respektlosigkeit. Wenn dir aus Unachtsamkeit ein falsches Pronomen oder Wort herausrutscht: kurz und ehrlich entschuldigen, schnell korrigieren und entspannt weitermachen.</li>
+              <li><strong>Verbündet zu sein ist einfach.</strong> Auch wer cisgender und heterosexuell ist, trägt aktiv zu Inklusion bei: Es reicht, zu einer entspannten Atmosphäre beizutragen, die Identität anderer zu respektieren und unangebrachten Witzen keinen Raum zu geben.</li>
+              <li><strong>Keine Pflicht zur Selbstbeschreibung.</strong> Auf Blalia muss niemand die eigene Orientierung oder Identität offenlegen oder sich dafür „erklären“, wer man ist.</li>
+              <li><strong>Das Team ist immer für dich da.</strong> Wenn dir ein Kommentar oder Verhalten unangenehm ist, kannst du es melden, indem du in der Gruppe mit <code class="inline-code">@admin</code> antwortest, oder dem Team privat bzw. an <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> schreiben.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Quellen und redaktionelle Transparenz</h3>
+            <p>Dieser Leitfaden wurde mithilfe künstlicher Intelligenz auf Grundlage der unten aufgeführten Quellen erstellt.</p>
+            <p class="sources-note">Die aufgeführten Quellen wurden herangezogen, um die allgemeinverständliche Genauigkeit dieses Leitfadens sicherzustellen; ihre Nennung bedeutet keine offizielle Unterstützung oder Schirmherrschaft der genannten Institutionen für Blalia.</p>
+            <h4>Italienische Quellen</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità e UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (italienische institutionelle Quelle zu Identität, Ausdruck, Orientierungen, Variationen der Geschlechtsmerkmale und geschlechtsaffirmierenden Wegen; abgerufen am 3. Dezember 2026).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (italienische Verbandsquelle zu sexueller und romantischer Orientierung, Bisexualität und Asexualität; abgerufen am 3. Dezember 2026).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (sprachwissenschaftliche Stellungnahme zu Standarditalienisch, Sternchen, Schwa und natürlichen inklusiven Lösungen; abgerufen am 3. Dezember 2026).</li>
+            </ul>
+            <h4>Internationale Quellen</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (wissenschaftlicher Konsensbericht zu Geschlecht, Geschlechtsidentität und sexueller Orientierung; abgerufen am 3. Dezember 2026).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinische Quelle zur Unterscheidung zwischen Identität, Dysphorie, Ausdruck und geschlechtsaffirmierenden Wegen; abgerufen am 3. Dezember 2026).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> und <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (Community-Quelle zum aromantischen Spektrum, weiteren Formen der Anziehung und queerplatonischen Beziehungen; abgerufen am 3. Dezember 2026).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (institutionelle Quelle zu indigenen nordamerikanischen Traditionen und kulturellen Rollen; abgerufen am 3. Dezember 2026).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Leitfaden in Arbeit</p>
           <p>Wir bereiten derzeit einen eigenen Leitfaden vor, um die Communities, Gruppenchats und persönlichen Treffen von Blalia noch klarer, angenehmer und einladender zu gestalten — für Menschen mit Schwierigkeiten beim Schreiben, Sprechen oder mit der Aufmerksamkeit (wie Legasthenie, Lese-Rechtschreib- oder Lernstörungen, ADHS und andere Neurodivergenzen) sowie für Menschen mit körperlichen, motorischen oder sensorischen Einschränkungen.</p>
-          <p>Wenn du Anregungen, Erfahrungen oder praktische Hinweise hast, die du gern in diesem Leitfaden sehen würdest, kannst du uns schon jetzt an <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> schreiben.</p>
+          <p>Wenn du Anregungen, Erfahrungen oder praktische Hinweise hast, die du gern in diesem Leitfaden sehen würdest, kannst du uns schon jetzt an <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> schreiben.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Hauptnavigation">
+      <nav class="footer__nav" aria-label="Blalia · seit 2016">
         <a href="../">Start</a>
         <a href="../gruppi/">Gruppen</a>
         <a href="../regole/">Regeln</a>
         <a href="./">Inklusion</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Kontakt: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Kontakt: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · seit 2016</p>
   </div>

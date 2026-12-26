@@ -1,3 +1,4 @@
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> {{skip_label}}</a>
 <header class="topbar">
   <div class="topbar__inner">
     <a class="topbar__logo" href="{{logo_href}}" aria-label="Blalia">
@@ -19,9 +20,10 @@
         </select>
         <svg class="lang-picker__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg>
       </div>
-      <a class="topbar__cta" href="{{cta_href}}">{{cta_text}}</a>
+      <a class="topbar__cta" href="{{cta_href}}"{{cta_rel}}>{{cta_text}}</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>

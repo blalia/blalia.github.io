@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Inklusioun — Blalia</title>
   <meta name="description" content="Einfach an oppe Guiden fir jiddereen iwwer Geschlecht, Identitéit, Orientéierungen, Bezéiungen an Inklusioun an de Gemeinschaften an an de Gruppechats vu Blalia op Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/ltz/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="lb">
   <meta property="og:title" content="Inklusioun — Blalia">
   <meta property="og:description" content="Einfach a konkret Guiden, fir sech besser ze verstoen an d’Gemeinschaften, d’Gruppechats an d’perséinlech Treffen vu Blalia sou ze gestalten, datt sech all Mënsch wëllkomm fillt.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Inklusioun — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inklusioun — Blalia">
+  <meta name="twitter:description" content="Einfach a konkret Guiden, fir sech besser ze verstoen an d’Gemeinschaften, d’Gruppechats an d’perséinlech Treffen vu Blalia sou ze gestalten, datt sech all Mënsch wëllkomm fillt.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Inklusioun — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startsäit","item":"https://blalia.github.io/ltz/"},{"@type":"ListItem","position":2,"name":"Inklusioun","item":"https://blalia.github.io/ltz/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/ltz/inclusione/#article","headline":"Geschlecht, Identitéit, Orientéierungen a Bezéiungen","name":"Inklusioun — Blalia","description":"Einfach an oppe Guiden fir jiddereen iwwer Geschlecht, Identitéit, Orientéierungen, Bezéiungen an Inklusioun an de Gemeinschaften an an de Gruppechats vu Blalia op Telegram.","inLanguage":"lb","url":"https://blalia.github.io/ltz/inclusione/","mainEntityOfPage":"https://blalia.github.io/ltz/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/ltz/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/ltz/inclusione/#faq","url":"https://blalia.github.io/ltz/inclusione/","inLanguage":"lb","mainEntity":[{"@type":"Question","name":"Wat ass den Ënnerscheed tëscht enger Trans-Fra an engem Femboy?","acceptedAnswer":{"@type":"Answer","text":"Eng Trans-Fra identifizéiert sech als Fra, onofhängeg vum Ausgesinn oder vun eventuelle medezinesche Schrëtt. E femboy ass eng Persoun, déi sech selwer sou nennt a sech meeschtens als Jong/Mann (cis oder trans) oder als net-binär Persoun mat engem traditionell weiblechen Ausdrock gesäit. Och wann e Femboy sech fir ästhetesch Ännerungen oder eng Hormonbehandlung entscheede kann, sinn dat keng néideg an och keng typesch Mierkmoler. Eng Trans-Fra géint hire Wëllen als femboy ze bezeechnen, ass falsch."}},{"@type":"Question","name":"Kann en Trans-Mann e Femboy sinn?","acceptedAnswer":{"@type":"Answer","text":"Jo: en Trans-Mann ze sinn betrëfft d’Geschlechtsidentitéit, wärend femboy de perséinlechen Ausdrock betrëfft. Genau wéi en Cisgender-Mann eng weiblech Ästhetik gär ka hunn, ouni opzehalen e Mann ze sinn, gëllt dat selwecht fir en Trans-Mann."}},{"@type":"Question","name":"Wat ass den Ënnerscheed tëscht engem Trans-Mann an enger Tomboy?","acceptedAnswer":{"@type":"Answer","text":"En Trans-Mann identifizéiert sech als Mann, onofhängeg vum Ausgesinn oder vun eventuelle medezinesche Schrëtt. Eng tomboy ass e Meedchen / eng Fra (cis oder trans) — oder heiansdo eng net-binär Persoun — mat engem Stil, Verhalen oder Interessien, déi traditionell mat Männlechkeet verbonne ginn, ouni datt dat eng männlech Identitéit oder eng bestëmmt sexuell Orientéierung bedeit."}},{"@type":"Question","name":"Kann eng Trans-Fra eng Tomboy sinn?","acceptedAnswer":{"@type":"Answer","text":"Jo: genau wéi eng Cisgender-Fra en traditionell männleche Stil oder männlech Interessie preferéiere kann, ouni opzehalen eng Fra ze sinn, gëllt dat selwecht fir eng Trans-Fra. Geschlechtsidentitéit a perséinlechen Ausdrock bleiwen zwou verschidden Dimensiounen."}},{"@type":"Question","name":"Muss eng net-binär oder Agender-Persoun androgyn ausgesinn?","acceptedAnswer":{"@type":"Answer","text":"Nee. Eng net-binär oder agender Persoun kann en traditionell weiblecht, männlecht, androgynnt oder mat der Zäit wiesselnd Ausgesinn hunn — a si kann e Wee vun der Geschlechtsbestätegung goen oder och net —, ouni opzehalen net-binär oder agender ze sinn."}},{"@type":"Question","name":"Wéi funktionéieren Orientéierunge wéi hetero, gay oder lesbesch fir Leit, déi net-binär oder agender sinn?","acceptedAnswer":{"@type":"Answer","text":"Vill traditionell Wierder sinn entstanen, wéi ee just un de Binarismus Mann/Fra geduecht huet. Wien net-binär oder agender ass, benotzt fräi dee Begrëff, deen am beschte zu him passt (zum Beispill queer, bisexuell, pansexuell, androsexuell oder gynosexuell, oder gay respektiv lesbesch jee no eegener Erfarung), oder entscheet sech derfir, guer keng Etikett ze gebrauchen."}},{"@type":"Question","name":"Wat ass den Ënnerscheed tëscht bisexuell a pansexuell?","acceptedAnswer":{"@type":"Answer","text":"An der Praxis iwwerlappe si sech staark. Meeschtens beschreift bisexuell eng Unzéiung zu méi wéi engem Geschlecht (net onbedéngt op déi selwecht Aart oder am selwechte Mooss), wärend pansexuell eng Unzéiung beschreift, bei där d’Geschlecht net onbedéngt en entscheedende Critère ass. Keng vun deenen zwou schléisst Trans-Persounen (Trans-Männer si Männer, Trans-Frae si Fraen) oder net-binär Persounen aus: all Mënsch wielt dee Begrëff, deen en am beschte beschreift."}},{"@type":"Question","name":"Wann eng Persoun asexuell oder aromantesch ass, wëll si da keng Bezéiungen?","acceptedAnswer":{"@type":"Answer","text":"Net onbedéngt: eng asexuell Persoun kann sech Léift, emotional Intimitéit an eng Koppelbezéiung wënschen; eng aromantesch Persoun kann sech déif Frëndschaften, queerplatonesch Bezéiungen oder sexuell Verbindunge wënschen. All Mënsch lieft säi Spektrum op seng eege Manéier."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/ltz/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startsäit","item":"https://blalia.github.io/ltz/"},{"@type":"ListItem","position":2,"name":"Inklusioun","item":"https://blalia.github.io/ltz/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Inklusioun op Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Elo matmaachen</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>D’Guiden op dëser Säit goufe mat Hëllef vu kënschtlecher Intelligenz aus dem Italieeneschen ausgeschafft an iwwersat a kënnen Ongenauegkeeten enthalen. Am Zweifelsfall gëllt d’<a href="../../inclusione/" hreflang="it">Originalversioun op Italienesch</a>.</p>
       </aside>
-      <h1>Inklusioun op Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Inklusioun op Blalia</h1>
       <p class="subtitle">Einfach, konkret an oppe Guiden fir jiddereen, fir sech besser ze verstoen, Virurteeler ofzebauen an d’Gemeinschaften, d’Gruppechats an d’perséinlech Treffen sou ze gestalten, datt sech all Mënsch wëllkomm fillt.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Geschlecht, Identitéit, Orientéierungen a Bezéiungen</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Firwat dëse Guide</h3>
-          <p>Blalia gëtt et, fir richteg Mënschen ze begéinen, gemittlech mateneen ze schwätzen, nei Plazen ze entdecken a Verbindungen am richtege Liewen opzebauen. Grad well hei Leit mat ganz verschiddene Liewensgeschichten, Sensibilitéiten a Weeër zesummekommen, kann et virkommen, datt een op nei Begrëffer ronderëm Identitéit, Stil oder d’Aart a Weis, wéi ee Léift a Gefiller lieft, stéisst.</p>
-          <p>Dëse Guide ass kee Fachbuch a keng Lëscht mat Examen, déi ee packe muss: et ass eng einfach geschriwwen Orientéierungshëllef, souwuel fir déi, déi sech iwwer dacks gebrauchte Begrëffer Kloerheet verschafe wëllen, wéi och fir all déi, déi vun Ufank u wësse wëllen, datt op Blalia jidderee mat Natierlechkeet a Respekt opgeholl gëtt.</p>
-          <div class="guide-callout">
-            <h4>Methodeschen Hiwäis</h4>
-            <p>D’Sprooch ronderëm Identitéiten an Orientéierungen entwéckelt sech mat der Zäit weider. Verschidden Ausdréck stamen aus der wëssenschaftlecher Literatur, anerer aus dem sozialen a kulturelle Gebrauch. D’Definitiounen an dësem Guide sinn zur allgemenger Erklärung geduecht: et si keng Diagnosen, keng starr Kategorien a keng Flicht, sech iergendwéi ze bezeechnen. Si sollen hëllefen, d’Mënschen ze verstoen, an net, si géint hire Wëllen ze klassifizéieren.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Den Ausgangspunkt: fënnef verschidden Dimensiounen</h3>
-          <p>Vill Duercherneen entsteet, wa mir Saachen an een Dëppe geheien, déi eigentlech getrennt musse gekuckt ginn. Fir sech kloer ze orientéieren, benotzt dëse Guide en allgemengverständleche Modell, dee fënnef Dimensiounen ënnerscheet: si kënnen am Liewe vun enger Persoun zesummespillen, mee keng vun hinnen leet automatesch déi aner fest.</p>
-          <ol>
-            <li><strong>Geschlechtsmierkmoler a bei der Gebuert zougewisent Geschlecht</strong> — déi biologesch Eegenschaften (Chromosomen, Hormoner, Gonaden, Anatomie) an d’Andeelung, déi bei der Gebuert gemaach gëtt.</li>
-            <li><strong>Geschlechtsidentitéit</strong> — dat déift, bannenzegt Gefill vum eege Geschlecht.</li>
-            <li><strong>Geschlechtsausdrock</strong> — d’Aart a Weis, wéi eng Persoun sech no bausse weist an ausdréckt (Kleedung, Ausgesinn, Stëmm, Gestik).</li>
-            <li><strong>Sexuell Orientéierung</strong> — op wien eng Persoun sech sexuell ugezu fillt.</li>
-            <li><strong>Romantesch Orientéierung</strong> — op wien eng Persoun sech romantesch ugezu fillt.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Geschlecht, Identitéit, Orientéierungen a Bezéiungen">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Firwat dëse Guide</a></li>
+            <li><a href="#dimensioni">Den Ausgangspunkt: fënnef verschidden Dimensiounen</a></li>
+            <li><a href="#sesso">1. Geschlecht a Geschlechtsmierkmoler</a></li>
+            <li><a href="#identita">2. Geschlechtsidentitéit</a></li>
+            <li><a href="#espressione">3. Geschlechtsausdrock</a></li>
+            <li><a href="#affermazione">4. Geschlechtsbestätegung</a></li>
+            <li><a href="#orientamenti">5. Sexuell Orientéierung a romantesch Orientéierung</a></li>
+            <li><a href="#altre-attrazioni">6. Aner Forme vun Unzéiung</a></li>
+            <li><a href="#modelli-relazionali">7. Bezéiungsmodeller</a></li>
+            <li><a href="#termini-trasversali">8. Iwwergräifend Begrëffer an d’Ofkierzung LGBTQIA+</a></li>
+            <li><a href="#faq">Heefeg Froen, kuerz erkläert</a></li>
+            <li><a href="#pronomi">Pronomen an déi italieenesch Sprooch: wéi ee sech natierlech orientéiert</a></li>
+            <li><a href="#su-blalia">Wéi mir Inklusioun op Blalia liewen</a></li>
+            <li><a href="#fonti">Quellen a redaktionell Transparenz</a></li>
           </ol>
-          <p class="guide-note"><em>Eng nëtzlech Präzisioun:</em> an der psychologescher Literatur gëtt déi sexuell Orientéierung dacks méi breet definéiert a schléisst och emotional an identitär Elementer mat an. Sexuell a romantesch Unzéiung ze trennen (<em>Modell vun der duebeler Unzéiung</em>, oder <em>Split Attraction Model</em>) ass e ganz nëtzlecht Instrument fir d’Verständnes — besonnesch fir dat asexuellt an aromantescht Spektrum ze begräifen —, mee et ass net fir jiddereen obligatoresch an däerf och net mat dem Ënnerscheed tëscht allgemenger Häerzlechkeet (wéi Frëndschaft oder familiärer Léift) a Romantik verwiesselt ginn.</p>
-          <p>Wann een dës Dimensiounen auserneenhält, léise sech bal all Froen op: <strong>unhand vum Kierper oder dem Ausgesinn vun enger Persoun kann een net automatesch ofleeden, wien si bannen ass a wien hir gefält.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Geschlecht a Geschlechtsmierkmoler</h3>
-          <ul>
-            <li><strong>Geschlechtsmierkmoler an Zouweisung bei der Gebuert:</strong> zu de Geschlechtsmierkmoler gehéiere Chromosomen, Hormoner, Gonaden, bannenzeg a baussenzeg Anatomie souwéi sekundär Geschlechtsmierkmoler, a si kënne sech am Laf vum Liewen och veränneren. Bei der Gebuert gëtt meeschtens eng Andeelung op Basis vun de baussenzege Genitalie gemaach: d’Ofkierzungen <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) an <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) bezeechnen d’männlech respektiv weiblech Zouweisung bei der Gebuert, net déi aktuell Identitéit vun der Persoun.</li>
-            <li><strong>Intergeschlechtlechkeet — Variatioune vun de Geschlechtsmierkmoler (VSC):</strong> beschreift Situatiounen, an deenen eng Persoun mat Geschlechtsmierkmoler (chromosomal, hormonal, gonadal oder anatomesch) op d’Welt kënnt, déi net vollstänneg an déi typesch binär Definitioune vu männlech oder weiblech passen. Dës Variatioune kënne bei der Gebuert, wärend der Pubertéit oder och eréischt am Erwuessenenalter festgestallt ginn. Intergeschlechtlechkeet bedeit net en eenzegt «drëtt Geschlecht», ass keng sexuell Orientéierung a fält och net mat der Transgender-Identitéit zesummen: eng intergeschlechtlech Persoun kann sech als cisgender, transgender oder net-binär gesinn.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Geschlechtsidentitéit</h3>
-          <p>Et geet ëm dat Geschlecht, mat deem eng Persoun sech bannen identifizéiert, onofhängeg vum Geschlecht, dat bei der Gebuert zougewise gouf, vum kierperlechen Ausgesinn oder vun eventuelle medezinesche Schrëtt.</p>
-          <ul>
-            <li><strong>Cisgender (cis):</strong> eng Persoun, där hir Geschlechtsidentitéit mat dem bei der Gebuert zougewisene Geschlecht iwwereneestëmmt.</li>
-            <li><strong>Transgender (trans):</strong> en Iwwerbegrëff fir Mënschen, déi eng aner Geschlechtsidentitéit hu wéi dat Geschlecht, dat hinnen bei der Gebuert zougewise gouf. Dozou gehéieren Trans-Männer (Persounen, déi bei der Gebuert weiblech zougewise goufen a sech als Männer identifizéieren), Trans-Fraen (Persounen, déi bei der Gebuert männlech zougewise goufen a sech als Fraen identifizéieren) a fir vill Leit och net-binär Persounen. D’Trans-Identitéit hänkt net dovun of, ob een eng medezinesch oder administrativ Transitioun gemaach huet.</li>
-            <li><strong>Net-binär (<em>Non-binary</em>, informell <em>Enby</em>):</strong> en Iwwerbegrëff fir Leit, déi sech net exklusiv als Mann oder als Fra gesinn. Et steet net fir en eenzegt «drëtt Geschlecht an der Mëtt», mee ëmfaasst ganz verschidden Erfarungen: déi, déi sech tëscht oder iwwer männlech a weiblech spieren, déi, déi sech a méi Geschlechter erëmfannen, déi, déi eng fléissend Identitéit iwwer d’Zäit erliewen, an déi, déi sech a kengem Geschlecht gesinn. Net all net-binär Persounen iwwerhuelen de Begrëff <em>trans</em> fir sech selwer, an et brauch ee weder medezinesch Schrëtt nach en androgynnt Ausgesinn, fir net-binär ze sinn. Ënner dësem Iwwerbegrëff ginn et verschidde Selbstbezeechnungen:
-              <ul>
-                <li><strong>Agender:</strong> wien d’Gefill huet, keng Geschlechtsidentitéit ze hunn, oder sech ausserhalb vum Konzept vum Geschlecht selwer gesäit.</li>
-                <li><strong>Genderfluid:</strong> wien eng Geschlechtsidentitéit lieft, déi sech mat der Zäit veränneren oder fléisse kann.</li>
-                <li><strong>Bigender / Polygender / Pangender:</strong> wie sech jeeweils an zwee Geschlechter, a méi Geschlechter oder an enger ganz breeder Villfalt vu Geschlechter erëmfënnt, jee no eegener Selbstbezeechnung.</li>
-                <li><strong>Demigender:</strong> wien eng deelweis Identifikatioun mat engem Geschlecht spiert (männlech, weiblech oder net-binär; zum Beispill <em>demiboy</em> oder <em>demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> e breeden Iwwerbegrëff fir Leit, déi sech baussent den traditionelle Geschlechtskategorien erëmfannen.</li>
-              </ul>
-            </li>
-            <li><strong>Geschlechtsidentitéiten a sozial Rollen a verschiddene Kulturen:</strong> déi streng Andeelung an nëmmen zwee Geschlechter ass an der Mënschheetsgeschicht net universell. Verschidde Kulturen hunn am Laf vun der Zäit spezifesch Identitéiten a sozial Rollen entwéckelt, mat eegene Bedeitungen, déi sech net einfach mechanesch op modern westlech Kategorien iwwerdroe loossen: zum Beispill <strong>Two-Spirit</strong> (en zäitgenësseschen nordamerikaneschen indigene Begrëff, deen och un Traditiounen, sozial a spirituell Rolle vu villen indigene Natiounen erënnert an sech vum westleche Konzept «net-binär» ënnerscheet), d’<strong>Femminielli</strong> an der neapolitanescher Vollekstraditioun an d’<strong>Hijra</strong> an den historesche Gemeinschaften um indesche Subkontinent.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Geschlechtsausdrock</h3>
-          <p>Heibäi geet et dorëms, <strong>wéi eng Persoun sech no bausse weist an ausdréckt</strong> — duerch Kleedung, Stil, Ausgesinn, Stëmm a Gestik (Elementer, déi net ëmmer eng ganz bewosst Wiel sinn). D’Coden fir Männlechkeet a Weiblechkeet variéieren jee no Kultur an historescher Epoch, an de Geschlechtsausdrock leet automatesch weder d’Identitéit nach d’Orientéierung fest.</p>
-          <ul>
-            <li><strong>Männlech, weiblech an androgyn:</strong> déi bekanntsten Ausdréck; Androgynie verbënnt oder iwwerschreit Eegenschaften, déi traditionell mat männlech a weiblech verbonne ginn, ouni datt dat automatesch eng net-binär Identitéit bedeit.</li>
-            <li><strong>Gender non-conforming (GNC):</strong> wien net den ästheteschen oder Verhalenserwaardungen entsprécht, déi traditionell mat dem eege Geschlecht verbonne ginn (dat gëllt fir cisgender, transgender an net-binär Persounen).</li>
-            <li><strong>Femboy:</strong> en informelle Begrëff (eng Selbstbezeechnung, keng klinesch Kategorie), dee virun allem vu Jongen a Männer — cisgender oder transgender — mat engem traditionell weiblechen Ausdrock gebraucht gëtt; heiansdo gëtt en och vun e puer net-binäre Persounen iwwerholl. E feminiséierte Kierper oder eng eventuell Hormonbehandlung bestëmmen eleng nach keng Identitéit a si weder néideg nach typesch Mierkmoler vun engem Femboy.</li>
-            <li><strong>Tomboy:</strong> e Begrëff, deen sech traditionell op Meedercher a Fraen — cisgender oder transgender — mat Stil, Verhalen oder Interessien bezitt, déi mat Männlechkeet associéiert ginn; e kann och vun e puer net-binäre Persounen ugeholl ginn. <em>Femboy</em> an <em>tomboy</em> hunn ënnerschiddlech Gebrauchtsgeschichten, si net exakt spigelbildlech an däerfen net vu baussen eleng op Basis vum Ausgesinn zougeschriwwe ginn.</li>
-            <li><strong>Butch a Femme:</strong> Begrëffer, déi virun allem an der lesbescher a queerer Kultur entstane sinn, haut awer och vu bisexuellen an net-binäre Leit benotzt ginn, an déi nieft Ästhetik och kulturell Zougehéieregkeet an Identitéit ausdrécke kënnen (jeeweils éischter männlech oder éischter weiblech).</li>
-            <li><strong>Crossdresser:</strong> wie Kleeder undeet, déi traditionell mat engem anere Geschlecht wéi dem eegene verbonne ginn (net onbedéngt privat oder geleeëntlech), ouni datt dat eng Transgender-Identitéit bedeit.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> eng artistesch a performativ Praxis, déi de Geschlechtsausdrock exploréiert a verstäerkt (op der Bün, mee net nëmmen do). <em>Queen</em>, <em>king</em> an <em>thing</em> si kënschtleresch Bezeechnungen, net onbedéngt alldeeglech Geschlechtsidentitéiten.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Geschlechtsbestätegung</h3>
-          <p>Mat <strong>Wee vun der Geschlechtsbestätegung</strong> bezeechent een déi perséinlech — an net obligatoresch — Decisiounen, déi verschidden transgender oder net-binär Mënschen treffen, fir am Aklang mat hirer Identitéit ze liewen. All Wee ass anescht a kann een oder méi Beräicher ëmfaassen:</p>
-          <ul>
-            <li><strong>Sozial Transitioun:</strong> e gewielten Numm, nei Pronomen ze benotzen oder d’Aart a Weis ze änneren, wéi ee sech am Alldag presentéiert.</li>
-            <li><strong>Medezinesch Transitioun:</strong> eventuell gesondheetlech Traitementer (wéi eng Hormontherapie oder chirurgesch Agrëffer), déi individuell zesumme mat Gesondheetsfachleit decidéiert ginn.</li>
-            <li><strong>Rechtlech oder administrativ Transitioun:</strong> d’Ännerung vun den offiziellen Donnéeën op Dokumenter no de gesetzleche Prozeduren.</li>
-          </ul>
-          <p>Zwee nëtzlech Konzepter, déi een an dësem Kontext kenneléiere kann:</p>
-          <ul>
-            <li><strong>Geschlechtsdysphorie:</strong> dat klinesch bedeitend psychescht Onwuelbefannen, dat duerch d’Onstëmmegkeet tëscht der Geschlechtsidentitéit an dem bei der Gebuert zougewisene Geschlecht entstoe kann. Net all Transgender-Persounen erliewen Dysphorie, an Transgender ze sinn ass u sech keng Krankheet a keng Stéierung.</li>
-            <li><strong>Geschlechtseuphorie:</strong> d’Gefill vu Wuelbefannen, Erliichterung an Natierlechkeet, dat eng Persoun spiert, wann hiert Geschlecht unerkannt a bestätegt gëtt.</li>
-            <li><strong>Transfeminin an transmaskulin:</strong> méi breet Selbstbezeechnungen, déi vun transgender Persounen (binär oder net-binär) gebraucht ginn, déi sech dem weiblechen oder männleche Spektrum no spieren; et si keng Synonyme fir <em>femboy</em> oder <em>tomboy</em>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Sexuell Orientéierung a romantesch Orientéierung</h3>
-          <p>Eng Orientéierung betrëfft, <strong>op wien een sech ugezu fillt</strong> — si reduzéiert sech net op fréier Verhalensweisen oder vergaange Bezéiungen, a bezitt sech ëmmer op d’<strong>Geschlecht</strong> vun de Mënschen, net op dat bei der Gebuert zougewisent Geschlecht (zum Beispill bleift en heterosexuelle Mann, deen sech vun enger Trans-Fra ugezu fillt, heterosexuell).</p>
-          <h4>Sexuell Orientéierung</h4>
-          <ul>
-            <li><strong>Heterosexuell:</strong> Unzéiung zu Mënsche vun engem anere Geschlecht wéi dem eegenen.</li>
-            <li><strong>Homosexuell (Gay / Lesbesch):</strong> Unzéiung zu Mënsche vum selwechte Geschlecht.</li>
-            <li><strong>Heteroflexibel an Homoflexibel:</strong> iwwerwiegend heterosexuell oder homosexuell Unzéiung, mat méigleche geleeëntlechen Unzéiungen zu anere Geschlechter.</li>
-            <li><strong>Bisexuell (Bi):</strong> Unzéiung zu méi wéi engem Geschlecht, net onbedéngt op déi selwecht Aart a Weis, am selwechte Mooss oder zur selwechter Zäit (et verlaangt net onbedéngt eng Unzéiung zum eege Geschlecht).</li>
-            <li><strong>Pansexuell (Pan):</strong> Unzéiung zu Mënschen, bei där d’Geschlecht net onbedéngt en entscheedende Critère ass.</li>
-            <li><strong>Omnisexuell a Polysexuell:</strong> <em>omnisexuell</em> beschreift eng Unzéiung zu alle Geschlechter, woubäi d’Geschlecht awer eng Roll spille kann; <em>polysexuell</em> bedeit am heefegste Gebrauch eng Unzéiung zu méi Geschlechter, mee net zu all. D’Begrëffer <em>bi</em>, <em>pan</em>, <em>omni</em> a <em>poly</em> iwwerlappe sech staark: all Mënsch wielt deen, deen am beschten zu senger eegener Erfarung passt.</li>
-            <li><strong>Abrosexuell:</strong> eng fléissend sexuell Orientéierung, déi sech mat der Zäit veränneren oder schwanke kann (et ass weder Onentschlossenheet nach eng fräiwëlleg Wiel).</li>
-            <li><strong>Androsexuell a Gynosexuell:</strong> Begrëffer, déi benotzt ginn, fir d’Unzéiung op den Objet vun der Unzéiung ze bezéien, onofhängeg vum Geschlecht vun der Persoun, déi se spiert. De Gebrauch geet auserneen: verschidde Leit gebrauche se fir d’Unzéiung zu Männlechkeet oder Weiblechkeet u sech, anerer zu Männer oder Fraen.</li>
-            <li><strong>Sapiosexuell:</strong> en informelle Begrëff (keng klinesch Kategorie), dee vu verschiddene Leit benotzt gëtt, fir ze ënnersträichen, wéi zentral Intellekt an Austausch bei hirer Unzéiung sinn.</li>
-            <li><strong>Allosexuell:</strong> wie sech net am asexuelle Spektrum erëmfënnt a sexuell Unzéiung spiert.</li>
-            <li><strong>Asexuellt Spektrum (Ace):</strong>
-              <ul>
-                <li><strong>Asexuell:</strong> wéineg oder keng sexuell Unzéiung. Et ënnerscheet sech vu Libido, sexuellem Verhalen, Enthaltsamkeet (wat eng Wiel ass) an dem Wonsch no Bezéiungen oder Häerzlechkeet.</li>
-                <li><strong>Demisexuell:</strong> sexuell Unzéiung kann eréischt dann entstoen, wann eng bedeitend emotional Verbindung opgebaut gouf (ouni datt eng emotional Verbindung se automatesch garantéiert).</li>
-                <li><strong>Gray-asexuell (<em>Gray-ace</em>):</strong> rar, schwaach oder u bestëmmt Ëmstänn gebonne sexuell Unzéiung.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Romantesch Orientéierung</h4>
-          <ul>
-            <li><strong>Alloromantesch:</strong> wie net zum aromantesche Spektrum gehéiert a romantesch Unzéiung spiert (a verschiddene Variante wéi <em>heteroromantesch, homoromantesch, biromantesch, panromantesch, omniromantesch…</em>).</li>
-            <li><strong>Aromantescht Spektrum (Aro):</strong>
-              <ul>
-                <li><strong>Aromantesch:</strong> wéineg oder keng romantesch Unzéiung. Dat bedeit keng Onfäegkeet, Häerzlechkeet ze spieren, an et verhënnert och net, ganz déif Frëndschaften oder aner wichteg Verbindungen opzebauen.</li>
-                <li><strong>Demiromantesch:</strong> romantesch Unzéiung kann eréischt no enger bedeitender emotionaler Verbindung entstoen.</li>
-                <li><strong>Gray-romantesch:</strong> rar oder u Konditioune gebonne romantesch Unzéiung.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> wie sech gläichzäiteg am aromanteschen an am asexuelle Spektrum erëmfënnt.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. Aner Forme vun Unzéiung</h3>
-          <p>Nieft der sexueller an der romantescher Unzéiung fannen et vill Leit nëtzlech, nach aner Nuancë vun der mënschlecher Unzéiung ze ënnerscheeden:</p>
-          <ul>
-            <li><strong>Ästhetesch Unzéiung:</strong> Wäertschätzung fir d’Schéinheet, d’Ausgesinn oder de Stil vun enger Persoun, ouni datt dat e romanteschen oder sexuelle Wonsch bedeit.</li>
-            <li><strong>Sensuell Unzéiung:</strong> Wonsch no kierperlecher Noperschaft oder Kontakt, deen net onbedéngt sexuell ass (zum Beispill Ëmaarmungen, sech un der Hand halen, Kuschelen).</li>
-            <li><strong>Platonesch Unzéiung:</strong> Wonsch, eng déif frëndschaftlech oder perséinlech Verbindung opzebauen.</li>
-            <li><strong>Intellektuell Verbindung:</strong> staarken Interessi, deen duerch den Austausch vun Iddien, Virwëtz an Dialog entsteet.</li>
-          </ul>
-          <p>Dës Ënnerscheedunge sinn nëtzlech Beschreiwungshëllefen, keng universell psychologesch Klassifikatioun. An et gëllt ëmmer eng einfach Reegel: <strong>keng Form vu Wonsch oder Noperschaft ersetzt jee d’Zoustëmmung vun der anerer Persoun.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Bezéiungsmodeller</h3>
-          <p>Si si weder Orientéierungen nach Geschlechtsidentitéiten, mee beschreiwen, wéi Mënschen hir Verbindunge gestalten — ëmmer op Basis vun Transparenz a kloeren Ofmaachungen:</p>
-          <ul>
-            <li><strong>Monogamie:</strong> romantesch an/oder sexuell Exklusivitéit, déi tëscht zwou Persounen ofgemaach gëtt (net Exklusivitéit vun all Form vu Gefiller, wéi Frëndschaft).</li>
-            <li><strong>Konsensuell / ethesch Net-Monogamie (ENM):</strong> en Iwwerbegrëff fir Bezéiungen, an deenen all bedeelegt Persounen ausdrécklech d’Méiglechkeet vun aneren intimen, romanteschen oder sexuelle Verbindungen accordéieren. Dat huet näischt mat Friemgoen ze dinn. Dozou gehéieren ënner anerem:
-              <ul>
-                <li><strong>Polyamorie:</strong> d’Méiglechkeet, méi bewosst a konsensuell Léiftsbezéiungen ze liewen (et kann och als Bezéiungsmodell oder perséinlech Identitéit gelieft ginn, souguer an Zäiten, wou een net méi Partner gläichzäiteg huet).</li>
-                <li><strong>Oppe Bezéiung:</strong> eng Koppel, déi sech Fräiraum vis-à-vis vun anere Leit ausmécht, no Grenzen, déi vu Koppel zu Koppel ganz ënnerschiddlech sinn.</li>
-              </ul>
-            </li>
-            <li><strong>Bezéiungsanarchie:</strong> eng Approche, déi bewosst keng Hierarchien oder festgeluechte Schemaen tëscht Frëndschaft, Léift a Koppel follegt, mee all Verbindung op Mooss opbaut — ouni datt dat e Mangel u Verbindlechkeet, Suergfalt oder Verantwortung bedeit.</li>
-            <li><strong>Queerplatonesch Bezéiung (QPR):</strong> eng net konventionell romantesch Bezéiung mat Forme vun Intimitéit, Prioritéiten oder Engagement, déi vun de bedeelegte Leit fräi definéiert ginn; si kann och Gesten oder Elementer enthalen, déi normalerweis mat Romantik associéiert ginn, ouni de Wäert vu Frëndschaften ofzewäerten.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Iwwergräifend Begrëffer an d’Ofkierzung LGBTQIA+</h3>
-          <p>Verschidde Wierder gehéieren net zu enger eenzeger Kategorie, mee zéie sech duerch verschidde Geschlechtsidentitéiten, Orientéierungen an Erfarungen:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> eng geleefeg Ofkierzung fir <strong>L</strong>esbesch, <strong>G</strong>ay, <strong>B</strong>isexuell, <strong>T</strong>ransgender, <strong>Q</strong>ueer oder <strong>Q</strong>uestioning, <strong>I</strong>ntergeschlechtlech, <strong>A</strong>sexuell Mënschen (a munche Kontexter och <strong>A</strong>romantesch an <strong>A</strong>gender), mat dem Zeeche <strong>+</strong> fir vill aner Erfarungen anzeschléissen. D’Ofkierzungen an d’Erweiderunge variéieren jee no Kontext.</li>
-            <li><strong>Queer:</strong> e fléissenden Iwwerbegrëff fir Leit, déi sech net an traditionelle Kategorien erëmfannen oder keng starr Etikette wëllen — souwuel beim Geschlecht wéi och bei der Orientéierung. Historesch gouf d’Wuert am Engleschen och beleidegend benotzt, ier et vu ville Leit aus der Communautéit positiv zréckeruewert gouf; grad wéinst dëser Geschicht soll et nëmme fir déi gebraucht ginn, déi sech selwer domat identifizéieren.</li>
-            <li><strong>Questioning:</strong> wien nach am Gaang ass, seng eege Geschlechtsidentitéit oder Orientéierung z’entdecken an ze verstoen.</li>
-            <li><strong>Ally (Alliéiert Persoun):</strong> wien zwar cisgender an heterosexuell ass, mee aktiv e respektvollt an inklusiivt Klima fir all Identitéiten ënnerstëtzt.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>An all déi aner Nuancen?</h4>
-            <p>D’Sprooch ännert sech stänneg weider, an et gëtt nach vill aner Wierder a Mikro-Etiketten, mat deenen sech eng Persoun beschreiwe kann. Et muss een se net all auswenneg kennen: dee beschte Kompass bleift ëmmer d’respektvollt Nolauschteren, wéi d’Persoun virun dir sech selwer virstellt.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Heefeg Froen, kuerz erkläert</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Wat ass den Ënnerscheed tëscht enger Trans-Fra an engem Femboy?</dt>
-              <dd>Eng Trans-Fra identifizéiert sech als <strong>Fra</strong>, onofhängeg vum Ausgesinn oder vun eventuelle medezinesche Schrëtt. E <em>femboy</em> ass eng Persoun, déi sech selwer sou nennt a sech meeschtens als <strong>Jong/Mann</strong> (cis oder trans) oder als net-binär Persoun mat engem traditionell weiblechen Ausdrock gesäit. Och wann e Femboy sech fir ästhetesch Ännerungen oder eng Hormonbehandlung entscheede kann, sinn dat keng néideg an och keng typesch Mierkmoler. Eng Trans-Fra géint hire Wëllen als <em>femboy</em> ze bezeechnen, ass falsch.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Firwat dëse Guide</h3>
+            <p>Blalia gëtt et, fir richteg Mënschen ze begéinen, gemittlech mateneen ze schwätzen, nei Plazen ze entdecken a Verbindungen am richtege Liewen opzebauen. Grad well hei Leit mat ganz verschiddene Liewensgeschichten, Sensibilitéiten a Weeër zesummekommen, kann et virkommen, datt een op nei Begrëffer ronderëm Identitéit, Stil oder d’Aart a Weis, wéi ee Léift a Gefiller lieft, stéisst.</p>
+            <p>Dëse Guide ass kee Fachbuch a keng Lëscht mat Examen, déi ee packe muss: et ass eng einfach geschriwwen Orientéierungshëllef, souwuel fir déi, déi sech iwwer dacks gebrauchte Begrëffer Kloerheet verschafe wëllen, wéi och fir all déi, déi vun Ufank u wësse wëllen, datt op Blalia jidderee mat Natierlechkeet a Respekt opgeholl gëtt.</p>
+            <div class="guide-callout">
+              <h4>Methodeschen Hiwäis</h4>
+              <p>D’Sprooch ronderëm Identitéiten an Orientéierungen entwéckelt sech mat der Zäit weider. Verschidden Ausdréck stamen aus der wëssenschaftlecher Literatur, anerer aus dem sozialen a kulturelle Gebrauch. D’Definitiounen an dësem Guide sinn zur allgemenger Erklärung geduecht: et si keng Diagnosen, keng starr Kategorien a keng Flicht, sech iergendwéi ze bezeechnen. Si sollen hëllefen, d’Mënschen ze verstoen, an net, si géint hire Wëllen ze klassifizéieren.</p>
             </div>
-            <div>
-              <dt>Kann en Trans-Mann e Femboy sinn?</dt>
-              <dd>Jo: en Trans-Mann ze sinn betrëfft d’Geschlechtsidentitéit, wärend <em>femboy</em> de perséinlechen Ausdrock betrëfft. Genau wéi en Cisgender-Mann eng weiblech Ästhetik gär ka hunn, ouni opzehalen e Mann ze sinn, gëllt dat selwecht fir en Trans-Mann.</dd>
-            </div>
-            <div>
-              <dt>Wat ass den Ënnerscheed tëscht engem Trans-Mann an enger Tomboy?</dt>
-              <dd>En Trans-Mann identifizéiert sech als <strong>Mann</strong>, onofhängeg vum Ausgesinn oder vun eventuelle medezinesche Schrëtt. Eng <em>tomboy</em> ass e <strong>Meedchen / eng Fra</strong> (cis oder trans) — oder heiansdo eng net-binär Persoun — mat engem Stil, Verhalen oder Interessien, déi traditionell mat Männlechkeet verbonne ginn, ouni datt dat eng männlech Identitéit oder eng bestëmmt sexuell Orientéierung bedeit.</dd>
-            </div>
-            <div>
-              <dt>Kann eng Trans-Fra eng Tomboy sinn?</dt>
-              <dd>Jo: genau wéi eng Cisgender-Fra en traditionell männleche Stil oder männlech Interessie preferéiere kann, ouni opzehalen eng Fra ze sinn, gëllt dat selwecht fir eng Trans-Fra. Geschlechtsidentitéit a perséinlechen Ausdrock bleiwen zwou verschidden Dimensiounen.</dd>
-            </div>
-            <div>
-              <dt>Muss eng net-binär oder Agender-Persoun androgyn ausgesinn?</dt>
-              <dd>Nee. Eng net-binär oder <em>agender</em> Persoun kann en traditionell weiblecht, männlecht, androgynnt oder mat der Zäit wiesselnd Ausgesinn hunn — a si kann e Wee vun der Geschlechtsbestätegung goen oder och net —, ouni opzehalen net-binär oder agender ze sinn.</dd>
-            </div>
-            <div>
-              <dt>Wéi funktionéieren Orientéierunge wéi hetero, gay oder lesbesch fir Leit, déi net-binär oder agender sinn?</dt>
-              <dd>Vill traditionell Wierder sinn entstanen, wéi ee just un de Binarismus Mann/Fra geduecht huet. Wien net-binär oder agender ass, benotzt fräi dee Begrëff, deen am beschte zu him passt (zum Beispill <em>queer</em>, <em>bisexuell</em>, <em>pansexuell</em>, <em>androsexuell</em> oder <em>gynosexuell</em>, oder <em>gay</em> respektiv <em>lesbesch</em> jee no eegener Erfarung), oder entscheet sech derfir, guer keng Etikett ze gebrauchen.</dd>
-            </div>
-            <div>
-              <dt>Wat ass den Ënnerscheed tëscht bisexuell a pansexuell?</dt>
-              <dd>An der Praxis iwwerlappe si sech staark. Meeschtens beschreift <em>bisexuell</em> eng Unzéiung zu méi wéi engem Geschlecht (net onbedéngt op déi selwecht Aart oder am selwechte Mooss), wärend <em>pansexuell</em> eng Unzéiung beschreift, bei där d’Geschlecht net onbedéngt en entscheedende Critère ass. Keng vun deenen zwou schléisst Trans-Persounen (Trans-Männer si Männer, Trans-Frae si Fraen) oder net-binär Persounen aus: all Mënsch wielt dee Begrëff, deen en am beschte beschreift.</dd>
-            </div>
-            <div>
-              <dt>Wann eng Persoun asexuell oder aromantesch ass, wëll si da keng Bezéiungen?</dt>
-              <dd>Net onbedéngt: eng asexuell Persoun kann sech Léift, emotional Intimitéit an eng Koppelbezéiung wënschen; eng aromantesch Persoun kann sech déif Frëndschaften, queerplatonesch Bezéiungen oder sexuell Verbindunge wënschen. All Mënsch lieft säi Spektrum op seng eege Manéier.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Pronomen an déi italieenesch Sprooch: wéi ee sech natierlech orientéiert</h3>
-          <p>Op Italienesch hu vill Adjektiver a Partizipien e grammatescht Geschlecht (<em>benvenuto / benvenuta</em>), an et ass ganz normal, sech ze froen, wéi een eng net-binär, <em>agender</em> oder <em>genderfluid</em> Persoun richteg uschwätzt. Dozou ginn et e puer einfach Gesten, op déi een oppasse kann:</p>
-          <ul>
-            <li><strong>Hal dech ëmmer dorun, wat d’Persoun ugëtt:</strong> verschidden net-binär oder <em>agender</em> Leit benotze männlech, weiblech oder béid Pronomen ofwiesselnd; wien <em>genderfluid</em> ass, kann zu verschiddenen Zäiten ënnerschiddlech Pronomen preferéieren oder keng fest Virléift hunn.</li>
-            <li><strong>Benotz den Numm an natierlech neutral Sätz:</strong> wann eng Persoun léiwer weder déi männlech nach déi weiblech Form benotzt, bitt d’Italieenescht vill spontan an elegant Léisungen — zum Beispill hiren Numm ze benotzen («chiediamo ad Alex») oder neutral Ausdréck ze wielen («che piacere averti qui!» amplaz vu «benvenuto/a», «tutto pronto?» amplaz vu «sei pronto/a?», «grazie per la disponibilità»).</li>
-            <li><strong>Déi sproochlech Wiel vu Blalia:</strong> op Blalia notze mir d’Méiglechkeete vum Standard-Italieeneschen, fir inklusiv, natierlech, kloer a verständlech ze kommunizéieren, a gi Formuléierungen de Virzug, déi keng onkonventionell Symboler oder Endungen (wéi Stäerchen oder Schwa) brauchen. Sou suerge mir dofir, datt et souwuel geschriwwen wéi och geschwat flësseg bleift, an der nämmlechter Zäit wéi d’Identitéit vun all Mënsch respektéiert gëtt.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>Den Ausgangspunkt: fënnef verschidden Dimensiounen</h3>
+            <p>Vill Duercherneen entsteet, wa mir Saachen an een Dëppe geheien, déi eigentlech getrennt musse gekuckt ginn. Fir sech kloer ze orientéieren, benotzt dëse Guide en allgemengverständleche Modell, dee fënnef Dimensiounen ënnerscheet: si kënnen am Liewe vun enger Persoun zesummespillen, mee keng vun hinnen leet automatesch déi aner fest.</p>
+            <ol>
+              <li><strong>Geschlechtsmierkmoler a bei der Gebuert zougewisent Geschlecht</strong> — déi biologesch Eegenschaften (Chromosomen, Hormoner, Gonaden, Anatomie) an d’Andeelung, déi bei der Gebuert gemaach gëtt.</li>
+              <li><strong>Geschlechtsidentitéit</strong> — dat déift, bannenzegt Gefill vum eege Geschlecht.</li>
+              <li><strong>Geschlechtsausdrock</strong> — d’Aart a Weis, wéi eng Persoun sech no bausse weist an ausdréckt (Kleedung, Ausgesinn, Stëmm, Gestik).</li>
+              <li><strong>Sexuell Orientéierung</strong> — op wien eng Persoun sech sexuell ugezu fillt.</li>
+              <li><strong>Romantesch Orientéierung</strong> — op wien eng Persoun sech romantesch ugezu fillt.</li>
+            </ol>
+            <p class="guide-note"><em>Eng nëtzlech Präzisioun:</em> an der psychologescher Literatur gëtt déi sexuell Orientéierung dacks méi breet definéiert a schléisst och emotional an identitär Elementer mat an. Sexuell a romantesch Unzéiung ze trennen (<em>Modell vun der duebeler Unzéiung</em>, oder <em>Split Attraction Model</em>) ass e ganz nëtzlecht Instrument fir d’Verständnes — besonnesch fir dat asexuellt an aromantescht Spektrum ze begräifen —, mee et ass net fir jiddereen obligatoresch an däerf och net mat dem Ënnerscheed tëscht allgemenger Häerzlechkeet (wéi Frëndschaft oder familiärer Léift) a Romantik verwiesselt ginn.</p>
+            <p>Wann een dës Dimensiounen auserneenhält, léise sech bal all Froen op: <strong>unhand vum Kierper oder dem Ausgesinn vun enger Persoun kann een net automatesch ofleeden, wien si bannen ass a wien hir gefält.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Wéi mir Inklusioun op Blalia liewen</h3>
-          <p>Iwwer d’Wierder eraus zielt all Dag an de Gemeinschaften, an de Gruppechats an op den Treffen am richtege Liewen, wéi mir mateneen ëmginn:</p>
-          <ul>
-            <li><strong>De gewielten Numm gëtt an de Gemeinschaften an an de Gruppechats respektéiert.</strong> An de Reegele vu Blalia kann ee sech mat sengem perséinlechen, amtlechen oder gewielten Numm virstellen — also deem Numm, mat deem ee sech am richtegen Alldag gewéinlech virstellt, onofhängeg vun Identitéit, Geschlechtsausdrock oder perséinleche Weeër (am Géigesaz zu Initialen, Spëtznimm oder Pseudonymmer). De gewielten Numm huet e sozialt Gewiicht bannent de Gemeinschaften an de Gruppechats — et ass keng gesetzlech Ännerung am Standesamt — an et brauch kee medezineschen oder bürokratesche Wee. Wann eng Persoun sech mat engem bestëmmten Numm a bestëmmte Pronome virstellt, benotze mir déi, ouni jee hire fréieren Numm géint hire Wëllen ze gebrauchen (<em>deadnaming</em>) an ouni dat falscht Geschlecht opzezwéngen (<em>misgendering</em>).</li>
-            <li><strong>Mir beurteelen net nom Ausgesinn oder no der Profilfoto.</strong> Eng Foto, eng Stëmm oder e Kleedungsstil soen eis net alles iwwer de Mënsch vis-à-vis: mir loossen ëmmer d’Persoun selwer vun sech erzielen, wann a wéini si Loscht huet.</li>
-            <li><strong>Virwëtz jo, Opdrénglechkeet nee.</strong> Frëndlech eppes ze froen, fir sech besser ze verstoen, ass mënschlech; intim Froen iwwer Kierper, Therapien, Operatiounen oder Privatliewen ze stellen ass et net, wann d’Persoun dat Thema net selwer opmécht. Zoustëmmung zielt ëmmer, bei Gesten genau sou wéi bei Froen.</li>
-            <li><strong>Keen Outing.</strong> E <em>coming out</em> ass eng fräi a perséinlech Decisioun. Ëffentlech oder anere Memberen eppes iwwer d’Identitéit oder d’Orientéierung vun enger anerer Persoun ouni hir Erlaabnes ze erzielen (<em>outing</em>), verletzt hir Privatsphär an hiert Vertrauen.</li>
-            <li><strong>Am gudde Glawe Feeler ze maachen, ka geschéien.</strong> Et gëtt e groussen Ënnerscheed tëscht engem ongewollte Feeler an enger bewosster Respektlosegkeet. Wann dir aus Oflenkung e falsche Pronomen oder Begrëff erausrutscht, geet eng éierlech Entschëllegung an eng séier Korrektur duer, an et geet mat Rou weider.</li>
-            <li><strong>Eng alliéiert Persoun ze sinn ass einfach.</strong> Och wie cisgender an heterosexuell ass, dréit aktiv zur Inklusioun bäi: et geet duer, zu enger entspaanter Atmosphär bäizedroen, d’Identitéit vun deenen aneren ze respektéieren a keng Plaz fir onpassend Witzer ze loossen.</li>
-            <li><strong>Keng Flicht, sech eng Etikett ze ginn.</strong> Op Blalia muss kee seng Orientéierung oder Identitéit deklaréieren, a sech och net «erklären», fir ze justifiéieren, wien en ass.</li>
-            <li><strong>D’Team ass ëmmer do.</strong> Wann dir e Kommentar oder e Verhalen onwuel ass, kanns du et mellen, andeems du am Grupp mat <code class="inline-code">@admin</code> äntwers oder dem Team respektiv op <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> privat schreifs.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Geschlecht a Geschlechtsmierkmoler</h3>
+            <ul>
+              <li><strong>Geschlechtsmierkmoler an Zouweisung bei der Gebuert:</strong> zu de Geschlechtsmierkmoler gehéiere Chromosomen, Hormoner, Gonaden, bannenzeg a baussenzeg Anatomie souwéi sekundär Geschlechtsmierkmoler, a si kënne sech am Laf vum Liewen och veränneren. Bei der Gebuert gëtt meeschtens eng Andeelung op Basis vun de baussenzege Genitalie gemaach: d’Ofkierzungen <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) an <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) bezeechnen d’männlech respektiv weiblech Zouweisung bei der Gebuert, net déi aktuell Identitéit vun der Persoun.</li>
+              <li><strong>Intergeschlechtlechkeet — Variatioune vun de Geschlechtsmierkmoler (VSC):</strong> beschreift Situatiounen, an deenen eng Persoun mat Geschlechtsmierkmoler (chromosomal, hormonal, gonadal oder anatomesch) op d’Welt kënnt, déi net vollstänneg an déi typesch binär Definitioune vu männlech oder weiblech passen. Dës Variatioune kënne bei der Gebuert, wärend der Pubertéit oder och eréischt am Erwuessenenalter festgestallt ginn. Intergeschlechtlechkeet bedeit net en eenzegt «drëtt Geschlecht», ass keng sexuell Orientéierung a fält och net mat der Transgender-Identitéit zesummen: eng intergeschlechtlech Persoun kann sech als cisgender, transgender oder net-binär gesinn.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Quellen a redaktionell Transparenz</h3>
-          <p>Dëse Guide gouf mat Hëllef vun Instrumenter vun der kënschtlecher Intelligenz op Basis vun de Quellen hei drënner ausgeschafft.</p>
-          <p class="sources-note">Déi opgezielt Quelle si Referenzen, déi fir d’inhaltlech Genauegkeet vum Guide consultéiert goufen; hir Ernimmung bedeit keng Unerkennung oder Ënnerstëtzung vu Blalia duerch déi genannt Institutiounen.</p>
-          <h4>Italieenesch Quellen</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità e UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (italieenesch institutionell Quell zu Identitéit, Ausdrock, Orientéierungen, VSC a Geschlechtsbestätegung; consultéiert den 3. Dezember 2026).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (italieenesch Associatiounsquell zu sexueller a romantescher Orientéierung, Bisexualitéit an Asexualitéit; consultéiert den 3. Dezember 2026).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (sproochlech Berodung zu Standard-Italieenesch, Stäerchen, Schwa an natierlechen inklusiven Léisungen; consultéiert den 3. Dezember 2026).</li>
-          </ul>
-          <h4>International Quellen</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (wëssenschaftleche Konsensrapport zu Geschlecht, Geschlechtsidentitéit a sexueller Orientéierung; consultéiert den 3. Dezember 2026).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinesch Quell zum Ënnerscheed tëscht Identitéit, Dysphorie, Ausdrock a Weeër vun der Geschlechtsbestätegung; consultéiert den 3. Dezember 2026).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (Italienesch)</a> an <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (Gemeinschaftsquell zum aromantesche Spektrum, anere Forme vun Unzéiung a queerplatonesche Bezéiungen; consultéiert den 3. Dezember 2026).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (institutionell Quell zu den nordamerikaneschen indigenen Traditiounen a kulturelle Rollen; consultéiert den 3. Dezember 2026).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Geschlechtsidentitéit</h3>
+            <p>Et geet ëm dat Geschlecht, mat deem eng Persoun sech bannen identifizéiert, onofhängeg vum Geschlecht, dat bei der Gebuert zougewise gouf, vum kierperlechen Ausgesinn oder vun eventuelle medezinesche Schrëtt.</p>
+            <ul>
+              <li><strong>Cisgender (cis):</strong> eng Persoun, där hir Geschlechtsidentitéit mat dem bei der Gebuert zougewisene Geschlecht iwwereneestëmmt.</li>
+              <li><strong>Transgender (trans):</strong> en Iwwerbegrëff fir Mënschen, déi eng aner Geschlechtsidentitéit hu wéi dat Geschlecht, dat hinnen bei der Gebuert zougewise gouf. Dozou gehéieren Trans-Männer (Persounen, déi bei der Gebuert weiblech zougewise goufen a sech als Männer identifizéieren), Trans-Fraen (Persounen, déi bei der Gebuert männlech zougewise goufen a sech als Fraen identifizéieren) a fir vill Leit och net-binär Persounen. D’Trans-Identitéit hänkt net dovun of, ob een eng medezinesch oder administrativ Transitioun gemaach huet.</li>
+              <li><strong>Net-binär (<em>Non-binary</em>, informell <em>Enby</em>):</strong> en Iwwerbegrëff fir Leit, déi sech net exklusiv als Mann oder als Fra gesinn. Et steet net fir en eenzegt «drëtt Geschlecht an der Mëtt», mee ëmfaasst ganz verschidden Erfarungen: déi, déi sech tëscht oder iwwer männlech a weiblech spieren, déi, déi sech a méi Geschlechter erëmfannen, déi, déi eng fléissend Identitéit iwwer d’Zäit erliewen, an déi, déi sech a kengem Geschlecht gesinn. Net all net-binär Persounen iwwerhuelen de Begrëff <em>trans</em> fir sech selwer, an et brauch ee weder medezinesch Schrëtt nach en androgynnt Ausgesinn, fir net-binär ze sinn. Ënner dësem Iwwerbegrëff ginn et verschidde Selbstbezeechnungen:
+                <ul>
+                  <li><strong>Agender:</strong> wien d’Gefill huet, keng Geschlechtsidentitéit ze hunn, oder sech ausserhalb vum Konzept vum Geschlecht selwer gesäit.</li>
+                  <li><strong>Genderfluid:</strong> wien eng Geschlechtsidentitéit lieft, déi sech mat der Zäit veränneren oder fléisse kann.</li>
+                  <li><strong>Bigender / Polygender / Pangender:</strong> wie sech jeeweils an zwee Geschlechter, a méi Geschlechter oder an enger ganz breeder Villfalt vu Geschlechter erëmfënnt, jee no eegener Selbstbezeechnung.</li>
+                  <li><strong>Demigender:</strong> wien eng deelweis Identifikatioun mat engem Geschlecht spiert (männlech, weiblech oder net-binär; zum Beispill <em>demiboy</em> oder <em>demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> e breeden Iwwerbegrëff fir Leit, déi sech baussent den traditionelle Geschlechtskategorien erëmfannen.</li>
+                </ul>
+              </li>
+              <li><strong>Geschlechtsidentitéiten a sozial Rollen a verschiddene Kulturen:</strong> déi streng Andeelung an nëmmen zwee Geschlechter ass an der Mënschheetsgeschicht net universell. Verschidde Kulturen hunn am Laf vun der Zäit spezifesch Identitéiten a sozial Rollen entwéckelt, mat eegene Bedeitungen, déi sech net einfach mechanesch op modern westlech Kategorien iwwerdroe loossen: zum Beispill <strong>Two-Spirit</strong> (en zäitgenësseschen nordamerikaneschen indigene Begrëff, deen och un Traditiounen, sozial a spirituell Rolle vu villen indigene Natiounen erënnert an sech vum westleche Konzept «net-binär» ënnerscheet), d’<strong>Femminielli</strong> an der neapolitanescher Vollekstraditioun an d’<strong>Hijra</strong> an den historesche Gemeinschaften um indesche Subkontinent.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Geschlechtsausdrock</h3>
+            <p>Heibäi geet et dorëms, <strong>wéi eng Persoun sech no bausse weist an ausdréckt</strong> — duerch Kleedung, Stil, Ausgesinn, Stëmm a Gestik (Elementer, déi net ëmmer eng ganz bewosst Wiel sinn). D’Coden fir Männlechkeet a Weiblechkeet variéieren jee no Kultur an historescher Epoch, an de Geschlechtsausdrock leet automatesch weder d’Identitéit nach d’Orientéierung fest.</p>
+            <ul>
+              <li><strong>Männlech, weiblech an androgyn:</strong> déi bekanntsten Ausdréck; Androgynie verbënnt oder iwwerschreit Eegenschaften, déi traditionell mat männlech a weiblech verbonne ginn, ouni datt dat automatesch eng net-binär Identitéit bedeit.</li>
+              <li><strong>Gender non-conforming (GNC):</strong> wien net den ästheteschen oder Verhalenserwaardungen entsprécht, déi traditionell mat dem eege Geschlecht verbonne ginn (dat gëllt fir cisgender, transgender an net-binär Persounen).</li>
+              <li><strong>Femboy:</strong> en informelle Begrëff (eng Selbstbezeechnung, keng klinesch Kategorie), dee virun allem vu Jongen a Männer — cisgender oder transgender — mat engem traditionell weiblechen Ausdrock gebraucht gëtt; heiansdo gëtt en och vun e puer net-binäre Persounen iwwerholl. E feminiséierte Kierper oder eng eventuell Hormonbehandlung bestëmmen eleng nach keng Identitéit a si weder néideg nach typesch Mierkmoler vun engem Femboy.</li>
+              <li><strong>Tomboy:</strong> e Begrëff, deen sech traditionell op Meedercher a Fraen — cisgender oder transgender — mat Stil, Verhalen oder Interessien bezitt, déi mat Männlechkeet associéiert ginn; e kann och vun e puer net-binäre Persounen ugeholl ginn. <em>Femboy</em> an <em>tomboy</em> hunn ënnerschiddlech Gebrauchtsgeschichten, si net exakt spigelbildlech an däerfen net vu baussen eleng op Basis vum Ausgesinn zougeschriwwe ginn.</li>
+              <li><strong>Butch a Femme:</strong> Begrëffer, déi virun allem an der lesbescher a queerer Kultur entstane sinn, haut awer och vu bisexuellen an net-binäre Leit benotzt ginn, an déi nieft Ästhetik och kulturell Zougehéieregkeet an Identitéit ausdrécke kënnen (jeeweils éischter männlech oder éischter weiblech).</li>
+              <li><strong>Crossdresser:</strong> wie Kleeder undeet, déi traditionell mat engem anere Geschlecht wéi dem eegene verbonne ginn (net onbedéngt privat oder geleeëntlech), ouni datt dat eng Transgender-Identitéit bedeit.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> eng artistesch a performativ Praxis, déi de Geschlechtsausdrock exploréiert a verstäerkt (op der Bün, mee net nëmmen do). <em>Queen</em>, <em>king</em> an <em>thing</em> si kënschtleresch Bezeechnungen, net onbedéngt alldeeglech Geschlechtsidentitéiten.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Geschlechtsbestätegung</h3>
+            <p>Mat <strong>Wee vun der Geschlechtsbestätegung</strong> bezeechent een déi perséinlech — an net obligatoresch — Decisiounen, déi verschidden transgender oder net-binär Mënschen treffen, fir am Aklang mat hirer Identitéit ze liewen. All Wee ass anescht a kann een oder méi Beräicher ëmfaassen:</p>
+            <ul>
+              <li><strong>Sozial Transitioun:</strong> e gewielten Numm, nei Pronomen ze benotzen oder d’Aart a Weis ze änneren, wéi ee sech am Alldag presentéiert.</li>
+              <li><strong>Medezinesch Transitioun:</strong> eventuell gesondheetlech Traitementer (wéi eng Hormontherapie oder chirurgesch Agrëffer), déi individuell zesumme mat Gesondheetsfachleit decidéiert ginn.</li>
+              <li><strong>Rechtlech oder administrativ Transitioun:</strong> d’Ännerung vun den offiziellen Donnéeën op Dokumenter no de gesetzleche Prozeduren.</li>
+            </ul>
+            <p>Zwee nëtzlech Konzepter, déi een an dësem Kontext kenneléiere kann:</p>
+            <ul>
+              <li><strong>Geschlechtsdysphorie:</strong> dat klinesch bedeitend psychescht Onwuelbefannen, dat duerch d’Onstëmmegkeet tëscht der Geschlechtsidentitéit an dem bei der Gebuert zougewisene Geschlecht entstoe kann. Net all Transgender-Persounen erliewen Dysphorie, an Transgender ze sinn ass u sech keng Krankheet a keng Stéierung.</li>
+              <li><strong>Geschlechtseuphorie:</strong> d’Gefill vu Wuelbefannen, Erliichterung an Natierlechkeet, dat eng Persoun spiert, wann hiert Geschlecht unerkannt a bestätegt gëtt.</li>
+              <li><strong>Transfeminin an transmaskulin:</strong> méi breet Selbstbezeechnungen, déi vun transgender Persounen (binär oder net-binär) gebraucht ginn, déi sech dem weiblechen oder männleche Spektrum no spieren; et si keng Synonyme fir <em>femboy</em> oder <em>tomboy</em>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Sexuell Orientéierung a romantesch Orientéierung</h3>
+            <p>Eng Orientéierung betrëfft, <strong>op wien een sech ugezu fillt</strong> — si reduzéiert sech net op fréier Verhalensweisen oder vergaange Bezéiungen, a bezitt sech ëmmer op d’<strong>Geschlecht</strong> vun de Mënschen, net op dat bei der Gebuert zougewisent Geschlecht (zum Beispill bleift en heterosexuelle Mann, deen sech vun enger Trans-Fra ugezu fillt, heterosexuell).</p>
+            <h4>Sexuell Orientéierung</h4>
+            <ul>
+              <li><strong>Heterosexuell:</strong> Unzéiung zu Mënsche vun engem anere Geschlecht wéi dem eegenen.</li>
+              <li><strong>Homosexuell (Gay / Lesbesch):</strong> Unzéiung zu Mënsche vum selwechte Geschlecht.</li>
+              <li><strong>Heteroflexibel an Homoflexibel:</strong> iwwerwiegend heterosexuell oder homosexuell Unzéiung, mat méigleche geleeëntlechen Unzéiungen zu anere Geschlechter.</li>
+              <li><strong>Bisexuell (Bi):</strong> Unzéiung zu méi wéi engem Geschlecht, net onbedéngt op déi selwecht Aart a Weis, am selwechte Mooss oder zur selwechter Zäit (et verlaangt net onbedéngt eng Unzéiung zum eege Geschlecht).</li>
+              <li><strong>Pansexuell (Pan):</strong> Unzéiung zu Mënschen, bei där d’Geschlecht net onbedéngt en entscheedende Critère ass.</li>
+              <li><strong>Omnisexuell a Polysexuell:</strong> <em>omnisexuell</em> beschreift eng Unzéiung zu alle Geschlechter, woubäi d’Geschlecht awer eng Roll spille kann; <em>polysexuell</em> bedeit am heefegste Gebrauch eng Unzéiung zu méi Geschlechter, mee net zu all. D’Begrëffer <em>bi</em>, <em>pan</em>, <em>omni</em> a <em>poly</em> iwwerlappe sech staark: all Mënsch wielt deen, deen am beschten zu senger eegener Erfarung passt.</li>
+              <li><strong>Abrosexuell:</strong> eng fléissend sexuell Orientéierung, déi sech mat der Zäit veränneren oder schwanke kann (et ass weder Onentschlossenheet nach eng fräiwëlleg Wiel).</li>
+              <li><strong>Androsexuell a Gynosexuell:</strong> Begrëffer, déi benotzt ginn, fir d’Unzéiung op den Objet vun der Unzéiung ze bezéien, onofhängeg vum Geschlecht vun der Persoun, déi se spiert. De Gebrauch geet auserneen: verschidde Leit gebrauche se fir d’Unzéiung zu Männlechkeet oder Weiblechkeet u sech, anerer zu Männer oder Fraen.</li>
+              <li><strong>Sapiosexuell:</strong> en informelle Begrëff (keng klinesch Kategorie), dee vu verschiddene Leit benotzt gëtt, fir ze ënnersträichen, wéi zentral Intellekt an Austausch bei hirer Unzéiung sinn.</li>
+              <li><strong>Allosexuell:</strong> wie sech net am asexuelle Spektrum erëmfënnt a sexuell Unzéiung spiert.</li>
+              <li><strong>Asexuellt Spektrum (Ace):</strong>
+                <ul>
+                  <li><strong>Asexuell:</strong> wéineg oder keng sexuell Unzéiung. Et ënnerscheet sech vu Libido, sexuellem Verhalen, Enthaltsamkeet (wat eng Wiel ass) an dem Wonsch no Bezéiungen oder Häerzlechkeet.</li>
+                  <li><strong>Demisexuell:</strong> sexuell Unzéiung kann eréischt dann entstoen, wann eng bedeitend emotional Verbindung opgebaut gouf (ouni datt eng emotional Verbindung se automatesch garantéiert).</li>
+                  <li><strong>Gray-asexuell (<em>Gray-ace</em>):</strong> rar, schwaach oder u bestëmmt Ëmstänn gebonne sexuell Unzéiung.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Romantesch Orientéierung</h4>
+            <ul>
+              <li><strong>Alloromantesch:</strong> wie net zum aromantesche Spektrum gehéiert a romantesch Unzéiung spiert (a verschiddene Variante wéi <em>heteroromantesch, homoromantesch, biromantesch, panromantesch, omniromantesch…</em>).</li>
+              <li><strong>Aromantescht Spektrum (Aro):</strong>
+                <ul>
+                  <li><strong>Aromantesch:</strong> wéineg oder keng romantesch Unzéiung. Dat bedeit keng Onfäegkeet, Häerzlechkeet ze spieren, an et verhënnert och net, ganz déif Frëndschaften oder aner wichteg Verbindungen opzebauen.</li>
+                  <li><strong>Demiromantesch:</strong> romantesch Unzéiung kann eréischt no enger bedeitender emotionaler Verbindung entstoen.</li>
+                  <li><strong>Gray-romantesch:</strong> rar oder u Konditioune gebonne romantesch Unzéiung.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> wie sech gläichzäiteg am aromanteschen an am asexuelle Spektrum erëmfënnt.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. Aner Forme vun Unzéiung</h3>
+            <p>Nieft der sexueller an der romantescher Unzéiung fannen et vill Leit nëtzlech, nach aner Nuancë vun der mënschlecher Unzéiung ze ënnerscheeden:</p>
+            <ul>
+              <li><strong>Ästhetesch Unzéiung:</strong> Wäertschätzung fir d’Schéinheet, d’Ausgesinn oder de Stil vun enger Persoun, ouni datt dat e romanteschen oder sexuelle Wonsch bedeit.</li>
+              <li><strong>Sensuell Unzéiung:</strong> Wonsch no kierperlecher Noperschaft oder Kontakt, deen net onbedéngt sexuell ass (zum Beispill Ëmaarmungen, sech un der Hand halen, Kuschelen).</li>
+              <li><strong>Platonesch Unzéiung:</strong> Wonsch, eng déif frëndschaftlech oder perséinlech Verbindung opzebauen.</li>
+              <li><strong>Intellektuell Verbindung:</strong> staarken Interessi, deen duerch den Austausch vun Iddien, Virwëtz an Dialog entsteet.</li>
+            </ul>
+            <p>Dës Ënnerscheedunge sinn nëtzlech Beschreiwungshëllefen, keng universell psychologesch Klassifikatioun. An et gëllt ëmmer eng einfach Reegel: <strong>keng Form vu Wonsch oder Noperschaft ersetzt jee d’Zoustëmmung vun der anerer Persoun.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Bezéiungsmodeller</h3>
+            <p>Si si weder Orientéierungen nach Geschlechtsidentitéiten, mee beschreiwen, wéi Mënschen hir Verbindunge gestalten — ëmmer op Basis vun Transparenz a kloeren Ofmaachungen:</p>
+            <ul>
+              <li><strong>Monogamie:</strong> romantesch an/oder sexuell Exklusivitéit, déi tëscht zwou Persounen ofgemaach gëtt (net Exklusivitéit vun all Form vu Gefiller, wéi Frëndschaft).</li>
+              <li><strong>Konsensuell / ethesch Net-Monogamie (ENM):</strong> en Iwwerbegrëff fir Bezéiungen, an deenen all bedeelegt Persounen ausdrécklech d’Méiglechkeet vun aneren intimen, romanteschen oder sexuelle Verbindungen accordéieren. Dat huet näischt mat Friemgoen ze dinn. Dozou gehéieren ënner anerem:
+                <ul>
+                  <li><strong>Polyamorie:</strong> d’Méiglechkeet, méi bewosst a konsensuell Léiftsbezéiungen ze liewen (et kann och als Bezéiungsmodell oder perséinlech Identitéit gelieft ginn, souguer an Zäiten, wou een net méi Partner gläichzäiteg huet).</li>
+                  <li><strong>Oppe Bezéiung:</strong> eng Koppel, déi sech Fräiraum vis-à-vis vun anere Leit ausmécht, no Grenzen, déi vu Koppel zu Koppel ganz ënnerschiddlech sinn.</li>
+                </ul>
+              </li>
+              <li><strong>Bezéiungsanarchie:</strong> eng Approche, déi bewosst keng Hierarchien oder festgeluechte Schemaen tëscht Frëndschaft, Léift a Koppel follegt, mee all Verbindung op Mooss opbaut — ouni datt dat e Mangel u Verbindlechkeet, Suergfalt oder Verantwortung bedeit.</li>
+              <li><strong>Queerplatonesch Bezéiung (QPR):</strong> eng net konventionell romantesch Bezéiung mat Forme vun Intimitéit, Prioritéiten oder Engagement, déi vun de bedeelegte Leit fräi definéiert ginn; si kann och Gesten oder Elementer enthalen, déi normalerweis mat Romantik associéiert ginn, ouni de Wäert vu Frëndschaften ofzewäerten.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Iwwergräifend Begrëffer an d’Ofkierzung LGBTQIA+</h3>
+            <p>Verschidde Wierder gehéieren net zu enger eenzeger Kategorie, mee zéie sech duerch verschidde Geschlechtsidentitéiten, Orientéierungen an Erfarungen:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> eng geleefeg Ofkierzung fir <strong>L</strong>esbesch, <strong>G</strong>ay, <strong>B</strong>isexuell, <strong>T</strong>ransgender, <strong>Q</strong>ueer oder <strong>Q</strong>uestioning, <strong>I</strong>ntergeschlechtlech, <strong>A</strong>sexuell Mënschen (a munche Kontexter och <strong>A</strong>romantesch an <strong>A</strong>gender), mat dem Zeeche <strong>+</strong> fir vill aner Erfarungen anzeschléissen. D’Ofkierzungen an d’Erweiderunge variéieren jee no Kontext.</li>
+              <li><strong>Queer:</strong> e fléissenden Iwwerbegrëff fir Leit, déi sech net an traditionelle Kategorien erëmfannen oder keng starr Etikette wëllen — souwuel beim Geschlecht wéi och bei der Orientéierung. Historesch gouf d’Wuert am Engleschen och beleidegend benotzt, ier et vu ville Leit aus der Communautéit positiv zréckeruewert gouf; grad wéinst dëser Geschicht soll et nëmme fir déi gebraucht ginn, déi sech selwer domat identifizéieren.</li>
+              <li><strong>Questioning:</strong> wien nach am Gaang ass, seng eege Geschlechtsidentitéit oder Orientéierung z’entdecken an ze verstoen.</li>
+              <li><strong>Ally (Alliéiert Persoun):</strong> wien zwar cisgender an heterosexuell ass, mee aktiv e respektvollt an inklusiivt Klima fir all Identitéiten ënnerstëtzt.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>An all déi aner Nuancen?</h4>
+              <p>D’Sprooch ännert sech stänneg weider, an et gëtt nach vill aner Wierder a Mikro-Etiketten, mat deenen sech eng Persoun beschreiwe kann. Et muss een se net all auswenneg kennen: dee beschte Kompass bleift ëmmer d’respektvollt Nolauschteren, wéi d’Persoun virun dir sech selwer virstellt.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Heefeg Froen, kuerz erkläert</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wat ass den Ënnerscheed tëscht enger Trans-Fra an engem Femboy?</span></summary>
+                <div class="faq-item__body"><p>Eng Trans-Fra identifizéiert sech als <strong>Fra</strong>, onofhängeg vum Ausgesinn oder vun eventuelle medezinesche Schrëtt. E <em>femboy</em> ass eng Persoun, déi sech selwer sou nennt a sech meeschtens als <strong>Jong/Mann</strong> (cis oder trans) oder als net-binär Persoun mat engem traditionell weiblechen Ausdrock gesäit. Och wann e Femboy sech fir ästhetesch Ännerungen oder eng Hormonbehandlung entscheede kann, sinn dat keng néideg an och keng typesch Mierkmoler. Eng Trans-Fra géint hire Wëllen als <em>femboy</em> ze bezeechnen, ass falsch.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kann en Trans-Mann e Femboy sinn?</span></summary>
+                <div class="faq-item__body"><p>Jo: en Trans-Mann ze sinn betrëfft d’Geschlechtsidentitéit, wärend <em>femboy</em> de perséinlechen Ausdrock betrëfft. Genau wéi en Cisgender-Mann eng weiblech Ästhetik gär ka hunn, ouni opzehalen e Mann ze sinn, gëllt dat selwecht fir en Trans-Mann.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wat ass den Ënnerscheed tëscht engem Trans-Mann an enger Tomboy?</span></summary>
+                <div class="faq-item__body"><p>En Trans-Mann identifizéiert sech als <strong>Mann</strong>, onofhängeg vum Ausgesinn oder vun eventuelle medezinesche Schrëtt. Eng <em>tomboy</em> ass e <strong>Meedchen / eng Fra</strong> (cis oder trans) — oder heiansdo eng net-binär Persoun — mat engem Stil, Verhalen oder Interessien, déi traditionell mat Männlechkeet verbonne ginn, ouni datt dat eng männlech Identitéit oder eng bestëmmt sexuell Orientéierung bedeit.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kann eng Trans-Fra eng Tomboy sinn?</span></summary>
+                <div class="faq-item__body"><p>Jo: genau wéi eng Cisgender-Fra en traditionell männleche Stil oder männlech Interessie preferéiere kann, ouni opzehalen eng Fra ze sinn, gëllt dat selwecht fir eng Trans-Fra. Geschlechtsidentitéit a perséinlechen Ausdrock bleiwen zwou verschidden Dimensiounen.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Muss eng net-binär oder Agender-Persoun androgyn ausgesinn?</span></summary>
+                <div class="faq-item__body"><p>Nee. Eng net-binär oder <em>agender</em> Persoun kann en traditionell weiblecht, männlecht, androgynnt oder mat der Zäit wiesselnd Ausgesinn hunn — a si kann e Wee vun der Geschlechtsbestätegung goen oder och net —, ouni opzehalen net-binär oder agender ze sinn.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wéi funktionéieren Orientéierunge wéi hetero, gay oder lesbesch fir Leit, déi net-binär oder agender sinn?</span></summary>
+                <div class="faq-item__body"><p>Vill traditionell Wierder sinn entstanen, wéi ee just un de Binarismus Mann/Fra geduecht huet. Wien net-binär oder agender ass, benotzt fräi dee Begrëff, deen am beschte zu him passt (zum Beispill <em>queer</em>, <em>bisexuell</em>, <em>pansexuell</em>, <em>androsexuell</em> oder <em>gynosexuell</em>, oder <em>gay</em> respektiv <em>lesbesch</em> jee no eegener Erfarung), oder entscheet sech derfir, guer keng Etikett ze gebrauchen.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wat ass den Ënnerscheed tëscht bisexuell a pansexuell?</span></summary>
+                <div class="faq-item__body"><p>An der Praxis iwwerlappe si sech staark. Meeschtens beschreift <em>bisexuell</em> eng Unzéiung zu méi wéi engem Geschlecht (net onbedéngt op déi selwecht Aart oder am selwechte Mooss), wärend <em>pansexuell</em> eng Unzéiung beschreift, bei där d’Geschlecht net onbedéngt en entscheedende Critère ass. Keng vun deenen zwou schléisst Trans-Persounen (Trans-Männer si Männer, Trans-Frae si Fraen) oder net-binär Persounen aus: all Mënsch wielt dee Begrëff, deen en am beschte beschreift.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wann eng Persoun asexuell oder aromantesch ass, wëll si da keng Bezéiungen?</span></summary>
+                <div class="faq-item__body"><p>Net onbedéngt: eng asexuell Persoun kann sech Léift, emotional Intimitéit an eng Koppelbezéiung wënschen; eng aromantesch Persoun kann sech déif Frëndschaften, queerplatonesch Bezéiungen oder sexuell Verbindunge wënschen. All Mënsch lieft säi Spektrum op seng eege Manéier.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Pronomen an déi italieenesch Sprooch: wéi ee sech natierlech orientéiert</h3>
+            <p>Op Italienesch hu vill Adjektiver a Partizipien e grammatescht Geschlecht (<em>benvenuto / benvenuta</em>), an et ass ganz normal, sech ze froen, wéi een eng net-binär, <em>agender</em> oder <em>genderfluid</em> Persoun richteg uschwätzt. Dozou ginn et e puer einfach Gesten, op déi een oppasse kann:</p>
+            <ul>
+              <li><strong>Hal dech ëmmer dorun, wat d’Persoun ugëtt:</strong> verschidden net-binär oder <em>agender</em> Leit benotze männlech, weiblech oder béid Pronomen ofwiesselnd; wien <em>genderfluid</em> ass, kann zu verschiddenen Zäiten ënnerschiddlech Pronomen preferéieren oder keng fest Virléift hunn.</li>
+              <li><strong>Benotz den Numm an natierlech neutral Sätz:</strong> wann eng Persoun léiwer weder déi männlech nach déi weiblech Form benotzt, bitt d’Italieenescht vill spontan an elegant Léisungen — zum Beispill hiren Numm ze benotzen («chiediamo ad Alex») oder neutral Ausdréck ze wielen («che piacere averti qui!» amplaz vu «benvenuto/a», «tutto pronto?» amplaz vu «sei pronto/a?», «grazie per la disponibilità»).</li>
+              <li><strong>Déi sproochlech Wiel vu Blalia:</strong> op Blalia notze mir d’Méiglechkeete vum Standard-Italieeneschen, fir inklusiv, natierlech, kloer a verständlech ze kommunizéieren, a gi Formuléierungen de Virzug, déi keng onkonventionell Symboler oder Endungen (wéi Stäerchen oder Schwa) brauchen. Sou suerge mir dofir, datt et souwuel geschriwwen wéi och geschwat flësseg bleift, an der nämmlechter Zäit wéi d’Identitéit vun all Mënsch respektéiert gëtt.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Wéi mir Inklusioun op Blalia liewen</h3>
+            <p>Iwwer d’Wierder eraus zielt all Dag an de Gemeinschaften, an de Gruppechats an op den Treffen am richtege Liewen, wéi mir mateneen ëmginn:</p>
+            <ul>
+              <li><strong>De gewielten Numm gëtt an de Gemeinschaften an an de Gruppechats respektéiert.</strong> An de Reegele vu Blalia kann ee sech mat sengem perséinlechen, amtlechen oder gewielten Numm virstellen — also deem Numm, mat deem ee sech am richtegen Alldag gewéinlech virstellt, onofhängeg vun Identitéit, Geschlechtsausdrock oder perséinleche Weeër (am Géigesaz zu Initialen, Spëtznimm oder Pseudonymmer). De gewielten Numm huet e sozialt Gewiicht bannent de Gemeinschaften an de Gruppechats — et ass keng gesetzlech Ännerung am Standesamt — an et brauch kee medezineschen oder bürokratesche Wee. Wann eng Persoun sech mat engem bestëmmten Numm a bestëmmte Pronome virstellt, benotze mir déi, ouni jee hire fréieren Numm géint hire Wëllen ze gebrauchen (<em>deadnaming</em>) an ouni dat falscht Geschlecht opzezwéngen (<em>misgendering</em>).</li>
+              <li><strong>Mir beurteelen net nom Ausgesinn oder no der Profilfoto.</strong> Eng Foto, eng Stëmm oder e Kleedungsstil soen eis net alles iwwer de Mënsch vis-à-vis: mir loossen ëmmer d’Persoun selwer vun sech erzielen, wann a wéini si Loscht huet.</li>
+              <li><strong>Virwëtz jo, Opdrénglechkeet nee.</strong> Frëndlech eppes ze froen, fir sech besser ze verstoen, ass mënschlech; intim Froen iwwer Kierper, Therapien, Operatiounen oder Privatliewen ze stellen ass et net, wann d’Persoun dat Thema net selwer opmécht. Zoustëmmung zielt ëmmer, bei Gesten genau sou wéi bei Froen.</li>
+              <li><strong>Keen Outing.</strong> E <em>coming out</em> ass eng fräi a perséinlech Decisioun. Ëffentlech oder anere Memberen eppes iwwer d’Identitéit oder d’Orientéierung vun enger anerer Persoun ouni hir Erlaabnes ze erzielen (<em>outing</em>), verletzt hir Privatsphär an hiert Vertrauen.</li>
+              <li><strong>Am gudde Glawe Feeler ze maachen, ka geschéien.</strong> Et gëtt e groussen Ënnerscheed tëscht engem ongewollte Feeler an enger bewosster Respektlosegkeet. Wann dir aus Oflenkung e falsche Pronomen oder Begrëff erausrutscht, geet eng éierlech Entschëllegung an eng séier Korrektur duer, an et geet mat Rou weider.</li>
+              <li><strong>Eng alliéiert Persoun ze sinn ass einfach.</strong> Och wie cisgender an heterosexuell ass, dréit aktiv zur Inklusioun bäi: et geet duer, zu enger entspaanter Atmosphär bäizedroen, d’Identitéit vun deenen aneren ze respektéieren a keng Plaz fir onpassend Witzer ze loossen.</li>
+              <li><strong>Keng Flicht, sech eng Etikett ze ginn.</strong> Op Blalia muss kee seng Orientéierung oder Identitéit deklaréieren, a sech och net «erklären», fir ze justifiéieren, wien en ass.</li>
+              <li><strong>D’Team ass ëmmer do.</strong> Wann dir e Kommentar oder e Verhalen onwuel ass, kanns du et mellen, andeems du am Grupp mat <code class="inline-code">@admin</code> äntwers oder dem Team respektiv op <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> privat schreifs.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Quellen a redaktionell Transparenz</h3>
+            <p>Dëse Guide gouf mat Hëllef vun Instrumenter vun der kënschtlecher Intelligenz op Basis vun de Quellen hei drënner ausgeschafft.</p>
+            <p class="sources-note">Déi opgezielt Quelle si Referenzen, déi fir d’inhaltlech Genauegkeet vum Guide consultéiert goufen; hir Ernimmung bedeit keng Unerkennung oder Ënnerstëtzung vu Blalia duerch déi genannt Institutiounen.</p>
+            <h4>Italieenesch Quellen</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità e UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (italieenesch institutionell Quell zu Identitéit, Ausdrock, Orientéierungen, VSC a Geschlechtsbestätegung; consultéiert den 3. Dezember 2026).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (italieenesch Associatiounsquell zu sexueller a romantescher Orientéierung, Bisexualitéit an Asexualitéit; consultéiert den 3. Dezember 2026).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (sproochlech Berodung zu Standard-Italieenesch, Stäerchen, Schwa an natierlechen inklusiven Léisungen; consultéiert den 3. Dezember 2026).</li>
+            </ul>
+            <h4>International Quellen</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (wëssenschaftleche Konsensrapport zu Geschlecht, Geschlechtsidentitéit a sexueller Orientéierung; consultéiert den 3. Dezember 2026).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinesch Quell zum Ënnerscheed tëscht Identitéit, Dysphorie, Ausdrock a Weeër vun der Geschlechtsbestätegung; consultéiert den 3. Dezember 2026).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (Italienesch)</a> an <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (Gemeinschaftsquell zum aromantesche Spektrum, anere Forme vun Unzéiung a queerplatonesche Bezéiungen; consultéiert den 3. Dezember 2026).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (institutionell Quell zu den nordamerikaneschen indigenen Traditiounen a kulturelle Rollen; consultéiert den 3. Dezember 2026).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Guide an der Ausschaffung</p>
           <p>Mir bereeden e Guide vir, dee sech drop konzentréiert, d’Gemeinschaften, d’Gruppechats an d’perséinlech Treffe vu Blalia nach méi kloer, gemittlech a wëllkommend ze maachen — fir Mënsche mat Schwieregkeete beim Schreiwen, beim Schwätzen oder bei der Opmierksamkeet (wéi Dyslexie, spezifesch Léierstéierungen, ADHS an aner Neurodivergenzen) souwéi fir Mënsche mat kierperlechen, motoreschen oder sensoresche Behënnerungen.</p>
-          <p>Wann s du Virschléi, Erfarungen oder praktesch Hiwäiser hues, déi s du gär an dësem Guide gesäis, kanns du eis scho vun elo un op <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> schreiwen.</p>
+          <p>Wann s du Virschléi, Erfarungen oder praktesch Hiwäiser hues, déi s du gär an dësem Guide gesäis, kanns du eis scho vun elo un op <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> schreiwen.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Haaptnavigatioun">
+      <nav class="footer__nav" aria-label="Blalia · zënter 2016">
         <a href="../">Startsäit</a>
         <a href="../gruppi/">Gruppen</a>
         <a href="../regole/">Reegelen</a>
         <a href="./">Inklusioun</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Kontakt: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Kontakt: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · zënter 2016</p>
   </div>

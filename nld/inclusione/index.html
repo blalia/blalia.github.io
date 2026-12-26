@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Inclusie — Blalia</title>
   <meta name="description" content="Eenvoudige en toegankelijke gidsen voor iedereen over gender, identiteit, oriëntaties, relaties en inclusie in de Community’s en Groepschats van Blalia op Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/nld/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="nl_NL">
   <meta property="og:title" content="Inclusie — Blalia">
   <meta property="og:description" content="Eenvoudige, praktische gidsen om elkaar beter te begrijpen en de Community’s, Groepschats en ontmoetingen in het echt van Blalia gastvrij te maken voor iedereen.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Inclusie — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inclusie — Blalia">
+  <meta name="twitter:description" content="Eenvoudige, praktische gidsen om elkaar beter te begrijpen en de Community’s, Groepschats en ontmoetingen in het echt van Blalia gastvrij te maken voor iedereen.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Inclusie — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://blalia.github.io/nld/"},{"@type":"ListItem","position":2,"name":"Inclusie","item":"https://blalia.github.io/nld/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/nld/inclusione/#article","headline":"Gender, identiteit, oriëntaties en relaties","name":"Inclusie — Blalia","description":"Eenvoudige en toegankelijke gidsen voor iedereen over gender, identiteit, oriëntaties, relaties en inclusie in de Community’s en Groepschats van Blalia op Telegram.","inLanguage":"nl","url":"https://blalia.github.io/nld/inclusione/","mainEntityOfPage":"https://blalia.github.io/nld/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/nld/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/nld/inclusione/#faq","url":"https://blalia.github.io/nld/inclusione/","inLanguage":"nl","mainEntity":[{"@type":"Question","name":"Wat is het verschil tussen een trans vrouw en een femboy?","acceptedAnswer":{"@type":"Answer","text":"Een trans vrouw identificeert zich als vrouw, ongeacht haar uiterlijk of eventuele medische trajecten. Een femboy is iemand die zichzelf zo noemt en zich doorgaans identificeert als jongen/man (cis of trans) of als non-binair persoon met een traditioneel vrouwelijke expressie. Hoewel een femboy kan kiezen voor uiterlijke aanpassingen of hormoonbehandelingen, zijn dat geen noodzakelijke of typische kenmerken. Een trans vrouw tegen haar wil een femboy noemen is onjuist."}},{"@type":"Question","name":"Kan een trans man een femboy zijn?","acceptedAnswer":{"@type":"Answer","text":"Ja: trans man zijn gaat over genderidentiteit, terwijl femboy over persoonlijke expressie gaat. Precies zoals een cisgender man van een vrouwelijke stijl kan houden zonder minder man te zijn, geldt dat ook voor een trans man."}},{"@type":"Question","name":"Wat is het verschil tussen een trans man en een tomboy?","acceptedAnswer":{"@type":"Answer","text":"Een trans man identificeert zich als man, ongeacht zijn uiterlijk of eventuele medische trajecten. Een tomboy is een meisje/vrouw (cis of trans) — of soms een non-binair persoon — met een stijl, gedrag of interesses die traditioneel met mannelijkheid worden geassocieerd, zonder dat dit een mannelijke identiteit of een bepaalde seksuele oriëntatie betekent."}},{"@type":"Question","name":"Kan een trans vrouw een tomboy zijn?","acceptedAnswer":{"@type":"Answer","text":"Ja: precies zoals een cisgender vrouw de voorkeur kan geven aan een traditioneel mannelijke stijl of mannelijke interesses zonder minder vrouw te zijn, geldt dat ook voor een trans vrouw. Genderidentiteit en persoonlijke expressie blijven twee losse dimensies."}},{"@type":"Question","name":"Moet iemand die non-binair of agender is er androgyn uitzien?","acceptedAnswer":{"@type":"Answer","text":"Nee. Een non-binair of agender persoon kan een traditioneel vrouwelijke, mannelijke, androgyne of wisselende stijl hebben — en al dan niet een genderbevestigend traject volgen — zonder minder non-binair of agender te zijn."}},{"@type":"Question","name":"Hoe werken oriëntaties zoals hetero, gay of lesbisch voor iemand die non-binair of agender is?","acceptedAnswer":{"@type":"Answer","text":"Veel traditionele woorden zijn ontstaan vanuit alleen de tweedeling man/vrouw. Wie non-binair of agender is, kiest vrij het woord dat het dichtst bij het eigen gevoel ligt (bijvoorbeeld queer, biseksueel, panseksueel, androseksueel of gynoseksueel, of juist gay of lesbisch op basis van de eigen ervaring), of kiest ervoor geen enkel label te gebruiken."}},{"@type":"Question","name":"Wat is het verschil tussen biseksueel en panseksueel?","acceptedAnswer":{"@type":"Answer","text":"In de praktijk overlappen ze sterk. Doorgaans betekent biseksueel aantrekking tot meer dan één gender (niet per se op dezelfde manier of in dezelfde mate), terwijl panseksueel aantrekking betekent waarbij gender niet per se een bepalend criterium is. Geen van beide sluit trans mensen (trans mannen zijn mannen, trans vrouwen zijn vrouwen) of non-binaire mensen uit: iedereen kiest het woord dat zichzelf het beste omschrijft."}},{"@type":"Question","name":"Wil iemand die aseksueel of aromantisch is geen relaties?","acceptedAnswer":{"@type":"Answer","text":"Dat hoeft zeker niet: een aseksueel persoon kan verlangen naar liefde, emotionele nabijheid en een partnerrelatie; een aromantisch persoon kan verlangen naar diepe vriendschappen, queerplatonische relaties of seksuele banden. Iedereen beleeft het eigen spectrum op een unieke manier."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/nld/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://blalia.github.io/nld/"},{"@type":"ListItem","position":2,"name":"Inclusie","item":"https://blalia.github.io/nld/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Inclusie bij Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Doe mee</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>De gidsen op deze pagina zijn opgesteld en uit het Italiaans vertaald met behulp van kunstmatige intelligentie en kunnen onnauwkeurigheden bevatten. Bij twijfel is de <a href="../../inclusione/" hreflang="it">oorspronkelijke Italiaanse versie</a> leidend.</p>
       </aside>
-      <h1>Inclusie bij Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Inclusie bij Blalia</h1>
       <p class="subtitle">Eenvoudige, praktische gidsen voor iedereen om elkaar beter te begrijpen, vooroordelen weg te nemen en de Community’s, Groepschats en ontmoetingen in het echt van Blalia gastvrij te maken voor iedereen.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Gender, identiteit, oriëntaties en relaties</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Waarom deze gids</h3>
-          <p>Blalia bestaat om echte mensen te ontmoeten, gezellig en ongedwongen te kletsen, nieuwe plekken te ontdekken en in het echt banden op te bouwen. Juist omdat iedereen met heel verschillende verhalen, gevoeligheden en achtergronden welkom is, kom je soms nieuwe woorden tegen over identiteit, stijl of hoe iemand liefde en relaties beleeft.</p>
-          <p>Deze gids is geen vakboek en ook geen lijst met examens waar je voor moet slagen: het is een helder geschreven houvast, bedoeld voor wie duidelijkheid wil over termen die je vaak hoort én voor wie meteen vanaf het begin wil weten dat iedereen bij Blalia vanzelfsprekend en met respect welkom is.</p>
-          <div class="guide-callout">
-            <h4>Methodologische toelichting</h4>
-            <p>De taal rondom identiteiten en oriëntaties verandert door de tijd heen. Sommige termen komen uit de wetenschappelijke literatuur, andere uit het dagelijks en cultureel gebruik. De definities in deze gids zijn bedoeld als toegankelijke uitleg: het zijn geen diagnoses, vaste hokjes of verplichtingen om jezelf zo te noemen. Ze helpen om mensen te begrijpen, niet om hen tegen hun wil in te delen.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Het vertrekpunt: vijf verschillende dimensies</h3>
-          <p>Veel verwarring ontstaat doordat we dingen op één hoop gooien die eigenlijk los van elkaar staan. Om goed overzicht te houden, gebruikt deze gids een toegankelijk model met vijf afzonderlijke dimensies: ze kunnen in iemands leven samenhangen, maar de ene bepaalt nooit automatisch de andere.</p>
-          <ol>
-            <li><strong>Geslachtskenmerken en bij de geboorte toegewezen geslacht</strong> — de biologische kenmerken (chromosomen, hormonen, geslachtsklieren, anatomie) en de indeling bij de geboorte.</li>
-            <li><strong>Genderidentiteit</strong> — het diepe, innerlijke gevoel van je eigen gender.</li>
-            <li><strong>Genderexpressie</strong> — de manier waarop iemand zich naar buiten toe laat zien en uit (kleding, uiterlijk, stem, lichaamstaal).</li>
-            <li><strong>Seksuele oriëntatie</strong> — tot wie iemand zich seksueel aangetrokken voelt.</li>
-            <li><strong>Romantische oriëntatie</strong> — tot wie iemand zich romantisch aangetrokken voelt.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Gender, identiteit, oriëntaties en relaties">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Waarom deze gids</a></li>
+            <li><a href="#dimensioni">Het vertrekpunt: vijf verschillende dimensies</a></li>
+            <li><a href="#sesso">1. Geslacht en geslachtskenmerken</a></li>
+            <li><a href="#identita">2. Genderidentiteit</a></li>
+            <li><a href="#espressione">3. Genderexpressie</a></li>
+            <li><a href="#affermazione">4. Genderbevestiging</a></li>
+            <li><a href="#orientamenti">5. Seksuele oriëntatie en romantische oriëntatie</a></li>
+            <li><a href="#altre-attrazioni">6. Andere vormen van aantrekking</a></li>
+            <li><a href="#modelli-relazionali">7. Relatievormen</a></li>
+            <li><a href="#termini-trasversali">8. Overkoepelende termen en het acroniem LGBTQIA+</a></li>
+            <li><a href="#faq">Veelgestelde vragen, kort uitgelegd</a></li>
+            <li><a href="#pronomi">Voornaamwoorden en de Italiaanse taal: zo ga je er natuurlijk mee om</a></li>
+            <li><a href="#su-blalia">Hoe wij inclusie beleven bij Blalia</a></li>
+            <li><a href="#fonti">Bronnen en redactionele transparantie</a></li>
           </ol>
-          <p class="guide-note"><em>Een nuttige nuance:</em> in de psychologische literatuur wordt seksuele oriëntatie vaak breder gedefinieerd, inclusief emotionele en identiteitsaspecten. Seksuele en romantische aantrekking uit elkaar houden (het <em>dubbele-aantrekkingsmodel</em>, of <em>Split Attraction Model</em>) is een heel handig hulpmiddel — vooral om het aseksuele en aromantische spectrum te begrijpen — maar het is voor niemand verplicht en moet niet verward worden met het verschil tussen algemene genegenheid (zoals vriendschap of familiebanden) en romantiek.</p>
-          <p>Als je deze dimensies uit elkaar houdt, verdwijnt bijna elke twijfel: <strong>aan iemands lichaam of uiterlijk kun je nooit automatisch aflezen wie iemand vanbinnen is, of op wie diegene valt.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Geslacht en geslachtskenmerken</h3>
-          <ul>
-            <li><strong>Geslachtskenmerken en toewijzing bij de geboorte:</strong> geslachtskenmerken omvatten chromosomen, hormonen, geslachtsklieren, inwendige en uitwendige anatomie en secundaire geslachtskenmerken, en kunnen in de loop van het leven ook veranderen. Bij de geboorte gebeurt er meestal een indeling op basis van de uitwendige geslachtsdelen: de afkortingen <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) en <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) verwijzen respectievelijk naar het bij de geboorte toegewezen mannelijke of vrouwelijke geslacht, niet naar iemands huidige identiteit.</li>
-            <li><strong>Intersekse — Variaties in Geslachtskenmerken:</strong> beschrijft situaties waarin iemand wordt geboren met geslachtskenmerken (chromosomaal, hormonaal, gonadaal of anatomisch) die niet volledig passen binnen de typische binaire definities van man of vrouw. Deze variaties kunnen bij de geboorte, in de puberteit of pas op volwassen leeftijd worden ontdekt. Intersekse staat niet gelijk aan één “derde geslacht”, het is geen seksuele oriëntatie en het valt niet samen met transgender zijn: een intersekse persoon kan zich identificeren als cisgender, transgender of non-binair.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Genderidentiteit</h3>
-          <p>Dit gaat over het gender waarin iemand zichzelf innerlijk herkent, los van het bij de geboorte toegewezen geslacht, het uiterlijk of eventuele medische trajecten.</p>
-          <ul>
-            <li><strong>Cisgender (cis):</strong> iemand wiens genderidentiteit overeenkomt met het bij de geboorte toegewezen geslacht.</li>
-            <li><strong>Transgender (trans):</strong> overkoepelende term voor iedereen met een andere genderidentiteit dan het bij de geboorte toegewezen geslacht. Hieronder vallen trans mannen (mensen die bij de geboorte het vrouwelijke geslacht toegewezen kregen en zich identificeren als man), trans vrouwen (mensen die bij de geboorte het mannelijke geslacht toegewezen kregen en zich identificeren als vrouw) en, voor veel mensen, ook non-binaire personen. Transgender zijn hangt niet af van het volgen van medische of juridische trajecten.</li>
-            <li><strong>Non-binair (<em>Non-binary</em>, informeel ook <em>Enby</em>):</strong> overkoepelende term voor mensen die zich niet uitsluitend herkennen als man of vrouw. Het verwijst niet naar één enkel “derde gender ergens tussenin”, maar omvat heel uiteenlopende ervaringen: mensen die zich tussen of voorbij mannelijk en vrouwelijk voelen, mensen die zich in meerdere genders herkennen, mensen met een fluïde identiteit die door de tijd beweegt en mensen die zich in geen enkel gender herkennen. Niet alle non-binaire mensen gebruiken het label <em>trans</em> voor zichzelf, en er is geen medisch traject of androgyn uiterlijk nodig om non-binair te zijn. Onder deze paraplu vallen verschillende zelfbenoemingen:
-              <ul>
-                <li><strong>Agender:</strong> iemand die geen genderidentiteit ervaart of zichzelf buiten het concept gender zelf plaatst.</li>
-                <li><strong>Genderfluid:</strong> iemand met een genderidentiteit die in de loop van de tijd kan variëren of verschuiven.</li>
-                <li><strong>Bigender / Polygender / Pangender:</strong> iemand die zich respectievelijk in twee genders, meerdere genders of een heel breed spectrum aan genders herkent, volgens de eigen zelfbenoeming.</li>
-                <li><strong>Demigender:</strong> iemand die zich gedeeltelijk identificeert met een gender (mannelijk, vrouwelijk of non-binair; bijvoorbeeld <em>demiboy</em> of <em>demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> brede overkoepelende term voor mensen die buiten de traditionele gendercategorieën vallen.</li>
-              </ul>
-            </li>
-            <li><strong>Genderidentiteit en maatschappelijke rollen in verschillende culturen:</strong> de strikte verdeling in slechts twee genders is in de menselijke geschiedenis niet universeel. Verschillende culturen hebben door de tijd heen specifieke identiteiten en sociale rollen ontwikkeld, met eigen betekenissen die niet zomaar één-op-één gelijk te stellen zijn aan hedendaagse westerse categorieën: bijvoorbeeld <strong>Two-Spirit</strong> (een hedendaagse Noord-Amerikaanse inheemse term die ook verwijst naar tradities, sociale en spirituele rollen van veel inheemse volkeren, en iets anders is dan het westerse begrip “non-binair”), de <strong>Femminielli</strong> in de Napolitaanse volkstraditie en de <strong>Hijra</strong> in historische gemeenschappen op het Indiase subcontinent.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Genderexpressie</h3>
-          <p>Dit gaat over <strong>hoe iemand zich naar buiten toe laat zien en uit</strong> via kleding, stijl, uiterlijk, stem en lichaamstaal (elementen die niet altijd het resultaat zijn van een volledig bewuste keuze). De codes voor mannelijkheid en vrouwelijkheid verschillen per cultuur en tijdperk, en genderexpressie bepaalt niet automatisch iemands identiteit of oriëntatie.</p>
-          <ul>
-            <li><strong>Mannelijk, vrouwelijk en androgyn:</strong> de meest herkenbare expressies; androgynie combineert of overstijgt kenmerken die traditioneel als mannelijk of vrouwelijk worden gezien, zonder dat dit automatisch een non-binaire identiteit betekent.</li>
-            <li><strong>Gender non-conforming (GNC):</strong> iemand die zich niet voegt naar de uiterlijke of gedragsverwachtingen die traditioneel bij iemands gender horen (dit geldt voor cisgender, transgender én non-binaire mensen).</li>
-            <li><strong>Femboy:</strong> informele term (een zelfbenoeming, geen medische categorie) die vooral wordt gebruikt door jongens en mannen — cisgender of transgender — met een traditioneel vrouwelijke expressie; soms wordt de term ook door enkele non-binaire mensen gebruikt. Een vervrouwelijkt lichaam of een eventuele hormoonbehandeling bepaalt op zich niet de identiteit en is ook geen noodzakelijk of typisch kenmerk van een femboy.</li>
-            <li><strong>Tomboy:</strong> term die traditioneel verwijst naar meisjes en vrouwen — cisgender of transgender — met een stijl, gedrag of interesses die met mannelijkheid worden geassocieerd; kan ook door enkele non-binaire mensen worden gebruikt. <em>Femboy</em> en <em>tomboy</em> hebben een verschillende gebruiksgeschiedenis en zijn geen exacte spiegelbeelden van elkaar, noch mag je ze zomaar van buitenaf op iemand plakken alleen op basis van het uiterlijk.</li>
-            <li><strong>Butch en Femme:</strong> termen die vooral zijn ontstaan in de lesbische en queercultuur, en tegenwoordig ook worden gebruikt door biseksuele en non-binaire mensen; ze kunnen naast esthetiek (respectievelijk meer mannelijk of meer vrouwelijk) ook culturele verbondenheid en identiteit uitdrukken.</li>
-            <li><strong>Crossdresser:</strong> iemand die kleding draagt die traditioneel met een ander gender wordt geassocieerd (niet per se privé of af en toe), zonder dat dit betekent dat iemand transgender is.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> artistieke en performatieve kunstvorm die genderexpressie verkent en uitvergroot (op het podium, maar niet alleen daar). <em>Queen</em>, <em>king</em> en <em>thing</em> zijn artiestennamen en -rollen, en niet noodzakelijk iemands dagelijkse genderidentiteit.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Genderbevestiging</h3>
-          <p>Met een <strong>genderbevestigend traject</strong> bedoelen we de — persoonlijke en niet-verplichte — keuzes die sommige transgender of non-binaire mensen maken om in harmonie met hun identiteit te leven. Elk traject is anders en kan een of meer stappen omvatten:</p>
-          <ul>
-            <li><strong>Sociale transitie:</strong> het gebruiken van een gekozen naam, nieuwe voornaamwoorden of een andere manier om jezelf in het dagelijks leven te presenteren.</li>
-            <li><strong>Medische transitie:</strong> eventuele medische behandelingen (zoals hormoontherapie of operaties), die iemand individueel kiest samen met zorgprofessionals.</li>
-            <li><strong>Juridische of administratieve transitie:</strong> het aanpassen van officiële gegevens op documenten volgens de wettelijke procedures.</li>
-          </ul>
-          <p>Twee begrippen die in dit verband handig zijn om te kennen:</p>
-          <ul>
-            <li><strong>Genderdysforie:</strong> het klinisch significante psychische onbehagen dat kan ontstaan door de kloof tussen iemands genderidentiteit en het bij de geboorte toegewezen geslacht. Niet alle transgender mensen ervaren dysforie, en transgender zijn op zichzelf is geen ziekte of stoornis.</li>
-            <li><strong>Gendereuforie:</strong> het gevoel van welzijn, opluchting en vanzelfsprekendheid dat iemand ervaart wanneer diens gender wordt erkend en bevestigd.</li>
-            <li><strong>Transfeminiem en transmasculien:</strong> bredere zelfbenoemingen die worden gebruikt door transgender mensen (binair of non-binair) die zich verbonden voelen met het vrouwelijke of mannelijke spectrum; ze zijn geen synoniem voor <em>femboy</em> of <em>tomboy</em>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Seksuele oriëntatie en romantische oriëntatie</h3>
-          <p>Een oriëntatie gaat over <strong>tot wie je je aangetrokken voelt</strong> — het valt niet samen met gedrag of eerdere relaties, en verwijst altijd naar het <strong>gender</strong> van mensen, niet naar het bij de geboorte toegewezen geslacht (een heteroseksuele man die op een trans vrouw valt, blijft bijvoorbeeld heteroseksueel).</p>
-          <h4>Seksuele oriëntatie</h4>
-          <ul>
-            <li><strong>Heteroseksueel:</strong> aantrekking tot mensen van een ander gender dan het eigene.</li>
-            <li><strong>Homoseksueel (gay / lesbisch):</strong> aantrekking tot mensen van hetzelfde gender.</li>
-            <li><strong>Heteroflexibel en Homoflexibel:</strong> overwegend heteroseksuele of homoseksuele aantrekking, met mogelijk incidentele aantrekking tot andere genders.</li>
-            <li><strong>Biseksueel (bi):</strong> aantrekking tot meer dan één gender, niet per se op dezelfde manier, in dezelfde mate of op hetzelfde moment (vereist niet per se aantrekking tot het eigen gender).</li>
-            <li><strong>Panseksueel (pan):</strong> aantrekking tot mensen waarbij gender niet per se een bepalende factor is.</li>
-            <li><strong>Omniseksueel en Polyseksueel:</strong> <em>omniseksueel</em> wijst op aantrekking tot alle genders, waarbij gender nog steeds een rol kan spelen; <em>polyseksueel</em> duidt volgens het gangbare gebruik op aantrekking tot meerdere genders, maar niet alle. De labels <em>bi</em>, <em>pan</em>, <em>omni</em> en <em>poly</em> overlappen veel: iedereen kiest het woord dat het beste bij de eigen beleving past.</li>
-            <li><strong>Abroseksueel:</strong> fluïde seksuele oriëntatie die in de loop van de tijd kan veranderen of schommelen (dat is geen besluiteloosheid en geen bewuste keuze).</li>
-            <li><strong>Androseksueel en Gynoseksueel:</strong> termen om aantrekking te beschrijven gericht op degene tot wie je je aangetrokken voelt, los van het eigen gender. Het gebruik verschilt: sommige mensen bedoelen er aantrekking tot mannelijkheid of vrouwelijkheid op zich mee, anderen tot mannen of vrouwen.</li>
-            <li><strong>Sapioseksueel:</strong> informele term (geen medische categorie) die door sommige mensen wordt gebruikt om te benadrukken hoe centraal intellect en goed gesprek staan in hun aantrekking.</li>
-            <li><strong>Alloseksueel:</strong> iemand die niet onder het aseksuele spectrum valt en seksuele aantrekking ervaart.</li>
-            <li><strong>Aseksueel spectrum (ace):</strong>
-              <ul>
-                <li><strong>Aseksueel:</strong> weinig of geen seksuele aantrekking. Dit staat los van libido, seksueel gedrag, onthouding (wat een keuze is) en de wens om relaties of genegenheid te hebben.</li>
-                <li><strong>Demiseksueel:</strong> seksuele aantrekking kan pas ontstaan nadat er een betekenisvolle emotionele band is opgebouwd (zonder dat een emotionele band daar automatisch garantie voor geeft).</li>
-                <li><strong>Grijs-aseksueel (<em>gray-ace</em>):</strong> zeldzame, zwakke of aan specifieke omstandigheden gebonden seksuele aantrekking.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Romantische oriëntatie</h4>
-          <ul>
-            <li><strong>Alloromantisch:</strong> iemand die niet tot het aromantische spectrum behoort en romantische aantrekking ervaart (in allerlei varianten zoals <em>heteroromantisch, homoromantisch, biromantisch, panromantisch, omniromantisch…</em>).</li>
-            <li><strong>Aromantisch spectrum (aro):</strong>
-              <ul>
-                <li><strong>Aromantisch:</strong> weinig of geen romantische aantrekking. Het betekent niet dat iemand geen genegenheid kan voelen, en het staat diepe vriendschappen of andere belangrijke banden niet in de weg.</li>
-                <li><strong>Demiromantisch:</strong> romantische aantrekking kan pas ontstaan na een betekenisvolle emotionele band.</li>
-                <li><strong>Grijs-romantisch:</strong> zeldzame of voorwaardelijke romantische aantrekking.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> iemand die zich tegelijkertijd herkent in het aromantische en het aseksuele spectrum.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. Andere vormen van aantrekking</h3>
-          <p>Naast seksuele en romantische aantrekking vinden veel mensen het prettig om nog andere nuances van menselijke aantrekking te onderscheiden:</p>
-          <ul>
-            <li><strong>Esthetische aantrekking:</strong> waardering voor iemands schoonheid, uiterlijk of stijl, zonder dat dit romantisch of seksueel verlangen betekent.</li>
-            <li><strong>Sensuele aantrekking:</strong> verlangen naar nabijheid of fysiek contact dat niet per se seksueel is (zoals knuffelen, elkaars hand vasthouden, aanhalen).</li>
-            <li><strong>Platonische aantrekking:</strong> wens om een diepe vriendschappelijke of persoonlijke band op te bouwen.</li>
-            <li><strong>Intellectuele klik:</strong> sterke interesse die ontstaat door het uitwisselen van ideeën, nieuwsgierigheid en gesprek.</li>
-          </ul>
-          <p>Dit onderscheid is een handig beschrijvend hulpmiddel, geen universele psychologische indeling. En één eenvoudige regel geldt altijd: <strong>welke vorm van verlangen of nabijheid ook, het vervangt nooit de instemming van de ander.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Relatievormen</h3>
-          <p>Dit zijn geen oriëntaties of genderidentiteiten, maar manieren waarop mensen kiezen hun relaties vorm te geven, altijd op basis van openheid en duidelijke afspraken:</p>
-          <ul>
-            <li><strong>Monogamie:</strong> afgesproken romantische en/of seksuele exclusiviteit tussen twee mensen (niet exclusief voor elke vorm van genegenheid, zoals vriendschap).</li>
-            <li><strong>Consensuele / ethische non-monogamie (ENM):</strong> overkoepelende term voor relaties waarin alle betrokkenen uitdrukkelijk afspreken dat er ruimte is voor andere intieme, romantische of seksuele banden. Het heeft niets met vreemdgaan te maken. Hieronder vallen onder andere:
-              <ul>
-                <li><strong>Polyamorie:</strong> de mogelijkheid om meerdere bewuste en wederzijds goedgekeurde liefdesrelaties te hebben (kan ook als relatiemodel of persoonlijke identiteit worden beleefd, zelfs in periodes waarin je niet meerdere partners tegelijk hebt).</li>
-                <li><strong>Open relatie:</strong> een stel dat samen afspraken maakt over vrijheid richting anderen, met grenzen die per stel sterk verschillen.</li>
-              </ul>
-            </li>
-            <li><strong>Relatie-anarchie:</strong> een benadering waarbij je geen vaste hiërarchie of vooraf bepaalde patronen volgt tussen vriendschap, liefde en partnerschap, maar elke band op maat vormgeeft — zonder dat dit betekent dat er geen toewijding, zorg of verantwoordelijkheid is.</li>
-            <li><strong>Queerplatonische relatie (QPR):</strong> een relatie die niet conventioneel romantisch is, met vormen van intimiteit, prioriteit of toewijding die de betrokkenen zelf vrij bepalen; ze kan ook gebaren of elementen bevatten die meestal met romantiek worden geassocieerd, zonder de waarde van vriendschappen te verkleinen.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Overkoepelende termen en het acroniem LGBTQIA+</h3>
-          <p>Sommige woorden horen niet bij één enkele categorie, maar lopen dwars door verschillende genderidentiteiten, oriëntaties en ervaringen heen:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> veelgebruikt acroniem voor <strong>L</strong>esbische, <strong>G</strong>ay (homoseksuele), <strong>B</strong>iseksuele, <strong>T</strong>ransgender, <strong>Q</strong>ueer of <strong>Q</strong>uestioning, <strong>I</strong>ntersekse en <strong>A</strong>seksuele personen (en in sommige gebruiken ook <strong>A</strong>romantische en <strong>A</strong>gender personen), waarbij het <strong>+</strong>-teken staat voor vele andere ervaringen. De afkortingen en toevoegingen verschillen per context (in het Nederlands wordt bijvoorbeeld ook vaak LHBTQIA+ gebruikt).</li>
-            <li><strong>Queer:</strong> fluïde overkoepelende term voor mensen die zich niet herkennen in traditionele hokjes of liever geen vaste labels gebruiken, zowel wat gender als wat oriëntatie betreft. Historisch is het woord in het Engels ook als scheldwoord ontstaan en later door veel mensen uit de gemeenschap positief teruggeclaimd; juist door die geschiedenis gebruik je het alleen voor iemand die zichzelf zo noemt.</li>
-            <li><strong>Questioning:</strong> iemand die de eigen genderidentiteit of oriëntatie nog aan het verkennen en ontdekken is.</li>
-            <li><strong>Ally (bondgenoot):</strong> iemand die zelf cisgender en heteroseksueel is, maar zich actief inzet voor een respectvolle en inclusieve sfeer voor alle identiteiten.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>En alle andere nuances?</h4>
-            <p>Taal blijft in beweging en er bestaan nog veel meer woorden en microlabels waarmee iemand zichzelf kan beschrijven. Je hoeft ze niet allemaal uit je hoofd te kennen: het beste kompas blijft altijd respectvol luisteren naar hoe degene tegenover je zichzelf voorstelt.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Veelgestelde vragen, kort uitgelegd</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Wat is het verschil tussen een trans vrouw en een femboy?</dt>
-              <dd>Een trans vrouw identificeert zich als <strong>vrouw</strong>, ongeacht haar uiterlijk of eventuele medische trajecten. Een <em>femboy</em> is iemand die zichzelf zo noemt en zich doorgaans identificeert als <strong>jongen/man</strong> (cis of trans) of als non-binair persoon met een traditioneel vrouwelijke expressie. Hoewel een femboy kan kiezen voor uiterlijke aanpassingen of hormoonbehandelingen, zijn dat geen noodzakelijke of typische kenmerken. Een trans vrouw tegen haar wil een <em>femboy</em> noemen is onjuist.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Waarom deze gids</h3>
+            <p>Blalia bestaat om echte mensen te ontmoeten, gezellig en ongedwongen te kletsen, nieuwe plekken te ontdekken en in het echt banden op te bouwen. Juist omdat iedereen met heel verschillende verhalen, gevoeligheden en achtergronden welkom is, kom je soms nieuwe woorden tegen over identiteit, stijl of hoe iemand liefde en relaties beleeft.</p>
+            <p>Deze gids is geen vakboek en ook geen lijst met examens waar je voor moet slagen: het is een helder geschreven houvast, bedoeld voor wie duidelijkheid wil over termen die je vaak hoort én voor wie meteen vanaf het begin wil weten dat iedereen bij Blalia vanzelfsprekend en met respect welkom is.</p>
+            <div class="guide-callout">
+              <h4>Methodologische toelichting</h4>
+              <p>De taal rondom identiteiten en oriëntaties verandert door de tijd heen. Sommige termen komen uit de wetenschappelijke literatuur, andere uit het dagelijks en cultureel gebruik. De definities in deze gids zijn bedoeld als toegankelijke uitleg: het zijn geen diagnoses, vaste hokjes of verplichtingen om jezelf zo te noemen. Ze helpen om mensen te begrijpen, niet om hen tegen hun wil in te delen.</p>
             </div>
-            <div>
-              <dt>Kan een trans man een femboy zijn?</dt>
-              <dd>Ja: trans man zijn gaat over genderidentiteit, terwijl <em>femboy</em> over persoonlijke expressie gaat. Precies zoals een cisgender man van een vrouwelijke stijl kan houden zonder minder man te zijn, geldt dat ook voor een trans man.</dd>
-            </div>
-            <div>
-              <dt>Wat is het verschil tussen een trans man en een tomboy?</dt>
-              <dd>Een trans man identificeert zich als <strong>man</strong>, ongeacht zijn uiterlijk of eventuele medische trajecten. Een <em>tomboy</em> is een <strong>meisje/vrouw</strong> (cis of trans) — of soms een non-binair persoon — met een stijl, gedrag of interesses die traditioneel met mannelijkheid worden geassocieerd, zonder dat dit een mannelijke identiteit of een bepaalde seksuele oriëntatie betekent.</dd>
-            </div>
-            <div>
-              <dt>Kan een trans vrouw een tomboy zijn?</dt>
-              <dd>Ja: precies zoals een cisgender vrouw de voorkeur kan geven aan een traditioneel mannelijke stijl of mannelijke interesses zonder minder vrouw te zijn, geldt dat ook voor een trans vrouw. Genderidentiteit en persoonlijke expressie blijven twee losse dimensies.</dd>
-            </div>
-            <div>
-              <dt>Moet iemand die non-binair of agender is er androgyn uitzien?</dt>
-              <dd>Nee. Een non-binair of <em>agender</em> persoon kan een traditioneel vrouwelijke, mannelijke, androgyne of wisselende stijl hebben — en al dan niet een genderbevestigend traject volgen — zonder minder non-binair of agender te zijn.</dd>
-            </div>
-            <div>
-              <dt>Hoe werken oriëntaties zoals hetero, gay of lesbisch voor iemand die non-binair of agender is?</dt>
-              <dd>Veel traditionele woorden zijn ontstaan vanuit alleen de tweedeling man/vrouw. Wie non-binair of agender is, kiest vrij het woord dat het dichtst bij het eigen gevoel ligt (bijvoorbeeld <em>queer</em>, <em>biseksueel</em>, <em>panseksueel</em>, <em>androseksueel</em> of <em>gynoseksueel</em>, of juist <em>gay</em> of <em>lesbisch</em> op basis van de eigen ervaring), of kiest ervoor geen enkel label te gebruiken.</dd>
-            </div>
-            <div>
-              <dt>Wat is het verschil tussen biseksueel en panseksueel?</dt>
-              <dd>In de praktijk overlappen ze sterk. Doorgaans betekent <em>biseksueel</em> aantrekking tot meer dan één gender (niet per se op dezelfde manier of in dezelfde mate), terwijl <em>panseksueel</em> aantrekking betekent waarbij gender niet per se een bepalend criterium is. Geen van beide sluit trans mensen (trans mannen zijn mannen, trans vrouwen zijn vrouwen) of non-binaire mensen uit: iedereen kiest het woord dat zichzelf het beste omschrijft.</dd>
-            </div>
-            <div>
-              <dt>Wil iemand die aseksueel of aromantisch is geen relaties?</dt>
-              <dd>Dat hoeft zeker niet: een aseksueel persoon kan verlangen naar liefde, emotionele nabijheid en een partnerrelatie; een aromantisch persoon kan verlangen naar diepe vriendschappen, queerplatonische relaties of seksuele banden. Iedereen beleeft het eigen spectrum op een unieke manier.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Voornaamwoorden en de Italiaanse taal: zo ga je er natuurlijk mee om</h3>
-          <p>In het Italiaans hebben veel bijvoeglijke naamwoorden en deelwoorden een grammaticaal geslacht (<em>benvenuto / benvenuta</em>), dus het is heel normaal dat je je afvraagt hoe je iemand die non-binair, <em>agender</em> of <em>genderfluid</em> is op een prettige manier aanspreekt. Met een paar eenvoudige aandachtspunten kom je er moeiteloos uit:</p>
-          <ul>
-            <li><strong>Volg altijd wat iemand zelf aangeeft:</strong> sommige non-binaire of <em>agender</em> mensen gebruiken mannelijke, vrouwelijke of beide vormen door elkaar; wie <em>genderfluid</em> is, kan op verschillende momenten andere voornaamwoorden prettig vinden, of geen vaste voorkeur hebben.</li>
-            <li><strong>Gebruik de naam en van nature neutrale zinnen:</strong> wanneer iemand liever geen mannelijke en geen vrouwelijke vorm gebruikt, biedt het Italiaans allerlei spontane en elegante oplossingen — bijvoorbeeld iemands naam gebruiken (“chiediamo ad Alex”, oftewel “laten we het aan Alex vragen”) of neutrale uitdrukkingen kiezen (“che piacere averti qui!” — “wat fijn dat je er bent!” — in plaats van “benvenuto/a”, “tutto pronto?” — “alles klaar?” — in plaats van “sei pronto/a?”, en “grazie per la disponibilità” — “bedankt voor je hulp”).</li>
-            <li><strong>De taalkeuze van Blalia:</strong> bij Blalia benutten we de mogelijkheden van het standaard-Italiaans om inclusief, natuurlijk, helder en toegankelijk te communiceren, waarbij we de voorkeur geven aan formuleringen zonder ongebruikelijke tekens of uitgangen (zoals het sterretje of de schwa). Zo blijft de taal vlot leesbaar én uitspreekbaar, met volledig respect voor ieders identiteit.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>Het vertrekpunt: vijf verschillende dimensies</h3>
+            <p>Veel verwarring ontstaat doordat we dingen op één hoop gooien die eigenlijk los van elkaar staan. Om goed overzicht te houden, gebruikt deze gids een toegankelijk model met vijf afzonderlijke dimensies: ze kunnen in iemands leven samenhangen, maar de ene bepaalt nooit automatisch de andere.</p>
+            <ol>
+              <li><strong>Geslachtskenmerken en bij de geboorte toegewezen geslacht</strong> — de biologische kenmerken (chromosomen, hormonen, geslachtsklieren, anatomie) en de indeling bij de geboorte.</li>
+              <li><strong>Genderidentiteit</strong> — het diepe, innerlijke gevoel van je eigen gender.</li>
+              <li><strong>Genderexpressie</strong> — de manier waarop iemand zich naar buiten toe laat zien en uit (kleding, uiterlijk, stem, lichaamstaal).</li>
+              <li><strong>Seksuele oriëntatie</strong> — tot wie iemand zich seksueel aangetrokken voelt.</li>
+              <li><strong>Romantische oriëntatie</strong> — tot wie iemand zich romantisch aangetrokken voelt.</li>
+            </ol>
+            <p class="guide-note"><em>Een nuttige nuance:</em> in de psychologische literatuur wordt seksuele oriëntatie vaak breder gedefinieerd, inclusief emotionele en identiteitsaspecten. Seksuele en romantische aantrekking uit elkaar houden (het <em>dubbele-aantrekkingsmodel</em>, of <em>Split Attraction Model</em>) is een heel handig hulpmiddel — vooral om het aseksuele en aromantische spectrum te begrijpen — maar het is voor niemand verplicht en moet niet verward worden met het verschil tussen algemene genegenheid (zoals vriendschap of familiebanden) en romantiek.</p>
+            <p>Als je deze dimensies uit elkaar houdt, verdwijnt bijna elke twijfel: <strong>aan iemands lichaam of uiterlijk kun je nooit automatisch aflezen wie iemand vanbinnen is, of op wie diegene valt.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Hoe wij inclusie beleven bij Blalia</h3>
-          <p>Voorbij de woorden draait het elke dag in de Community’s, Groepschats en ontmoetingen in het echt om hoe we met elkaar omgaan:</p>
-          <ul>
-            <li><strong>De gekozen naam wordt gerespecteerd in de Community’s en Groepschats.</strong> Volgens de Regels van Blalia mag je je voorstellen met je eigen voornaam, officiële naam of gekozen naam — dus de naam waarmee je jezelf in het dagelijks leven voorstelt, los van identiteit, genderexpressie of persoonlijke trajecten (in tegenstelling tot initialen, bijnamen of pseudoniemen). De gekozen naam heeft een sociale betekenis binnen de Community’s en Groepschats — het is geen officiële naamswijziging — en vereist geen enkel medisch of administratief traject. Als iemand zich met een bepaalde naam en voornaamwoorden voorstelt, gebruiken we die, zonder ooit tegen iemands wil de vroegere naam te noemen (<em>deadnaming</em>) of het verkeerde gender op te dringen (<em>misgendering</em>).</li>
-            <li><strong>We oordelen niet op uiterlijk of profielfoto.</strong> Een foto, een stem of een kledingstijl vertelt nooit het hele verhaal over wie er tegenover ons staat: we laten iemand altijd zelf vertellen wie die is, als en wanneer diegene daar zin in heeft.</li>
-            <li><strong>Nieuwsgierigheid mag, opdringerigheid niet.</strong> Vriendelijk iets vragen om elkaar beter te begrijpen is menselijk; intieme vragen stellen over lichaam, behandelingen, ingrepen of privéleven niet, tenzij iemand het onderwerp zelf aansnijdt. Instemming geldt altijd, zowel bij daden als bij vragen.</li>
-            <li><strong>Geen outing.</strong> Uit de kast komen (<em>coming out</em>) is een vrije en persoonlijke keuze. In het openbaar of aan andere leden iets vertellen over iemands identiteit of oriëntatie zonder toestemming (<em>outing</em>) schendt iemands privacy en vertrouwen.</li>
-            <li><strong>Te goeder trouw een fout maken kan gebeuren.</strong> Er is een groot verschil tussen een onbedoelde vergissing en opzettelijk gebrek aan respect. Glijdt er uit onoplettendheid een verkeerd voornaamwoord of woord uit, bied dan oprecht excuses aan, verbeter jezelf kort en ga ontspannen verder.</li>
-            <li><strong>Bondgenoot zijn is eenvoudig.</strong> Ook wie cisgender en heteroseksueel is, draagt actief bij aan inclusie: help mee aan een ontspannen sfeer, respecteer de identiteit van anderen en geef ongepaste grapjes geen ruimte.</li>
-            <li><strong>Geen verplichting om jezelf te labelen.</strong> Bij Blalia hoeft niemand de eigen oriëntatie of identiteit bekend te maken, noch zichzelf “uit te leggen” om te rechtvaardigen wie je bent.</li>
-            <li><strong>De Staf staat altijd klaar.</strong> Als een opmerking of gedrag je een ongemakkelijk gevoel geeft, kun je dat melden door in de groep te antwoorden met <code class="inline-code">@admin</code>, of door privé een bericht te sturen naar de Staf of via <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Geslacht en geslachtskenmerken</h3>
+            <ul>
+              <li><strong>Geslachtskenmerken en toewijzing bij de geboorte:</strong> geslachtskenmerken omvatten chromosomen, hormonen, geslachtsklieren, inwendige en uitwendige anatomie en secundaire geslachtskenmerken, en kunnen in de loop van het leven ook veranderen. Bij de geboorte gebeurt er meestal een indeling op basis van de uitwendige geslachtsdelen: de afkortingen <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) en <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) verwijzen respectievelijk naar het bij de geboorte toegewezen mannelijke of vrouwelijke geslacht, niet naar iemands huidige identiteit.</li>
+              <li><strong>Intersekse — Variaties in Geslachtskenmerken:</strong> beschrijft situaties waarin iemand wordt geboren met geslachtskenmerken (chromosomaal, hormonaal, gonadaal of anatomisch) die niet volledig passen binnen de typische binaire definities van man of vrouw. Deze variaties kunnen bij de geboorte, in de puberteit of pas op volwassen leeftijd worden ontdekt. Intersekse staat niet gelijk aan één “derde geslacht”, het is geen seksuele oriëntatie en het valt niet samen met transgender zijn: een intersekse persoon kan zich identificeren als cisgender, transgender of non-binair.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Bronnen en redactionele transparantie</h3>
-          <p>Gids opgesteld met behulp van kunstmatige intelligentie, op basis van de onderstaande bronnen.</p>
-          <p class="sources-note">De genoemde bronnen zijn geraadpleegd om de gids inhoudelijk helder en betrouwbaar te maken; de vermelding betekent niet dat de genoemde organisaties Blalia onderschrijven of sponsoren.</p>
-          <h4>Italiaanse bronnen</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità en UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (Italiaanse overheidsbron over identiteit, expressie, oriëntaties, variaties in geslachtskenmerken en genderbevestiging; geraadpleegd op 3 december 2026).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (Italiaanse belangenorganisatie over seksuele en romantische oriëntatie, biseksualiteit en aseksualiteit; geraadpleegd op 3 december 2026).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (taalkundig advies over standaard-Italiaans, sterretje, schwa en natuurlijke inclusieve formuleringen; geraadpleegd op 3 december 2026).</li>
-          </ul>
-          <h4>Internationale bronnen</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (wetenschappelijk consensusrapport over geslacht, genderidentiteit en seksuele oriëntatie; geraadpleegd op 3 december 2026).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinische bron over het onderscheid tussen identiteit, dysforie, expressie en genderbevestigende trajecten; geraadpleegd op 3 december 2026).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> en <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (communitybron over het aromantische spectrum, andere vormen van aantrekking en queerplatonische relaties; geraadpleegd op 3 december 2026).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (officiële bron over inheemse Noord-Amerikaanse tradities en culturele rollen; geraadpleegd op 3 december 2026).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Genderidentiteit</h3>
+            <p>Dit gaat over het gender waarin iemand zichzelf innerlijk herkent, los van het bij de geboorte toegewezen geslacht, het uiterlijk of eventuele medische trajecten.</p>
+            <ul>
+              <li><strong>Cisgender (cis):</strong> iemand wiens genderidentiteit overeenkomt met het bij de geboorte toegewezen geslacht.</li>
+              <li><strong>Transgender (trans):</strong> overkoepelende term voor iedereen met een andere genderidentiteit dan het bij de geboorte toegewezen geslacht. Hieronder vallen trans mannen (mensen die bij de geboorte het vrouwelijke geslacht toegewezen kregen en zich identificeren als man), trans vrouwen (mensen die bij de geboorte het mannelijke geslacht toegewezen kregen en zich identificeren als vrouw) en, voor veel mensen, ook non-binaire personen. Transgender zijn hangt niet af van het volgen van medische of juridische trajecten.</li>
+              <li><strong>Non-binair (<em>Non-binary</em>, informeel ook <em>Enby</em>):</strong> overkoepelende term voor mensen die zich niet uitsluitend herkennen als man of vrouw. Het verwijst niet naar één enkel “derde gender ergens tussenin”, maar omvat heel uiteenlopende ervaringen: mensen die zich tussen of voorbij mannelijk en vrouwelijk voelen, mensen die zich in meerdere genders herkennen, mensen met een fluïde identiteit die door de tijd beweegt en mensen die zich in geen enkel gender herkennen. Niet alle non-binaire mensen gebruiken het label <em>trans</em> voor zichzelf, en er is geen medisch traject of androgyn uiterlijk nodig om non-binair te zijn. Onder deze paraplu vallen verschillende zelfbenoemingen:
+                <ul>
+                  <li><strong>Agender:</strong> iemand die geen genderidentiteit ervaart of zichzelf buiten het concept gender zelf plaatst.</li>
+                  <li><strong>Genderfluid:</strong> iemand met een genderidentiteit die in de loop van de tijd kan variëren of verschuiven.</li>
+                  <li><strong>Bigender / Polygender / Pangender:</strong> iemand die zich respectievelijk in twee genders, meerdere genders of een heel breed spectrum aan genders herkent, volgens de eigen zelfbenoeming.</li>
+                  <li><strong>Demigender:</strong> iemand die zich gedeeltelijk identificeert met een gender (mannelijk, vrouwelijk of non-binair; bijvoorbeeld <em>demiboy</em> of <em>demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> brede overkoepelende term voor mensen die buiten de traditionele gendercategorieën vallen.</li>
+                </ul>
+              </li>
+              <li><strong>Genderidentiteit en maatschappelijke rollen in verschillende culturen:</strong> de strikte verdeling in slechts twee genders is in de menselijke geschiedenis niet universeel. Verschillende culturen hebben door de tijd heen specifieke identiteiten en sociale rollen ontwikkeld, met eigen betekenissen die niet zomaar één-op-één gelijk te stellen zijn aan hedendaagse westerse categorieën: bijvoorbeeld <strong>Two-Spirit</strong> (een hedendaagse Noord-Amerikaanse inheemse term die ook verwijst naar tradities, sociale en spirituele rollen van veel inheemse volkeren, en iets anders is dan het westerse begrip “non-binair”), de <strong>Femminielli</strong> in de Napolitaanse volkstraditie en de <strong>Hijra</strong> in historische gemeenschappen op het Indiase subcontinent.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Genderexpressie</h3>
+            <p>Dit gaat over <strong>hoe iemand zich naar buiten toe laat zien en uit</strong> via kleding, stijl, uiterlijk, stem en lichaamstaal (elementen die niet altijd het resultaat zijn van een volledig bewuste keuze). De codes voor mannelijkheid en vrouwelijkheid verschillen per cultuur en tijdperk, en genderexpressie bepaalt niet automatisch iemands identiteit of oriëntatie.</p>
+            <ul>
+              <li><strong>Mannelijk, vrouwelijk en androgyn:</strong> de meest herkenbare expressies; androgynie combineert of overstijgt kenmerken die traditioneel als mannelijk of vrouwelijk worden gezien, zonder dat dit automatisch een non-binaire identiteit betekent.</li>
+              <li><strong>Gender non-conforming (GNC):</strong> iemand die zich niet voegt naar de uiterlijke of gedragsverwachtingen die traditioneel bij iemands gender horen (dit geldt voor cisgender, transgender én non-binaire mensen).</li>
+              <li><strong>Femboy:</strong> informele term (een zelfbenoeming, geen medische categorie) die vooral wordt gebruikt door jongens en mannen — cisgender of transgender — met een traditioneel vrouwelijke expressie; soms wordt de term ook door enkele non-binaire mensen gebruikt. Een vervrouwelijkt lichaam of een eventuele hormoonbehandeling bepaalt op zich niet de identiteit en is ook geen noodzakelijk of typisch kenmerk van een femboy.</li>
+              <li><strong>Tomboy:</strong> term die traditioneel verwijst naar meisjes en vrouwen — cisgender of transgender — met een stijl, gedrag of interesses die met mannelijkheid worden geassocieerd; kan ook door enkele non-binaire mensen worden gebruikt. <em>Femboy</em> en <em>tomboy</em> hebben een verschillende gebruiksgeschiedenis en zijn geen exacte spiegelbeelden van elkaar, noch mag je ze zomaar van buitenaf op iemand plakken alleen op basis van het uiterlijk.</li>
+              <li><strong>Butch en Femme:</strong> termen die vooral zijn ontstaan in de lesbische en queercultuur, en tegenwoordig ook worden gebruikt door biseksuele en non-binaire mensen; ze kunnen naast esthetiek (respectievelijk meer mannelijk of meer vrouwelijk) ook culturele verbondenheid en identiteit uitdrukken.</li>
+              <li><strong>Crossdresser:</strong> iemand die kleding draagt die traditioneel met een ander gender wordt geassocieerd (niet per se privé of af en toe), zonder dat dit betekent dat iemand transgender is.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> artistieke en performatieve kunstvorm die genderexpressie verkent en uitvergroot (op het podium, maar niet alleen daar). <em>Queen</em>, <em>king</em> en <em>thing</em> zijn artiestennamen en -rollen, en niet noodzakelijk iemands dagelijkse genderidentiteit.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Genderbevestiging</h3>
+            <p>Met een <strong>genderbevestigend traject</strong> bedoelen we de — persoonlijke en niet-verplichte — keuzes die sommige transgender of non-binaire mensen maken om in harmonie met hun identiteit te leven. Elk traject is anders en kan een of meer stappen omvatten:</p>
+            <ul>
+              <li><strong>Sociale transitie:</strong> het gebruiken van een gekozen naam, nieuwe voornaamwoorden of een andere manier om jezelf in het dagelijks leven te presenteren.</li>
+              <li><strong>Medische transitie:</strong> eventuele medische behandelingen (zoals hormoontherapie of operaties), die iemand individueel kiest samen met zorgprofessionals.</li>
+              <li><strong>Juridische of administratieve transitie:</strong> het aanpassen van officiële gegevens op documenten volgens de wettelijke procedures.</li>
+            </ul>
+            <p>Twee begrippen die in dit verband handig zijn om te kennen:</p>
+            <ul>
+              <li><strong>Genderdysforie:</strong> het klinisch significante psychische onbehagen dat kan ontstaan door de kloof tussen iemands genderidentiteit en het bij de geboorte toegewezen geslacht. Niet alle transgender mensen ervaren dysforie, en transgender zijn op zichzelf is geen ziekte of stoornis.</li>
+              <li><strong>Gendereuforie:</strong> het gevoel van welzijn, opluchting en vanzelfsprekendheid dat iemand ervaart wanneer diens gender wordt erkend en bevestigd.</li>
+              <li><strong>Transfeminiem en transmasculien:</strong> bredere zelfbenoemingen die worden gebruikt door transgender mensen (binair of non-binair) die zich verbonden voelen met het vrouwelijke of mannelijke spectrum; ze zijn geen synoniem voor <em>femboy</em> of <em>tomboy</em>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Seksuele oriëntatie en romantische oriëntatie</h3>
+            <p>Een oriëntatie gaat over <strong>tot wie je je aangetrokken voelt</strong> — het valt niet samen met gedrag of eerdere relaties, en verwijst altijd naar het <strong>gender</strong> van mensen, niet naar het bij de geboorte toegewezen geslacht (een heteroseksuele man die op een trans vrouw valt, blijft bijvoorbeeld heteroseksueel).</p>
+            <h4>Seksuele oriëntatie</h4>
+            <ul>
+              <li><strong>Heteroseksueel:</strong> aantrekking tot mensen van een ander gender dan het eigene.</li>
+              <li><strong>Homoseksueel (gay / lesbisch):</strong> aantrekking tot mensen van hetzelfde gender.</li>
+              <li><strong>Heteroflexibel en Homoflexibel:</strong> overwegend heteroseksuele of homoseksuele aantrekking, met mogelijk incidentele aantrekking tot andere genders.</li>
+              <li><strong>Biseksueel (bi):</strong> aantrekking tot meer dan één gender, niet per se op dezelfde manier, in dezelfde mate of op hetzelfde moment (vereist niet per se aantrekking tot het eigen gender).</li>
+              <li><strong>Panseksueel (pan):</strong> aantrekking tot mensen waarbij gender niet per se een bepalende factor is.</li>
+              <li><strong>Omniseksueel en Polyseksueel:</strong> <em>omniseksueel</em> wijst op aantrekking tot alle genders, waarbij gender nog steeds een rol kan spelen; <em>polyseksueel</em> duidt volgens het gangbare gebruik op aantrekking tot meerdere genders, maar niet alle. De labels <em>bi</em>, <em>pan</em>, <em>omni</em> en <em>poly</em> overlappen veel: iedereen kiest het woord dat het beste bij de eigen beleving past.</li>
+              <li><strong>Abroseksueel:</strong> fluïde seksuele oriëntatie die in de loop van de tijd kan veranderen of schommelen (dat is geen besluiteloosheid en geen bewuste keuze).</li>
+              <li><strong>Androseksueel en Gynoseksueel:</strong> termen om aantrekking te beschrijven gericht op degene tot wie je je aangetrokken voelt, los van het eigen gender. Het gebruik verschilt: sommige mensen bedoelen er aantrekking tot mannelijkheid of vrouwelijkheid op zich mee, anderen tot mannen of vrouwen.</li>
+              <li><strong>Sapioseksueel:</strong> informele term (geen medische categorie) die door sommige mensen wordt gebruikt om te benadrukken hoe centraal intellect en goed gesprek staan in hun aantrekking.</li>
+              <li><strong>Alloseksueel:</strong> iemand die niet onder het aseksuele spectrum valt en seksuele aantrekking ervaart.</li>
+              <li><strong>Aseksueel spectrum (ace):</strong>
+                <ul>
+                  <li><strong>Aseksueel:</strong> weinig of geen seksuele aantrekking. Dit staat los van libido, seksueel gedrag, onthouding (wat een keuze is) en de wens om relaties of genegenheid te hebben.</li>
+                  <li><strong>Demiseksueel:</strong> seksuele aantrekking kan pas ontstaan nadat er een betekenisvolle emotionele band is opgebouwd (zonder dat een emotionele band daar automatisch garantie voor geeft).</li>
+                  <li><strong>Grijs-aseksueel (<em>gray-ace</em>):</strong> zeldzame, zwakke of aan specifieke omstandigheden gebonden seksuele aantrekking.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Romantische oriëntatie</h4>
+            <ul>
+              <li><strong>Alloromantisch:</strong> iemand die niet tot het aromantische spectrum behoort en romantische aantrekking ervaart (in allerlei varianten zoals <em>heteroromantisch, homoromantisch, biromantisch, panromantisch, omniromantisch…</em>).</li>
+              <li><strong>Aromantisch spectrum (aro):</strong>
+                <ul>
+                  <li><strong>Aromantisch:</strong> weinig of geen romantische aantrekking. Het betekent niet dat iemand geen genegenheid kan voelen, en het staat diepe vriendschappen of andere belangrijke banden niet in de weg.</li>
+                  <li><strong>Demiromantisch:</strong> romantische aantrekking kan pas ontstaan na een betekenisvolle emotionele band.</li>
+                  <li><strong>Grijs-romantisch:</strong> zeldzame of voorwaardelijke romantische aantrekking.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> iemand die zich tegelijkertijd herkent in het aromantische en het aseksuele spectrum.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. Andere vormen van aantrekking</h3>
+            <p>Naast seksuele en romantische aantrekking vinden veel mensen het prettig om nog andere nuances van menselijke aantrekking te onderscheiden:</p>
+            <ul>
+              <li><strong>Esthetische aantrekking:</strong> waardering voor iemands schoonheid, uiterlijk of stijl, zonder dat dit romantisch of seksueel verlangen betekent.</li>
+              <li><strong>Sensuele aantrekking:</strong> verlangen naar nabijheid of fysiek contact dat niet per se seksueel is (zoals knuffelen, elkaars hand vasthouden, aanhalen).</li>
+              <li><strong>Platonische aantrekking:</strong> wens om een diepe vriendschappelijke of persoonlijke band op te bouwen.</li>
+              <li><strong>Intellectuele klik:</strong> sterke interesse die ontstaat door het uitwisselen van ideeën, nieuwsgierigheid en gesprek.</li>
+            </ul>
+            <p>Dit onderscheid is een handig beschrijvend hulpmiddel, geen universele psychologische indeling. En één eenvoudige regel geldt altijd: <strong>welke vorm van verlangen of nabijheid ook, het vervangt nooit de instemming van de ander.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Relatievormen</h3>
+            <p>Dit zijn geen oriëntaties of genderidentiteiten, maar manieren waarop mensen kiezen hun relaties vorm te geven, altijd op basis van openheid en duidelijke afspraken:</p>
+            <ul>
+              <li><strong>Monogamie:</strong> afgesproken romantische en/of seksuele exclusiviteit tussen twee mensen (niet exclusief voor elke vorm van genegenheid, zoals vriendschap).</li>
+              <li><strong>Consensuele / ethische non-monogamie (ENM):</strong> overkoepelende term voor relaties waarin alle betrokkenen uitdrukkelijk afspreken dat er ruimte is voor andere intieme, romantische of seksuele banden. Het heeft niets met vreemdgaan te maken. Hieronder vallen onder andere:
+                <ul>
+                  <li><strong>Polyamorie:</strong> de mogelijkheid om meerdere bewuste en wederzijds goedgekeurde liefdesrelaties te hebben (kan ook als relatiemodel of persoonlijke identiteit worden beleefd, zelfs in periodes waarin je niet meerdere partners tegelijk hebt).</li>
+                  <li><strong>Open relatie:</strong> een stel dat samen afspraken maakt over vrijheid richting anderen, met grenzen die per stel sterk verschillen.</li>
+                </ul>
+              </li>
+              <li><strong>Relatie-anarchie:</strong> een benadering waarbij je geen vaste hiërarchie of vooraf bepaalde patronen volgt tussen vriendschap, liefde en partnerschap, maar elke band op maat vormgeeft — zonder dat dit betekent dat er geen toewijding, zorg of verantwoordelijkheid is.</li>
+              <li><strong>Queerplatonische relatie (QPR):</strong> een relatie die niet conventioneel romantisch is, met vormen van intimiteit, prioriteit of toewijding die de betrokkenen zelf vrij bepalen; ze kan ook gebaren of elementen bevatten die meestal met romantiek worden geassocieerd, zonder de waarde van vriendschappen te verkleinen.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Overkoepelende termen en het acroniem LGBTQIA+</h3>
+            <p>Sommige woorden horen niet bij één enkele categorie, maar lopen dwars door verschillende genderidentiteiten, oriëntaties en ervaringen heen:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> veelgebruikt acroniem voor <strong>L</strong>esbische, <strong>G</strong>ay (homoseksuele), <strong>B</strong>iseksuele, <strong>T</strong>ransgender, <strong>Q</strong>ueer of <strong>Q</strong>uestioning, <strong>I</strong>ntersekse en <strong>A</strong>seksuele personen (en in sommige gebruiken ook <strong>A</strong>romantische en <strong>A</strong>gender personen), waarbij het <strong>+</strong>-teken staat voor vele andere ervaringen. De afkortingen en toevoegingen verschillen per context (in het Nederlands wordt bijvoorbeeld ook vaak LHBTQIA+ gebruikt).</li>
+              <li><strong>Queer:</strong> fluïde overkoepelende term voor mensen die zich niet herkennen in traditionele hokjes of liever geen vaste labels gebruiken, zowel wat gender als wat oriëntatie betreft. Historisch is het woord in het Engels ook als scheldwoord ontstaan en later door veel mensen uit de gemeenschap positief teruggeclaimd; juist door die geschiedenis gebruik je het alleen voor iemand die zichzelf zo noemt.</li>
+              <li><strong>Questioning:</strong> iemand die de eigen genderidentiteit of oriëntatie nog aan het verkennen en ontdekken is.</li>
+              <li><strong>Ally (bondgenoot):</strong> iemand die zelf cisgender en heteroseksueel is, maar zich actief inzet voor een respectvolle en inclusieve sfeer voor alle identiteiten.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>En alle andere nuances?</h4>
+              <p>Taal blijft in beweging en er bestaan nog veel meer woorden en microlabels waarmee iemand zichzelf kan beschrijven. Je hoeft ze niet allemaal uit je hoofd te kennen: het beste kompas blijft altijd respectvol luisteren naar hoe degene tegenover je zichzelf voorstelt.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Veelgestelde vragen, kort uitgelegd</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wat is het verschil tussen een trans vrouw en een femboy?</span></summary>
+                <div class="faq-item__body"><p>Een trans vrouw identificeert zich als <strong>vrouw</strong>, ongeacht haar uiterlijk of eventuele medische trajecten. Een <em>femboy</em> is iemand die zichzelf zo noemt en zich doorgaans identificeert als <strong>jongen/man</strong> (cis of trans) of als non-binair persoon met een traditioneel vrouwelijke expressie. Hoewel een femboy kan kiezen voor uiterlijke aanpassingen of hormoonbehandelingen, zijn dat geen noodzakelijke of typische kenmerken. Een trans vrouw tegen haar wil een <em>femboy</em> noemen is onjuist.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kan een trans man een femboy zijn?</span></summary>
+                <div class="faq-item__body"><p>Ja: trans man zijn gaat over genderidentiteit, terwijl <em>femboy</em> over persoonlijke expressie gaat. Precies zoals een cisgender man van een vrouwelijke stijl kan houden zonder minder man te zijn, geldt dat ook voor een trans man.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wat is het verschil tussen een trans man en een tomboy?</span></summary>
+                <div class="faq-item__body"><p>Een trans man identificeert zich als <strong>man</strong>, ongeacht zijn uiterlijk of eventuele medische trajecten. Een <em>tomboy</em> is een <strong>meisje/vrouw</strong> (cis of trans) — of soms een non-binair persoon — met een stijl, gedrag of interesses die traditioneel met mannelijkheid worden geassocieerd, zonder dat dit een mannelijke identiteit of een bepaalde seksuele oriëntatie betekent.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kan een trans vrouw een tomboy zijn?</span></summary>
+                <div class="faq-item__body"><p>Ja: precies zoals een cisgender vrouw de voorkeur kan geven aan een traditioneel mannelijke stijl of mannelijke interesses zonder minder vrouw te zijn, geldt dat ook voor een trans vrouw. Genderidentiteit en persoonlijke expressie blijven twee losse dimensies.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Moet iemand die non-binair of agender is er androgyn uitzien?</span></summary>
+                <div class="faq-item__body"><p>Nee. Een non-binair of <em>agender</em> persoon kan een traditioneel vrouwelijke, mannelijke, androgyne of wisselende stijl hebben — en al dan niet een genderbevestigend traject volgen — zonder minder non-binair of agender te zijn.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Hoe werken oriëntaties zoals hetero, gay of lesbisch voor iemand die non-binair of agender is?</span></summary>
+                <div class="faq-item__body"><p>Veel traditionele woorden zijn ontstaan vanuit alleen de tweedeling man/vrouw. Wie non-binair of agender is, kiest vrij het woord dat het dichtst bij het eigen gevoel ligt (bijvoorbeeld <em>queer</em>, <em>biseksueel</em>, <em>panseksueel</em>, <em>androseksueel</em> of <em>gynoseksueel</em>, of juist <em>gay</em> of <em>lesbisch</em> op basis van de eigen ervaring), of kiest ervoor geen enkel label te gebruiken.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wat is het verschil tussen biseksueel en panseksueel?</span></summary>
+                <div class="faq-item__body"><p>In de praktijk overlappen ze sterk. Doorgaans betekent <em>biseksueel</em> aantrekking tot meer dan één gender (niet per se op dezelfde manier of in dezelfde mate), terwijl <em>panseksueel</em> aantrekking betekent waarbij gender niet per se een bepalend criterium is. Geen van beide sluit trans mensen (trans mannen zijn mannen, trans vrouwen zijn vrouwen) of non-binaire mensen uit: iedereen kiest het woord dat zichzelf het beste omschrijft.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Wil iemand die aseksueel of aromantisch is geen relaties?</span></summary>
+                <div class="faq-item__body"><p>Dat hoeft zeker niet: een aseksueel persoon kan verlangen naar liefde, emotionele nabijheid en een partnerrelatie; een aromantisch persoon kan verlangen naar diepe vriendschappen, queerplatonische relaties of seksuele banden. Iedereen beleeft het eigen spectrum op een unieke manier.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Voornaamwoorden en de Italiaanse taal: zo ga je er natuurlijk mee om</h3>
+            <p>In het Italiaans hebben veel bijvoeglijke naamwoorden en deelwoorden een grammaticaal geslacht (<em>benvenuto / benvenuta</em>), dus het is heel normaal dat je je afvraagt hoe je iemand die non-binair, <em>agender</em> of <em>genderfluid</em> is op een prettige manier aanspreekt. Met een paar eenvoudige aandachtspunten kom je er moeiteloos uit:</p>
+            <ul>
+              <li><strong>Volg altijd wat iemand zelf aangeeft:</strong> sommige non-binaire of <em>agender</em> mensen gebruiken mannelijke, vrouwelijke of beide vormen door elkaar; wie <em>genderfluid</em> is, kan op verschillende momenten andere voornaamwoorden prettig vinden, of geen vaste voorkeur hebben.</li>
+              <li><strong>Gebruik de naam en van nature neutrale zinnen:</strong> wanneer iemand liever geen mannelijke en geen vrouwelijke vorm gebruikt, biedt het Italiaans allerlei spontane en elegante oplossingen — bijvoorbeeld iemands naam gebruiken (“chiediamo ad Alex”, oftewel “laten we het aan Alex vragen”) of neutrale uitdrukkingen kiezen (“che piacere averti qui!” — “wat fijn dat je er bent!” — in plaats van “benvenuto/a”, “tutto pronto?” — “alles klaar?” — in plaats van “sei pronto/a?”, en “grazie per la disponibilità” — “bedankt voor je hulp”).</li>
+              <li><strong>De taalkeuze van Blalia:</strong> bij Blalia benutten we de mogelijkheden van het standaard-Italiaans om inclusief, natuurlijk, helder en toegankelijk te communiceren, waarbij we de voorkeur geven aan formuleringen zonder ongebruikelijke tekens of uitgangen (zoals het sterretje of de schwa). Zo blijft de taal vlot leesbaar én uitspreekbaar, met volledig respect voor ieders identiteit.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Hoe wij inclusie beleven bij Blalia</h3>
+            <p>Voorbij de woorden draait het elke dag in de Community’s, Groepschats en ontmoetingen in het echt om hoe we met elkaar omgaan:</p>
+            <ul>
+              <li><strong>De gekozen naam wordt gerespecteerd in de Community’s en Groepschats.</strong> Volgens de Regels van Blalia mag je je voorstellen met je eigen voornaam, officiële naam of gekozen naam — dus de naam waarmee je jezelf in het dagelijks leven voorstelt, los van identiteit, genderexpressie of persoonlijke trajecten (in tegenstelling tot initialen, bijnamen of pseudoniemen). De gekozen naam heeft een sociale betekenis binnen de Community’s en Groepschats — het is geen officiële naamswijziging — en vereist geen enkel medisch of administratief traject. Als iemand zich met een bepaalde naam en voornaamwoorden voorstelt, gebruiken we die, zonder ooit tegen iemands wil de vroegere naam te noemen (<em>deadnaming</em>) of het verkeerde gender op te dringen (<em>misgendering</em>).</li>
+              <li><strong>We oordelen niet op uiterlijk of profielfoto.</strong> Een foto, een stem of een kledingstijl vertelt nooit het hele verhaal over wie er tegenover ons staat: we laten iemand altijd zelf vertellen wie die is, als en wanneer diegene daar zin in heeft.</li>
+              <li><strong>Nieuwsgierigheid mag, opdringerigheid niet.</strong> Vriendelijk iets vragen om elkaar beter te begrijpen is menselijk; intieme vragen stellen over lichaam, behandelingen, ingrepen of privéleven niet, tenzij iemand het onderwerp zelf aansnijdt. Instemming geldt altijd, zowel bij daden als bij vragen.</li>
+              <li><strong>Geen outing.</strong> Uit de kast komen (<em>coming out</em>) is een vrije en persoonlijke keuze. In het openbaar of aan andere leden iets vertellen over iemands identiteit of oriëntatie zonder toestemming (<em>outing</em>) schendt iemands privacy en vertrouwen.</li>
+              <li><strong>Te goeder trouw een fout maken kan gebeuren.</strong> Er is een groot verschil tussen een onbedoelde vergissing en opzettelijk gebrek aan respect. Glijdt er uit onoplettendheid een verkeerd voornaamwoord of woord uit, bied dan oprecht excuses aan, verbeter jezelf kort en ga ontspannen verder.</li>
+              <li><strong>Bondgenoot zijn is eenvoudig.</strong> Ook wie cisgender en heteroseksueel is, draagt actief bij aan inclusie: help mee aan een ontspannen sfeer, respecteer de identiteit van anderen en geef ongepaste grapjes geen ruimte.</li>
+              <li><strong>Geen verplichting om jezelf te labelen.</strong> Bij Blalia hoeft niemand de eigen oriëntatie of identiteit bekend te maken, noch zichzelf “uit te leggen” om te rechtvaardigen wie je bent.</li>
+              <li><strong>De Staf staat altijd klaar.</strong> Als een opmerking of gedrag je een ongemakkelijk gevoel geeft, kun je dat melden door in de groep te antwoorden met <code class="inline-code">@admin</code>, of door privé een bericht te sturen naar de Staf of via <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Bronnen en redactionele transparantie</h3>
+            <p>Gids opgesteld met behulp van kunstmatige intelligentie, op basis van de onderstaande bronnen.</p>
+            <p class="sources-note">De genoemde bronnen zijn geraadpleegd om de gids inhoudelijk helder en betrouwbaar te maken; de vermelding betekent niet dat de genoemde organisaties Blalia onderschrijven of sponsoren.</p>
+            <h4>Italiaanse bronnen</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità en UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (Italiaanse overheidsbron over identiteit, expressie, oriëntaties, variaties in geslachtskenmerken en genderbevestiging; geraadpleegd op 3 december 2026).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (Italiaanse belangenorganisatie over seksuele en romantische oriëntatie, biseksualiteit en aseksualiteit; geraadpleegd op 3 december 2026).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (taalkundig advies over standaard-Italiaans, sterretje, schwa en natuurlijke inclusieve formuleringen; geraadpleegd op 3 december 2026).</li>
+            </ul>
+            <h4>Internationale bronnen</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (wetenschappelijk consensusrapport over geslacht, genderidentiteit en seksuele oriëntatie; geraadpleegd op 3 december 2026).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinische bron over het onderscheid tussen identiteit, dysforie, expressie en genderbevestigende trajecten; geraadpleegd op 3 december 2026).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> en <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (communitybron over het aromantische spectrum, andere vormen van aantrekking en queerplatonische relaties; geraadpleegd op 3 december 2026).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (officiële bron over inheemse Noord-Amerikaanse tradities en culturele rollen; geraadpleegd op 3 december 2026).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Gids in voorbereiding</p>
           <p>We werken aan een gids om de Community’s, Groepschats en ontmoetingen in het echt van Blalia nog duidelijker, comfortabeler en gastvrijer te maken voor mensen die moeite hebben met schrijven, spreken of aandacht (zoals dyslexie, leerstoornissen, ADHD en andere vormen van neurodivergentie) en voor mensen met een lichamelijke, motorische of zintuiglijke beperking.</p>
-          <p>Heb je suggesties, ervaringen of praktische tips die je graag in deze gids zou zien, schrijf ons dan gerust alvast via <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</p>
+          <p>Heb je suggesties, ervaringen of praktische tips die je graag in deze gids zou zien, schrijf ons dan gerust alvast via <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Hoofdnavigatie">
+      <nav class="footer__nav" aria-label="Blalia · sinds 2016">
         <a href="../">Home</a>
         <a href="../gruppi/">Groepen</a>
         <a href="../regole/">Regels</a>
         <a href="./">Inclusie</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Contact: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Contact: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · sinds 2016</p>
   </div>

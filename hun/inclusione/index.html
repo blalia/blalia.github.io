@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Befogadás — Blalia</title>
   <meta name="description" content="Egyszerű és mindenki számára nyitott útmutatók a nemről, identitásról, irányultságokról, kapcsolatokról és a befogadásról a Blalia Telegramon működő Közösségeiben és Csoportos csevegéseiben.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/hun/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="hu_HU">
   <meta property="og:title" content="Befogadás — Blalia">
   <meta property="og:description" content="Egyszerű és gyakorlatias útmutatók, hogy jobban megértsük egymást, és a Blalia Közösségei, Csoportos csevegései és személyes találkozói mindenki számára befogadók legyenek.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Befogadás — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Befogadás — Blalia">
+  <meta name="twitter:description" content="Egyszerű és gyakorlatias útmutatók, hogy jobban megértsük egymást, és a Blalia Közösségei, Csoportos csevegései és személyes találkozói mindenki számára befogadók legyenek.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Befogadás — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Főoldal","item":"https://blalia.github.io/hun/"},{"@type":"ListItem","position":2,"name":"Befogadás","item":"https://blalia.github.io/hun/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/hun/inclusione/#article","headline":"Nem, identitás, irányultságok és kapcsolatok","name":"Befogadás — Blalia","description":"Egyszerű és mindenki számára nyitott útmutatók a nemről, identitásról, irányultságokról, kapcsolatokról és a befogadásról a Blalia Telegramon működő Közösségeiben és Csoportos csevegéseiben.","inLanguage":"hu","url":"https://blalia.github.io/hun/inclusione/","mainEntityOfPage":"https://blalia.github.io/hun/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/hun/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/hun/inclusione/#faq","url":"https://blalia.github.io/hun/inclusione/","inLanguage":"hu","mainEntity":[{"@type":"Question","name":"Mi a különbség egy transz nő és egy femboy között?","acceptedAnswer":{"@type":"Answer","text":"Egy transz nő nőként azonosítja magát, függetlenül a külsejétől vagy az esetleges orvosi folyamatoktól. A femboy olyan ember, aki így határozza meg önmagát, és jellemzően fiúként/férfiként (ciszként vagy transzként) vagy nembinárisként azonosul, hagyományosan nőies önkifejezéssel. Bár egy femboy választhat esztétikai változtatásokat vagy hormonális kezelést, ezek nem szükségszerű vagy tipikus jellemzők. Egy transz nőt az akarata ellenére femboynak nevezni helytelen."}},{"@type":"Question","name":"Lehet egy transz férfi femboy?","acceptedAnswer":{"@type":"Answer","text":"Igen: transz férfinak lenni nemi identitás kérdése, míg a femboy a személyes önkifejezésre vonatkozik. Pontosan úgy, ahogy egy cisznemű férfi is szeretheti a nőies esztététikát anélkül, hogy kevésbé lenne férfi, ugyanez igaz egy transz férfira is."}},{"@type":"Question","name":"Mi a különbség egy transz férfi és egy tomboy között?","acceptedAnswer":{"@type":"Answer","text":"Egy transz férfi férfiként azonosítja magát, függetlenül a külsejétől vagy az esetleges orvosi folyamatoktól. A tomboy olyan lány/nő (cisz vagy transz) — vagy olykor nembináris személy —, akinek stílusa, viselkedése vagy érdeklődése hagyományosan a férfiassághoz kapcsolódik, anélkül hogy ez férfi identitást vagy meghatározott szexuális irányultságot jelentene."}},{"@type":"Question","name":"Lehet egy transz nő tomboy?","acceptedAnswer":{"@type":"Answer","text":"Igen: ahogy egy cisznemű nő is választhat hagyományosan férfias stílust vagy érdeklődési köröket anélkül, hogy ne lenne nő, ugyanez igaz egy transz nőre is. A nemi identitás és a személyes önkifejezés két különálló dimenzió marad."}},{"@type":"Question","name":"Egy nembináris vagy agender embernek kötelező androgün külsővel rendelkeznie?","acceptedAnswer":{"@type":"Answer","text":"Nem. Egy nembináris vagy agender embernek lehet hagyományosan nőies, férfias, androgün vagy idővel változó megjelenése — és dönthet nemmegerősítő folyamat mellett vagy ellen is — anélkül, hogy megszűnne nembinárisnak vagy agendernek lenni."}},{"@type":"Question","name":"Hogyan működnek az olyan irányultságok, mint a heteró, meleg vagy leszbikus azoknál, akik nembinárisok vagy agenderek?","acceptedAnswer":{"@type":"Answer","text":"Sok hagyományos szó kizárólag a férfi/nő felosztásra gondolva született. Aki nembináris vagy agender, szabadon használja azt a megnevezést, amelyet a legközelebb érez magához (például queer, biszexuális, pánszexuális, androszexuális vagy gineszexuális, illetve saját megélése alapján a meleg vagy leszbikus szót), vagy úgy dönt, hogy egyáltalán nem használ címkét."}},{"@type":"Question","name":"Mi a különbség a biszexuális és a pánszexuális között?","acceptedAnswer":{"@type":"Answer","text":"A gyakorlatban nagyon nagy köztük az átfedés. Általában a biszexuális egynél több nem iránti vonzalmat jelent (nem feltétlenül ugyanúgy vagy ugyanolyan mértékben), míg a pánszexuális olyan vonzalmat jelöl, amelyben a nem nem feltétlenül meghatározó tényező. Egyik sem zárja ki a transz embereket (a transz férfiak férfiak, a transz nők nők) vagy a nembináris embereket: mindenki azt a szót választja, amelyik leginkább leírja őt."}},{"@type":"Question","name":"Ha valaki aszexuális vagy aromantikus, akkor nem akar kapcsolatokat?","acceptedAnswer":{"@type":"Answer","text":"Egyáltalán nem biztos: egy aszexuális ember vágyhat szerelemre, érzelmi közelségre és párkapcsolatra; egy aromantikus ember vágyhat mély barátságokra, queerplátói kapcsolatokra vagy szexuális kötelékekre. Mindenki a maga egyedi módján éli meg a saját spektrumát."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/hun/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Főoldal","item":"https://blalia.github.io/hun/"},{"@type":"ListItem","position":2,"name":"Befogadás","item":"https://blalia.github.io/hun/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Befogadás a Blalián</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Csatlakozz most</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Az ezen az oldalon található útmutatók mesterséges intelligencia alapú eszközök segítségével készültek és lettek lefordítva olasz nyelvről, ezért tartalmazhatnak pontatlanságokat. Kétség esetén az <a href="../../inclusione/" hreflang="it">eredeti olasz nyelvű változat</a> az irányadó.</p>
       </aside>
-      <h1>Befogadás a Blalián</h1>
+      <h1 id="main-content" tabindex="-1">Befogadás a Blalián</h1>
       <p class="subtitle">Egyszerű, gyakorlatias és mindenki számára nyitott útmutatók, hogy jobban megértsük egymást, túllépjünk az előítéleteken, és a Közösségek, a Csoportos csevegések és a személyes találkozók mindenki számára befogadók legyenek.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Nem, identitás, irányultságok és kapcsolatok</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Miért készült ez az útmutató?</h3>
-          <p>A Blalia azért létezik, hogy valódi emberekkel találkozzunk, könnyedén beszélgessünk, új helyeket fedezzünk fel, és élőben is kapcsolatokat építsünk. Épp azért, mert nagyon különböző hátterű, érzékenységű és életútjú embereket fogad be, előfordulhat, hogy az identitással, a stílussal vagy a szeretet megélésével kapcsolatos új szavakkal találkozol.</p>
-          <p>Ez az útmutató nem szakkönyv és nem is egy vizsgalistaként teljesítendő elvárásgyűjtemény: egyszerűen megfogalmazott tájékozódási pont, amely egyszerre szól azoknak, akik szeretnének tisztábban látni gyakran hallott fogalmakban, és azoknak, akik az első pillanattól kezdve tudni szeretnék, hogy a Blalián mindenkit természetességgel és tisztelettel fogadunk.</p>
-          <div class="guide-callout">
-            <h4>Módszertani megjegyzés</h4>
-            <p>Az identitásokkal és irányultságokkal kapcsolatos nyelvhasználat idővel változik. Egyes kifejezések a tudományos szakirodalomból származnak, mások a társadalmi és kulturális mindennapokból. Az ebben az útmutatóban szereplő meghatározások ismeretterjesztő célúak: nem diagnózisok, nem merev kategóriák, és nem kötelező önmeghatározások. Arra szolgálnak, hogy megértsük az embereket, nem pedig arra, hogy az akaratuk ellenére beskatulyázzuk őket.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>A kiindulópont: öt különálló dimenzió</h3>
-          <p>A legtöbb félreértés abból adódik, amikor egy kalap alá veszünk olyan dolgokat, amelyeket valójában külön érdemes értelmezni. A könnyebb eligazodás érdekében ez az útmutató egy olyan ismeretterjesztő modellt használ, amely öt dimenziót különböztet meg: ezek kölcsönhatásba léphetnek egymással egy ember életében, de egyik sem határozza meg automatikusan a többit.</p>
-          <ol>
-            <li><strong>Nemi jellegek és a születéskor kijelölt nem</strong> — a biológiai adottságok (kromoszómák, hormonok, ivarmirigyek, anatómia) és a születéskor történő besorolás.</li>
-            <li><strong>Nemi identitás</strong> — a saját nem mély, belső megélése.</li>
-            <li><strong>Nemi önkifejezés</strong> — az a mód, ahogyan valaki kifelé megmutatja és kifejezi önmagát (öltözködés, megjelenés, hang, testbeszéd).</li>
-            <li><strong>Szexuális irányultság</strong> — az, hogy ki felé érez valaki szexuális vonzalmat.</li>
-            <li><strong>Romantikus irányultság</strong> — az, hogy ki felé érez valaki romantikus vonzalmat.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Nem, identitás, irányultságok és kapcsolatok">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Miért készült ez az útmutató?</a></li>
+            <li><a href="#dimensioni">A kiindulópont: öt különálló dimenzió</a></li>
+            <li><a href="#sesso">1. Biológiai nem és nemi jellegek</a></li>
+            <li><a href="#identita">2. Nemi identitás</a></li>
+            <li><a href="#espressione">3. Nemi önkifejezés</a></li>
+            <li><a href="#affermazione">4. Nemmegerősítés</a></li>
+            <li><a href="#orientamenti">5. Szexuális irányultság és romantikus irányultság</a></li>
+            <li><a href="#altre-attrazioni">6. A vonzalom egyéb formái</a></li>
+            <li><a href="#modelli-relazionali">7. Kapcsolati modellek</a></li>
+            <li><a href="#termini-trasversali">8. Átfogó fogalmak és az LGBTQIA+ betűszó</a></li>
+            <li><a href="#faq">Gyakori kérdések, röviden tisztázva</a></li>
+            <li><a href="#pronomi">Névmások és az olasz nyelv: hogyan igazodjunk el természetesen</a></li>
+            <li><a href="#su-blalia">Hogyan éljük meg a befogadást a Blalián</a></li>
+            <li><a href="#fonti">Források és szerkesztői átláthatóság</a></li>
           </ol>
-          <p class="guide-note"><em>Hasznos pontosítás:</em> a pszichológiai szakirodalomban a szexuális irányultságot gyakran tágabb értelemben határozzák meg, amely az érzelmi és identitásbeli elemeket is magában foglalja. A szexuális és a romantikus vonzalom szétválasztása (<em>kettős vonzalmi modell</em>, vagy angolul <em>Split Attraction Model</em>) nagyon hasznos ismeretterjesztő eszköz — különösen az aszexuális és az aromantikus spektrum megértéséhez —, de nem kötelező mindenkire alkalmazni, és nem tévesztendő össze az általános szeretet (például a barátság vagy a családi szeretet) és a romantika közötti különbséggel.</p>
-          <p>Ha ezt az öt dimenziót külön kezeljük, szinte minden kétely eloszlik: <strong>senki testéből vagy külsejéből nem lehet automatikusan kikövetkeztetni, ki ő legbelül, és ki tetszik neki.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Biológiai nem és nemi jellegek</h3>
-          <ul>
-            <li><strong>Nemi jellegek és születéskori besorolás:</strong> a nemi jellegek közé tartoznak a kromoszómák, a hormonok, az ivarmirigyek, a belső és külső anatómia, valamint a másodlagos nemi jellegek, és ezek az élet során változhatnak is. Születéskor általában a külső nemi szervek alapján történik egy besorolás: az <strong>AMAB</strong> (<em>Assigned Male At Birth</em> – születéskor férfinak kijelölt) és az <strong>AFAB</strong> (<em>Assigned Female At Birth</em> – születéskor nőnek kijelölt) rövidítések a születéskori besorolást jelzik, nem az érintett személy jelenlegi identitását.</li>
-            <li><strong>Interszexualitás — A nemi jellegek variációi:</strong> azt az állapotot írja le, amikor valaki olyan nemi jellegekkel (kromoszomális, hormonális, ivarmirigyi vagy anatómiai adottságokkal) születik, amelyek nem illeszkednek maradéktalanul a férfi vagy női testre jellemző bináris meghatározásokba. Ezek az eltérések felismerhetők születéskor, serdülőkorban vagy akár felnőttkorban is. Az interszexualitás nem jelent egyetlen „harmadik nemet”, nem szexuális irányultság, és nem azonos a transznemű identitással: egy interszexuális ember ugyanúgy azonosulhat ciszneműként, transzneműként vagy nembinárisként.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Nemi identitás</h3>
-          <p>Arra vonatkozik, hogy valaki legbelül milyen neműként azonosítja magát, függetlenül a születéskor kijelölt nemétől, a testi megjelenésétől vagy az esetleges orvosi folyamatoktól.</p>
-          <ul>
-            <li><strong>Cisznemű (cisz):</strong> olyan személy, akinek a nemi identitása megegyezik a születéskor kijelölt nemével.</li>
-            <li><strong>Transznemű (transz):</strong> gyűjtőfogalom azokra, akiknek a nemi identitása eltér a születéskor kijelölt nemüktől. Ide tartoznak a transz férfiak (születéskor nőnek kijelölt személyek, akik férfiként azonosítják magukat), a transz nők (születéskor férfinak kijelölt személyek, akik nőként azonosítják magukat), és sokak számára a nembináris emberek is. A transz identitás nem függ attól, hogy valaki részt vett-e orvosi vagy jogi nemmegerősítő folyamatban.</li>
-            <li><strong>Nembináris (<em>Non-binary</em>, kötetlenül <em>Enby</em>):</strong> gyűjtőfogalom azokra, akik nem kizárólag férfiként vagy nőként azonosítják magukat. Nem egyetlen „köztes harmadik nemet” jelöl, hanem nagyon sokféle megélést foglal magában: vannak, akik a férfi és a női nem között vagy azon túl érzik magukat, mások több nemben is otthon vannak, van, akinek az identitása időben változik, és van, aki egyáltalán nem azonosul semmilyen nemmel. Nem minden nembináris ember használja magára a <em>transz</em> megnevezést, és a nembináris léthez sem orvosi folyamat, sem androgün külső nem szükséges. Ebbe a körbe több önmeghatározás is tartozik:
-              <ul>
-                <li><strong>Agender:</strong> aki nem érzi úgy, hogy lenne nemi identitása, vagy kívül helyezi magát a nem fogalmán.</li>
-                <li><strong>Genderfluid:</strong> aki olyan nemi identitást él meg, amely idővel változhat vagy áramolhat.</li>
-                <li><strong>Bigender / Poligender / Pangender:</strong> aki – saját önmeghatározása szerint – két nemmel, több nemmel vagy a nemek nagyon széles sokaságával azonosul.</li>
-                <li><strong>Demigender:</strong> aki részleges azonosulást érez egy nemmel (férfi, női vagy nembináris; például <em>demiboy</em> vagy <em>demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> tág gyűjtőfogalom, amelyet azok használnak, akik kilépnek a hagyományos nemi kategóriákból.</li>
-              </ul>
-            </li>
-            <li><strong>Nemi identitások és társadalmi szerepek különböző kultúrákban:</strong> a merev kétnemű felosztás nem egyetemes az emberiség történetében. Különböző kultúrák az idők során sajátos identitásokat és társadalmi szerepeket alakítottak ki, amelyek jelentése nem fedhető le gépiesen a mai nyugati kategóriákkal: például a <strong>Two-Spirit</strong> (kortárs észak-amerikai őslakos kifejezés, amely számos őslakos nemzet hagyományait, társadalmi és spirituális szerepeit is idézi, és különbözik a nyugati „nembináris” fogalomtól), a nápolyi népi hagyományban élő <strong>Femminielli</strong>, vagy az indiai szubkontinens történelmi közösségeiben ismert <strong>Hijra</strong>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Nemi önkifejezés</h3>
-          <p>Arra vonatkozik, <strong>hogyan mutatja meg és fejezi ki magát valaki</strong> kifelé az öltözködésen, a stíluson, a megjelenésen, a hangon és a testbeszéden keresztül (olyan elemek által, amelyek nem mindig teljesen tudatos választás eredményei). A férfiasság és nőiesség kódjai kultúránként és korszakonként változnak, és a nemi önkifejezés önmagában sem az identitást, sem az irányultságot nem határozza meg automatikusan.</p>
-          <ul>
-            <li><strong>Férfias, nőies és androgün:</strong> a legkönnyebben felismerhető önkifejezési formák; az androgünia ötvözi vagy meghaladja a hagyományosan férfiashoz és nőieshez kötött jegyeket, anélkül hogy ez automatikusan nembináris identitást jelentene.</li>
-            <li><strong>Gender non-conforming (GNC):</strong> aki nem követi a neméhez hagyományosan társított esztétikai vagy viselkedésbeli elvárásokat (ez cisznemű, transznemű és nembináris emberekre egyaránt igaz lehet).</li>
-            <li><strong>Femboy:</strong> kötetlen kifejezés (önmeghatározás, nem klinikai kategória), amelyet főként olyan – cisznemű vagy transznemű – fiúk és férfiak használnak, akik hagyományosan nőies önkifejezést választanak; néha egyes nembináris emberek is élnek vele. A nőiesebb testalkat vagy egy esetleges hormonkezelés önmagában nem határozza meg az identitást, és nem is szükségszerű vagy tipikus jellemzője a femboy megjelenésnek.</li>
-            <li><strong>Tomboy:</strong> hagyományosan olyan – cisznemű vagy transznemű – lányokra és nőkre használt kifejezés, akiknek stílusa, viselkedése vagy érdeklődése a férfiassághoz kötődik; egyes nembináris emberek is használhatják magukra. A <em>femboy</em> és a <em>tomboy</em> eltérő használati történettel bír, nem tükörképei egymásnak, és kívülről, pusztán a külső megjelenés alapján sem szabad ráaggatni őket senkire.</li>
-            <li><strong>Butch és Femme:</strong> főként a leszbikus és queer kultúrában született kifejezések, amelyeket ma biszexuális és nembináris emberek is használnak; az esztétika (férfiasabb, illetve nőiesebb megjelenés) mellett kulturális hovatartozást és identitást is kifejezhetnek.</li>
-            <li><strong>Crossdresser:</strong> aki hagyományosan a sajátjától eltérő nemhez társított ruhákat visel (nem feltétlenül csak privát térben vagy alkalmanként), anélkül hogy ez transznemű identitást jelentene.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> művészi és előadói gyakorlat, amely a nemi önkifejezést vizsgálja és felerősíti (a színpadon, de azon túl is). A <em>Queen</em>, a <em>King</em> és a <em>Thing</em> művészi megnevezések, nem feltétlenül mindennapi nemi identitások.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Nemmegerősítés</h3>
-          <p>A <strong>nemmegerősítő folyamat</strong> olyan – személyes és nem kötelező – döntéseket jelöl, amelyeket egyes transznemű vagy nembináris emberek azért hoznak meg, hogy összhangban éljenek az identitásukkal. Minden út más, és egy vagy több területet is érinthet:</p>
-          <ul>
-            <li><strong>Társadalmi tranzíció:</strong> választott név vagy új névmások használata, illetve a mindennapi megjelenés megváltoztatása.</li>
-            <li><strong>Orvosi tranzíció:</strong> esetleges egészségügyi kezelések (például hormonterápia vagy műtéti beavatkozások), amelyekről az érintett egyénileg, egészségügyi szakemberekkel közösen dönt.</li>
-            <li><strong>Jogi vagy anyakönyvi tranzíció:</strong> a hivatalos okmányokban szereplő adatok módosítása a jogszabályok által meghatározott eljárások szerint.</li>
-          </ul>
-          <p>Két fontos fogalom, amelyet érdemes ismerni ebben a témában:</p>
-          <ul>
-            <li><strong>Nemi diszfória:</strong> az a klinikailag jelentős lelki feszültség, amely a nemi identitás és a születéskor kijelölt nem közötti összhang hiányából fakadhat. Nem minden transznemű ember él át diszfóriát, és maga a transzneműség nem betegség és nem zavar.</li>
-            <li><strong>Nemi eufória:</strong> az a jóllét, megkönnyebbülés és természetesség érzése, amelyet valaki akkor él meg, amikor a nemét elismerik és megerősítik.</li>
-            <li><strong>Transzfeminin és transzmaszkulin:</strong> tágabb önmeghatározások, amelyeket olyan (bináris vagy nembináris) transznemű emberek használnak, akik a női vagy a férfi spektrumhoz érzik közel magukat; nem szinonimái a <em>femboy</em> vagy a <em>tomboy</em> szavaknak.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Szexuális irányultság és romantikus irányultság</h3>
-          <p>Az irányultság arra vonatkozik, <strong>ki felé érez valaki vonzalmat</strong> — nem szűkíthető le a korábbi viselkedésekre vagy múltbeli kapcsolatokra, és mindig az emberek <strong>nemére</strong> vonatkozik, nem a születéskor kijelölt nemre (például egy transz nőhöz vonzódó heteroszexuális férfi továbbra is heteroszexuális).</p>
-          <h4>Szexuális irányultság</h4>
-          <ul>
-            <li><strong>Heteroszexuális:</strong> vonzalom a sajátunktól eltérő nemű emberek iránt.</li>
-            <li><strong>Homoszexuális (Meleg / Leszbikus):</strong> vonzalom azonos nemű emberek iránt.</li>
-            <li><strong>Heteroflexibilis és Homoflexibilis:</strong> túlnyomórészt heteroszexuális vagy homoszexuális vonzalom, esetenkénti nyitottsággal más nemek felé is.</li>
-            <li><strong>Biszexuális (Bi):</strong> vonzalom egynél több nem iránt, nem feltétlenül ugyanúgy, ugyanolyan mértékben vagy ugyanabban az időben (nem feltétlenül követeli meg a saját nem iránti vonzalmat).</li>
-            <li><strong>Pánszexuális (Pán):</strong> olyan emberek iránti vonzalom, amelyben a nem nem feltétlenül meghatározó szempont.</li>
-            <li><strong>Omniszexuális és Poliszexuális:</strong> az <em>omniszexuális</em> minden nem iránti vonzalmat jelent, ahol a nemnek mégis lehet szerepe; a <em>poliszexuális</em> az elterjedt használat szerint több, de nem minden nem iránti vonzalmat jelöl. A <em>bi</em>, <em>pán</em>, <em>omni</em> és <em>poli</em> megnevezések között sok az átfedés: mindenki azt választja, amelyiket a saját megéléséhez a legközelebb érzi.</li>
-            <li><strong>Abroszexuális:</strong> képlékeny szexuális irányultság, amely idővel változhat vagy ingadozhat (nem határozatlanság és nem is tudatos döntés kérdése).</li>
-            <li><strong>Androszexuális és Gineszexuális:</strong> olyan kifejezések, amelyek a vonzalmat a vonzalom tárgya felől írják le, függetlenül attól, milyen nemű az, aki érzi. Használatuk eltérő: egyesek a férfiasság vagy nőiesség iránti vonzalomra, mások a férfiak vagy nők iránti vonzalomra használják őket.</li>
-            <li><strong>Szapioszexuális:</strong> kötetlen kifejezés (nem klinikai kategória), amellyel egyesek azt hangsúlyozzák, mennyire meghatározó számukra az intellektus és a párbeszéd a vonzalomban.</li>
-            <li><strong>Alloszexuális:</strong> aki nem az aszexuális spektrumhoz tartozik, és érez szexuális vonzalmat.</li>
-            <li><strong>Aszexuális spektrum (Ace):</strong>
-              <ul>
-                <li><strong>Aszexuális:</strong> csekély vagy hiányzó szexuális vonzalom. Különbözik a libidótól, a szexuális viselkedéstől, az önmegtartóztatástól (amely döntés kérdése), valamint a párkapcsolat vagy a szeretet iránti vágytól.</li>
-                <li><strong>Demiszexuális:</strong> a szexuális vonzalom csak mély érzelmi kötődés kialakulása után jelenhet meg (anélkül, hogy az érzelmi kötődés ezt automatikusan garantálná).</li>
-                <li><strong>Szürke-aszexuális (<em>Gray-ace</em>):</strong> ritka, gyenge vagy különleges körülményekhez kötött szexuális vonzalom.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Romantikus irányultság</h4>
-          <ul>
-            <li><strong>Alloromantikus:</strong> aki nem tartozik az aromantikus spektrumhoz, és érez romantikus vonzalmat (ennek különböző formáiban, például <em>heteroromantikus, homoromantikus, biromantikus, pánromantikus, omniromantikus…</em>).</li>
-            <li><strong>Aromantikus spektrum (Aro):</strong>
-              <ul>
-                <li><strong>Aromantikus:</strong> csekély vagy hiányzó romantikus vonzalom. Nem jelenti a szeretetre való képtelenséget, és nem akadályozza meg nagyon mély barátságok vagy más fontos kötelékek kialakítását.</li>
-                <li><strong>Demiromantikus:</strong> a romantikus vonzalom csak jelentős érzelmi kötődés után jelenhet meg.</li>
-                <li><strong>Szürke-romantikus:</strong> ritka vagy feltételekhez kötött romantikus vonzalom.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> aki egyaránt az aromantikus és az aszexuális spektrumban ismer magára.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. A vonzalom egyéb formái</h3>
-          <p>A szexuális és a romantikus vonzalmon túl sokan hasznosnak találják az emberi vonzalom további árnyalatainak megkülönböztetését is:</p>
-          <ul>
-            <li><strong>Esztétikai vonzalom:</strong> egy másik ember szépségének, megjelenésének vagy stílusának értékelése anélkül, hogy ez romantikus vagy szexuális vágyat jelentene.</li>
-            <li><strong>Érzéki vonzalom:</strong> vágy a nem feltétlenül szexuális közelségre vagy testi érintésre (például ölelésre, kézenfogásra, összebújásra).</li>
-            <li><strong>Plátói vonzalom:</strong> vágy egy mély baráti vagy személyes kötődés kialakítására.</li>
-            <li><strong>Szellemi összhang:</strong> erős érdeklődés, amely a gondolatcseréből, a kíváncsiságból és a párbeszédből születik.</li>
-          </ul>
-          <p>Ezek a megkülönböztetések hasznos leíró eszközök, nem egyetemes pszichológiai osztályozások. És mindig érvényes egy egyszerű szabály: <strong>a vágy vagy a közelség egyetlen formája sem helyettesíti a másik ember beleegyezését.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Kapcsolati modellek</h3>
-          <p>Ezek nem irányultságok és nem nemi identitások, hanem azt írják le, hogyan döntik el az emberek, miként építik fel kapcsolataikat, mindig az átláthatóság és a világos megállapodások alapján:</p>
-          <ul>
-            <li><strong>Monogámia:</strong> két ember között megbeszélt romantikus és/vagy szexuális kizárólagosság (nem jelenti a szeretet minden formájának, például a barátságnak a kizárólagosságát).</li>
-            <li><strong>Konszenzuális / etikus nem-monogámia (ENM):</strong> gyűjtőfogalom azokra a kapcsolatokra, amelyekben minden érintett fél kifejezetten egyetért más intim, romantikus vagy szexuális kötelékek lehetőségével. Semmi köze a hűtlenséghez. Többek között ide tartoznak:
-              <ul>
-                <li><strong>Poliamoria:</strong> több tudatos és kölcsönös beleegyezésen alapuló érzelmi kapcsolat megélésének lehetősége (kapcsolati modellként vagy személyes identitásként is megélhető, akár olyan időszakokban is, amikor valakinek nincs egyszerre több partnere).</li>
-                <li><strong>Nyitott kapcsolat:</strong> olyan párkapcsolat, amelyben a felek bizonyos szabadságot adnak egymásnak más emberek felé, olyan határokkal, amelyek páronként nagyon eltérőek lehetnek.</li>
-              </ul>
-            </li>
-            <li><strong>Kapcsolati anarchia:</strong> olyan szemlélet, amely nem követ előre meghatározott hierarchiákat vagy sémákat a barátság, a szerelem és a párkapcsolat között, hanem minden kötődést egyedileg alakít ki — anélkül, hogy ez az elköteleződés, a törődés vagy a felelősség hiányát jelentené.</li>
-            <li><strong>Queerplátói kapcsolat (QPR):</strong> nem a hagyományos értelemben vett romantikus kapcsolat, amelyben az intimitás, a prioritások vagy az elköteleződés formáit az érintettek szabadon határozzák meg; tartalmazhat a romantikához általánosan társított gesztusokat vagy elemeket is, anélkül hogy leértékelné a barátságok értékét.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Átfogó fogalmak és az LGBTQIA+ betűszó</h3>
-          <p>Vannak szavak, amelyek nem egyetlen kategóriához tartoznak, hanem többféle nemi identitást, irányultságot és tapasztalatot ívelnek át:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> elterjedt betűszó (magyarul gyakran LMBTQIA+ formában is használják), amely a <strong>L</strong>eszbikus, <strong>G</strong>ay (meleg), <strong>B</strong>iszexuális, <strong>T</strong>ransznemű, <strong>Q</strong>ueer vagy <strong>Q</strong>uestioning, <strong>I</strong>nterszexuális és <strong>A</strong>szexuális (valamint egyes használatokban az <strong>A</strong>romantikus és <strong>A</strong>gender) embereket jelöli, a <strong>+</strong> jel pedig sok más megélést foglal magában. A rövidítések és azok bővítései kontextustól függően változnak.</li>
-            <li><strong>Queer:</strong> rugalmas gyűjtőfogalom, amelyet azok használnak, akik nem ismernek magukra a hagyományos kategóriákban, vagy nem szeretnek merev címkéket használni, sem a nemükre, sem az irányultságukra nézve. Történelmileg angolul bántó éllel is használták, később a közösség sok tagja pozitívan visszakövetelte; éppen e története miatt csak azokra érdemes használni, akik maguk is azonosulnak vele.</li>
-            <li><strong>Questioning:</strong> aki még keresi és fedezi fel saját nemi identitását vagy irányultságát.</li>
-            <li><strong>Ally (szövetséges):</strong> aki ciszneműként és heteroszexuálisként aktívan támogatja a minden identitás számára tiszteletteljes és befogadó légkört.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>És mi a helyzet a többi árnyalattal?</h4>
-            <p>A nyelv folyamatosan változik, és rengeteg más szó és mikrocímke létezik, amelyekkel valaki jellemezheti magát. Nem kell mindet kívülről tudni: a legjobb iránytű mindig az, ha tisztelettel meghallgatjuk, hogyan mutatkozik be a velünk szemben álló ember.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Gyakori kérdések, röviden tisztázva</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Mi a különbség egy transz nő és egy femboy között?</dt>
-              <dd>Egy transz nő <strong>nőként</strong> azonosítja magát, függetlenül a külsejétől vagy az esetleges orvosi folyamatoktól. A <em>femboy</em> olyan ember, aki így határozza meg önmagát, és jellemzően <strong>fiúként/férfiként</strong> (ciszként vagy transzként) vagy nembinárisként azonosul, hagyományosan nőies önkifejezéssel. Bár egy femboy választhat esztétikai változtatásokat vagy hormonális kezelést, ezek nem szükségszerű vagy tipikus jellemzők. Egy transz nőt az akarata ellenére <em>femboynak</em> nevezni helytelen.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Miért készült ez az útmutató?</h3>
+            <p>A Blalia azért létezik, hogy valódi emberekkel találkozzunk, könnyedén beszélgessünk, új helyeket fedezzünk fel, és élőben is kapcsolatokat építsünk. Épp azért, mert nagyon különböző hátterű, érzékenységű és életútjú embereket fogad be, előfordulhat, hogy az identitással, a stílussal vagy a szeretet megélésével kapcsolatos új szavakkal találkozol.</p>
+            <p>Ez az útmutató nem szakkönyv és nem is egy vizsgalistaként teljesítendő elvárásgyűjtemény: egyszerűen megfogalmazott tájékozódási pont, amely egyszerre szól azoknak, akik szeretnének tisztábban látni gyakran hallott fogalmakban, és azoknak, akik az első pillanattól kezdve tudni szeretnék, hogy a Blalián mindenkit természetességgel és tisztelettel fogadunk.</p>
+            <div class="guide-callout">
+              <h4>Módszertani megjegyzés</h4>
+              <p>Az identitásokkal és irányultságokkal kapcsolatos nyelvhasználat idővel változik. Egyes kifejezések a tudományos szakirodalomból származnak, mások a társadalmi és kulturális mindennapokból. Az ebben az útmutatóban szereplő meghatározások ismeretterjesztő célúak: nem diagnózisok, nem merev kategóriák, és nem kötelező önmeghatározások. Arra szolgálnak, hogy megértsük az embereket, nem pedig arra, hogy az akaratuk ellenére beskatulyázzuk őket.</p>
             </div>
-            <div>
-              <dt>Lehet egy transz férfi femboy?</dt>
-              <dd>Igen: transz férfinak lenni nemi identitás kérdése, míg a <em>femboy</em> a személyes önkifejezésre vonatkozik. Pontosan úgy, ahogy egy cisznemű férfi is szeretheti a nőies esztététikát anélkül, hogy kevésbé lenne férfi, ugyanez igaz egy transz férfira is.</dd>
-            </div>
-            <div>
-              <dt>Mi a különbség egy transz férfi és egy tomboy között?</dt>
-              <dd>Egy transz férfi <strong>férfiként</strong> azonosítja magát, függetlenül a külsejétől vagy az esetleges orvosi folyamatoktól. A <em>tomboy</em> olyan <strong>lány/nő</strong> (cisz vagy transz) — vagy olykor nembináris személy —, akinek stílusa, viselkedése vagy érdeklődése hagyományosan a férfiassághoz kapcsolódik, anélkül hogy ez férfi identitást vagy meghatározott szexuális irányultságot jelentene.</dd>
-            </div>
-            <div>
-              <dt>Lehet egy transz nő tomboy?</dt>
-              <dd>Igen: ahogy egy cisznemű nő is választhat hagyományosan férfias stílust vagy érdeklődési köröket anélkül, hogy ne lenne nő, ugyanez igaz egy transz nőre is. A nemi identitás és a személyes önkifejezés két különálló dimenzió marad.</dd>
-            </div>
-            <div>
-              <dt>Egy nembináris vagy agender embernek kötelező androgün külsővel rendelkeznie?</dt>
-              <dd>Nem. Egy nembináris vagy <em>agender</em> embernek lehet hagyományosan nőies, férfias, androgün vagy idővel változó megjelenése — és dönthet nemmegerősítő folyamat mellett vagy ellen is — anélkül, hogy megszűnne nembinárisnak vagy agendernek lenni.</dd>
-            </div>
-            <div>
-              <dt>Hogyan működnek az olyan irányultságok, mint a heteró, meleg vagy leszbikus azoknál, akik nembinárisok vagy agenderek?</dt>
-              <dd>Sok hagyományos szó kizárólag a férfi/nő felosztásra gondolva született. Aki nembináris vagy agender, szabadon használja azt a megnevezést, amelyet a legközelebb érez magához (például <em>queer</em>, <em>biszexuális</em>, <em>pánszexuális</em>, <em>androszexuális</em> vagy <em>gineszexuális</em>, illetve saját megélése alapján a <em>meleg</em> vagy <em>leszbikus</em> szót), vagy úgy dönt, hogy egyáltalán nem használ címkét.</dd>
-            </div>
-            <div>
-              <dt>Mi a különbség a biszexuális és a pánszexuális között?</dt>
-              <dd>A gyakorlatban nagyon nagy köztük az átfedés. Általában a <em>biszexuális</em> egynél több nem iránti vonzalmat jelent (nem feltétlenül ugyanúgy vagy ugyanolyan mértékben), míg a <em>pánszexuális</em> olyan vonzalmat jelöl, amelyben a nem nem feltétlenül meghatározó tényező. Egyik sem zárja ki a transz embereket (a transz férfiak férfiak, a transz nők nők) vagy a nembináris embereket: mindenki azt a szót választja, amelyik leginkább leírja őt.</dd>
-            </div>
-            <div>
-              <dt>Ha valaki aszexuális vagy aromantikus, akkor nem akar kapcsolatokat?</dt>
-              <dd>Egyáltalán nem biztos: egy aszexuális ember vágyhat szerelemre, érzelmi közelségre és párkapcsolatra; egy aromantikus ember vágyhat mély barátságokra, queerplátói kapcsolatokra vagy szexuális kötelékekre. Mindenki a maga egyedi módján éli meg a saját spektrumát.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Névmások és az olasz nyelv: hogyan igazodjunk el természetesen</h3>
-          <p>Az olasz nyelvben sok melléknévnek és melléknévi igenévnek van nyelvtani neme (<em>benvenuto / benvenuta</em>), ezért teljesen természetes, ha felmerül benned, hogyan szólíthatsz meg helyesen egy nembináris, <em>agender</em> vagy <em>genderfluid</em> személyt. Ehhez elég néhány egyszerű odafigyelés:</p>
-          <ul>
-            <li><strong>Mindig kövesd, amit az illető jelez:</strong> egyes nembináris vagy <em>agender</em> emberek hímnemű, nőnemű vagy mindkétféle alakokat használnak felváltva; aki <em>genderfluid</em>, az különböző időszakokban más-más nyelvtani nemet részesíthet előnyben, vagy nincs merev elvárása.</li>
-            <li><strong>Használd a nevet és természetesen semleges fordulatokat:</strong> amikor valaki sem a hímnemet, sem a nőnemet nem szeretné használni, az olasz nyelv sok spontán és elegáns megoldást kínál — például a keresztneve használatát („chiediamo ad Alex”) vagy a nemileg semleges kifejezéseket („che piacere averti qui!” a „benvenuto/a” helyett, „tutto pronto?” a „sei pronto/a?” helyett, „grazie per la disponibilità”).</li>
-            <li><strong>A Blalia nyelvi megközelítése:</strong> a Blalián az olasz köznyelv eszközeit használjuk arra, hogy befogadóan, természetesen, világosan és közérthetően kommunikáljunk, előnyben részesítve azokat a megfogalmazásokat, amelyek nem igényelnek nem hagyományos jeleket vagy végződéseket (például a csillagot vagy a svát). Így írásban és szóban egyaránt gördülékenyek maradunk, miközben mindenki identitását tiszteletben tartjuk.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>A kiindulópont: öt különálló dimenzió</h3>
+            <p>A legtöbb félreértés abból adódik, amikor egy kalap alá veszünk olyan dolgokat, amelyeket valójában külön érdemes értelmezni. A könnyebb eligazodás érdekében ez az útmutató egy olyan ismeretterjesztő modellt használ, amely öt dimenziót különböztet meg: ezek kölcsönhatásba léphetnek egymással egy ember életében, de egyik sem határozza meg automatikusan a többit.</p>
+            <ol>
+              <li><strong>Nemi jellegek és a születéskor kijelölt nem</strong> — a biológiai adottságok (kromoszómák, hormonok, ivarmirigyek, anatómia) és a születéskor történő besorolás.</li>
+              <li><strong>Nemi identitás</strong> — a saját nem mély, belső megélése.</li>
+              <li><strong>Nemi önkifejezés</strong> — az a mód, ahogyan valaki kifelé megmutatja és kifejezi önmagát (öltözködés, megjelenés, hang, testbeszéd).</li>
+              <li><strong>Szexuális irányultság</strong> — az, hogy ki felé érez valaki szexuális vonzalmat.</li>
+              <li><strong>Romantikus irányultság</strong> — az, hogy ki felé érez valaki romantikus vonzalmat.</li>
+            </ol>
+            <p class="guide-note"><em>Hasznos pontosítás:</em> a pszichológiai szakirodalomban a szexuális irányultságot gyakran tágabb értelemben határozzák meg, amely az érzelmi és identitásbeli elemeket is magában foglalja. A szexuális és a romantikus vonzalom szétválasztása (<em>kettős vonzalmi modell</em>, vagy angolul <em>Split Attraction Model</em>) nagyon hasznos ismeretterjesztő eszköz — különösen az aszexuális és az aromantikus spektrum megértéséhez —, de nem kötelező mindenkire alkalmazni, és nem tévesztendő össze az általános szeretet (például a barátság vagy a családi szeretet) és a romantika közötti különbséggel.</p>
+            <p>Ha ezt az öt dimenziót külön kezeljük, szinte minden kétely eloszlik: <strong>senki testéből vagy külsejéből nem lehet automatikusan kikövetkeztetni, ki ő legbelül, és ki tetszik neki.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Hogyan éljük meg a befogadást a Blalián</h3>
-          <p>A szavakon túl az számít igazán a mindennapokban a Közösségekben, a Csoportos csevegésekben és a személyes találkozókon, ahogyan egymással bánunk:</p>
-          <ul>
-            <li><strong>A választott nevet tiszteletben tartjuk a Közösségekben és a Csoportos csevegésekben.</strong> A Blalia szabályai szerint bemutatkozáskor használható a saját, hivatalos vagy választott keresztnév — vagyis az a név, amellyel valaki a való életben rendszeresen bemutatkozik, függetlenül az identitásától, a nemi önkifejezésétől vagy a személyes útjától (ellentétben a monogramokkal, becenevekkel vagy álnevekkel). A választott névnek a Közösségeken és Csoportos csevegéseken belül van társadalmi érvénye — nem minősül jogi névváltoztatásnak —, és nem igényel semmilyen orvosi vagy bürokratikus eljárást. Ha valaki egy konkrét névvel és névmásokkal mutatkozik be, azokat használjuk, és soha nem használjuk a korábbi nevét az akarata ellenére (<em>deadnaming</em>), illetve nem erőltetjük rá a helytelen nemet (<em>misgendering</em>).</li>
-            <li><strong>Nem ítélünk a külső vagy a profilkép alapján.</strong> Egy fénykép, egy hang vagy egy öltözködési stílus nem árul el mindent arról, aki előttünk áll: mindig hagyjuk, hogy az illető maga meséljen magáról, ha és amikor kedve van hozzá.</li>
-            <li><strong>Kíváncsiság igen, tolakodás nem.</strong> Kedvesen rákérdezni valamire, hogy jobban megértsük egymást, emberi dolog; bizalmas kérdéseket feltenni a testről, kezelésekről, beavatkozásokról vagy a magánéletről viszont nem az, hacsak nem maga az érintett hozza fel a témát. A beleegyezés mindig számít — ugyanúgy a tettekben, mint a kérdésekben.</li>
-            <li><strong>Semmi outing.</strong> A <em>coming out</em> szabad és személyes döntés. Ha valaki másnak az identitásáról vagy irányultságáról az engedélye nélkül nyilvánosan vagy más tagoknak beszélünk (<em>outing</em>), az sérti a magánéletét és a bizalmát.</li>
-            <li><strong>Jóhiszeműen tévedni előfordulhat.</strong> Nagy különbség van egy véletlen nyelvbotlás és a szándékos tiszteletlenség között. Ha figyelmetlenségből kicsúszik egy rossz névmás vagy kifejezés, egy őszinte bocsánatkérés és egy gyors javítás után nyugodtan lehet továbblépni.</li>
-            <li><strong>Szövetségesnek lenni egyszerű.</strong> Ciszneműként és heteroszexuálisként is aktív része vagy a befogadásnak: elég hozzájárulni a felszabadult légkörhöz, tiszteletben tartani mások identitását, és nem hagyni teret a bántó vagy helytelen viccelődésnek.</li>
-            <li><strong>Nem kötelező felcímkézni magad.</strong> A Blalián senkinek sem kell nyilatkoznia az irányultságáról vagy az identitásáról, és senkinek sem kell „megmagyaráznia”, ki ő.</li>
-            <li><strong>A Csapat mindig itt van.</strong> Ha egy megjegyzés vagy viselkedés kényelmetlenül érint, jelezheted a csoportban az <code class="inline-code">@admin</code> megjelöléssel válaszolva, vagy írhatsz privátban a Csapatnak, illetve ide: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Biológiai nem és nemi jellegek</h3>
+            <ul>
+              <li><strong>Nemi jellegek és születéskori besorolás:</strong> a nemi jellegek közé tartoznak a kromoszómák, a hormonok, az ivarmirigyek, a belső és külső anatómia, valamint a másodlagos nemi jellegek, és ezek az élet során változhatnak is. Születéskor általában a külső nemi szervek alapján történik egy besorolás: az <strong>AMAB</strong> (<em>Assigned Male At Birth</em> – születéskor férfinak kijelölt) és az <strong>AFAB</strong> (<em>Assigned Female At Birth</em> – születéskor nőnek kijelölt) rövidítések a születéskori besorolást jelzik, nem az érintett személy jelenlegi identitását.</li>
+              <li><strong>Interszexualitás — A nemi jellegek variációi:</strong> azt az állapotot írja le, amikor valaki olyan nemi jellegekkel (kromoszomális, hormonális, ivarmirigyi vagy anatómiai adottságokkal) születik, amelyek nem illeszkednek maradéktalanul a férfi vagy női testre jellemző bináris meghatározásokba. Ezek az eltérések felismerhetők születéskor, serdülőkorban vagy akár felnőttkorban is. Az interszexualitás nem jelent egyetlen „harmadik nemet”, nem szexuális irányultság, és nem azonos a transznemű identitással: egy interszexuális ember ugyanúgy azonosulhat ciszneműként, transzneműként vagy nembinárisként.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Források és szerkesztői átláthatóság</h3>
-          <p>Az útmutató mesterséges intelligencia alapú eszközök segítségével készült az alábbi források alapján.</p>
-          <p class="sources-note">A felsorolt források az útmutató ismeretterjesztő pontosságához áttanulmányozott hivatkozások; említésük nem jelenti azt, hogy a megnevezett intézmények támogatnák vagy jóváhagynák a Blaliát.</p>
-          <h4>Olasz források</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità és UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (olasz intézményi forrás az identitásról, önkifejezésről, irányultságokról, a nemi jellegek variációiról és a nemmegerősítésről; megtekintve: 2026. december 3.).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (olasz egyesületi forrás a szexuális és romantikus irányultságról, a biszexualitásról és az aszexualitásról; megtekintve: 2026. december 3.).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (nyelvészeti tanácsadás a köznyelvi olaszról, a csillagról, a sváról és a természetesen befogadó megoldásokról; megtekintve: 2026. december 3.).</li>
-          </ul>
-          <h4>Nemzetközi források</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (tudományos konszenzusos jelentés a nemről, a nemi identitásról és a szexuális irányultságról; megtekintve: 2026. december 3.).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinikai forrás az identitás, a diszfória, az önkifejezés és a nemmegerősítő folyamatok közötti különbségekről; megtekintve: 2026. december 3.).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (olaszul)</a> és <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (közösségi forrás az aromantikus spektrumról, a vonzalom egyéb formáiról és a queerplátói kapcsolatokról; megtekintve: 2026. december 3.).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (intézményi forrás az észak-amerikai őslakos hagyományokról és kulturális szerepekről; megtekintve: 2026. december 3.).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Nemi identitás</h3>
+            <p>Arra vonatkozik, hogy valaki legbelül milyen neműként azonosítja magát, függetlenül a születéskor kijelölt nemétől, a testi megjelenésétől vagy az esetleges orvosi folyamatoktól.</p>
+            <ul>
+              <li><strong>Cisznemű (cisz):</strong> olyan személy, akinek a nemi identitása megegyezik a születéskor kijelölt nemével.</li>
+              <li><strong>Transznemű (transz):</strong> gyűjtőfogalom azokra, akiknek a nemi identitása eltér a születéskor kijelölt nemüktől. Ide tartoznak a transz férfiak (születéskor nőnek kijelölt személyek, akik férfiként azonosítják magukat), a transz nők (születéskor férfinak kijelölt személyek, akik nőként azonosítják magukat), és sokak számára a nembináris emberek is. A transz identitás nem függ attól, hogy valaki részt vett-e orvosi vagy jogi nemmegerősítő folyamatban.</li>
+              <li><strong>Nembináris (<em>Non-binary</em>, kötetlenül <em>Enby</em>):</strong> gyűjtőfogalom azokra, akik nem kizárólag férfiként vagy nőként azonosítják magukat. Nem egyetlen „köztes harmadik nemet” jelöl, hanem nagyon sokféle megélést foglal magában: vannak, akik a férfi és a női nem között vagy azon túl érzik magukat, mások több nemben is otthon vannak, van, akinek az identitása időben változik, és van, aki egyáltalán nem azonosul semmilyen nemmel. Nem minden nembináris ember használja magára a <em>transz</em> megnevezést, és a nembináris léthez sem orvosi folyamat, sem androgün külső nem szükséges. Ebbe a körbe több önmeghatározás is tartozik:
+                <ul>
+                  <li><strong>Agender:</strong> aki nem érzi úgy, hogy lenne nemi identitása, vagy kívül helyezi magát a nem fogalmán.</li>
+                  <li><strong>Genderfluid:</strong> aki olyan nemi identitást él meg, amely idővel változhat vagy áramolhat.</li>
+                  <li><strong>Bigender / Poligender / Pangender:</strong> aki – saját önmeghatározása szerint – két nemmel, több nemmel vagy a nemek nagyon széles sokaságával azonosul.</li>
+                  <li><strong>Demigender:</strong> aki részleges azonosulást érez egy nemmel (férfi, női vagy nembináris; például <em>demiboy</em> vagy <em>demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> tág gyűjtőfogalom, amelyet azok használnak, akik kilépnek a hagyományos nemi kategóriákból.</li>
+                </ul>
+              </li>
+              <li><strong>Nemi identitások és társadalmi szerepek különböző kultúrákban:</strong> a merev kétnemű felosztás nem egyetemes az emberiség történetében. Különböző kultúrák az idők során sajátos identitásokat és társadalmi szerepeket alakítottak ki, amelyek jelentése nem fedhető le gépiesen a mai nyugati kategóriákkal: például a <strong>Two-Spirit</strong> (kortárs észak-amerikai őslakos kifejezés, amely számos őslakos nemzet hagyományait, társadalmi és spirituális szerepeit is idézi, és különbözik a nyugati „nembináris” fogalomtól), a nápolyi népi hagyományban élő <strong>Femminielli</strong>, vagy az indiai szubkontinens történelmi közösségeiben ismert <strong>Hijra</strong>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Nemi önkifejezés</h3>
+            <p>Arra vonatkozik, <strong>hogyan mutatja meg és fejezi ki magát valaki</strong> kifelé az öltözködésen, a stíluson, a megjelenésen, a hangon és a testbeszéden keresztül (olyan elemek által, amelyek nem mindig teljesen tudatos választás eredményei). A férfiasság és nőiesség kódjai kultúránként és korszakonként változnak, és a nemi önkifejezés önmagában sem az identitást, sem az irányultságot nem határozza meg automatikusan.</p>
+            <ul>
+              <li><strong>Férfias, nőies és androgün:</strong> a legkönnyebben felismerhető önkifejezési formák; az androgünia ötvözi vagy meghaladja a hagyományosan férfiashoz és nőieshez kötött jegyeket, anélkül hogy ez automatikusan nembináris identitást jelentene.</li>
+              <li><strong>Gender non-conforming (GNC):</strong> aki nem követi a neméhez hagyományosan társított esztétikai vagy viselkedésbeli elvárásokat (ez cisznemű, transznemű és nembináris emberekre egyaránt igaz lehet).</li>
+              <li><strong>Femboy:</strong> kötetlen kifejezés (önmeghatározás, nem klinikai kategória), amelyet főként olyan – cisznemű vagy transznemű – fiúk és férfiak használnak, akik hagyományosan nőies önkifejezést választanak; néha egyes nembináris emberek is élnek vele. A nőiesebb testalkat vagy egy esetleges hormonkezelés önmagában nem határozza meg az identitást, és nem is szükségszerű vagy tipikus jellemzője a femboy megjelenésnek.</li>
+              <li><strong>Tomboy:</strong> hagyományosan olyan – cisznemű vagy transznemű – lányokra és nőkre használt kifejezés, akiknek stílusa, viselkedése vagy érdeklődése a férfiassághoz kötődik; egyes nembináris emberek is használhatják magukra. A <em>femboy</em> és a <em>tomboy</em> eltérő használati történettel bír, nem tükörképei egymásnak, és kívülről, pusztán a külső megjelenés alapján sem szabad ráaggatni őket senkire.</li>
+              <li><strong>Butch és Femme:</strong> főként a leszbikus és queer kultúrában született kifejezések, amelyeket ma biszexuális és nembináris emberek is használnak; az esztétika (férfiasabb, illetve nőiesebb megjelenés) mellett kulturális hovatartozást és identitást is kifejezhetnek.</li>
+              <li><strong>Crossdresser:</strong> aki hagyományosan a sajátjától eltérő nemhez társított ruhákat visel (nem feltétlenül csak privát térben vagy alkalmanként), anélkül hogy ez transznemű identitást jelentene.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> művészi és előadói gyakorlat, amely a nemi önkifejezést vizsgálja és felerősíti (a színpadon, de azon túl is). A <em>Queen</em>, a <em>King</em> és a <em>Thing</em> művészi megnevezések, nem feltétlenül mindennapi nemi identitások.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Nemmegerősítés</h3>
+            <p>A <strong>nemmegerősítő folyamat</strong> olyan – személyes és nem kötelező – döntéseket jelöl, amelyeket egyes transznemű vagy nembináris emberek azért hoznak meg, hogy összhangban éljenek az identitásukkal. Minden út más, és egy vagy több területet is érinthet:</p>
+            <ul>
+              <li><strong>Társadalmi tranzíció:</strong> választott név vagy új névmások használata, illetve a mindennapi megjelenés megváltoztatása.</li>
+              <li><strong>Orvosi tranzíció:</strong> esetleges egészségügyi kezelések (például hormonterápia vagy műtéti beavatkozások), amelyekről az érintett egyénileg, egészségügyi szakemberekkel közösen dönt.</li>
+              <li><strong>Jogi vagy anyakönyvi tranzíció:</strong> a hivatalos okmányokban szereplő adatok módosítása a jogszabályok által meghatározott eljárások szerint.</li>
+            </ul>
+            <p>Két fontos fogalom, amelyet érdemes ismerni ebben a témában:</p>
+            <ul>
+              <li><strong>Nemi diszfória:</strong> az a klinikailag jelentős lelki feszültség, amely a nemi identitás és a születéskor kijelölt nem közötti összhang hiányából fakadhat. Nem minden transznemű ember él át diszfóriát, és maga a transzneműség nem betegség és nem zavar.</li>
+              <li><strong>Nemi eufória:</strong> az a jóllét, megkönnyebbülés és természetesség érzése, amelyet valaki akkor él meg, amikor a nemét elismerik és megerősítik.</li>
+              <li><strong>Transzfeminin és transzmaszkulin:</strong> tágabb önmeghatározások, amelyeket olyan (bináris vagy nembináris) transznemű emberek használnak, akik a női vagy a férfi spektrumhoz érzik közel magukat; nem szinonimái a <em>femboy</em> vagy a <em>tomboy</em> szavaknak.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Szexuális irányultság és romantikus irányultság</h3>
+            <p>Az irányultság arra vonatkozik, <strong>ki felé érez valaki vonzalmat</strong> — nem szűkíthető le a korábbi viselkedésekre vagy múltbeli kapcsolatokra, és mindig az emberek <strong>nemére</strong> vonatkozik, nem a születéskor kijelölt nemre (például egy transz nőhöz vonzódó heteroszexuális férfi továbbra is heteroszexuális).</p>
+            <h4>Szexuális irányultság</h4>
+            <ul>
+              <li><strong>Heteroszexuális:</strong> vonzalom a sajátunktól eltérő nemű emberek iránt.</li>
+              <li><strong>Homoszexuális (Meleg / Leszbikus):</strong> vonzalom azonos nemű emberek iránt.</li>
+              <li><strong>Heteroflexibilis és Homoflexibilis:</strong> túlnyomórészt heteroszexuális vagy homoszexuális vonzalom, esetenkénti nyitottsággal más nemek felé is.</li>
+              <li><strong>Biszexuális (Bi):</strong> vonzalom egynél több nem iránt, nem feltétlenül ugyanúgy, ugyanolyan mértékben vagy ugyanabban az időben (nem feltétlenül követeli meg a saját nem iránti vonzalmat).</li>
+              <li><strong>Pánszexuális (Pán):</strong> olyan emberek iránti vonzalom, amelyben a nem nem feltétlenül meghatározó szempont.</li>
+              <li><strong>Omniszexuális és Poliszexuális:</strong> az <em>omniszexuális</em> minden nem iránti vonzalmat jelent, ahol a nemnek mégis lehet szerepe; a <em>poliszexuális</em> az elterjedt használat szerint több, de nem minden nem iránti vonzalmat jelöl. A <em>bi</em>, <em>pán</em>, <em>omni</em> és <em>poli</em> megnevezések között sok az átfedés: mindenki azt választja, amelyiket a saját megéléséhez a legközelebb érzi.</li>
+              <li><strong>Abroszexuális:</strong> képlékeny szexuális irányultság, amely idővel változhat vagy ingadozhat (nem határozatlanság és nem is tudatos döntés kérdése).</li>
+              <li><strong>Androszexuális és Gineszexuális:</strong> olyan kifejezések, amelyek a vonzalmat a vonzalom tárgya felől írják le, függetlenül attól, milyen nemű az, aki érzi. Használatuk eltérő: egyesek a férfiasság vagy nőiesség iránti vonzalomra, mások a férfiak vagy nők iránti vonzalomra használják őket.</li>
+              <li><strong>Szapioszexuális:</strong> kötetlen kifejezés (nem klinikai kategória), amellyel egyesek azt hangsúlyozzák, mennyire meghatározó számukra az intellektus és a párbeszéd a vonzalomban.</li>
+              <li><strong>Alloszexuális:</strong> aki nem az aszexuális spektrumhoz tartozik, és érez szexuális vonzalmat.</li>
+              <li><strong>Aszexuális spektrum (Ace):</strong>
+                <ul>
+                  <li><strong>Aszexuális:</strong> csekély vagy hiányzó szexuális vonzalom. Különbözik a libidótól, a szexuális viselkedéstől, az önmegtartóztatástól (amely döntés kérdése), valamint a párkapcsolat vagy a szeretet iránti vágytól.</li>
+                  <li><strong>Demiszexuális:</strong> a szexuális vonzalom csak mély érzelmi kötődés kialakulása után jelenhet meg (anélkül, hogy az érzelmi kötődés ezt automatikusan garantálná).</li>
+                  <li><strong>Szürke-aszexuális (<em>Gray-ace</em>):</strong> ritka, gyenge vagy különleges körülményekhez kötött szexuális vonzalom.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Romantikus irányultság</h4>
+            <ul>
+              <li><strong>Alloromantikus:</strong> aki nem tartozik az aromantikus spektrumhoz, és érez romantikus vonzalmat (ennek különböző formáiban, például <em>heteroromantikus, homoromantikus, biromantikus, pánromantikus, omniromantikus…</em>).</li>
+              <li><strong>Aromantikus spektrum (Aro):</strong>
+                <ul>
+                  <li><strong>Aromantikus:</strong> csekély vagy hiányzó romantikus vonzalom. Nem jelenti a szeretetre való képtelenséget, és nem akadályozza meg nagyon mély barátságok vagy más fontos kötelékek kialakítását.</li>
+                  <li><strong>Demiromantikus:</strong> a romantikus vonzalom csak jelentős érzelmi kötődés után jelenhet meg.</li>
+                  <li><strong>Szürke-romantikus:</strong> ritka vagy feltételekhez kötött romantikus vonzalom.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> aki egyaránt az aromantikus és az aszexuális spektrumban ismer magára.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. A vonzalom egyéb formái</h3>
+            <p>A szexuális és a romantikus vonzalmon túl sokan hasznosnak találják az emberi vonzalom további árnyalatainak megkülönböztetését is:</p>
+            <ul>
+              <li><strong>Esztétikai vonzalom:</strong> egy másik ember szépségének, megjelenésének vagy stílusának értékelése anélkül, hogy ez romantikus vagy szexuális vágyat jelentene.</li>
+              <li><strong>Érzéki vonzalom:</strong> vágy a nem feltétlenül szexuális közelségre vagy testi érintésre (például ölelésre, kézenfogásra, összebújásra).</li>
+              <li><strong>Plátói vonzalom:</strong> vágy egy mély baráti vagy személyes kötődés kialakítására.</li>
+              <li><strong>Szellemi összhang:</strong> erős érdeklődés, amely a gondolatcseréből, a kíváncsiságból és a párbeszédből születik.</li>
+            </ul>
+            <p>Ezek a megkülönböztetések hasznos leíró eszközök, nem egyetemes pszichológiai osztályozások. És mindig érvényes egy egyszerű szabály: <strong>a vágy vagy a közelség egyetlen formája sem helyettesíti a másik ember beleegyezését.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Kapcsolati modellek</h3>
+            <p>Ezek nem irányultságok és nem nemi identitások, hanem azt írják le, hogyan döntik el az emberek, miként építik fel kapcsolataikat, mindig az átláthatóság és a világos megállapodások alapján:</p>
+            <ul>
+              <li><strong>Monogámia:</strong> két ember között megbeszélt romantikus és/vagy szexuális kizárólagosság (nem jelenti a szeretet minden formájának, például a barátságnak a kizárólagosságát).</li>
+              <li><strong>Konszenzuális / etikus nem-monogámia (ENM):</strong> gyűjtőfogalom azokra a kapcsolatokra, amelyekben minden érintett fél kifejezetten egyetért más intim, romantikus vagy szexuális kötelékek lehetőségével. Semmi köze a hűtlenséghez. Többek között ide tartoznak:
+                <ul>
+                  <li><strong>Poliamoria:</strong> több tudatos és kölcsönös beleegyezésen alapuló érzelmi kapcsolat megélésének lehetősége (kapcsolati modellként vagy személyes identitásként is megélhető, akár olyan időszakokban is, amikor valakinek nincs egyszerre több partnere).</li>
+                  <li><strong>Nyitott kapcsolat:</strong> olyan párkapcsolat, amelyben a felek bizonyos szabadságot adnak egymásnak más emberek felé, olyan határokkal, amelyek páronként nagyon eltérőek lehetnek.</li>
+                </ul>
+              </li>
+              <li><strong>Kapcsolati anarchia:</strong> olyan szemlélet, amely nem követ előre meghatározott hierarchiákat vagy sémákat a barátság, a szerelem és a párkapcsolat között, hanem minden kötődést egyedileg alakít ki — anélkül, hogy ez az elköteleződés, a törődés vagy a felelősség hiányát jelentené.</li>
+              <li><strong>Queerplátói kapcsolat (QPR):</strong> nem a hagyományos értelemben vett romantikus kapcsolat, amelyben az intimitás, a prioritások vagy az elköteleződés formáit az érintettek szabadon határozzák meg; tartalmazhat a romantikához általánosan társított gesztusokat vagy elemeket is, anélkül hogy leértékelné a barátságok értékét.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Átfogó fogalmak és az LGBTQIA+ betűszó</h3>
+            <p>Vannak szavak, amelyek nem egyetlen kategóriához tartoznak, hanem többféle nemi identitást, irányultságot és tapasztalatot ívelnek át:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> elterjedt betűszó (magyarul gyakran LMBTQIA+ formában is használják), amely a <strong>L</strong>eszbikus, <strong>G</strong>ay (meleg), <strong>B</strong>iszexuális, <strong>T</strong>ransznemű, <strong>Q</strong>ueer vagy <strong>Q</strong>uestioning, <strong>I</strong>nterszexuális és <strong>A</strong>szexuális (valamint egyes használatokban az <strong>A</strong>romantikus és <strong>A</strong>gender) embereket jelöli, a <strong>+</strong> jel pedig sok más megélést foglal magában. A rövidítések és azok bővítései kontextustól függően változnak.</li>
+              <li><strong>Queer:</strong> rugalmas gyűjtőfogalom, amelyet azok használnak, akik nem ismernek magukra a hagyományos kategóriákban, vagy nem szeretnek merev címkéket használni, sem a nemükre, sem az irányultságukra nézve. Történelmileg angolul bántó éllel is használták, később a közösség sok tagja pozitívan visszakövetelte; éppen e története miatt csak azokra érdemes használni, akik maguk is azonosulnak vele.</li>
+              <li><strong>Questioning:</strong> aki még keresi és fedezi fel saját nemi identitását vagy irányultságát.</li>
+              <li><strong>Ally (szövetséges):</strong> aki ciszneműként és heteroszexuálisként aktívan támogatja a minden identitás számára tiszteletteljes és befogadó légkört.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>És mi a helyzet a többi árnyalattal?</h4>
+              <p>A nyelv folyamatosan változik, és rengeteg más szó és mikrocímke létezik, amelyekkel valaki jellemezheti magát. Nem kell mindet kívülről tudni: a legjobb iránytű mindig az, ha tisztelettel meghallgatjuk, hogyan mutatkozik be a velünk szemben álló ember.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Gyakori kérdések, röviden tisztázva</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Mi a különbség egy transz nő és egy femboy között?</span></summary>
+                <div class="faq-item__body"><p>Egy transz nő <strong>nőként</strong> azonosítja magát, függetlenül a külsejétől vagy az esetleges orvosi folyamatoktól. A <em>femboy</em> olyan ember, aki így határozza meg önmagát, és jellemzően <strong>fiúként/férfiként</strong> (ciszként vagy transzként) vagy nembinárisként azonosul, hagyományosan nőies önkifejezéssel. Bár egy femboy választhat esztétikai változtatásokat vagy hormonális kezelést, ezek nem szükségszerű vagy tipikus jellemzők. Egy transz nőt az akarata ellenére <em>femboynak</em> nevezni helytelen.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Lehet egy transz férfi femboy?</span></summary>
+                <div class="faq-item__body"><p>Igen: transz férfinak lenni nemi identitás kérdése, míg a <em>femboy</em> a személyes önkifejezésre vonatkozik. Pontosan úgy, ahogy egy cisznemű férfi is szeretheti a nőies esztététikát anélkül, hogy kevésbé lenne férfi, ugyanez igaz egy transz férfira is.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Mi a különbség egy transz férfi és egy tomboy között?</span></summary>
+                <div class="faq-item__body"><p>Egy transz férfi <strong>férfiként</strong> azonosítja magát, függetlenül a külsejétől vagy az esetleges orvosi folyamatoktól. A <em>tomboy</em> olyan <strong>lány/nő</strong> (cisz vagy transz) — vagy olykor nembináris személy —, akinek stílusa, viselkedése vagy érdeklődése hagyományosan a férfiassághoz kapcsolódik, anélkül hogy ez férfi identitást vagy meghatározott szexuális irányultságot jelentene.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Lehet egy transz nő tomboy?</span></summary>
+                <div class="faq-item__body"><p>Igen: ahogy egy cisznemű nő is választhat hagyományosan férfias stílust vagy érdeklődési köröket anélkül, hogy ne lenne nő, ugyanez igaz egy transz nőre is. A nemi identitás és a személyes önkifejezés két különálló dimenzió marad.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Egy nembináris vagy agender embernek kötelező androgün külsővel rendelkeznie?</span></summary>
+                <div class="faq-item__body"><p>Nem. Egy nembináris vagy <em>agender</em> embernek lehet hagyományosan nőies, férfias, androgün vagy idővel változó megjelenése — és dönthet nemmegerősítő folyamat mellett vagy ellen is — anélkül, hogy megszűnne nembinárisnak vagy agendernek lenni.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Hogyan működnek az olyan irányultságok, mint a heteró, meleg vagy leszbikus azoknál, akik nembinárisok vagy agenderek?</span></summary>
+                <div class="faq-item__body"><p>Sok hagyományos szó kizárólag a férfi/nő felosztásra gondolva született. Aki nembináris vagy agender, szabadon használja azt a megnevezést, amelyet a legközelebb érez magához (például <em>queer</em>, <em>biszexuális</em>, <em>pánszexuális</em>, <em>androszexuális</em> vagy <em>gineszexuális</em>, illetve saját megélése alapján a <em>meleg</em> vagy <em>leszbikus</em> szót), vagy úgy dönt, hogy egyáltalán nem használ címkét.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Mi a különbség a biszexuális és a pánszexuális között?</span></summary>
+                <div class="faq-item__body"><p>A gyakorlatban nagyon nagy köztük az átfedés. Általában a <em>biszexuális</em> egynél több nem iránti vonzalmat jelent (nem feltétlenül ugyanúgy vagy ugyanolyan mértékben), míg a <em>pánszexuális</em> olyan vonzalmat jelöl, amelyben a nem nem feltétlenül meghatározó tényező. Egyik sem zárja ki a transz embereket (a transz férfiak férfiak, a transz nők nők) vagy a nembináris embereket: mindenki azt a szót választja, amelyik leginkább leírja őt.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Ha valaki aszexuális vagy aromantikus, akkor nem akar kapcsolatokat?</span></summary>
+                <div class="faq-item__body"><p>Egyáltalán nem biztos: egy aszexuális ember vágyhat szerelemre, érzelmi közelségre és párkapcsolatra; egy aromantikus ember vágyhat mély barátságokra, queerplátói kapcsolatokra vagy szexuális kötelékekre. Mindenki a maga egyedi módján éli meg a saját spektrumát.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Névmások és az olasz nyelv: hogyan igazodjunk el természetesen</h3>
+            <p>Az olasz nyelvben sok melléknévnek és melléknévi igenévnek van nyelvtani neme (<em>benvenuto / benvenuta</em>), ezért teljesen természetes, ha felmerül benned, hogyan szólíthatsz meg helyesen egy nembináris, <em>agender</em> vagy <em>genderfluid</em> személyt. Ehhez elég néhány egyszerű odafigyelés:</p>
+            <ul>
+              <li><strong>Mindig kövesd, amit az illető jelez:</strong> egyes nembináris vagy <em>agender</em> emberek hímnemű, nőnemű vagy mindkétféle alakokat használnak felváltva; aki <em>genderfluid</em>, az különböző időszakokban más-más nyelvtani nemet részesíthet előnyben, vagy nincs merev elvárása.</li>
+              <li><strong>Használd a nevet és természetesen semleges fordulatokat:</strong> amikor valaki sem a hímnemet, sem a nőnemet nem szeretné használni, az olasz nyelv sok spontán és elegáns megoldást kínál — például a keresztneve használatát („chiediamo ad Alex”) vagy a nemileg semleges kifejezéseket („che piacere averti qui!” a „benvenuto/a” helyett, „tutto pronto?” a „sei pronto/a?” helyett, „grazie per la disponibilità”).</li>
+              <li><strong>A Blalia nyelvi megközelítése:</strong> a Blalián az olasz köznyelv eszközeit használjuk arra, hogy befogadóan, természetesen, világosan és közérthetően kommunikáljunk, előnyben részesítve azokat a megfogalmazásokat, amelyek nem igényelnek nem hagyományos jeleket vagy végződéseket (például a csillagot vagy a svát). Így írásban és szóban egyaránt gördülékenyek maradunk, miközben mindenki identitását tiszteletben tartjuk.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Hogyan éljük meg a befogadást a Blalián</h3>
+            <p>A szavakon túl az számít igazán a mindennapokban a Közösségekben, a Csoportos csevegésekben és a személyes találkozókon, ahogyan egymással bánunk:</p>
+            <ul>
+              <li><strong>A választott nevet tiszteletben tartjuk a Közösségekben és a Csoportos csevegésekben.</strong> A Blalia szabályai szerint bemutatkozáskor használható a saját, hivatalos vagy választott keresztnév — vagyis az a név, amellyel valaki a való életben rendszeresen bemutatkozik, függetlenül az identitásától, a nemi önkifejezésétől vagy a személyes útjától (ellentétben a monogramokkal, becenevekkel vagy álnevekkel). A választott névnek a Közösségeken és Csoportos csevegéseken belül van társadalmi érvénye — nem minősül jogi névváltoztatásnak —, és nem igényel semmilyen orvosi vagy bürokratikus eljárást. Ha valaki egy konkrét névvel és névmásokkal mutatkozik be, azokat használjuk, és soha nem használjuk a korábbi nevét az akarata ellenére (<em>deadnaming</em>), illetve nem erőltetjük rá a helytelen nemet (<em>misgendering</em>).</li>
+              <li><strong>Nem ítélünk a külső vagy a profilkép alapján.</strong> Egy fénykép, egy hang vagy egy öltözködési stílus nem árul el mindent arról, aki előttünk áll: mindig hagyjuk, hogy az illető maga meséljen magáról, ha és amikor kedve van hozzá.</li>
+              <li><strong>Kíváncsiság igen, tolakodás nem.</strong> Kedvesen rákérdezni valamire, hogy jobban megértsük egymást, emberi dolog; bizalmas kérdéseket feltenni a testről, kezelésekről, beavatkozásokról vagy a magánéletről viszont nem az, hacsak nem maga az érintett hozza fel a témát. A beleegyezés mindig számít — ugyanúgy a tettekben, mint a kérdésekben.</li>
+              <li><strong>Semmi outing.</strong> A <em>coming out</em> szabad és személyes döntés. Ha valaki másnak az identitásáról vagy irányultságáról az engedélye nélkül nyilvánosan vagy más tagoknak beszélünk (<em>outing</em>), az sérti a magánéletét és a bizalmát.</li>
+              <li><strong>Jóhiszeműen tévedni előfordulhat.</strong> Nagy különbség van egy véletlen nyelvbotlás és a szándékos tiszteletlenség között. Ha figyelmetlenségből kicsúszik egy rossz névmás vagy kifejezés, egy őszinte bocsánatkérés és egy gyors javítás után nyugodtan lehet továbblépni.</li>
+              <li><strong>Szövetségesnek lenni egyszerű.</strong> Ciszneműként és heteroszexuálisként is aktív része vagy a befogadásnak: elég hozzájárulni a felszabadult légkörhöz, tiszteletben tartani mások identitását, és nem hagyni teret a bántó vagy helytelen viccelődésnek.</li>
+              <li><strong>Nem kötelező felcímkézni magad.</strong> A Blalián senkinek sem kell nyilatkoznia az irányultságáról vagy az identitásáról, és senkinek sem kell „megmagyaráznia”, ki ő.</li>
+              <li><strong>A Csapat mindig itt van.</strong> Ha egy megjegyzés vagy viselkedés kényelmetlenül érint, jelezheted a csoportban az <code class="inline-code">@admin</code> megjelöléssel válaszolva, vagy írhatsz privátban a Csapatnak, illetve ide: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Források és szerkesztői átláthatóság</h3>
+            <p>Az útmutató mesterséges intelligencia alapú eszközök segítségével készült az alábbi források alapján.</p>
+            <p class="sources-note">A felsorolt források az útmutató ismeretterjesztő pontosságához áttanulmányozott hivatkozások; említésük nem jelenti azt, hogy a megnevezett intézmények támogatnák vagy jóváhagynák a Blaliát.</p>
+            <h4>Olasz források</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità és UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (olasz intézményi forrás az identitásról, önkifejezésről, irányultságokról, a nemi jellegek variációiról és a nemmegerősítésről; megtekintve: 2026. december 3.).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (olasz egyesületi forrás a szexuális és romantikus irányultságról, a biszexualitásról és az aszexualitásról; megtekintve: 2026. december 3.).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (nyelvészeti tanácsadás a köznyelvi olaszról, a csillagról, a sváról és a természetesen befogadó megoldásokról; megtekintve: 2026. december 3.).</li>
+            </ul>
+            <h4>Nemzetközi források</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (tudományos konszenzusos jelentés a nemről, a nemi identitásról és a szexuális irányultságról; megtekintve: 2026. december 3.).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinikai forrás az identitás, a diszfória, az önkifejezés és a nemmegerősítő folyamatok közötti különbségekről; megtekintve: 2026. december 3.).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (olaszul)</a> és <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (közösségi forrás az aromantikus spektrumról, a vonzalom egyéb formáiról és a queerplátói kapcsolatokról; megtekintve: 2026. december 3.).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (intézményi forrás az észak-amerikai őslakos hagyományokról és kulturális szerepekről; megtekintve: 2026. december 3.).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Készülő útmutató</p>
           <p>Egy külön útmutatón dolgozunk azért, hogy a Blalia Közösségei, Csoportos csevegései és személyes találkozói még világosabbak, kényelmesebbek és befogadóbbak legyenek az írási, beszéd- vagy figyelemnehézségekkel élők (például diszlexia, specifikus tanulási zavarok, ADHD és más neurodivergenciák), valamint a testi, mozgás- vagy érzékszervi fogyatékossággal élő emberek számára.</p>
-          <p>Ha van olyan javaslatod, tapasztalatod vagy gyakorlati szempontod, amelyet szívesen látnál ebben az útmutatóban, már most írhatsz nekünk ide: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</p>
+          <p>Ha van olyan javaslatod, tapasztalatod vagy gyakorlati szempontod, amelyet szívesen látnál ebben az útmutatóban, már most írhatsz nekünk ide: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Fő navigáció">
+      <nav class="footer__nav" aria-label="Blalia · 2016 óta">
         <a href="../">Főoldal</a>
         <a href="../gruppi/">Csoportok</a>
         <a href="../regole/">Szabályok</a>
         <a href="./">Befogadás</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Kapcsolat: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Kapcsolat: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · 2016 óta</p>
   </div>

@@ -10,7 +10,7 @@
 
     <header class="directory__head">
 {{ai_note_block}}
-      <h1>{{rules_h1}}</h1>
+      <h1 id="main-content" tabindex="-1">{{rules_h1}}</h1>
       <p class="subtitle">{{rules_subtitle}}</p>
     </header>
 
@@ -52,7 +52,7 @@
         <p>{{r_comm_lead}}</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-presentazione" tabindex="-1">
           <h3>{{r_comm_intro_title}}</h3>
           <p>{{r_comm_intro_p}}</p>
           <ul>
@@ -62,7 +62,7 @@
           </ul>
           <p>{{r_comm_intro_note}}</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-profilo" tabindex="-1">
           <h3>{{r_comm_profile_title}}</h3>
           <p>{{r_comm_profile_p}}</p>
           <ul>
@@ -71,7 +71,7 @@
             <li>{{r_comm_profile_b3}}</li>
           </ul>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-partecipazione" tabindex="-1">
           <h3>{{r_comm_part_title}}</h3>
           <ul>
             <li>{{r_comm_part_b1}}</li>
@@ -83,17 +83,17 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="chat" aria-labelledby="chat">
+    <section class="dir-panel" data-panel="chat" aria-labelledby="chat" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="chat">{{r_chat_h2}}</h2>
         <p>{{r_chat_lead}}</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-scopo" tabindex="-1">
           <h3>{{r_chat_scope_title}}</h3>
           <p>{{r_chat_scope_p}}</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-partecipazione" tabindex="-1">
           <h3>{{r_chat_part_title}}</h3>
           <ul>
             <li>{{r_chat_part_b1}}</li>
@@ -104,13 +104,13 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano">
+    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="italiano">{{r_learn_h2}}</h2>
         <p>{{r_learn_lead}}</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-italiano-core" tabindex="-1">
           <h3>{{r_learn_core_title}}</h3>
           <ol>
             <li>{{r_learn_b1}}</li>
@@ -119,7 +119,7 @@
             <li>{{r_learn_b4}}</li>
           </ol>
         </div>
-        <div class="dir-subgroup">
+        <div class="dir-subgroup" id="regole-italiano-argomenti" tabindex="-1">
           <h3 class="dir-subhead">{{r_learn_topics_title}}</h3>
           <div class="bento-grid bento-grid--topics">
             <div class="topic-card">

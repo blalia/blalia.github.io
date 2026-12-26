@@ -10,7 +10,7 @@
 
     <header class="directory__head">
 {{ai_note_block}}
-      <h1>{{inc_h1}}</h1>
+      <h1 id="main-content" tabindex="-1">{{inc_h1}}</h1>
       <p class="subtitle">{{inc_subtitle}}</p>
     </header>
 
@@ -26,248 +26,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">{{g_h2}}</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>{{g_why_title}}</h3>
-          <p>{{g_why_p1}}</p>
-          <p>{{g_why_p2}}</p>
-          <div class="guide-callout">
-            <h4>{{g_method_title}}</h4>
-            <p>{{g_method_p}}</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_dim_title}}</h3>
-          <p>{{g_dim_p1}}</p>
-          <ol>
-            <li>{{g_dim_1}}</li>
-            <li>{{g_dim_2}}</li>
-            <li>{{g_dim_3}}</li>
-            <li>{{g_dim_4}}</li>
-            <li>{{g_dim_5}}</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="{{g_h2}}">
+          <ol class="page-toc__list">
+            <li><a href="#perche">{{g_why_title}}</a></li>
+            <li><a href="#dimensioni">{{g_dim_title}}</a></li>
+            <li><a href="#sesso">{{g_s1_title}}</a></li>
+            <li><a href="#identita">{{g_s2_title}}</a></li>
+            <li><a href="#espressione">{{g_s3_title}}</a></li>
+            <li><a href="#affermazione">{{g_s4_title}}</a></li>
+            <li><a href="#orientamenti">{{g_s5_title}}</a></li>
+            <li><a href="#altre-attrazioni">{{g_s6_title}}</a></li>
+            <li><a href="#modelli-relazionali">{{g_s7_title}}</a></li>
+            <li><a href="#termini-trasversali">{{g_s8_title}}</a></li>
+            <li><a href="#faq">{{g_faq_title}}</a></li>
+            <li><a href="#pronomi">{{g_lang_title}}</a></li>
+            <li><a href="#su-blalia">{{g_blalia_title}}</a></li>
+            <li><a href="#fonti">{{g_src_title}}</a></li>
           </ol>
-          <p class="guide-note">{{g_dim_note}}</p>
-          <p>{{g_dim_closing}}</p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>{{g_s1_title}}</h3>
-          <ul>
-            <li>{{g_s1_b1}}</li>
-            <li>{{g_s1_b2}}</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_s2_title}}</h3>
-          <p>{{g_s2_p}}</p>
-          <ul>
-            <li>{{g_s2_cis}}</li>
-            <li>{{g_s2_trans}}</li>
-            <li>{{g_s2_nb}}
-              <ul>
-                <li>{{g_s2_nb_agender}}</li>
-                <li>{{g_s2_nb_fluid}}</li>
-                <li>{{g_s2_nb_multi}}</li>
-                <li>{{g_s2_nb_demi}}</li>
-                <li>{{g_s2_nb_queer}}</li>
-              </ul>
-            </li>
-            <li>{{g_s2_cult}}</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_s3_title}}</h3>
-          <p>{{g_s3_p}}</p>
-          <ul>
-            <li>{{g_s3_mfa}}</li>
-            <li>{{g_s3_gnc}}</li>
-            <li>{{g_s3_femboy}}</li>
-            <li>{{g_s3_tomboy}}</li>
-            <li>{{g_s3_bf}}</li>
-            <li>{{g_s3_cd}}</li>
-            <li>{{g_s3_drag}}</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_s4_title}}</h3>
-          <p>{{g_s4_p1}}</p>
-          <ul>
-            <li>{{g_s4_social}}</li>
-            <li>{{g_s4_med}}</li>
-            <li>{{g_s4_legal}}</li>
-          </ul>
-          <p>{{g_s4_p2}}</p>
-          <ul>
-            <li>{{g_s4_dysphoria}}</li>
-            <li>{{g_s4_euphoria}}</li>
-            <li>{{g_s4_tf_tm}}</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_s5_title}}</h3>
-          <p>{{g_s5_p}}</p>
-          <h4>{{g_s5_sex_h4}}</h4>
-          <ul>
-            <li>{{g_s5_etero}}</li>
-            <li>{{g_s5_omo}}</li>
-            <li>{{g_s5_flex}}</li>
-            <li>{{g_s5_bi}}</li>
-            <li>{{g_s5_pan}}</li>
-            <li>{{g_s5_omni_poli}}</li>
-            <li>{{g_s5_abro}}</li>
-            <li>{{g_s5_andro_gine}}</li>
-            <li>{{g_s5_sapio}}</li>
-            <li>{{g_s5_allo}}</li>
-            <li>{{g_s5_ace_head}}
-              <ul>
-                <li>{{g_s5_ace}}</li>
-                <li>{{g_s5_demi}}</li>
-                <li>{{g_s5_gray_ace}}</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>{{g_s5_rom_h4}}</h4>
-          <ul>
-            <li>{{g_s5_allorom}}</li>
-            <li>{{g_s5_aro_head}}
-              <ul>
-                <li>{{g_s5_aro}}</li>
-                <li>{{g_s5_demirom}}</li>
-                <li>{{g_s5_gray_rom}}</li>
-              </ul>
-            </li>
-            <li>{{g_s5_aroace}}</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_s6_title}}</h3>
-          <p>{{g_s6_p1}}</p>
-          <ul>
-            <li>{{g_s6_estetica}}</li>
-            <li>{{g_s6_sensuale}}</li>
-            <li>{{g_s6_platonica}}</li>
-            <li>{{g_s6_intellettuale}}</li>
-          </ul>
-          <p>{{g_s6_p2}}</p>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_s7_title}}</h3>
-          <p>{{g_s7_p}}</p>
-          <ul>
-            <li>{{g_s7_mono}}</li>
-            <li>{{g_s7_enm}}
-              <ul>
-                <li>{{g_s7_poli}}</li>
-                <li>{{g_s7_aperta}}</li>
-              </ul>
-            </li>
-            <li>{{g_s7_anarchia}}</li>
-            <li>{{g_s7_qpr}}</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_s8_title}}</h3>
-          <p>{{g_s8_p}}</p>
-          <ul>
-            <li>{{g_s8_lgbtqia}}</li>
-            <li>{{g_s8_queer}}</li>
-            <li>{{g_s8_questioning}}</li>
-            <li>{{g_s8_ally}}</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>{{g_s8_other_title}}</h4>
-            <p>{{g_s8_other_p}}</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>{{g_faq_title}}</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>{{g_faq_q1}}</dt>
-              <dd>{{g_faq_a1}}</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>{{g_why_title}}</h3>
+            <p>{{g_why_p1}}</p>
+            <p>{{g_why_p2}}</p>
+            <div class="guide-callout">
+              <h4>{{g_method_title}}</h4>
+              <p>{{g_method_p}}</p>
             </div>
-            <div>
-              <dt>{{g_faq_q2}}</dt>
-              <dd>{{g_faq_a2}}</dd>
-            </div>
-            <div>
-              <dt>{{g_faq_q3}}</dt>
-              <dd>{{g_faq_a3}}</dd>
-            </div>
-            <div>
-              <dt>{{g_faq_q4}}</dt>
-              <dd>{{g_faq_a4}}</dd>
-            </div>
-            <div>
-              <dt>{{g_faq_q5}}</dt>
-              <dd>{{g_faq_a5}}</dd>
-            </div>
-            <div>
-              <dt>{{g_faq_q6}}</dt>
-              <dd>{{g_faq_a6}}</dd>
-            </div>
-            <div>
-              <dt>{{g_faq_q7}}</dt>
-              <dd>{{g_faq_a7}}</dd>
-            </div>
-            <div>
-              <dt>{{g_faq_q8}}</dt>
-              <dd>{{g_faq_a8}}</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>{{g_lang_title}}</h3>
-          <p>{{g_lang_p}}</p>
-          <ul>
-            <li>{{g_lang_b1}}</li>
-            <li>{{g_lang_b2}}</li>
-            <li>{{g_lang_b3}}</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>{{g_dim_title}}</h3>
+            <p>{{g_dim_p1}}</p>
+            <ol>
+              <li>{{g_dim_1}}</li>
+              <li>{{g_dim_2}}</li>
+              <li>{{g_dim_3}}</li>
+              <li>{{g_dim_4}}</li>
+              <li>{{g_dim_5}}</li>
+            </ol>
+            <p class="guide-note">{{g_dim_note}}</p>
+            <p>{{g_dim_closing}}</p>
+          </section>
 
-        <div class="rule-card">
-          <h3>{{g_blalia_title}}</h3>
-          <p>{{g_blalia_p}}</p>
-          <ul>
-            <li>{{g_blalia_b1}}</li>
-            <li>{{g_blalia_b2}}</li>
-            <li>{{g_blalia_b3}}</li>
-            <li>{{g_blalia_b4}}</li>
-            <li>{{g_blalia_b5}}</li>
-            <li>{{g_blalia_b6}}</li>
-            <li>{{g_blalia_b7}}</li>
-            <li>{{g_blalia_b8}}</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>{{g_s1_title}}</h3>
+            <ul>
+              <li>{{g_s1_b1}}</li>
+              <li>{{g_s1_b2}}</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>{{g_src_title}}</h3>
-          <p>{{g_src_p1}}</p>
-          <p class="sources-note">{{g_src_note}}</p>
-          <h4>{{g_src_it_h4}}</h4>
-          <ul class="sources-list">
-            <li>{{g_src_it_1}}</li>
-            <li>{{g_src_it_2}}</li>
-            <li>{{g_src_it_3}}</li>
-          </ul>
-          <h4>{{g_src_int_h4}}</h4>
-          <ul class="sources-list">
-            <li>{{g_src_int_1}}</li>
-            <li>{{g_src_int_2}}</li>
-            <li>{{g_src_int_3}}</li>
-            <li>{{g_src_int_4}}</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>{{g_s2_title}}</h3>
+            <p>{{g_s2_p}}</p>
+            <ul>
+              <li>{{g_s2_cis}}</li>
+              <li>{{g_s2_trans}}</li>
+              <li>{{g_s2_nb}}
+                <ul>
+                  <li>{{g_s2_nb_agender}}</li>
+                  <li>{{g_s2_nb_fluid}}</li>
+                  <li>{{g_s2_nb_multi}}</li>
+                  <li>{{g_s2_nb_demi}}</li>
+                  <li>{{g_s2_nb_queer}}</li>
+                </ul>
+              </li>
+              <li>{{g_s2_cult}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>{{g_s3_title}}</h3>
+            <p>{{g_s3_p}}</p>
+            <ul>
+              <li>{{g_s3_mfa}}</li>
+              <li>{{g_s3_gnc}}</li>
+              <li>{{g_s3_femboy}}</li>
+              <li>{{g_s3_tomboy}}</li>
+              <li>{{g_s3_bf}}</li>
+              <li>{{g_s3_cd}}</li>
+              <li>{{g_s3_drag}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>{{g_s4_title}}</h3>
+            <p>{{g_s4_p1}}</p>
+            <ul>
+              <li>{{g_s4_social}}</li>
+              <li>{{g_s4_med}}</li>
+              <li>{{g_s4_legal}}</li>
+            </ul>
+            <p>{{g_s4_p2}}</p>
+            <ul>
+              <li>{{g_s4_dysphoria}}</li>
+              <li>{{g_s4_euphoria}}</li>
+              <li>{{g_s4_tf_tm}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>{{g_s5_title}}</h3>
+            <p>{{g_s5_p}}</p>
+            <h4>{{g_s5_sex_h4}}</h4>
+            <ul>
+              <li>{{g_s5_etero}}</li>
+              <li>{{g_s5_omo}}</li>
+              <li>{{g_s5_flex}}</li>
+              <li>{{g_s5_bi}}</li>
+              <li>{{g_s5_pan}}</li>
+              <li>{{g_s5_omni_poli}}</li>
+              <li>{{g_s5_abro}}</li>
+              <li>{{g_s5_andro_gine}}</li>
+              <li>{{g_s5_sapio}}</li>
+              <li>{{g_s5_allo}}</li>
+              <li>{{g_s5_ace_head}}
+                <ul>
+                  <li>{{g_s5_ace}}</li>
+                  <li>{{g_s5_demi}}</li>
+                  <li>{{g_s5_gray_ace}}</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>{{g_s5_rom_h4}}</h4>
+            <ul>
+              <li>{{g_s5_allorom}}</li>
+              <li>{{g_s5_aro_head}}
+                <ul>
+                  <li>{{g_s5_aro}}</li>
+                  <li>{{g_s5_demirom}}</li>
+                  <li>{{g_s5_gray_rom}}</li>
+                </ul>
+              </li>
+              <li>{{g_s5_aroace}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>{{g_s6_title}}</h3>
+            <p>{{g_s6_p1}}</p>
+            <ul>
+              <li>{{g_s6_estetica}}</li>
+              <li>{{g_s6_sensuale}}</li>
+              <li>{{g_s6_platonica}}</li>
+              <li>{{g_s6_intellettuale}}</li>
+            </ul>
+            <p>{{g_s6_p2}}</p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>{{g_s7_title}}</h3>
+            <p>{{g_s7_p}}</p>
+            <ul>
+              <li>{{g_s7_mono}}</li>
+              <li>{{g_s7_enm}}
+                <ul>
+                  <li>{{g_s7_poli}}</li>
+                  <li>{{g_s7_aperta}}</li>
+                </ul>
+              </li>
+              <li>{{g_s7_anarchia}}</li>
+              <li>{{g_s7_qpr}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>{{g_s8_title}}</h3>
+            <p>{{g_s8_p}}</p>
+            <ul>
+              <li>{{g_s8_lgbtqia}}</li>
+              <li>{{g_s8_queer}}</li>
+              <li>{{g_s8_questioning}}</li>
+              <li>{{g_s8_ally}}</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>{{g_s8_other_title}}</h4>
+              <p>{{g_s8_other_p}}</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>{{g_faq_title}}</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q1}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a1}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q2}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a2}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q3}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a3}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q4}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a4}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q5}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a5}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q6}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a6}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q7}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a7}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{g_faq_q8}}</span></summary>
+                <div class="faq-item__body"><p>{{g_faq_a8}}</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>{{g_lang_title}}</h3>
+            <p>{{g_lang_p}}</p>
+            <ul>
+              <li>{{g_lang_b1}}</li>
+              <li>{{g_lang_b2}}</li>
+              <li>{{g_lang_b3}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>{{g_blalia_title}}</h3>
+            <p>{{g_blalia_p}}</p>
+            <ul>
+              <li>{{g_blalia_b1}}</li>
+              <li>{{g_blalia_b2}}</li>
+              <li>{{g_blalia_b3}}</li>
+              <li>{{g_blalia_b4}}</li>
+              <li>{{g_blalia_b5}}</li>
+              <li>{{g_blalia_b6}}</li>
+              <li>{{g_blalia_b7}}</li>
+              <li>{{g_blalia_b8}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>{{g_src_title}}</h3>
+            <p>{{g_src_p1}}</p>
+            <p class="sources-note">{{g_src_note}}</p>
+            <h4>{{g_src_it_h4}}</h4>
+            <ul class="sources-list">
+              <li>{{g_src_it_1}}</li>
+              <li>{{g_src_it_2}}</li>
+              <li>{{g_src_it_3}}</li>
+            </ul>
+            <h4>{{g_src_int_h4}}</h4>
+            <ul class="sources-list">
+              <li>{{g_src_int_1}}</li>
+              <li>{{g_src_int_2}}</li>
+              <li>{{g_src_int_3}}</li>
+              <li>{{g_src_int_4}}</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>

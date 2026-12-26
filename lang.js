@@ -15,10 +15,14 @@
     byBcp[LANGS[i][1].toLowerCase()] = LANGS[i];
   }
 
-  function urlFor(iso) {
+  function urlFor(iso, keepState) {
     var path = rootPrefix + (iso ? iso + "/" : "") + pageSlug;
     if (!path) path = "./";
-    return isFile ? path + "index.html" : path;
+    var base = isFile ? path + "index.html" : path;
+    if (keepState && rootPrefix !== "/") {
+      return base + (location.search || "") + (location.hash || "");
+    }
+    return base;
   }
 
   function markChosen() {
@@ -77,7 +81,7 @@
     select.appendChild(frag);
     select.addEventListener("change", function () {
       markChosen();
-      location.href = urlFor(select.value);
+      location.href = urlFor(select.value, true);
     });
   }
 
@@ -115,7 +119,7 @@
 
   var link = document.createElement("a");
   link.className = "lang-banner__link";
-  link.href = urlFor(suggested[0]);
+  link.href = urlFor(suggested[0], true);
   link.hreflang = suggested[1];
   link.addEventListener("click", markChosen);
 

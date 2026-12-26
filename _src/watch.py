@@ -7,8 +7,20 @@ import time
 from pathlib import Path
 
 SRC_DIR = Path(__file__).resolve().parent
+SITE_DIR = SRC_DIR.parent
 WATCH_DIRS = [SRC_DIR / "templates", SRC_DIR / "data"]
-WATCH_FILES = [SRC_DIR / "build.py", SRC_DIR / "verify.py"]
+WATCH_FILES = [
+    SRC_DIR / "build.py",
+    SRC_DIR / "verify.py",
+    SITE_DIR / "style.css",
+    SITE_DIR / "noto-intl.css",
+    SITE_DIR / "noto-cjk.css",
+    SITE_DIR / "groups.js",
+    SITE_DIR / "rules.js",
+    SITE_DIR / "inclusione.js",
+    SITE_DIR / "404.js",
+    SITE_DIR / "privacy" / "index.html",
+]
 
 
 def snapshot() -> dict[Path, float]:
@@ -34,7 +46,7 @@ def run_build_and_verify() -> None:
 
 
 def main() -> None:
-    print("In ascolto su _src/templates/ e _src/data/ (Ctrl+C per uscire)...")
+    print("In ascolto su _src/templates/, _src/data/, CSS e JS (Ctrl+C per uscire)...")
     run_build_and_verify()
     prev = snapshot()
     try:
@@ -42,7 +54,7 @@ def main() -> None:
             time.sleep(0.8)
             curr = snapshot()
             if curr != prev:
-                changed = [p.relative_to(SRC_DIR) for p in curr if curr.get(p) != prev.get(p)]
+                changed = [p.relative_to(SITE_DIR) for p in curr if curr.get(p) != prev.get(p)]
                 print(f"Modifica rilevata: {', '.join(str(c) for c in changed[:5])}")
                 run_build_and_verify()
                 prev = snapshot()

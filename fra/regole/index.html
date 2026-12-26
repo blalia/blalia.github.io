@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Règles — Blalia</title>
   <meta name="description" content="Les règles des Communautés privées, des Chats de groupe publics et de la Communauté Apprendre et pratiquer l’italien de Blalia sur Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/fra/regole/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Règles — Blalia">
   <meta property="og:description" content="Des règles simples et claires pour participer aux Communautés, aux Chats de groupe et à Apprendre et pratiquer l’italien sur Telegram.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Règles — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Règles — Blalia">
+  <meta name="twitter:description" content="Des règles simples et claires pour participer aux Communautés, aux Chats de groupe et à Apprendre et pratiquer l’italien sur Telegram.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Règles — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/regole/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/regole/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/regole/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/regole/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/regole/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/regole/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://blalia.github.io/fra/"},{"@type":"ListItem","position":2,"name":"Règles","item":"https://blalia.github.io/fra/regole/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://blalia.github.io/fra/regole/#webpage","url":"https://blalia.github.io/fra/regole/","name":"Règles — Blalia","description":"Les règles des Communautés privées, des Chats de groupe publics et de la Communauté Apprendre et pratiquer l’italien de Blalia sur Telegram.","inLanguage":"fr","isPartOf":{"@id":"https://blalia.github.io/fra/#website"},"breadcrumb":{"@id":"https://blalia.github.io/fra/regole/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/fra/regole/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://blalia.github.io/fra/"},{"@type":"ListItem","position":2,"name":"Règles","item":"https://blalia.github.io/fra/regole/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Règles de Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Rejoindre maintenant</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Cette page a été traduite de l’italien avec l’aide de l’intelligence artificielle et peut contenir des imprécisions. En cas de doute, la <a href="../../regole/" hreflang="it">version originale en italien</a> fait foi.</p>
       </aside>
-      <h1>Règles de Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Règles de Blalia</h1>
       <p class="subtitle">Quelques règles claires pour garder les Communautés, les Chats de groupe et Apprendre et pratiquer l’italien accueillants et bien organisés.</p>
     </header>
 
@@ -176,7 +187,7 @@
       <div class="common-grid">
         <div class="common-card common-card--highlight">
           <h3>Utilise ton compte personnel</h3>
-          <p>Rejoins-nous uniquement avec ton compte Telegram personnel. Les comptes d’entreprise, commerciaux, de marque ou partagés entre plusieurs personnes ne sont pas autorisés. Si tu utilises le même compte pour ta vie privée et ton travail, veille à ce que toute référence commerciale reste indirecte (dans ton nom, ta photo et ta bio) ; en cas de doute, écris d’abord à <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> pour obtenir de l’aide.</p>
+          <p>Rejoins-nous uniquement avec ton compte Telegram personnel. Les comptes d’entreprise, commerciaux, de marque ou partagés entre plusieurs personnes ne sont pas autorisés. Si tu utilises le même compte pour ta vie privée et ton travail, veille à ce que toute référence commerciale reste indirecte (dans ton nom, ta photo et ta bio) ; en cas de doute, écris d’abord à <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> pour obtenir de l’aide.</p>
         </div>
         <div class="common-card">
           <h3>Respect et légalité</h3>
@@ -188,8 +199,8 @@
         </div>
         <div class="common-card">
           <h3>Signalements, recours et assistance</h3>
-          <p>Le Staff est là pour t’aider à garder les espaces agréables et bien tenus. Réponds à un message avec <code class="inline-code">@admin</code> ou <code class="inline-code">/report</code> pour le signaler, ou écris en privé au Staff ou à <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> si tu as des questions ou besoin d’aide. Si tu as reçu un blocage et souhaites faire un recours, écris en privé à <a href="https://t.me/blaliabot">@blaliabot</a> (<code class="inline-code">/ricorso</code>).</p>
-          <p>Commandes utiles dans le chat : <code class="inline-code">#regole</code> · <code class="inline-code">#gruppi</code> · <code class="inline-code">#inclusione</code> · <code class="inline-code">#aiuto</code>. Pour les questions fréquentes, consulte <a href="https://t.me/domandefrequenti">@domandefrequenti</a>.</p>
+          <p>Le Staff est là pour t’aider à garder les espaces agréables et bien tenus. Réponds à un message avec <code class="inline-code">@admin</code> ou <code class="inline-code">/report</code> pour le signaler, ou écris en privé au Staff ou à <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> si tu as des questions ou besoin d’aide. Si tu as reçu un blocage et souhaites faire un recours, écris en privé à <a href="https://t.me/blaliabot" rel="noopener">@blaliabot</a> (<code class="inline-code">/ricorso</code>).</p>
+          <p>Commandes utiles dans le chat : <code class="inline-code">#regole</code> · <code class="inline-code">#gruppi</code> · <code class="inline-code">#inclusione</code> · <code class="inline-code">#aiuto</code>. Pour les questions fréquentes, consulte <a href="https://t.me/domandefrequenti" rel="noopener">@domandefrequenti</a>.</p>
         </div>
       </div>
     </section>
@@ -209,7 +220,7 @@
         <p>Groupes privés et modérés en langue italienne pour vraiment se connaître et organiser des rencontres, activités, covoiturages, logements, travail, articles d’occasion et études.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-presentazione" tabindex="-1">
           <h3>Présentation obligatoire</h3>
           <p>Dès ton arrivée, présente-toi dans un seul message (texte, audio ou vidéo) en indiquant :</p>
           <ul>
@@ -219,7 +230,7 @@
           </ul>
           <p>Fournir de fausses informations ou un prénom fictif dans ta présentation peut entraîner l’exclusion de la Communauté.</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-profilo" tabindex="-1">
           <h3>Profil reconnaissable</h3>
           <p>Pendant toute ta présence dans les Communautés, garde un profil reconnaissable et fiable :</p>
           <ul>
@@ -228,7 +239,7 @@
             <li>Bio et nom d’utilisateur : le nom d’utilisateur est facultatif ; la bio est libre, sans spam, références commerciales directes ni contenus irrespectueux.</li>
           </ul>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-partecipazione" tabindex="-1">
           <h3>Participation ordonnée</h3>
           <ul>
             <li>Participe, propose, réponds et aide avec respect et civisme.</li>
@@ -240,17 +251,17 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="chat" aria-labelledby="chat">
+    <section class="dir-panel" data-panel="chat" aria-labelledby="chat" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="chat">Chats de groupe publics</h2>
         <p>Groupes publics en langue italienne, dont les messages sont lisibles même sans rejoindre, pensés pour discuter librement et faire de nouvelles connaissances en ligne.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-scopo" tabindex="-1">
           <h3>Uniquement des discussions en ligne</h3>
           <p>Les Chats de groupe servent à bavarder en toute légèreté. On n’y organise pas de rencontres en personne : quand l’envie de se voir arrive, passe par une Communauté.</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-partecipazione" tabindex="-1">
           <h3>Présentation facultative et participation</h3>
           <ul>
             <li>La présentation est facultative : si tu choisis de donner ton prénom, utilise un prénom (d’état civil ou d’usage), c’est-à-dire celui sous lequel tu te présentes habituellement dans la vie réelle — même sous une forme courte, si c’est vraiment ainsi que tu te présentes — indépendamment du genre ou du parcours personnel ; pas d’initiales, de surnoms ni de pseudonymes (même si tu les utilises en personne), ni de prénoms inventés ou abrégés par commodité ou par souci d’anonymat.</li>
@@ -261,13 +272,13 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano">
+    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="italiano">Apprendre et pratiquer l’italien</h2>
         <p>La Communauté dédiée à celles et ceux qui veulent apprendre ou pratiquer l’italien, ouverte aussi aux italophones qui ont envie de donner un coup de main.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-italiano-core" tabindex="-1">
           <h3>Les 4 règles essentielles</h3>
           <ol>
             <li>Présente-toi dans la section « Presentazioni e annunci | Introductions and Announcements » en indiquant ton prénom (d’état civil ou d’usage), c’est-à-dire celui sous lequel tu te présentes habituellement dans la vie réelle — même sous une forme courte si c’est vraiment ainsi que tu te présentes, mais pas d’initiales, de surnoms ni de pseudonymes (même si tu les utilises en personne) ni de prénoms fictifs — ton âge et d’où tu viens ou où tu vis. Uniquement dans ta présentation, tu peux écrire en italien, en anglais ou dans ta langue ; fournir de fausses informations peut entraîner l’exclusion de la Communauté.</li>
@@ -276,7 +287,7 @@
             <li>Si tu as besoin d’aide ou des questions, n’hésite pas à demander.</li>
           </ol>
         </div>
-        <div class="dir-subgroup">
+        <div class="dir-subgroup" id="regole-italiano-argomenti" tabindex="-1">
           <h3 class="dir-subhead">Comment utiliser les sujets du groupe</h3>
           <div class="bento-grid bento-grid--topics">
             <div class="topic-card">
@@ -307,14 +318,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Navigation principale">
+      <nav class="footer__nav" aria-label="Blalia · depuis 2016">
         <a href="../">Accueil</a>
         <a href="../gruppi/">Groupes</a>
         <a href="./">Règles</a>
         <a href="../inclusione/">Inclusion</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Contact : <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Contact : <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · depuis 2016</p>
   </div>

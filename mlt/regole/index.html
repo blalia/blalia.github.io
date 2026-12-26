@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Regoli — Blalia</title>
   <meta name="description" content="Ir-regoli tal-Komunitajiet privati, taċ-Chats ta’ Grupp pubbliċi u tal-Komunità Tgħallem u pprattika t-Taljan ta’ Blalia fuq Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/mlt/regole/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="mt_MT">
   <meta property="og:title" content="Regoli — Blalia">
   <meta property="og:description" content="Regoli ċari u sempliċi biex tipparteċipa fil-Komunitajiet, fiċ-Chats ta’ Grupp u f’Tgħallem u pprattika t-Taljan fuq Telegram.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Regoli — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Regoli — Blalia">
+  <meta name="twitter:description" content="Regoli ċari u sempliċi biex tipparteċipa fil-Komunitajiet, fiċ-Chats ta’ Grupp u f’Tgħallem u pprattika t-Taljan fuq Telegram.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Regoli — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/regole/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/regole/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/regole/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/regole/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/regole/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/regole/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://blalia.github.io/mlt/"},{"@type":"ListItem","position":2,"name":"Regoli","item":"https://blalia.github.io/mlt/regole/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://blalia.github.io/mlt/regole/#webpage","url":"https://blalia.github.io/mlt/regole/","name":"Regoli — Blalia","description":"Ir-regoli tal-Komunitajiet privati, taċ-Chats ta’ Grupp pubbliċi u tal-Komunità Tgħallem u pprattika t-Taljan ta’ Blalia fuq Telegram.","inLanguage":"mt","isPartOf":{"@id":"https://blalia.github.io/mlt/#website"},"breadcrumb":{"@id":"https://blalia.github.io/mlt/regole/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/mlt/regole/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://blalia.github.io/mlt/"},{"@type":"ListItem","position":2,"name":"Regoli","item":"https://blalia.github.io/mlt/regole/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Regoli ta’ Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Ingħaqad issa</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Din il-paġna ġiet tradotta mit-Taljan bl-għajnuna tal-intelliġenza artifiċjali u jista’ jkun fiha xi nuqqasijiet ta’ preċiżjoni. F’każ ta’ dubju, tgħodd <a href="../../regole/" hreflang="it">il-verżjoni oriġinali bit-Taljan</a>.</p>
       </aside>
-      <h1>Regoli ta’ Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Regoli ta’ Blalia</h1>
       <p class="subtitle">Ftit regoli ċari biex inżommu l-Komunitajiet, iċ-Chats ta’ Grupp u Tgħallem u pprattika t-Taljan akkoljenti u ordnati.</p>
     </header>
 
@@ -176,7 +187,7 @@
       <div class="common-grid">
         <div class="common-card common-card--highlight">
           <h3>Uża l-kont personali tiegħek</h3>
-          <p>Idħol biss bil-kont personali tiegħek ta’ Telegram. Kontijiet ta’ kumpaniji, negozji, ditti jew maqsuma bejn aktar minn persuna waħda mhumiex permessi. Jekk tuża l-istess kont kemm għall-ħajja privata kif ukoll għax-xogħol, agħmel ir-referenza kummerċjali mhux diretta (fl-isem, fir-ritratt u fil-bijo); f’każ ta’ dubju, ikteb l-ewwel lil <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> biex tirċievi appoġġ.</p>
+          <p>Idħol biss bil-kont personali tiegħek ta’ Telegram. Kontijiet ta’ kumpaniji, negozji, ditti jew maqsuma bejn aktar minn persuna waħda mhumiex permessi. Jekk tuża l-istess kont kemm għall-ħajja privata kif ukoll għax-xogħol, agħmel ir-referenza kummerċjali mhux diretta (fl-isem, fir-ritratt u fil-bijo); f’każ ta’ dubju, ikteb l-ewwel lil <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> biex tirċievi appoġġ.</p>
         </div>
         <div class="common-card">
           <h3>Rispett u legalità</h3>
@@ -188,8 +199,8 @@
         </div>
         <div class="common-card">
           <h3>Rapporti, appelli u appoġġ</h3>
-          <p>L-Istaff qiegħed għad-dispożizzjoni tiegħek biex iżomm l-ispazji ordnati u akkoljenti. Irrispondi għal messaġġ b’<code class="inline-code">@admin</code> jew <code class="inline-code">/report</code> biex tirrapportah, inkella ikteb fil-privat lill-Istaff jew lil <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> jekk għandek xi dubju jew bżonn ta’ għajnuna. Jekk irċevejt imblukkar u trid tagħmel appell, ikteb fil-privat lil <a href="https://t.me/blaliabot">@blaliabot</a> (<code class="inline-code">/ricorso</code>).</p>
-          <p>Kmandi utli fiċ-chat: <code class="inline-code">#regole</code> · <code class="inline-code">#gruppi</code> · <code class="inline-code">#inclusione</code> · <code class="inline-code">#aiuto</code>. Għall-mistoqsijiet frekwenti iċċekkja <a href="https://t.me/domandefrequenti">@domandefrequenti</a>.</p>
+          <p>L-Istaff qiegħed għad-dispożizzjoni tiegħek biex iżomm l-ispazji ordnati u akkoljenti. Irrispondi għal messaġġ b’<code class="inline-code">@admin</code> jew <code class="inline-code">/report</code> biex tirrapportah, inkella ikteb fil-privat lill-Istaff jew lil <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> jekk għandek xi dubju jew bżonn ta’ għajnuna. Jekk irċevejt imblukkar u trid tagħmel appell, ikteb fil-privat lil <a href="https://t.me/blaliabot" rel="noopener">@blaliabot</a> (<code class="inline-code">/ricorso</code>).</p>
+          <p>Kmandi utli fiċ-chat: <code class="inline-code">#regole</code> · <code class="inline-code">#gruppi</code> · <code class="inline-code">#inclusione</code> · <code class="inline-code">#aiuto</code>. Għall-mistoqsijiet frekwenti iċċekkja <a href="https://t.me/domandefrequenti" rel="noopener">@domandefrequenti</a>.</p>
         </div>
       </div>
     </section>
@@ -209,7 +220,7 @@
         <p>Gruppi privati u moderati bit-Taljan biex issiru tafu lil xulxin tassew u torganizzaw laqgħat, attivitajiet, rikbiet, akkomodazzjoni, xogħol, oġġetti użati u studju.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-presentazione" tabindex="-1">
           <h3>Preżentazzjoni obbligatorja</h3>
           <p>Hekk kif tidħol, ippreżenta ruħek f’messaġġ wieħed (test, awdjo jew vidjow) billi tindika:</p>
           <ul>
@@ -219,7 +230,7 @@
           </ul>
           <p>Li tagħti informazzjoni mhux vera jew isem fittizju fil-preżentazzjoni jista’ jwassal għall-esklużjoni mill-Komunità.</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-profilo" tabindex="-1">
           <h3>Profil rikonoxxibbli</h3>
           <p>Matul iż-żmien kollu tiegħek fil-Komunitajiet żomm profil rikonoxxibbli u affidabbli:</p>
           <ul>
@@ -228,7 +239,7 @@
             <li>Bijo u username: il-username huwa fakultattiv; il-bijo hija ħielsa, mingħajr spam, referenzi kummerċjali diretti jew kontenut bla rispett.</li>
           </ul>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-partecipazione" tabindex="-1">
           <h3>Parteċipazzjoni ordnata</h3>
           <ul>
             <li>Ipparteċipa, ipproponi, irrispondi u għin b’rispett u ċiviltà.</li>
@@ -240,17 +251,17 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="chat" aria-labelledby="chat">
+    <section class="dir-panel" data-panel="chat" aria-labelledby="chat" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="chat">Chats ta’ Grupp pubbliċi</h2>
         <p>Gruppi pubbliċi bit-Taljan, li l-messaġġi tagħhom jistgħu jinqraw anke mingħajr ma tingħaqad, maħsuba biex titkellem b’mod ħieles u ssir taf nies ġodda onlajn.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-scopo" tabindex="-1">
           <h3>Chattjar onlajn biss</h3>
           <p>Iċ-Chats ta’ Grupp iservu biex titkellem b’mod ħafif. Ma jiġux organizzati laqgħat fil-ħajja reali: meta tħoss ix-xewqa li tiltaqa’ ma’ xi ħadd, uża Komunità.</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-partecipazione" tabindex="-1">
           <h3>Preżentazzjoni fakultattiva u parteċipazzjoni</h3>
           <ul>
             <li>Il-preżentazzjoni hija fakultattiva: jekk tagħżel li tgħid ismek, uża isem ta’ persuna (uffiċjali jew magħżul), jiġifieri dak li bih tippreżenta ruħek is-soltu fil-ħajja reali — anke f’forma qasira, jekk tassew hekk tippreżenta ruħek — indipendentement mill-ġeneru jew minn mogħdijiet personali; mhux inizjali, laqmijiet jew psewdonimi (anqas jekk tużahom wiċċ imb wiċċ), u lanqas ismijiet ivvintati jew imqassra għall-kumdità jew għall-anonimità.</li>
@@ -261,13 +272,13 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano">
+    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="italiano">Tgħallem u pprattika t-Taljan</h2>
         <p>Il-Komunità ddedikata għal min irid jitgħallem jew jipprattika l-lingwa Taljana, miftuħa wkoll għal min jitkellem bit-Taljan u jrid jagħti daqqa t’id.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-italiano-core" tabindex="-1">
           <h3>L-4 regoli essenzjali</h3>
           <ol>
             <li>Ippreżenta ruħek fit-taqsima “Presentazioni e annunci | Introductions and Announcements” billi tindika l-isem ta’ persuna tiegħek (uffiċjali jew magħżul), jiġifieri dak li bih tippreżenta ruħek is-soltu fil-ħajja reali — anke f’forma qasira jekk tassew hekk tippreżenta ruħek, iżda mhux inizjali, laqmijiet jew psewdonimi (anqas jekk tużahom wiċċ imb wiċċ) u lanqas ismijiet fittizji — l-età tiegħek u minn fejn int jew fejn tgħix. Fil-preżentazzjoni biss tista’ tikteb bit-Taljan, bl-Ingliż jew bil-lingwa tiegħek; li tagħti dejta mhux vera jista’ jwassal għall-esklużjoni mill-Komunità.</li>
@@ -276,7 +287,7 @@
             <li>Jekk għandek bżonn għajnuna jew għandek dubji, toqgħodx lura milli tistaqsi.</li>
           </ol>
         </div>
-        <div class="dir-subgroup">
+        <div class="dir-subgroup" id="regole-italiano-argomenti" tabindex="-1">
           <h3 class="dir-subhead">Kif tuża s-suġġetti tal-grupp</h3>
           <div class="bento-grid bento-grid--topics">
             <div class="topic-card">
@@ -307,14 +318,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Navigazzjoni prinċipali">
+      <nav class="footer__nav" aria-label="Blalia · mill-2016">
         <a href="../">Home</a>
         <a href="../gruppi/">Gruppi</a>
         <a href="./">Regoli</a>
         <a href="../inclusione/">Inklużjoni</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Kuntatti: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Kuntatti: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · mill-2016</p>
   </div>

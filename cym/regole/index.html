@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Rheolau — Blalia</title>
   <meta name="description" content="Rheolau Cymunedau preifat, Sgyrsiau Grŵp cyhoeddus a Chymuned Dysgu ac ymarfer Eidaleg Blalia ar Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/cym/regole/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="cy_GB">
   <meta property="og:title" content="Rheolau — Blalia">
   <meta property="og:description" content="Rheolau clir a syml ar gyfer cymryd rhan yn y Cymunedau, y Sgyrsiau Grŵp a Dysgu ac ymarfer Eidaleg ar Telegram.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rheolau — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rheolau — Blalia">
+  <meta name="twitter:description" content="Rheolau clir a syml ar gyfer cymryd rhan yn y Cymunedau, y Sgyrsiau Grŵp a Dysgu ac ymarfer Eidaleg ar Telegram.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Rheolau — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/regole/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/regole/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/regole/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/regole/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/regole/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/regole/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hafan","item":"https://blalia.github.io/cym/"},{"@type":"ListItem","position":2,"name":"Rheolau","item":"https://blalia.github.io/cym/regole/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://blalia.github.io/cym/regole/#webpage","url":"https://blalia.github.io/cym/regole/","name":"Rheolau — Blalia","description":"Rheolau Cymunedau preifat, Sgyrsiau Grŵp cyhoeddus a Chymuned Dysgu ac ymarfer Eidaleg Blalia ar Telegram.","inLanguage":"cy","isPartOf":{"@id":"https://blalia.github.io/cym/#website"},"breadcrumb":{"@id":"https://blalia.github.io/cym/regole/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/cym/regole/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Hafan","item":"https://blalia.github.io/cym/"},{"@type":"ListItem","position":2,"name":"Rheolau","item":"https://blalia.github.io/cym/regole/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Rheolau Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Ymuna nawr</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Cyfieithwyd y dudalen hon o’r Eidaleg gyda chymorth deallusrwydd artiffisial, a gall gynnwys rhai anghywirdebau. Os oes unrhyw amheuaeth, y <a href="../../regole/" hreflang="it">fersiwn wreiddiol yn yr Eidaleg</a> sy’n berthnasol.</p>
       </aside>
-      <h1>Rheolau Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Rheolau Blalia</h1>
       <p class="subtitle">Ychydig o reolau clir i gadw’r Cymunedau, y Sgyrsiau Grŵp a Dysgu ac ymarfer Eidaleg yn groesawgar ac yn drefnus.</p>
     </header>
 
@@ -176,7 +187,7 @@
       <div class="common-grid">
         <div class="common-card common-card--highlight">
           <h3>Defnyddia dy gyfrif personol</h3>
-          <p>Ymuna gyda dy gyfrif Telegram personol yn unig. Dydy cyfrifon busnes, masnachol, brand na chyfrifon a rennir rhwng sawl person ddim yn cael eu caniatáu. Os wyt ti’n defnyddio’r un cyfrif ar gyfer bywyd preifat a gwaith, cadwa unrhyw gyfeiriad masnachol yn anuniongyrchol (yn yr enw, y llun a’r bio); os oes gen ti amheuon, ysgrifenna at <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> yn gyntaf i gael cymorth.</p>
+          <p>Ymuna gyda dy gyfrif Telegram personol yn unig. Dydy cyfrifon busnes, masnachol, brand na chyfrifon a rennir rhwng sawl person ddim yn cael eu caniatáu. Os wyt ti’n defnyddio’r un cyfrif ar gyfer bywyd preifat a gwaith, cadwa unrhyw gyfeiriad masnachol yn anuniongyrchol (yn yr enw, y llun a’r bio); os oes gen ti amheuon, ysgrifenna at <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> yn gyntaf i gael cymorth.</p>
         </div>
         <div class="common-card">
           <h3>Parch a chyfreithlondeb</h3>
@@ -188,8 +199,8 @@
         </div>
         <div class="common-card">
           <h3>Adrodd, apelio a chymorth</h3>
-          <p>Mae’r Staff wrth law i gadw’r gofodau yn drefnus ac yn groesawgar. Ateba neges gyda <code class="inline-code">@admin</code> neu <code class="inline-code">/report</code> i adrodd amdani, neu ysgrifenna’n breifat at y Staff neu at <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a> os oes gennyt gwestiynau neu angen cymorth. Os wyt ti wedi cael dy flocio ac eisiau apelio, ysgrifenna’n breifat at <a href="https://t.me/blaliabot">@blaliabot</a> (<code class="inline-code">/ricorso</code>).</p>
-          <p>Gorchmynion defnyddiol yn y sgwrs: <code class="inline-code">#regole</code> · <code class="inline-code">#gruppi</code> · <code class="inline-code">#inclusione</code> · <code class="inline-code">#aiuto</code>. Ar gyfer cwestiynau cyffredin, gweler <a href="https://t.me/domandefrequenti">@domandefrequenti</a>.</p>
+          <p>Mae’r Staff wrth law i gadw’r gofodau yn drefnus ac yn groesawgar. Ateba neges gyda <code class="inline-code">@admin</code> neu <code class="inline-code">/report</code> i adrodd amdani, neu ysgrifenna’n breifat at y Staff neu at <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a> os oes gennyt gwestiynau neu angen cymorth. Os wyt ti wedi cael dy flocio ac eisiau apelio, ysgrifenna’n breifat at <a href="https://t.me/blaliabot" rel="noopener">@blaliabot</a> (<code class="inline-code">/ricorso</code>).</p>
+          <p>Gorchmynion defnyddiol yn y sgwrs: <code class="inline-code">#regole</code> · <code class="inline-code">#gruppi</code> · <code class="inline-code">#inclusione</code> · <code class="inline-code">#aiuto</code>. Ar gyfer cwestiynau cyffredin, gweler <a href="https://t.me/domandefrequenti" rel="noopener">@domandefrequenti</a>.</p>
         </div>
       </div>
     </section>
@@ -209,7 +220,7 @@
         <p>Grwpiau preifat wedi’u cymedroli yn yr iaith Eidaleg i ddod i adnabod eich gilydd go iawn a threfnu cyfarfodydd, gweithgareddau, lifftiau, llety, gwaith, marchnad eitemau ail-law ac astudiaethau.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-presentazione" tabindex="-1">
           <h3>Cyflwyniad gorfodol</h3>
           <p>Cyn gynted ag y byddi di’n ymuno, cyflwyna dy hun mewn un neges (testun, sain neu fideo) gan nodi:</p>
           <ul>
@@ -219,7 +230,7 @@
           </ul>
           <p>Gall rhoi gwybodaeth anwir neu enw ffug yn dy gyflwyniad arwain at dy eithrio o’r Gymuned.</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-profilo" tabindex="-1">
           <h3>Proffil adnabyddadwy</h3>
           <p>Drwy gydol dy amser yn y Cymunedau, cadwa broffil adnabyddadwy a dibynadwy:</p>
           <ul>
@@ -228,7 +239,7 @@
             <li>Bio ac enw defnyddiwr: mae enw defnyddiwr yn ddewisol; mae’r bio yn rhydd, heb sbam, cyfeiriadau masnachol uniongyrchol na chynnwys amharchus.</li>
           </ul>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-partecipazione" tabindex="-1">
           <h3>Cyfranogiad trefnus</h3>
           <ul>
             <li>Cymera ran, awgryma, ateba a helpa gyda pharch a chwrteisi.</li>
@@ -240,17 +251,17 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="chat" aria-labelledby="chat">
+    <section class="dir-panel" data-panel="chat" aria-labelledby="chat" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="chat">Sgyrsiau Grŵp cyhoeddus</h2>
         <p>Grwpiau cyhoeddus yn yr iaith Eidaleg, y gellir darllen eu negeseuon hyd yn oed heb ymuno, wedi’u cynllunio ar gyfer sgwrsio’n rhydd a dod i adnabod pobl newydd ar-lein.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-scopo" tabindex="-1">
           <h3>Sgwrsio ar-lein yn unig</h3>
           <p>Mae’r Sgyrsiau Grŵp yno ar gyfer sgwrsio’n ysgafn. Dydy cyfarfodydd wyneb yn wyneb ddim yn cael eu trefnu yma: pan fydd awydd cwrdd yn bersonol yn codi, defnyddia Gymuned.</p>
         </div>
-        <div class="rule-card">
+        <div class="rule-card" id="regole-chat-partecipazione" tabindex="-1">
           <h3>Cyflwyniad dewisol a chyfranogiad</h3>
           <ul>
             <li>Mae cyflwyno dy hun yn ddewisol: os wyt ti’n dewis dweud dy enw, defnyddia enw personol (cyfreithiol neu ddewisol), sef yr enw rwyt ti’n ei ddefnyddio fel arfer wrth gyflwyno dy hun mewn bywyd go iawn — hyd yn oed ar ffurf fer, os mai felly rwyt ti’n cyflwyno dy hun mewn gwirionedd — waeth beth fo rhywedd neu lwybrau personol; nid blaenlythrennau, llysenwau na ffugenwau (hyd yn oed os wyt ti’n eu defnyddio mewn bywyd go iawn), nac enwau wedi’u dyfeisio neu eu byrhau er hwylustod neu anhysbysrwydd.</li>
@@ -261,13 +272,13 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano">
+    <section class="dir-panel" data-panel="italiano" aria-labelledby="italiano" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="italiano">Dysgu ac ymarfer Eidaleg</h2>
         <p>Y Gymuned ar gyfer unrhyw un sydd eisiau dysgu neu ymarfer yr iaith Eidaleg, yn agored hefyd i siaradwyr Eidaleg sydd eisiau helpu.</p>
       </div>
       <div class="rules-stack">
-        <div class="rule-card">
+        <div class="rule-card" id="regole-italiano-core" tabindex="-1">
           <h3>Y 4 rheol hanfodol</h3>
           <ol>
             <li>Cyflwyna dy hun yn yr adran «Presentazioni e annunci | Introductions and Announcements» gan nodi dy enw personol (cyfreithiol neu ddewisol), sef yr enw rwyt ti’n ei ddefnyddio fel arfer wrth gyflwyno dy hun mewn bywyd go iawn — hyd yn oed ar ffurf fer os mai felly rwyt ti’n cyflwyno dy hun mewn gwirionedd, ond nid blaenlythrennau, llysenwau na ffugenwau (hyd yn oed os wyt ti’n eu defnyddio mewn bywyd go iawn) nac enwau ffug — dy oedran ac o ble rwyt ti’n dod neu ble rwyt ti’n byw. Dim ond yn y cyflwyniad y gallet ti ysgrifennu yn Eidaleg, yn Saesneg neu yn dy iaith dy hun; gall rhoi gwybodaeth anwir arwain at dy eithrio o’r Gymuned.</li>
@@ -276,7 +287,7 @@
             <li>Os oes angen help arnat ti neu os oes gen ti amheuon, paid ag oedi cyn gofyn.</li>
           </ol>
         </div>
-        <div class="dir-subgroup">
+        <div class="dir-subgroup" id="regole-italiano-argomenti" tabindex="-1">
           <h3 class="dir-subhead">Sut i ddefnyddio pynciau’r grŵp</h3>
           <div class="bento-grid bento-grid--topics">
             <div class="topic-card">
@@ -307,14 +318,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Prif lywio">
+      <nav class="footer__nav" aria-label="Blalia · ers 2016">
         <a href="../">Hafan</a>
         <a href="../gruppi/">Grwpiau</a>
         <a href="./">Rheolau</a>
         <a href="../inclusione/">Cynhwysiant</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Cyswllt: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Cyswllt: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · ers 2016</p>
   </div>

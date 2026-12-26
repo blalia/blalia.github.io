@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Kaasatus — Blalia</title>
   <meta name="description" content="Lihtsad ja kõigile avatud juhendid soo, identiteedi, orientatsioonide, suhete ja kaasatuse kohta Blalia Kogukondades ja Grupivestlustes Telegramis.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/est/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="et_EE">
   <meta property="og:title" content="Kaasatus — Blalia">
   <meta property="og:description" content="Lihtsad ja praktilised juhendid, mis aitavad üksteist paremini mõista ning muuta Blalia Kogukonnad, Grupivestlused ja päriselukohtumised kõigi jaoks sõbralikuks ja kaasavaks.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kaasatus — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kaasatus — Blalia">
+  <meta name="twitter:description" content="Lihtsad ja praktilised juhendid, mis aitavad üksteist paremini mõista ning muuta Blalia Kogukonnad, Grupivestlused ja päriselukohtumised kõigi jaoks sõbralikuks ja kaasavaks.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Kaasatus — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Avaleht","item":"https://blalia.github.io/est/"},{"@type":"ListItem","position":2,"name":"Kaasatus","item":"https://blalia.github.io/est/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/est/inclusione/#article","headline":"Sugu, identiteet, orientatsioonid ja suhted","name":"Kaasatus — Blalia","description":"Lihtsad ja kõigile avatud juhendid soo, identiteedi, orientatsioonide, suhete ja kaasatuse kohta Blalia Kogukondades ja Grupivestlustes Telegramis.","inLanguage":"et","url":"https://blalia.github.io/est/inclusione/","mainEntityOfPage":"https://blalia.github.io/est/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/est/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/est/inclusione/#faq","url":"https://blalia.github.io/est/inclusione/","inLanguage":"et","mainEntity":[{"@type":"Question","name":"Mis vahe on transnaisel ja femboy’l?","acceptedAnswer":{"@type":"Answer","text":"Transnaine määratleb end naisena, sõltumata välimusest või võimalikest meditsiinilistest protseduuridest. Femboy on inimene, kes nimetab end nii ning samastub üldjuhul poisi/mehena (cis või trans) või mittebinaarse inimesena, kelle eneseväljendus on tavapäraselt naiselik. Kuigi femboy võib valida esteetilisi muutusi või hormoonravi, ei ole need vajalikud ega tüüpilised tunnused. Transnaise nimetamine femboy’ks vastu tema tahtmist on väär."}},{"@type":"Question","name":"Kas transmees võib olla femboy?","acceptedAnswer":{"@type":"Answer","text":"Jah: transmeheks olemine puudutab sooidentiteeti, samas kui femboy puudutab isiklikku eneseväljendust. Täpselt nii, nagu cis-sooline mees võib nautida naiselikku esteetikat ilma meheks olemast lakkamata, kehtib sama ka transmehe puhul."}},{"@type":"Question","name":"Mis vahe on transmehel ja tomboy’l?","acceptedAnswer":{"@type":"Answer","text":"Transmees määratleb end mehena, sõltumata välimusest või võimalikest meditsiinilistest protseduuridest. Tomboy on tüdruk/naine (cis või trans) — või mõnikord mittebinaarne inimene —, kellel on tavapäraselt mehelikkusega seostatav stiil, käitumine või huvid, ilma et see tähendaks meessoost identiteeti või kindlat seksuaalset orientatsiooni."}},{"@type":"Question","name":"Kas transnaine võib olla tomboy?","acceptedAnswer":{"@type":"Answer","text":"Jah: täpselt nii, nagu cis-sooline naine võib eelistada tavapäraselt mehelikku stiili või huvisid ilma naiseks olemast lakkamata, kehtib sama ka transnaise puhul. Sooidentiteet ja isiklik eneseväljendus on kaks eraldi mõõdet."}},{"@type":"Question","name":"Kas mittebinaarne või agender-inimene peab välja nägema androgüünne?","acceptedAnswer":{"@type":"Answer","text":"Ei. Mittebinaarse või agender-inimese välimus võib olla tavapäraselt naiselik, mehelik, androgüünne või ajas muutuv — ja ta võib läbida või mitte läbida soo kinnitamise protseduure —, ilma et ta lakkaks olemast mittebinaarne või agender."}},{"@type":"Question","name":"Kuidas toimivad sellised orientatsioonid nagu hetero, gei või lesbi mittebinaarse või agender-inimese puhul?","acceptedAnswer":{"@type":"Answer","text":"Paljud traditsioonilised sõnad on tekkinud ainult mehe/naise binaarsust silmas pidades. Mittebinaarne või agender-inimene kasutab vabalt seda mõistet, mis tundub talle kõige lähedasem (näiteks queer, biseksuaalne, panseksuaalne, androseksuaalne või güneseksuaalne, või vastavalt oma kogemusele gei või lesbi), või valib üldse mitte ühtegi silti kasutada."}},{"@type":"Question","name":"Mis vahe on biseksuaalsel ja panseksuaalsel?","acceptedAnswer":{"@type":"Answer","text":"Praktikas kattuvad need suurel määral. Üldjuhul tähistab biseksuaalne tõmmet rohkem kui ühe soo poole (mitte tingimata samal viisil või määral), samas kui panseksuaalne tähistab tõmmet, mille puhul sugu ei ole tingimata määrav tegur. Kumbki neist ei välista transinimesi (transmehed on mehed, transnaised on naised) ega mittebinaarseid inimesi: igaüks valib mõiste, mis teda kõige paremini kirjeldab."}},{"@type":"Question","name":"Kas aseksuaalne või aromantiline inimene ei taha suhteid?","acceptedAnswer":{"@type":"Answer","text":"Mitte tingimata: aseksuaalne inimene võib soovida armastust, emotsionaalset lähedust ja paarisuhet; aromantiline inimene võib soovida sügavaid sõprussuhteid, queer-platoonilisi suhteid või seksuaalsuhteid. Iga inimene kogeb oma spektrit ainulaadsel moel."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/est/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Avaleht","item":"https://blalia.github.io/est/"},{"@type":"ListItem","position":2,"name":"Kaasatus","item":"https://blalia.github.io/est/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Kaasatus Blalias</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Liitu kohe</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Selle lehe juhendid on koostatud ja tõlgitud itaalia keelest tehisintellekti tööriistade abil ning võivad sisaldada ebatäpsusi. Kahtluse korral kehtib <a href="../../inclusione/" hreflang="it">itaaliakeelne originaalversioon</a>.</p>
       </aside>
-      <h1>Kaasatus Blalias</h1>
+      <h1 id="main-content" tabindex="-1">Kaasatus Blalias</h1>
       <p class="subtitle">Lihtsad, praktilised ja kõigile avatud juhendid, et mõista üksteist paremini, murda eelarvamusi ning muuta Blalia Kogukonnad, Grupivestlused ja päriselukohtumised kõigi jaoks vastuvõtvaks.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Sugu, identiteet, orientatsioonid ja suhted</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Miks see juhend olemas on</h3>
-          <p>Blalia on loodud selleks, et kohtuda päris inimestega, ajada vabalt juttu, avastada uusi kohti ja luua sidemeid ka päriselus. Just seetõttu, et siia kogunevad väga erineva tausta, tundlikkuse ja eluteega inimesed, võib ette tulla uusi sõnu, mis on seotud identiteedi, stiili või sellega, kuidas keegi lähedust ja tundeid kogeb.</p>
-          <p>See juhend ei ole teaduslik traktaat ega eksam, mida peab läbima: see on lihtsas keeles teejuht nii neile, kes tahavad saada selgust sõnades, mida sageli kuulevad, kui ka neile, kes soovivad juba esimesest hetkest teada, et Blalias võetakse iga inimene vastu loomulikult ja lugupidavalt.</p>
-          <div class="guide-callout">
-            <h4>Metoodiline märkus</h4>
-            <p>Identiteetide ja orientatsioonidega seotud keel muutub ajas. Mõned mõisted pärinevad teaduskirjandusest, teised ühiskondlikust ja kultuurilisest kasutusest. Selle juhendi selgitused on mõeldud üldiseks tutvustamiseks: need ei ole diagnoosid, jäigad kastid ega kohustus ennast kuhugi määratleda. Need aitavad inimesi mõista, mitte neid vastu tahtmist lahterdada.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Lähtepunkt: viis eraldi mõõdet</h3>
-          <p>Suur osa segadusest tekib siis, kui paneme ühte patta asjad, mida tuleks tegelikult vaadata eraldi. Et selgust luua, kasutab see juhend lihtsat mudelit, mis eristab viit mõõdet: need võivad inimese elus omavahel põimuda, kuid ükski neist ei määra automaatselt teisi.</p>
-          <ol>
-            <li><strong>Sootunnused ja sünnil määratud sugu</strong> — bioloogilised tunnused (kromosoomid, hormoonid, gonaadid, anatoomia) ning sünnihetkel tehtud määratlus.</li>
-            <li><strong>Sooidentiteet</strong> — inimese sügav ja sisemine tunnetus oma soost.</li>
-            <li><strong>Sooväljendus</strong> — see, kuidas inimene end väljapoole näitab ja väljendab (riietus, välimus, hääl, kehakeel).</li>
-            <li><strong>Seksuaalne orientatsioon</strong> — kelle poole inimene tunneb seksuaalset tõmmet.</li>
-            <li><strong>Romantiline orientatsioon</strong> — kelle poole inimene tunneb romantilist tõmmet.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Sugu, identiteet, orientatsioonid ja suhted">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Miks see juhend olemas on</a></li>
+            <li><a href="#dimensioni">Lähtepunkt: viis eraldi mõõdet</a></li>
+            <li><a href="#sesso">1. Sugu ja sootunnused</a></li>
+            <li><a href="#identita">2. Sooidentiteet</a></li>
+            <li><a href="#espressione">3. Sooväljendus</a></li>
+            <li><a href="#affermazione">4. Soo kinnitamine</a></li>
+            <li><a href="#orientamenti">5. Seksuaalne orientatsioon ja romantiline orientatsioon</a></li>
+            <li><a href="#altre-attrazioni">6. Muud tõmbe vormid</a></li>
+            <li><a href="#modelli-relazionali">7. Suhtemudelid</a></li>
+            <li><a href="#termini-trasversali">8. Läbivad mõisted ja lühend LGBTQIA+</a></li>
+            <li><a href="#faq">Sagedased küsimused, lühidalt selgitatuna</a></li>
+            <li><a href="#pronomi">Asesõnad ja itaalia keel: kuidas loomulikult orienteeruda</a></li>
+            <li><a href="#su-blalia">Kuidas me Blalias kaasatust ellu viime</a></li>
+            <li><a href="#fonti">Allikad ja toimetuslik läbipaistvus</a></li>
           </ol>
-          <p class="guide-note"><em>Kasulik täpsustus:</em> psühholoogias määratletakse seksuaalset orientatsiooni sageli laiemalt, hõlmates ka emotsionaalseid ja identiteediga seotud tahke. Seksuaalse ja romantilise tõmbe eristamine (<em>topelttõmbe mudel</em> ehk <em>Split Attraction Model</em>) on väga abistav selgitusvahend — eriti aseksuaalse ja aromantilise spektri mõistmiseks —, kuid see ei ole kõigile kohustuslik ning seda ei tasu segi ajada üldise kiindumuse (nagu sõprus või perekondlik armastus) ja romantika eristamisega.</p>
-          <p>Kui hoida neid mõõtmeid lahus, kaob peaaegu iga kahtlus: <strong>inimese keha või välimuse põhjal ei saa automaatselt järeldada, kes ta sisimas on ega kes talle meeldib.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Sugu ja sootunnused</h3>
-          <ul>
-            <li><strong>Sootunnused ja sünnil määratud sugu:</strong> sootunnuste hulka kuuluvad kromosoomid, hormoonid, gonaadid, sisemine ja välimine anatoomia ning teisesed sootunnused, ja need võivad elu jooksul ka muutuda. Sünnil tehakse tavaliselt määratlus väliste suguelundite põhjal: lühendid <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) ja <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) tähistavad vastavalt sünnil meessoost või naissoost määratlemist, mitte inimese praegust identiteeti.</li>
-            <li><strong>Intersoolisus — sootunnuste variatsioonid:</strong> kirjeldab olukordi, kus inimene sünnib sootunnustega (kromosomaalsete, hormonaalsete, gonaadsete või anatoomiliste tunnustega), mis ei mahu täielikult tavapärastesse binaarsetesse mehe või naise määratlustesse. Neid variatsioone võidakse märgata sünnil, puberteedieas või alles täiskasvanuna. Intersoolisus ei tähenda üht „kolmandat sugu“, see ei ole seksuaalne orientatsioon ega ole sama mis transsooline identiteet: intersooline inimene võib end määratleda kui cis-soolist, transsoolist või mittebinaarset.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Sooidentiteet</h3>
-          <p>See puudutab sugu, millega inimene end sisimas samastab, sõltumata sünnil määratud soost, füüsilisest välimusest või võimalikest meditsiinilistest protseduuridest.</p>
-          <ul>
-            <li><strong>Cis-sooline (cis):</strong> inimene, kelle sooidentiteet ühtib sünnil määratud sooga.</li>
-            <li><strong>Transsooline (trans):</strong> katustermin inimeste kohta, kelle sooidentiteet erineb sünnil määratud soost. Siia kuuluvad transmehed (inimesed, kellele määrati sünnil naissugu ja kes tunnevad end meestena), transnaised (inimesed, kellele määrati sünnil meessugu ja kes tunnevad end naistena) ning paljude jaoks ka mittebinaarsed inimesed. Trans-identiteet ei sõltu sellest, kas inimene on läbinud meditsiinilisi protseduure või muutnud dokumente.</li>
-            <li><strong>Mittebinaarne (<em>Non-binary</em>, kõnekeeles <em>Enby</em>):</strong> katustermin inimeste kohta, kes ei samasta end ainult mehe või ainult naisena. See ei tähenda ühte „kolmandat sugu kuskil vahepeal“, vaid hõlmab väga erinevaid kogemusi: neid, kes tunnevad end mehe ja naise vahepeal või neist väljaspool, neid, kes samastuvad mitme sooga, neid, kelle identiteet ajas voolab, ja neid, kes ei samastu ühegi sooga. Mitte kõik mittebinaarsed inimesed ei kasuta enda kohta silti <em>trans</em>, ning mittebinaarseks olemiseks ei ole vaja meditsiinilist teekonda ega androgüünset välimust. Selle katustermini alla kuuluvad mitmed enesemääratlused:
-              <ul>
-                <li><strong>Agender (sootu):</strong> inimene, kes ei tunne endal sooidentiteeti või asetab end sootunnuste süsteemist väljapoole.</li>
-                <li><strong>Genderfluid (soovoolav):</strong> inimene, kelle sooidentiteet võib ajas muutuda või voolata.</li>
-                <li><strong>Bigender / Polügender / Pangender:</strong> inimene, kes samastub vastavalt kahe sooga, mitme sooga või väga laia hulga sugudega vastavalt oma enesemääratlusele.</li>
-                <li><strong>Demigender:</strong> inimene, kes tunneb osalist samastumist mõne sooga (mehe-, naise- või mittebinaarse sooga; näiteks <em>demiboy</em> või <em>demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> lai katustermin, mida kasutavad inimesed, kes jäävad väljapoole tavapäraseid sookategooriaid.</li>
-              </ul>
-            </li>
-            <li><strong>Sooidentiteet ja ühiskondlikud rollid eri kultuurides:</strong> range jagunemine ainult kaheks sooks ei ole inimkonna ajaloos olnud universaalne. Eri kultuurides on aja jooksul kujunenud oma kindlad identiteedid ja ühiskondlikud rollid, millel on oma tähendus, mida ei saa mehaaniliselt võrdsustada tänapäevaste lääne kategooriatega: näiteks <strong>Two-Spirit</strong> (tänapäevane Põhja-Ameerika põlisrahvaste mõiste, mis viitab ka paljude põlisrahvaste traditsioonidele ning ühiskondlikele ja vaimsetele rollidele ning erineb läänelikust mõistest „mittebinaarne“), <strong>Femminielli</strong> Napoli rahvatraditsioonis ja <strong>Hijra</strong> India poolsaare ajaloolistes kogukondades.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Sooväljendus</h3>
-          <p>See puudutab seda, <strong>kuidas inimene end väljapoole näitab ja väljendab</strong> riietuse, stiili, välimuse, hääle ja kehakeele kaudu (mis ei ole alati täielikult teadliku valiku tulemus). Mehelikkuse ja naiselikkuse normid muutuvad olenevalt kultuurist ja ajastust ning sooväljendus ei määra automaatselt ei identiteeti ega orientatsiooni.</p>
-          <ul>
-            <li><strong>Mehelik, naiselik ja androgüünne:</strong> kõige kergemini äratuntavad väljendusviisid; androgüünsus ühendab või ületab tavapäraselt mehe- ja naisesooga seostatud jooned, ilma et see tähendaks automaatselt mittebinaarset identiteeti.</li>
-            <li><strong>Soorollidele mittevastav (Gender non-conforming, GNC):</strong> inimene, kes ei järgi oma sooga tavapäraselt seostatud välimuse- või käitumisootusi (kehtib nii cis-sooliste, transsooliste kui ka mittebinaarsete inimeste puhul).</li>
-            <li><strong>Femboy:</strong> kõnekeelne mõiste (enesemääratlus, mitte kliiniline kategooria), mida kasutavad eelkõige poisid ja mehed — nii cis- kui ka transsoolised —, kelle väljendusviis on tavapäraselt naiselik; vahel kasutavad seda ka mõned mittebinaarsed inimesed. Naiselik kehakuju või võimalik hormoonravi ei määra iseenesest identiteeti ega ole femboy’le vajalikud ega tüüpilised tunnused.</li>
-            <li><strong>Tomboy:</strong> mõiste, mis käib tavapäraselt tüdrukute ja naiste kohta — nii cis- kui ka transsooliste —, kellel on mehelikkusega seostatav stiil, käitumine või huvid; seda võivad kasutada ka mõned mittebinaarsed inimesed. Mõistetel <em>femboy</em> ja <em>tomboy</em> on erinev kasutuslugu ja need ei ole täpsed peegelpildid, samuti ei tohiks neid kellelegi väljastpoolt pelgalt välimuse põhjal külge kleepida.</li>
-            <li><strong>Butch ja Femme:</strong> mõisted, mis said alguse eelkõige lesbi- ja queer-kultuurist ning mida tänapäeval kasutavad ka biseksuaalsed ja mittebinaarsed inimesed; lisaks esteetikale (vastavalt mehelikumale või naiselikumale) võivad need väljendada kultuurilist kuuluvust ja identiteeti.</li>
-            <li><strong>Crossdresser:</strong> inimene, kes kannab riideid, mida tavapäraselt seostatakse tema omast erineva sooga (mitte tingimata ainult privaatselt või aeg-ajalt), ilma et see tähendaks transsoolist identiteeti.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> kunstiline ja etenduslik praktika, mis uurib ja võimendab sooväljendust (nii laval kui ka väljaspool seda). <em>Queen</em>, <em>king</em> ja <em>thing</em> on kunstilised nimetused, mitte tingimata igapäevased sooidentiteedid.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Soo kinnitamine</h3>
-          <p><strong>Soo kinnitamise teekond</strong> tähistab isiklikke ja mittekohustuslikke valikuid, mida mõned transsoolised või mittebinaarsed inimesed teevad, et elada kooskõlas oma identiteediga. Iga inimese teekond on erinev ja võib hõlmata ühte või mitut tasandit:</p>
-          <ul>
-            <li><strong>Sotsiaalne üleminek:</strong> enda valitud nime või uute asesõnade kasutamine või eneseväljenduse muutmine igapäevaelus.</li>
-            <li><strong>Meditsiiniline üleminek:</strong> võimalikud tervishoiuteenused (näiteks hormoonravi või kirurgilised sekkumised), mille üle otsustatakse individuaalselt koos tervishoiutöötajatega.</li>
-            <li><strong>Juriidiline ehk dokumendijärgne üleminek:</strong> ametlike andmete muutmine dokumentides seadusega ette nähtud korras.</li>
-          </ul>
-          <p>Kaks olulist mõistet, mida selles kontekstis teada:</p>
-          <ul>
-            <li><strong>Soodüsfooria:</strong> kliinilisiliselt oluline psühholoogiline ebamugavus või pinge, mis võib tekkida ebakõlast sooidentiteedi ja sünnil määratud soo vahel. Mitte kõik transsoolised inimesed ei koge düsfooriat ning transsoolisus iseenesest ei ole haigus ega häire.</li>
-            <li><strong>Sooeufooria:</strong> heaolu-, kergendus- ja loomulikkusetunne, mida inimene kogeb siis, kui tema sugu märgatakse ja kinnitatakse.</li>
-            <li><strong>Transfeminiinne ja transmaskuliinne:</strong> laiemad enesemääratlused, mida kasutavad transsoolised (binaarsed või mittebinaarsed) inimesed, kes tunnevad lähedust naiseliku või meheliku spektriga; need ei ole sünonüümid mõistetele <em>femboy</em> või <em>tomboy</em>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Seksuaalne orientatsioon ja romantiline orientatsioon</h3>
-          <p>Orientatsioon puudutab seda, <strong>kelle poole inimene tõmmet tunneb</strong> — see ei taandu pelgalt senisele käitumisele ega varasematele suhetele ning viitab alati inimeste <strong>soole</strong>, mitte sünnil määratud soole (näiteks heteroseksuaalne mees, keda tõmbab transnaine, on endiselt heteroseksuaalne).</p>
-          <h4>Seksuaalne orientatsioon</h4>
-          <ul>
-            <li><strong>Heteroseksuaalne:</strong> tõmme endast erinevast soost inimeste poole.</li>
-            <li><strong>Homoseksuaalne (gei / lesbi):</strong> tõmme samast soost inimeste poole.</li>
-            <li><strong>Heteropaindlik ja homopaindlik:</strong> valdavalt heteroseksuaalne või homoseksuaalne tõmme, millega võib aeg-ajalt kaasneda tõmme ka teiste sugude poole.</li>
-            <li><strong>Biseksuaalne (bi):</strong> tõmme rohkem kui ühe soo poole, mitte tingimata samal viisil, samal määral või samal ajal (ei eelda tingimata tõmmet enda soo poole).</li>
-            <li><strong>Panseksuaalne (pan):</strong> tõmme inimeste poole, mille puhul sugu ei ole määrav tegur.</li>
-            <li><strong>Omniseksuaalne ja polüseksuaalne:</strong> <em>omniseksuaalne</em> tähistab tõmmet kõigi sugude poole, kusjuures sool võib siiski olla oma roll; <em>polüseksuaalne</em> tähistab levinuima kasutuse järgi tõmmet mitme, kuid mitte kõigi sugude poole. Sildid <em>bi</em>, <em>pan</em>, <em>omni</em> ja <em>polü</em> kattuvad suurel määral: igaüks valib selle, mis kõlab tema kogemusega kõige paremini kokku.</li>
-            <li><strong>Abroseksuaalne:</strong> voolav seksuaalne orientatsioon, mis võib ajas muutuda või kõikuda (see ei ole otsustusvõimetus ega teadlik valik).</li>
-            <li><strong>Androseksuaalne ja güneseksuaalne:</strong> mõisted, millega kirjeldatakse tõmmet selle objekti järgi, sõltumata tõmbe tundja enda soost. Kasutusviisid erinevad: osa inimesi kasutab neid viitamaks tõmbele mehelikkuse või naiselikkuse kui sellise poole, teised aga meeste või naiste poole.</li>
-            <li><strong>Sapioseksuaalne:</strong> kõnekeelne mõiste (mitte kliiniline kategooria), mida mõned inimesed kasutavad rõhutamaks, kui kesksel kohal on nende tõmbes intellekt ja vestlus.</li>
-            <li><strong>Alloseksuaalne:</strong> inimene, kes ei samastu aseksuaalse spektriga ja tunneb seksuaalset tõmmet.</li>
-            <li><strong>Aseksuaalne spekter (Ace):</strong>
-              <ul>
-                <li><strong>Aseksuaalne:</strong> vähene või puuduv seksuaalne tõmme. See erineb libiidost, seksuaalkäitumisest, tsölibaadist (mis on teadlik valik) ning soovist suhete või läheduse järele.</li>
-                <li><strong>Demiseksuaalne:</strong> seksuaalne tõmme võib tekkida alles pärast tähendusliku emotsionaalse sideme loomist (ilma et emotsionaalne side seda automaatselt tagaks).</li>
-                <li><strong>Hall-aseksuaalne (<em>Gray-ace</em>):</strong> harv, nõrk või kindlatest olukordadest sõltuv seksuaalne tõmme.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Romantiline orientatsioon</h4>
-          <ul>
-            <li><strong>Alloromantiline:</strong> inimene, kes ei kuulu aromantilisse spektrisse ja tunneb romantilist tõmmet (mitmesugustes vormides, nagu <em>heteroromantiline, homoromantiline, biromantiline, panromantiline, omniromantiline…</em>).</li>
-            <li><strong>Aromantiline spekter (Aro):</strong>
-              <ul>
-                <li><strong>Aromantiline:</strong> vähene või puuduv romantiline tõmme. See ei tähenda võimetust tunda kiindumust ega takista väga sügavate sõprussuhete või muude oluliste sidemete loomist.</li>
-                <li><strong>Demiromantiline:</strong> romantiline tõmme võib tekkida alles pärast tähenduslikku emotsionaalset sidet.</li>
-                <li><strong>Hall-romantiline:</strong> harv või kindlatest tingimustest sõltuv romantiline tõmme.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> inimene, kes samastub korraga nii aromantilise kui ka aseksuaalse spektriga.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. Muud tõmbe vormid</h3>
-          <p>Lisaks seksuaalsele ja romantilisele tõmbele peavad paljud inimesed kasulikuks eristada ka teisi inimliku tõmbe varjundeid:</p>
-          <ul>
-            <li><strong>Esteetiline tõmme:</strong> inimese ilu, välimuse või stiili hindamine, ilma et sellega kaasneks romantiline või seksuaalne soov.</li>
-            <li><strong>Sensuaalne tõmme:</strong> soov füüsilise läheduse või kontakti järele, mis ei ole tingimata seksuaalne (näiteks kallistamine, käest kinni hoidmine, kaisutamine).</li>
-            <li><strong>Platooniline tõmme:</strong> soov luua sügav sõprusside või lähedane isiklik side.</li>
-            <li><strong>Intellektuaalne klapp:</strong> tugev huvi, mis sünnib mõtete vahetamisest, uudishimust ja dialoogist.</li>
-          </ul>
-          <p>Need eristused on kasulikud kirjeldusvahendid, mitte universaalne psühholoogiline liigitus. Ja alati kehtib üks lihtne reegel: <strong>ükski soov ega lähedusiha ei asenda kunagi teise inimese nõusolekut.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Suhtemudelid</h3>
-          <p>Need ei ole orientatsioonid ega sooidentiteedid, vaid kirjeldavad seda, kuidas inimesed valivad oma suhteid üles ehitada — alati läbipaistvuse ja selgete kokkulepete alusel:</p>
-          <ul>
-            <li><strong>Monogaamia:</strong> kahe inimese vahel kokku lepitud romantiline ja/või seksuaalne ainusuhe (see ei välista muid kiindumuse vorme, näiteks sõprust).</li>
-            <li><strong>Konsensuslik / eetiline mittemonogaamia (ENM):</strong> katustermin suhetele, kus kõik asjaosalised lepivad selgesõnaliselt kokku võimaluses luua ka teisi intiim-, romantilisi või seksuaalsuhteid. Sel ei ole midagi pistmist petmisega. Siia kuuluvad muu hulgas:
-              <ul>
-                <li><strong>Polüamooria:</strong> võimalus kogeda korraga mitut teadlikku ja vastastikusel nõusolekul põhinevat armastussuhet (seda võidakse tajuda nii suhtemudeli kui ka isikliku identiteedina, isegi perioodidel, mil inimesel ei ole korraga mitut partnerit).</li>
-                <li><strong>Avatud suhe:</strong> paar, kes lepib kokku vabaduse piirides teiste inimestega suhtlemisel vastavalt reeglitele, mis võivad paariti väga erineda.</li>
-              </ul>
-            </li>
-            <li><strong>Suhteanarhia:</strong> lähenemine, mis loobub etteantud hierarhiatest ja mallidest sõpruse, armastuse ja paarisuhte vahel ning kujundab iga sideme eraldi — ilma et see tähendaks pühendumise, hoolivuse või vastutuse puudumist.</li>
-            <li><strong>Queer-platooniline suhe (QPR):</strong> suhe, mis ei ole tavapärases mõttes romantiline, kuid mille läheduse, tähtsuse ja pühendumuse vormid lepivad osapooled vabalt ise kokku; see võib hõlmata ka tegusid või elemente, mida tavaliselt seostatakse romantikaga, ilma et see pisendaks sõprussuhete väärtust.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Läbivad mõisted ja lühend LGBTQIA+</h3>
-          <p>Mõned sõnad ei kuulu ainult ühte kategooriasse, vaid läbivad erinevaid sooidentiteete, orientatsioone ja kogemusi:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> levinud lühend, mis tähistab inimesi, kes on <strong>L</strong>esbid, <strong>G</strong>eid, <strong>B</strong>iseksuaalsed, <strong>T</strong>ranssoolised, <strong>Q</strong>ueer- või oma identiteeti otsivad (<strong>Q</strong>uestioning), <strong>I</strong>ntersoolised ja <strong>A</strong>seksuaalsed (mõnes kasutuses ka <strong>A</strong>romantilised ja <strong>A</strong>gender ehk sootud), ning märk <strong>+</strong> hõlmab paljusid teisi kogemusi. Lühendid ja nende laiendused varieeruvad olenevalt kontekstist.</li>
-            <li><strong>Queer:</strong> voolav katustermin, mida kasutavad inimesed, kes ei samastu tavapäraste kategooriatega või eelistavad vältida jäiku silte nii soo kui ka orientatsiooni puhul. Ajalooliselt on seda inglise keeles kasutatud ka solvanguna, kuid hiljem on paljud kogukonna liikmed selle positiivse tähendusega tagasi võtnud; just selle ajaloo tõttu tasub seda kasutada ainult nende kohta, kes end ise selle sõnaga määratlevad.</li>
-            <li><strong>Questioning (otsiv / kahtlev):</strong> inimene, kes alles uurib ja püüab mõista oma sooidentiteeti või orientatsiooni.</li>
-            <li><strong>Ally (liitlane):</strong> cis-sooline ja heteroseksuaalne inimene, kes toetab aktiivselt lugupidavat ja kaasavat õhkkonda kõigi identiteetide suhtes.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>Aga kõik teised varjundid?</h4>
-            <p>Keel areneb pidevalt ning olemas on veel palju teisi sõnu ja mikrosilte, millega inimene võib end kirjeldada. Neid kõiki ei ole vaja peast teada: kõige kindlam teejuht on alati lugupidav kuulamine, kuidas sinu vastas olev inimene end ise tutvustab.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Sagedased küsimused, lühidalt selgitatuna</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Mis vahe on transnaisel ja femboy’l?</dt>
-              <dd>Transnaine määratleb end <strong>naisena</strong>, sõltumata välimusest või võimalikest meditsiinilistest protseduuridest. <em>Femboy</em> on inimene, kes nimetab end nii ning samastub üldjuhul <strong>poisi/mehena</strong> (cis või trans) või mittebinaarse inimesena, kelle eneseväljendus on tavapäraselt naiselik. Kuigi femboy võib valida esteetilisi muutusi või hormoonravi, ei ole need vajalikud ega tüüpilised tunnused. Transnaise nimetamine <em>femboy</em>’ks vastu tema tahtmist on väär.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Miks see juhend olemas on</h3>
+            <p>Blalia on loodud selleks, et kohtuda päris inimestega, ajada vabalt juttu, avastada uusi kohti ja luua sidemeid ka päriselus. Just seetõttu, et siia kogunevad väga erineva tausta, tundlikkuse ja eluteega inimesed, võib ette tulla uusi sõnu, mis on seotud identiteedi, stiili või sellega, kuidas keegi lähedust ja tundeid kogeb.</p>
+            <p>See juhend ei ole teaduslik traktaat ega eksam, mida peab läbima: see on lihtsas keeles teejuht nii neile, kes tahavad saada selgust sõnades, mida sageli kuulevad, kui ka neile, kes soovivad juba esimesest hetkest teada, et Blalias võetakse iga inimene vastu loomulikult ja lugupidavalt.</p>
+            <div class="guide-callout">
+              <h4>Metoodiline märkus</h4>
+              <p>Identiteetide ja orientatsioonidega seotud keel muutub ajas. Mõned mõisted pärinevad teaduskirjandusest, teised ühiskondlikust ja kultuurilisest kasutusest. Selle juhendi selgitused on mõeldud üldiseks tutvustamiseks: need ei ole diagnoosid, jäigad kastid ega kohustus ennast kuhugi määratleda. Need aitavad inimesi mõista, mitte neid vastu tahtmist lahterdada.</p>
             </div>
-            <div>
-              <dt>Kas transmees võib olla femboy?</dt>
-              <dd>Jah: transmeheks olemine puudutab sooidentiteeti, samas kui <em>femboy</em> puudutab isiklikku eneseväljendust. Täpselt nii, nagu cis-sooline mees võib nautida naiselikku esteetikat ilma meheks olemast lakkamata, kehtib sama ka transmehe puhul.</dd>
-            </div>
-            <div>
-              <dt>Mis vahe on transmehel ja tomboy’l?</dt>
-              <dd>Transmees määratleb end <strong>mehena</strong>, sõltumata välimusest või võimalikest meditsiinilistest protseduuridest. <em>Tomboy</em> on <strong>tüdruk/naine</strong> (cis või trans) — või mõnikord mittebinaarne inimene —, kellel on tavapäraselt mehelikkusega seostatav stiil, käitumine või huvid, ilma et see tähendaks meessoost identiteeti või kindlat seksuaalset orientatsiooni.</dd>
-            </div>
-            <div>
-              <dt>Kas transnaine võib olla tomboy?</dt>
-              <dd>Jah: täpselt nii, nagu cis-sooline naine võib eelistada tavapäraselt mehelikku stiili või huvisid ilma naiseks olemast lakkamata, kehtib sama ka transnaise puhul. Sooidentiteet ja isiklik eneseväljendus on kaks eraldi mõõdet.</dd>
-            </div>
-            <div>
-              <dt>Kas mittebinaarne või agender-inimene peab välja nägema androgüünne?</dt>
-              <dd>Ei. Mittebinaarse või <em>agender</em>-inimese välimus võib olla tavapäraselt naiselik, mehelik, androgüünne või ajas muutuv — ja ta võib läbida või mitte läbida soo kinnitamise protseduure —, ilma et ta lakkaks olemast mittebinaarne või agender.</dd>
-            </div>
-            <div>
-              <dt>Kuidas toimivad sellised orientatsioonid nagu hetero, gei või lesbi mittebinaarse või agender-inimese puhul?</dt>
-              <dd>Paljud traditsioonilised sõnad on tekkinud ainult mehe/naise binaarsust silmas pidades. Mittebinaarne või agender-inimene kasutab vabalt seda mõistet, mis tundub talle kõige lähedasem (näiteks <em>queer</em>, <em>biseksuaalne</em>, <em>panseksuaalne</em>, <em>androseksuaalne</em> või <em>güneseksuaalne</em>, või vastavalt oma kogemusele <em>gei</em> või <em>lesbi</em>), või valib üldse mitte ühtegi silti kasutada.</dd>
-            </div>
-            <div>
-              <dt>Mis vahe on biseksuaalsel ja panseksuaalsel?</dt>
-              <dd>Praktikas kattuvad need suurel määral. Üldjuhul tähistab <em>biseksuaalne</em> tõmmet rohkem kui ühe soo poole (mitte tingimata samal viisil või määral), samas kui <em>panseksuaalne</em> tähistab tõmmet, mille puhul sugu ei ole tingimata määrav tegur. Kumbki neist ei välista transinimesi (transmehed on mehed, transnaised on naised) ega mittebinaarseid inimesi: igaüks valib mõiste, mis teda kõige paremini kirjeldab.</dd>
-            </div>
-            <div>
-              <dt>Kas aseksuaalne või aromantiline inimene ei taha suhteid?</dt>
-              <dd>Mitte tingimata: aseksuaalne inimene võib soovida armastust, emotsionaalset lähedust ja paarisuhet; aromantiline inimene võib soovida sügavaid sõprussuhteid, queer-platoonilisi suhteid või seksuaalsuhteid. Iga inimene kogeb oma spektrit ainulaadsel moel.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Asesõnad ja itaalia keel: kuidas loomulikult orienteeruda</h3>
-          <p>Itaalia keeles on paljudel omadussõnadel ja kesksõnadel grammatiline sugu (<em>benvenuto / benvenuta</em>) ning on täiesti loomulik küsida, kuidas pöörduda õigesti mittebinaarse, <em>agender</em>- või <em>genderfluid</em>-inimese poole. Piisab mõnest lihtsast tähelepanekust:</p>
-          <ul>
-            <li><strong>Järgi alati seda, mida inimene ise ütleb:</strong> mõned mittebinaarsed või <em>agender</em>-inimesed kasutavad meessoost, naissoost või mõlemaid asesõnu vaheldumisi; <em>genderfluid</em>-inimene võib eri aegadel eelistada erinevaid asesõnu või mitte omada rangeid eelistusi.</li>
-            <li><strong>Kasuta nime ja loomulikult neutraalseid lauseid:</strong> kui inimene eelistab vältida nii mees- kui ka naissugu, pakub itaalia keel palju loomulikke ja kauneid lahendusi — näiteks kasutada tema nime („chiediamo ad Alex“) või valida sooneutraalseid väljendeid („che piacere averti qui!“ fraasi „benvenuto/a“ asemel, „tutto pronto?“ fraasi „sei pronto/a?“ asemel, „grazie per la disponibilità“).</li>
-            <li><strong>Blalia keelevalik:</strong> Blalias kasutame standardse itaalia keele võimalusi, et suhelda kaasavalt, loomulikult, selgelt ja ligipääsetavalt, eelistades sõnastusi, mis ei vaja ebatavalisi sümboleid ega lõppe (nagu tärn või švaa). Nii tagame sujuvuse nii kirjas kui ka kõnes, austades samal ajal iga inimese identiteeti.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>Lähtepunkt: viis eraldi mõõdet</h3>
+            <p>Suur osa segadusest tekib siis, kui paneme ühte patta asjad, mida tuleks tegelikult vaadata eraldi. Et selgust luua, kasutab see juhend lihtsat mudelit, mis eristab viit mõõdet: need võivad inimese elus omavahel põimuda, kuid ükski neist ei määra automaatselt teisi.</p>
+            <ol>
+              <li><strong>Sootunnused ja sünnil määratud sugu</strong> — bioloogilised tunnused (kromosoomid, hormoonid, gonaadid, anatoomia) ning sünnihetkel tehtud määratlus.</li>
+              <li><strong>Sooidentiteet</strong> — inimese sügav ja sisemine tunnetus oma soost.</li>
+              <li><strong>Sooväljendus</strong> — see, kuidas inimene end väljapoole näitab ja väljendab (riietus, välimus, hääl, kehakeel).</li>
+              <li><strong>Seksuaalne orientatsioon</strong> — kelle poole inimene tunneb seksuaalset tõmmet.</li>
+              <li><strong>Romantiline orientatsioon</strong> — kelle poole inimene tunneb romantilist tõmmet.</li>
+            </ol>
+            <p class="guide-note"><em>Kasulik täpsustus:</em> psühholoogias määratletakse seksuaalset orientatsiooni sageli laiemalt, hõlmates ka emotsionaalseid ja identiteediga seotud tahke. Seksuaalse ja romantilise tõmbe eristamine (<em>topelttõmbe mudel</em> ehk <em>Split Attraction Model</em>) on väga abistav selgitusvahend — eriti aseksuaalse ja aromantilise spektri mõistmiseks —, kuid see ei ole kõigile kohustuslik ning seda ei tasu segi ajada üldise kiindumuse (nagu sõprus või perekondlik armastus) ja romantika eristamisega.</p>
+            <p>Kui hoida neid mõõtmeid lahus, kaob peaaegu iga kahtlus: <strong>inimese keha või välimuse põhjal ei saa automaatselt järeldada, kes ta sisimas on ega kes talle meeldib.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Kuidas me Blalias kaasatust ellu viime</h3>
-          <p>Lisaks sõnadele loeb Kogukondades, Grupivestlustes ja päriselukohtumistel iga päev see, kuidas me üksteist kohtleme:</p>
-          <ul>
-            <li><strong>Valitud eesnime austatakse Kogukondades ja Grupivestlustes.</strong> Blalia Reeglite järgi võib enese tutvustamisel kasutada oma isiklikku, dokumentides olevat või valitud nime — ehk nime, millega inimene end päriselus tavapäraselt tutvustab, sõltumata identiteedist, sooväljendusest või isiklikust teekonnast (erinevalt initsiaalidest, hüüdnimedest või pseudonüümidest). Valitud nimel on Kogukondade ja Grupivestluste sees sotsiaalne tähendus — see ei ole juriidiline nimevahetus dokumentides — ning see ei eelda meditsiinilist ega bürokraatlikku protsessi. Kui inimene tutvustab end kindla nime ja asesõnadega, kasutame just neid, ilma tema varasemat nime tema tahte vastaselt kasutamata (<em>deadnaming</em>) ega valet sugu peale surumata (<em>misgendering</em>).</li>
-            <li><strong>Me ei anna hinnanguid välimuse ega profiilipildi põhjal.</strong> Foto, hääl või riietusstiil ei räägi meile kõike inimesest, kes meie ees on: laseme alati inimesel endal endast rääkida siis ja nii, nagu ta soovib.</li>
-            <li><strong>Uudishimu jah, pealetükkivus ei.</strong> Teineteise paremaks mõistmiseks viisakalt küsida on inimlik; esitada intiimseid küsimusi keha, ravi, operatsioonide või eraelu kohta aga ei ole, kui inimene ise ei ole seda teemat avanud. Nõusolek kehtib alati — nii tegudes kui ka küsimustes.</li>
-            <li><strong>Ei mingit outimist.</strong> <em>Kapist välja tulemine (coming out)</em> on vaba ja isiklik valik. Kellegi teise identiteedi või orientatsiooni kohta avalikult või teistele liikmetele info jagamine ilma tema loata (<em>outing</em>) rikub tema privaatsust ja usaldust.</li>
-            <li><strong>Heausksed eksimused võivad juhtuda.</strong> Tahtmatul eksimusel ja teadlikul lugupidamatusel on suur vahe. Kui sul lipsab hajameelsusest üle huulte vale asesõna või sõna, piisab siirast vabandusest ja kiirest parandusest ning saab rahulikult edasi minna.</li>
-            <li><strong>Liitlaseks olemine on lihtne.</strong> Ka cis-soolised ja heteroseksuaalsed inimesed on kaasatuse aktiivne osa: piisab pingevaba õhkkonna hoidmisest, teiste identiteedi austamisest ja sobimatute naljade vältimisest.</li>
-            <li><strong>Pole mingit kohustust end sildistada.</strong> Blalias ei ole keegi kohustatud oma orientatsiooni või identiteeti avaldama ega „selgitama“, et õigustada seda, kes ta on.</li>
-            <li><strong>Meeskond on alati olemas.</strong> Kui mõni kommentaar või käitumine tekitab sinus ebamugavust, võid sellest märku anda, vastates grupis märgendiga <code class="inline-code">@admin</code>, või kirjutada privaatselt meeskonnale või aadressil <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Sugu ja sootunnused</h3>
+            <ul>
+              <li><strong>Sootunnused ja sünnil määratud sugu:</strong> sootunnuste hulka kuuluvad kromosoomid, hormoonid, gonaadid, sisemine ja välimine anatoomia ning teisesed sootunnused, ja need võivad elu jooksul ka muutuda. Sünnil tehakse tavaliselt määratlus väliste suguelundite põhjal: lühendid <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) ja <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) tähistavad vastavalt sünnil meessoost või naissoost määratlemist, mitte inimese praegust identiteeti.</li>
+              <li><strong>Intersoolisus — sootunnuste variatsioonid:</strong> kirjeldab olukordi, kus inimene sünnib sootunnustega (kromosomaalsete, hormonaalsete, gonaadsete või anatoomiliste tunnustega), mis ei mahu täielikult tavapärastesse binaarsetesse mehe või naise määratlustesse. Neid variatsioone võidakse märgata sünnil, puberteedieas või alles täiskasvanuna. Intersoolisus ei tähenda üht „kolmandat sugu“, see ei ole seksuaalne orientatsioon ega ole sama mis transsooline identiteet: intersooline inimene võib end määratleda kui cis-soolist, transsoolist või mittebinaarset.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Allikad ja toimetuslik läbipaistvus</h3>
-          <p>Juhend on koostatud tehisintellekti tööriistade abil allpool toodud allikate põhjal.</p>
-          <p class="sources-note">Loetletud allikad on juhendi sisulise täpsuse kontrollimiseks kasutatud viited; nende äramärkimine ei tähenda, et nimetatud asutused Blaliat toetaksid või selle üle järelevalvet peaksid.</p>
-          <h4>Itaalia allikad</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità ja UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (Itaalia ametlik allikas identiteedi, eneseväljenduse, orientatsioonide, sootunnuste variatsioonide ja soo kinnitamise kohta; vaadatud 3. detsembril 2026).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (Itaalia ühinguallikas seksuaalse ja romantilise orientatsiooni, biseksuaalsuse ja aseksuaalsuse kohta; vaadatud 3. detsembril 2026).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (keelenõuanne standardse itaalia keele, tärni, švaa ja loomulike kaasavate lahenduste kohta; vaadatud 3. detsembril 2026).</li>
-          </ul>
-          <h4>Rahvusvahelised allikad</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (teaduslik konsensusraport soo, sooidentiteedi ja seksuaalse orientatsiooni kohta; vaadatud 3. detsembril 2026).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (kliiniline allikas identiteedi, düsfooria, eneseväljenduse ja soo kinnitamise teekondade eristamise kohta; vaadatud 3. detsembril 2026).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> ja <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (kogukonnaallikas aromantilise spektri, teiste tõmbe vormide ja queer-platooniliste suhete kohta; vaadatud 3. detsembril 2026).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (ametlik allikas Põhja-Ameerika põlisrahvaste traditsioonide ja kultuuriliste rollide kohta; vaadatud 3. detsembril 2026).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Sooidentiteet</h3>
+            <p>See puudutab sugu, millega inimene end sisimas samastab, sõltumata sünnil määratud soost, füüsilisest välimusest või võimalikest meditsiinilistest protseduuridest.</p>
+            <ul>
+              <li><strong>Cis-sooline (cis):</strong> inimene, kelle sooidentiteet ühtib sünnil määratud sooga.</li>
+              <li><strong>Transsooline (trans):</strong> katustermin inimeste kohta, kelle sooidentiteet erineb sünnil määratud soost. Siia kuuluvad transmehed (inimesed, kellele määrati sünnil naissugu ja kes tunnevad end meestena), transnaised (inimesed, kellele määrati sünnil meessugu ja kes tunnevad end naistena) ning paljude jaoks ka mittebinaarsed inimesed. Trans-identiteet ei sõltu sellest, kas inimene on läbinud meditsiinilisi protseduure või muutnud dokumente.</li>
+              <li><strong>Mittebinaarne (<em>Non-binary</em>, kõnekeeles <em>Enby</em>):</strong> katustermin inimeste kohta, kes ei samasta end ainult mehe või ainult naisena. See ei tähenda ühte „kolmandat sugu kuskil vahepeal“, vaid hõlmab väga erinevaid kogemusi: neid, kes tunnevad end mehe ja naise vahepeal või neist väljaspool, neid, kes samastuvad mitme sooga, neid, kelle identiteet ajas voolab, ja neid, kes ei samastu ühegi sooga. Mitte kõik mittebinaarsed inimesed ei kasuta enda kohta silti <em>trans</em>, ning mittebinaarseks olemiseks ei ole vaja meditsiinilist teekonda ega androgüünset välimust. Selle katustermini alla kuuluvad mitmed enesemääratlused:
+                <ul>
+                  <li><strong>Agender (sootu):</strong> inimene, kes ei tunne endal sooidentiteeti või asetab end sootunnuste süsteemist väljapoole.</li>
+                  <li><strong>Genderfluid (soovoolav):</strong> inimene, kelle sooidentiteet võib ajas muutuda või voolata.</li>
+                  <li><strong>Bigender / Polügender / Pangender:</strong> inimene, kes samastub vastavalt kahe sooga, mitme sooga või väga laia hulga sugudega vastavalt oma enesemääratlusele.</li>
+                  <li><strong>Demigender:</strong> inimene, kes tunneb osalist samastumist mõne sooga (mehe-, naise- või mittebinaarse sooga; näiteks <em>demiboy</em> või <em>demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> lai katustermin, mida kasutavad inimesed, kes jäävad väljapoole tavapäraseid sookategooriaid.</li>
+                </ul>
+              </li>
+              <li><strong>Sooidentiteet ja ühiskondlikud rollid eri kultuurides:</strong> range jagunemine ainult kaheks sooks ei ole inimkonna ajaloos olnud universaalne. Eri kultuurides on aja jooksul kujunenud oma kindlad identiteedid ja ühiskondlikud rollid, millel on oma tähendus, mida ei saa mehaaniliselt võrdsustada tänapäevaste lääne kategooriatega: näiteks <strong>Two-Spirit</strong> (tänapäevane Põhja-Ameerika põlisrahvaste mõiste, mis viitab ka paljude põlisrahvaste traditsioonidele ning ühiskondlikele ja vaimsetele rollidele ning erineb läänelikust mõistest „mittebinaarne“), <strong>Femminielli</strong> Napoli rahvatraditsioonis ja <strong>Hijra</strong> India poolsaare ajaloolistes kogukondades.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Sooväljendus</h3>
+            <p>See puudutab seda, <strong>kuidas inimene end väljapoole näitab ja väljendab</strong> riietuse, stiili, välimuse, hääle ja kehakeele kaudu (mis ei ole alati täielikult teadliku valiku tulemus). Mehelikkuse ja naiselikkuse normid muutuvad olenevalt kultuurist ja ajastust ning sooväljendus ei määra automaatselt ei identiteeti ega orientatsiooni.</p>
+            <ul>
+              <li><strong>Mehelik, naiselik ja androgüünne:</strong> kõige kergemini äratuntavad väljendusviisid; androgüünsus ühendab või ületab tavapäraselt mehe- ja naisesooga seostatud jooned, ilma et see tähendaks automaatselt mittebinaarset identiteeti.</li>
+              <li><strong>Soorollidele mittevastav (Gender non-conforming, GNC):</strong> inimene, kes ei järgi oma sooga tavapäraselt seostatud välimuse- või käitumisootusi (kehtib nii cis-sooliste, transsooliste kui ka mittebinaarsete inimeste puhul).</li>
+              <li><strong>Femboy:</strong> kõnekeelne mõiste (enesemääratlus, mitte kliiniline kategooria), mida kasutavad eelkõige poisid ja mehed — nii cis- kui ka transsoolised —, kelle väljendusviis on tavapäraselt naiselik; vahel kasutavad seda ka mõned mittebinaarsed inimesed. Naiselik kehakuju või võimalik hormoonravi ei määra iseenesest identiteeti ega ole femboy’le vajalikud ega tüüpilised tunnused.</li>
+              <li><strong>Tomboy:</strong> mõiste, mis käib tavapäraselt tüdrukute ja naiste kohta — nii cis- kui ka transsooliste —, kellel on mehelikkusega seostatav stiil, käitumine või huvid; seda võivad kasutada ka mõned mittebinaarsed inimesed. Mõistetel <em>femboy</em> ja <em>tomboy</em> on erinev kasutuslugu ja need ei ole täpsed peegelpildid, samuti ei tohiks neid kellelegi väljastpoolt pelgalt välimuse põhjal külge kleepida.</li>
+              <li><strong>Butch ja Femme:</strong> mõisted, mis said alguse eelkõige lesbi- ja queer-kultuurist ning mida tänapäeval kasutavad ka biseksuaalsed ja mittebinaarsed inimesed; lisaks esteetikale (vastavalt mehelikumale või naiselikumale) võivad need väljendada kultuurilist kuuluvust ja identiteeti.</li>
+              <li><strong>Crossdresser:</strong> inimene, kes kannab riideid, mida tavapäraselt seostatakse tema omast erineva sooga (mitte tingimata ainult privaatselt või aeg-ajalt), ilma et see tähendaks transsoolist identiteeti.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> kunstiline ja etenduslik praktika, mis uurib ja võimendab sooväljendust (nii laval kui ka väljaspool seda). <em>Queen</em>, <em>king</em> ja <em>thing</em> on kunstilised nimetused, mitte tingimata igapäevased sooidentiteedid.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Soo kinnitamine</h3>
+            <p><strong>Soo kinnitamise teekond</strong> tähistab isiklikke ja mittekohustuslikke valikuid, mida mõned transsoolised või mittebinaarsed inimesed teevad, et elada kooskõlas oma identiteediga. Iga inimese teekond on erinev ja võib hõlmata ühte või mitut tasandit:</p>
+            <ul>
+              <li><strong>Sotsiaalne üleminek:</strong> enda valitud nime või uute asesõnade kasutamine või eneseväljenduse muutmine igapäevaelus.</li>
+              <li><strong>Meditsiiniline üleminek:</strong> võimalikud tervishoiuteenused (näiteks hormoonravi või kirurgilised sekkumised), mille üle otsustatakse individuaalselt koos tervishoiutöötajatega.</li>
+              <li><strong>Juriidiline ehk dokumendijärgne üleminek:</strong> ametlike andmete muutmine dokumentides seadusega ette nähtud korras.</li>
+            </ul>
+            <p>Kaks olulist mõistet, mida selles kontekstis teada:</p>
+            <ul>
+              <li><strong>Soodüsfooria:</strong> kliinilisiliselt oluline psühholoogiline ebamugavus või pinge, mis võib tekkida ebakõlast sooidentiteedi ja sünnil määratud soo vahel. Mitte kõik transsoolised inimesed ei koge düsfooriat ning transsoolisus iseenesest ei ole haigus ega häire.</li>
+              <li><strong>Sooeufooria:</strong> heaolu-, kergendus- ja loomulikkusetunne, mida inimene kogeb siis, kui tema sugu märgatakse ja kinnitatakse.</li>
+              <li><strong>Transfeminiinne ja transmaskuliinne:</strong> laiemad enesemääratlused, mida kasutavad transsoolised (binaarsed või mittebinaarsed) inimesed, kes tunnevad lähedust naiseliku või meheliku spektriga; need ei ole sünonüümid mõistetele <em>femboy</em> või <em>tomboy</em>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Seksuaalne orientatsioon ja romantiline orientatsioon</h3>
+            <p>Orientatsioon puudutab seda, <strong>kelle poole inimene tõmmet tunneb</strong> — see ei taandu pelgalt senisele käitumisele ega varasematele suhetele ning viitab alati inimeste <strong>soole</strong>, mitte sünnil määratud soole (näiteks heteroseksuaalne mees, keda tõmbab transnaine, on endiselt heteroseksuaalne).</p>
+            <h4>Seksuaalne orientatsioon</h4>
+            <ul>
+              <li><strong>Heteroseksuaalne:</strong> tõmme endast erinevast soost inimeste poole.</li>
+              <li><strong>Homoseksuaalne (gei / lesbi):</strong> tõmme samast soost inimeste poole.</li>
+              <li><strong>Heteropaindlik ja homopaindlik:</strong> valdavalt heteroseksuaalne või homoseksuaalne tõmme, millega võib aeg-ajalt kaasneda tõmme ka teiste sugude poole.</li>
+              <li><strong>Biseksuaalne (bi):</strong> tõmme rohkem kui ühe soo poole, mitte tingimata samal viisil, samal määral või samal ajal (ei eelda tingimata tõmmet enda soo poole).</li>
+              <li><strong>Panseksuaalne (pan):</strong> tõmme inimeste poole, mille puhul sugu ei ole määrav tegur.</li>
+              <li><strong>Omniseksuaalne ja polüseksuaalne:</strong> <em>omniseksuaalne</em> tähistab tõmmet kõigi sugude poole, kusjuures sool võib siiski olla oma roll; <em>polüseksuaalne</em> tähistab levinuima kasutuse järgi tõmmet mitme, kuid mitte kõigi sugude poole. Sildid <em>bi</em>, <em>pan</em>, <em>omni</em> ja <em>polü</em> kattuvad suurel määral: igaüks valib selle, mis kõlab tema kogemusega kõige paremini kokku.</li>
+              <li><strong>Abroseksuaalne:</strong> voolav seksuaalne orientatsioon, mis võib ajas muutuda või kõikuda (see ei ole otsustusvõimetus ega teadlik valik).</li>
+              <li><strong>Androseksuaalne ja güneseksuaalne:</strong> mõisted, millega kirjeldatakse tõmmet selle objekti järgi, sõltumata tõmbe tundja enda soost. Kasutusviisid erinevad: osa inimesi kasutab neid viitamaks tõmbele mehelikkuse või naiselikkuse kui sellise poole, teised aga meeste või naiste poole.</li>
+              <li><strong>Sapioseksuaalne:</strong> kõnekeelne mõiste (mitte kliiniline kategooria), mida mõned inimesed kasutavad rõhutamaks, kui kesksel kohal on nende tõmbes intellekt ja vestlus.</li>
+              <li><strong>Alloseksuaalne:</strong> inimene, kes ei samastu aseksuaalse spektriga ja tunneb seksuaalset tõmmet.</li>
+              <li><strong>Aseksuaalne spekter (Ace):</strong>
+                <ul>
+                  <li><strong>Aseksuaalne:</strong> vähene või puuduv seksuaalne tõmme. See erineb libiidost, seksuaalkäitumisest, tsölibaadist (mis on teadlik valik) ning soovist suhete või läheduse järele.</li>
+                  <li><strong>Demiseksuaalne:</strong> seksuaalne tõmme võib tekkida alles pärast tähendusliku emotsionaalse sideme loomist (ilma et emotsionaalne side seda automaatselt tagaks).</li>
+                  <li><strong>Hall-aseksuaalne (<em>Gray-ace</em>):</strong> harv, nõrk või kindlatest olukordadest sõltuv seksuaalne tõmme.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Romantiline orientatsioon</h4>
+            <ul>
+              <li><strong>Alloromantiline:</strong> inimene, kes ei kuulu aromantilisse spektrisse ja tunneb romantilist tõmmet (mitmesugustes vormides, nagu <em>heteroromantiline, homoromantiline, biromantiline, panromantiline, omniromantiline…</em>).</li>
+              <li><strong>Aromantiline spekter (Aro):</strong>
+                <ul>
+                  <li><strong>Aromantiline:</strong> vähene või puuduv romantiline tõmme. See ei tähenda võimetust tunda kiindumust ega takista väga sügavate sõprussuhete või muude oluliste sidemete loomist.</li>
+                  <li><strong>Demiromantiline:</strong> romantiline tõmme võib tekkida alles pärast tähenduslikku emotsionaalset sidet.</li>
+                  <li><strong>Hall-romantiline:</strong> harv või kindlatest tingimustest sõltuv romantiline tõmme.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> inimene, kes samastub korraga nii aromantilise kui ka aseksuaalse spektriga.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. Muud tõmbe vormid</h3>
+            <p>Lisaks seksuaalsele ja romantilisele tõmbele peavad paljud inimesed kasulikuks eristada ka teisi inimliku tõmbe varjundeid:</p>
+            <ul>
+              <li><strong>Esteetiline tõmme:</strong> inimese ilu, välimuse või stiili hindamine, ilma et sellega kaasneks romantiline või seksuaalne soov.</li>
+              <li><strong>Sensuaalne tõmme:</strong> soov füüsilise läheduse või kontakti järele, mis ei ole tingimata seksuaalne (näiteks kallistamine, käest kinni hoidmine, kaisutamine).</li>
+              <li><strong>Platooniline tõmme:</strong> soov luua sügav sõprusside või lähedane isiklik side.</li>
+              <li><strong>Intellektuaalne klapp:</strong> tugev huvi, mis sünnib mõtete vahetamisest, uudishimust ja dialoogist.</li>
+            </ul>
+            <p>Need eristused on kasulikud kirjeldusvahendid, mitte universaalne psühholoogiline liigitus. Ja alati kehtib üks lihtne reegel: <strong>ükski soov ega lähedusiha ei asenda kunagi teise inimese nõusolekut.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Suhtemudelid</h3>
+            <p>Need ei ole orientatsioonid ega sooidentiteedid, vaid kirjeldavad seda, kuidas inimesed valivad oma suhteid üles ehitada — alati läbipaistvuse ja selgete kokkulepete alusel:</p>
+            <ul>
+              <li><strong>Monogaamia:</strong> kahe inimese vahel kokku lepitud romantiline ja/või seksuaalne ainusuhe (see ei välista muid kiindumuse vorme, näiteks sõprust).</li>
+              <li><strong>Konsensuslik / eetiline mittemonogaamia (ENM):</strong> katustermin suhetele, kus kõik asjaosalised lepivad selgesõnaliselt kokku võimaluses luua ka teisi intiim-, romantilisi või seksuaalsuhteid. Sel ei ole midagi pistmist petmisega. Siia kuuluvad muu hulgas:
+                <ul>
+                  <li><strong>Polüamooria:</strong> võimalus kogeda korraga mitut teadlikku ja vastastikusel nõusolekul põhinevat armastussuhet (seda võidakse tajuda nii suhtemudeli kui ka isikliku identiteedina, isegi perioodidel, mil inimesel ei ole korraga mitut partnerit).</li>
+                  <li><strong>Avatud suhe:</strong> paar, kes lepib kokku vabaduse piirides teiste inimestega suhtlemisel vastavalt reeglitele, mis võivad paariti väga erineda.</li>
+                </ul>
+              </li>
+              <li><strong>Suhteanarhia:</strong> lähenemine, mis loobub etteantud hierarhiatest ja mallidest sõpruse, armastuse ja paarisuhte vahel ning kujundab iga sideme eraldi — ilma et see tähendaks pühendumise, hoolivuse või vastutuse puudumist.</li>
+              <li><strong>Queer-platooniline suhe (QPR):</strong> suhe, mis ei ole tavapärases mõttes romantiline, kuid mille läheduse, tähtsuse ja pühendumuse vormid lepivad osapooled vabalt ise kokku; see võib hõlmata ka tegusid või elemente, mida tavaliselt seostatakse romantikaga, ilma et see pisendaks sõprussuhete väärtust.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Läbivad mõisted ja lühend LGBTQIA+</h3>
+            <p>Mõned sõnad ei kuulu ainult ühte kategooriasse, vaid läbivad erinevaid sooidentiteete, orientatsioone ja kogemusi:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> levinud lühend, mis tähistab inimesi, kes on <strong>L</strong>esbid, <strong>G</strong>eid, <strong>B</strong>iseksuaalsed, <strong>T</strong>ranssoolised, <strong>Q</strong>ueer- või oma identiteeti otsivad (<strong>Q</strong>uestioning), <strong>I</strong>ntersoolised ja <strong>A</strong>seksuaalsed (mõnes kasutuses ka <strong>A</strong>romantilised ja <strong>A</strong>gender ehk sootud), ning märk <strong>+</strong> hõlmab paljusid teisi kogemusi. Lühendid ja nende laiendused varieeruvad olenevalt kontekstist.</li>
+              <li><strong>Queer:</strong> voolav katustermin, mida kasutavad inimesed, kes ei samastu tavapäraste kategooriatega või eelistavad vältida jäiku silte nii soo kui ka orientatsiooni puhul. Ajalooliselt on seda inglise keeles kasutatud ka solvanguna, kuid hiljem on paljud kogukonna liikmed selle positiivse tähendusega tagasi võtnud; just selle ajaloo tõttu tasub seda kasutada ainult nende kohta, kes end ise selle sõnaga määratlevad.</li>
+              <li><strong>Questioning (otsiv / kahtlev):</strong> inimene, kes alles uurib ja püüab mõista oma sooidentiteeti või orientatsiooni.</li>
+              <li><strong>Ally (liitlane):</strong> cis-sooline ja heteroseksuaalne inimene, kes toetab aktiivselt lugupidavat ja kaasavat õhkkonda kõigi identiteetide suhtes.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>Aga kõik teised varjundid?</h4>
+              <p>Keel areneb pidevalt ning olemas on veel palju teisi sõnu ja mikrosilte, millega inimene võib end kirjeldada. Neid kõiki ei ole vaja peast teada: kõige kindlam teejuht on alati lugupidav kuulamine, kuidas sinu vastas olev inimene end ise tutvustab.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Sagedased küsimused, lühidalt selgitatuna</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Mis vahe on transnaisel ja femboy’l?</span></summary>
+                <div class="faq-item__body"><p>Transnaine määratleb end <strong>naisena</strong>, sõltumata välimusest või võimalikest meditsiinilistest protseduuridest. <em>Femboy</em> on inimene, kes nimetab end nii ning samastub üldjuhul <strong>poisi/mehena</strong> (cis või trans) või mittebinaarse inimesena, kelle eneseväljendus on tavapäraselt naiselik. Kuigi femboy võib valida esteetilisi muutusi või hormoonravi, ei ole need vajalikud ega tüüpilised tunnused. Transnaise nimetamine <em>femboy</em>’ks vastu tema tahtmist on väär.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kas transmees võib olla femboy?</span></summary>
+                <div class="faq-item__body"><p>Jah: transmeheks olemine puudutab sooidentiteeti, samas kui <em>femboy</em> puudutab isiklikku eneseväljendust. Täpselt nii, nagu cis-sooline mees võib nautida naiselikku esteetikat ilma meheks olemast lakkamata, kehtib sama ka transmehe puhul.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Mis vahe on transmehel ja tomboy’l?</span></summary>
+                <div class="faq-item__body"><p>Transmees määratleb end <strong>mehena</strong>, sõltumata välimusest või võimalikest meditsiinilistest protseduuridest. <em>Tomboy</em> on <strong>tüdruk/naine</strong> (cis või trans) — või mõnikord mittebinaarne inimene —, kellel on tavapäraselt mehelikkusega seostatav stiil, käitumine või huvid, ilma et see tähendaks meessoost identiteeti või kindlat seksuaalset orientatsiooni.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kas transnaine võib olla tomboy?</span></summary>
+                <div class="faq-item__body"><p>Jah: täpselt nii, nagu cis-sooline naine võib eelistada tavapäraselt mehelikku stiili või huvisid ilma naiseks olemast lakkamata, kehtib sama ka transnaise puhul. Sooidentiteet ja isiklik eneseväljendus on kaks eraldi mõõdet.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kas mittebinaarne või agender-inimene peab välja nägema androgüünne?</span></summary>
+                <div class="faq-item__body"><p>Ei. Mittebinaarse või <em>agender</em>-inimese välimus võib olla tavapäraselt naiselik, mehelik, androgüünne või ajas muutuv — ja ta võib läbida või mitte läbida soo kinnitamise protseduure —, ilma et ta lakkaks olemast mittebinaarne või agender.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kuidas toimivad sellised orientatsioonid nagu hetero, gei või lesbi mittebinaarse või agender-inimese puhul?</span></summary>
+                <div class="faq-item__body"><p>Paljud traditsioonilised sõnad on tekkinud ainult mehe/naise binaarsust silmas pidades. Mittebinaarne või agender-inimene kasutab vabalt seda mõistet, mis tundub talle kõige lähedasem (näiteks <em>queer</em>, <em>biseksuaalne</em>, <em>panseksuaalne</em>, <em>androseksuaalne</em> või <em>güneseksuaalne</em>, või vastavalt oma kogemusele <em>gei</em> või <em>lesbi</em>), või valib üldse mitte ühtegi silti kasutada.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Mis vahe on biseksuaalsel ja panseksuaalsel?</span></summary>
+                <div class="faq-item__body"><p>Praktikas kattuvad need suurel määral. Üldjuhul tähistab <em>biseksuaalne</em> tõmmet rohkem kui ühe soo poole (mitte tingimata samal viisil või määral), samas kui <em>panseksuaalne</em> tähistab tõmmet, mille puhul sugu ei ole tingimata määrav tegur. Kumbki neist ei välista transinimesi (transmehed on mehed, transnaised on naised) ega mittebinaarseid inimesi: igaüks valib mõiste, mis teda kõige paremini kirjeldab.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kas aseksuaalne või aromantiline inimene ei taha suhteid?</span></summary>
+                <div class="faq-item__body"><p>Mitte tingimata: aseksuaalne inimene võib soovida armastust, emotsionaalset lähedust ja paarisuhet; aromantiline inimene võib soovida sügavaid sõprussuhteid, queer-platoonilisi suhteid või seksuaalsuhteid. Iga inimene kogeb oma spektrit ainulaadsel moel.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Asesõnad ja itaalia keel: kuidas loomulikult orienteeruda</h3>
+            <p>Itaalia keeles on paljudel omadussõnadel ja kesksõnadel grammatiline sugu (<em>benvenuto / benvenuta</em>) ning on täiesti loomulik küsida, kuidas pöörduda õigesti mittebinaarse, <em>agender</em>- või <em>genderfluid</em>-inimese poole. Piisab mõnest lihtsast tähelepanekust:</p>
+            <ul>
+              <li><strong>Järgi alati seda, mida inimene ise ütleb:</strong> mõned mittebinaarsed või <em>agender</em>-inimesed kasutavad meessoost, naissoost või mõlemaid asesõnu vaheldumisi; <em>genderfluid</em>-inimene võib eri aegadel eelistada erinevaid asesõnu või mitte omada rangeid eelistusi.</li>
+              <li><strong>Kasuta nime ja loomulikult neutraalseid lauseid:</strong> kui inimene eelistab vältida nii mees- kui ka naissugu, pakub itaalia keel palju loomulikke ja kauneid lahendusi — näiteks kasutada tema nime („chiediamo ad Alex“) või valida sooneutraalseid väljendeid („che piacere averti qui!“ fraasi „benvenuto/a“ asemel, „tutto pronto?“ fraasi „sei pronto/a?“ asemel, „grazie per la disponibilità“).</li>
+              <li><strong>Blalia keelevalik:</strong> Blalias kasutame standardse itaalia keele võimalusi, et suhelda kaasavalt, loomulikult, selgelt ja ligipääsetavalt, eelistades sõnastusi, mis ei vaja ebatavalisi sümboleid ega lõppe (nagu tärn või švaa). Nii tagame sujuvuse nii kirjas kui ka kõnes, austades samal ajal iga inimese identiteeti.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Kuidas me Blalias kaasatust ellu viime</h3>
+            <p>Lisaks sõnadele loeb Kogukondades, Grupivestlustes ja päriselukohtumistel iga päev see, kuidas me üksteist kohtleme:</p>
+            <ul>
+              <li><strong>Valitud eesnime austatakse Kogukondades ja Grupivestlustes.</strong> Blalia Reeglite järgi võib enese tutvustamisel kasutada oma isiklikku, dokumentides olevat või valitud nime — ehk nime, millega inimene end päriselus tavapäraselt tutvustab, sõltumata identiteedist, sooväljendusest või isiklikust teekonnast (erinevalt initsiaalidest, hüüdnimedest või pseudonüümidest). Valitud nimel on Kogukondade ja Grupivestluste sees sotsiaalne tähendus — see ei ole juriidiline nimevahetus dokumentides — ning see ei eelda meditsiinilist ega bürokraatlikku protsessi. Kui inimene tutvustab end kindla nime ja asesõnadega, kasutame just neid, ilma tema varasemat nime tema tahte vastaselt kasutamata (<em>deadnaming</em>) ega valet sugu peale surumata (<em>misgendering</em>).</li>
+              <li><strong>Me ei anna hinnanguid välimuse ega profiilipildi põhjal.</strong> Foto, hääl või riietusstiil ei räägi meile kõike inimesest, kes meie ees on: laseme alati inimesel endal endast rääkida siis ja nii, nagu ta soovib.</li>
+              <li><strong>Uudishimu jah, pealetükkivus ei.</strong> Teineteise paremaks mõistmiseks viisakalt küsida on inimlik; esitada intiimseid küsimusi keha, ravi, operatsioonide või eraelu kohta aga ei ole, kui inimene ise ei ole seda teemat avanud. Nõusolek kehtib alati — nii tegudes kui ka küsimustes.</li>
+              <li><strong>Ei mingit outimist.</strong> <em>Kapist välja tulemine (coming out)</em> on vaba ja isiklik valik. Kellegi teise identiteedi või orientatsiooni kohta avalikult või teistele liikmetele info jagamine ilma tema loata (<em>outing</em>) rikub tema privaatsust ja usaldust.</li>
+              <li><strong>Heausksed eksimused võivad juhtuda.</strong> Tahtmatul eksimusel ja teadlikul lugupidamatusel on suur vahe. Kui sul lipsab hajameelsusest üle huulte vale asesõna või sõna, piisab siirast vabandusest ja kiirest parandusest ning saab rahulikult edasi minna.</li>
+              <li><strong>Liitlaseks olemine on lihtne.</strong> Ka cis-soolised ja heteroseksuaalsed inimesed on kaasatuse aktiivne osa: piisab pingevaba õhkkonna hoidmisest, teiste identiteedi austamisest ja sobimatute naljade vältimisest.</li>
+              <li><strong>Pole mingit kohustust end sildistada.</strong> Blalias ei ole keegi kohustatud oma orientatsiooni või identiteeti avaldama ega „selgitama“, et õigustada seda, kes ta on.</li>
+              <li><strong>Meeskond on alati olemas.</strong> Kui mõni kommentaar või käitumine tekitab sinus ebamugavust, võid sellest märku anda, vastates grupis märgendiga <code class="inline-code">@admin</code>, või kirjutada privaatselt meeskonnale või aadressil <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Allikad ja toimetuslik läbipaistvus</h3>
+            <p>Juhend on koostatud tehisintellekti tööriistade abil allpool toodud allikate põhjal.</p>
+            <p class="sources-note">Loetletud allikad on juhendi sisulise täpsuse kontrollimiseks kasutatud viited; nende äramärkimine ei tähenda, et nimetatud asutused Blaliat toetaksid või selle üle järelevalvet peaksid.</p>
+            <h4>Itaalia allikad</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità ja UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (Itaalia ametlik allikas identiteedi, eneseväljenduse, orientatsioonide, sootunnuste variatsioonide ja soo kinnitamise kohta; vaadatud 3. detsembril 2026).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (Itaalia ühinguallikas seksuaalse ja romantilise orientatsiooni, biseksuaalsuse ja aseksuaalsuse kohta; vaadatud 3. detsembril 2026).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (keelenõuanne standardse itaalia keele, tärni, švaa ja loomulike kaasavate lahenduste kohta; vaadatud 3. detsembril 2026).</li>
+            </ul>
+            <h4>Rahvusvahelised allikad</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (teaduslik konsensusraport soo, sooidentiteedi ja seksuaalse orientatsiooni kohta; vaadatud 3. detsembril 2026).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (kliiniline allikas identiteedi, düsfooria, eneseväljenduse ja soo kinnitamise teekondade eristamise kohta; vaadatud 3. detsembril 2026).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> ja <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (kogukonnaallikas aromantilise spektri, teiste tõmbe vormide ja queer-platooniliste suhete kohta; vaadatud 3. detsembril 2026).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (ametlik allikas Põhja-Ameerika põlisrahvaste traditsioonide ja kultuuriliste rollide kohta; vaadatud 3. detsembril 2026).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Juhend on koostamisel</p>
           <p>Valmistame ette juhendit, mis aitab muuta Blalia Kogukonnad, Grupivestlused ja päriselukohtumised veelgi selgemaks, mugavamaks ja vastuvõtvamaks inimestele, kellel on raskusi kirjutamise, kõnelemise või keskendumisega (näiteks düsleksia, õpiraskused, ATH ja muud neuroerinevused), ning füüsilise, liikumis- või meelepuudega inimestele.</p>
-          <p>Kui sul on ettepanekuid, kogemusi või praktilisi tähelepanekuid, mida sooviksid selles juhendis näha, võid meile juba praegu kirjutada aadressil <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</p>
+          <p>Kui sul on ettepanekuid, kogemusi või praktilisi tähelepanekuid, mida sooviksid selles juhendis näha, võid meile juba praegu kirjutada aadressil <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Peamine navigeerimine">
+      <nav class="footer__nav" aria-label="Blalia · alates 2016">
         <a href="../">Avaleht</a>
         <a href="../gruppi/">Grupid</a>
         <a href="../regole/">Reeglid</a>
         <a href="./">Kaasatus</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Kontaktid: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Kontaktid: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · alates 2016</p>
   </div>

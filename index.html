@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Blalia — Dove le chiacchiere diventano incontri</title>
   <meta name="description" content="Blalia è uno spazio su Telegram per conoscere persone nuove, fare conversazione e ritrovarsi dal vivo, in Italia e anche dall’estero. Community, Chat di Gruppo e Impara e pratica l’italiano: ecco come funziona.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.min.css">
   <link rel="canonical" href="https://blalia.github.io/">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="it_IT">
   <meta property="og:title" content="Blalia — Dove le chiacchiere diventano incontri">
   <meta property="og:description" content="Community, Chat di Gruppo e Impara e pratica l’italiano: tre spazi su Telegram per conoscersi e incontrarsi davvero.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blalia — Dove le chiacchiere diventano incontri">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blalia — Dove le chiacchiere diventano incontri">
+  <meta name="twitter:description" content="Community, Chat di Gruppo e Impara e pratica l’italiano: tre spazi su Telegram per conoscersi e incontrarsi davvero.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Blalia — Dove le chiacchiere diventano incontri">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/">
@@ -125,12 +136,12 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/">
-  <link rel="preload" href="font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://blalia.github.io/#organization","name":"Blalia","url":"https://blalia.github.io/","foundingDate":"2016","logo":{"@type":"ImageObject","url":"https://blalia.github.io/512.png","width":512,"height":512},"sameAs":["https://blalia.net/","https://t.me/Gruppi","https://t.me/RegoleGruppi","https://t.me/ParlaConBlalia"]},{"@type":"WebSite","@id":"https://blalia.github.io/#website","url":"https://blalia.github.io/","name":"Blalia","inLanguage":"it","publisher":{"@id":"https://blalia.github.io/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://blalia.github.io/#organization","name":"Blalia","url":"https://blalia.github.io/","foundingDate":"2016","description":"Blalia è uno spazio su Telegram per conoscere persone nuove, fare conversazione e ritrovarsi dal vivo, in Italia e anche dall’estero. Community, Chat di Gruppo e Impara e pratica l’italiano: ecco come funziona.","logo":{"@type":"ImageObject","@id":"https://blalia.github.io/#logo","url":"https://blalia.github.io/512.png","contentUrl":"https://blalia.github.io/512.png","width":512,"height":512},"sameAs":["https://blalia.net/","https://t.me/Gruppi","https://t.me/RegoleGruppi","https://t.me/ParlaConBlalia"]},{"@type":"WebSite","@id":"https://blalia.github.io/#website","url":"https://blalia.github.io/","name":"Blalia","inLanguage":"it","publisher":{"@id":"https://blalia.github.io/#organization"}},{"@type":"WebPage","@id":"https://blalia.github.io/#webpage","url":"https://blalia.github.io/","name":"Blalia — Dove le chiacchiere diventano incontri","description":"Blalia è uno spazio su Telegram per conoscere persone nuove, fare conversazione e ritrovarsi dal vivo, in Italia e anche dall’estero. Community, Chat di Gruppo e Impara e pratica l’italiano: ecco come funziona.","inLanguage":"it","isPartOf":{"@id":"https://blalia.github.io/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://blalia.github.io/og-image.jpg","width":1200,"height":630}}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Dove le chiacchiere diventano incontri</a>
 <header class="topbar">
   <div class="topbar__inner">
     <a class="topbar__logo" href="./" aria-label="Blalia">
@@ -155,6 +166,7 @@
       <a class="topbar__cta" href="gruppi/">Unisciti ora</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -168,7 +180,7 @@
       <aside class="ai-note" hidden>
         <p>Questa pagina è stata tradotta dall’italiano con il contributo dell’intelligenza artificiale e può contenere imprecisioni. In caso di dubbio fa fede la <a href="../" hreflang="it" lang="it">versione originale in italiano</a>.</p>
       </aside>
-      <h1>Dove le chiacchiere diventano incontri</h1>
+      <h1 id="main-content" tabindex="-1">Dove le chiacchiere diventano incontri</h1>
       <p class="subtitle">Blalia è uno spazio per conoscere persone nuove, fare conversazione e ritrovarsi dal vivo. Ecco come funziona, in pochi minuti.</p>
     </header>
 
@@ -239,8 +251,8 @@
       <h2 id="inizia">Da dove cominciare</h2>
       <p>Tutte le Community e le Chat di Gruppo sono raccolte in un unico indice su Telegram. Scegli lo spazio che ti somiglia di più e fai il primo passo.</p>
       <p class="end__actions">
-        <a class="btn" href="https://t.me/Gruppi">Apri @Gruppi su Telegram</a>
-        <a class="link" href="https://blalia.net">Visita blalia.net</a>
+        <a class="btn" href="https://t.me/Gruppi" rel="noopener">Apri @Gruppi su Telegram</a>
+        <a class="link" href="https://blalia.net" rel="noopener">Visita blalia.net</a>
       </p>
     </section>
 
@@ -250,14 +262,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Navigazione principale">
+      <nav class="footer__nav" aria-label="Blalia · dal 2016">
         <a href="./">Home</a>
         <a href="gruppi/">Gruppi</a>
         <a href="regole/">Regole</a>
         <a href="inclusione/">Inclusione</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Contatti: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Contatti: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · dal 2016</p>
   </div>

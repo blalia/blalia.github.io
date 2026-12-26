@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Inkludering — Blalia</title>
   <meta name="description" content="Enkla och öppna guider för alla om kön, identitet, läggning, relationer och inkludering i Blalias Gemenskaper och Gruppchattar på Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/swe/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="sv_SE">
   <meta property="og:title" content="Inkludering — Blalia">
   <meta property="og:description" content="Enkla och konkreta guider för att förstå varandra bättre och göra Blalias Gemenskaper, Gruppchattar och fysiska träffar välkomnande för alla.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Inkludering — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inkludering — Blalia">
+  <meta name="twitter:description" content="Enkla och konkreta guider för att förstå varandra bättre och göra Blalias Gemenskaper, Gruppchattar och fysiska träffar välkomnande för alla.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Inkludering — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hem","item":"https://blalia.github.io/swe/"},{"@type":"ListItem","position":2,"name":"Inkludering","item":"https://blalia.github.io/swe/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/swe/inclusione/#article","headline":"Kön, identitet, läggning och relationer","name":"Inkludering — Blalia","description":"Enkla och öppna guider för alla om kön, identitet, läggning, relationer och inkludering i Blalias Gemenskaper och Gruppchattar på Telegram.","inLanguage":"sv","url":"https://blalia.github.io/swe/inclusione/","mainEntityOfPage":"https://blalia.github.io/swe/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/swe/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/swe/inclusione/#faq","url":"https://blalia.github.io/swe/inclusione/","inLanguage":"sv","mainEntity":[{"@type":"Question","name":"Vad är skillnaden mellan en transkvinna och en femboy?","acceptedAnswer":{"@type":"Answer","text":"En transkvinna identifierar sig som kvinna, oavsett utseende eller eventuella medicinska insatser. En femboy är en person som kallar sig så och vanligen identifierar sig som kille/man (cis eller trans) eller som ickebinär med ett traditionellt feminint uttryck. Även om en femboy kan välja estetiska förändringar eller hormonbehandling är det varken nödvändiga eller typiska drag. Att kalla en transkvinna för femboy mot hennes vilja är fel."}},{"@type":"Question","name":"Kan en transman vara en femboy?","acceptedAnswer":{"@type":"Answer","text":"Ja: att vara transman handlar om könsidentitet, medan femboy handlar om personligt uttryck. Precis som en cisman kan tycka om en feminin estetik utan att sluta vara man, gäller samma sak för en transman."}},{"@type":"Question","name":"Vad är skillnaden mellan en transman och en tomboy?","acceptedAnswer":{"@type":"Answer","text":"En transman identifierar sig som man, oavsett utseende eller eventuella medicinska insatser. En tomboy är en tjej/kvinna (cis eller trans) — eller ibland en ickebinär person — med stil, sätt eller intressen som traditionellt förknippas med maskulinitet, utan att det innebär en manlig identitet eller någon särskild sexuell läggning."}},{"@type":"Question","name":"Kan en transkvinna vara en tomboy?","acceptedAnswer":{"@type":"Answer","text":"Ja: precis som en ciskvinna kan föredra en traditionellt maskulin stil eller maskulina intressen utan att sluta vara kvinna, gäller samma sak för en transkvinna. Könsidentitet och personligt uttryck är två skilda saker."}},{"@type":"Question","name":"Måste en ickebinär eller agender person se androgyn ut?","acceptedAnswer":{"@type":"Answer","text":"Nej. En ickebinär eller agender person kan ha en traditionellt feminin, maskulin, androgyn eller föränderlig stil över tid — och kan välja eller avstå från könsbekräftande insatser — utan att sluta vara ickebinär eller agender."}},{"@type":"Question","name":"Hur fungerar läggningar som hetero, gay eller lesbisk för den som är ickebinär eller agender?","acceptedAnswer":{"@type":"Answer","text":"Många traditionella ord skapades utifrån att det bara fanns man och kvinna. Den som är ickebinär eller agender väljer fritt det ord som känns närmast (till exempel queer, bisexuell, pansexuell, androsexuell eller gynosexuell, eller gay eller lesbisk utifrån sin egen upplevelse), eller väljer att inte använda någon etikett alls."}},{"@type":"Question","name":"Vad är skillnaden mellan bisexuell och pansexuell?","acceptedAnswer":{"@type":"Answer","text":"I praktiken överlappar de väldigt mycket. Vanligtvis betyder bisexuell attraktion till mer än ett kön (inte nödvändigtvis på samma sätt eller i samma grad), medan pansexuell syftar på attraktion där kön inte nödvändigtvis är en avgörande faktor. Ingen av dem utesluter transpersoner (transmän är män, transkvinnor är kvinnor) eller ickebinära personer: var och en väljer det begrepp som beskriver en bäst."}},{"@type":"Question","name":"Betyder det att en person som är asexuell eller aromantisk inte vill ha relationer?","acceptedAnswer":{"@type":"Answer","text":"Inte alls: en asexuell person kan längta efter kärlek, känslomässig närhet och ett parförhållande; en aromantisk person kan vilja ha djupa vänskaper, queerplatoniska relationer eller sexuella band. Varje person upplever sitt spektrum på sitt eget sätt."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/swe/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Hem","item":"https://blalia.github.io/swe/"},{"@type":"ListItem","position":2,"name":"Inkludering","item":"https://blalia.github.io/swe/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Inkludering på Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Gå med nu</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Guiderna på den här sidan har tagits fram och översatts från italienska med hjälp av verktyg för artificiell intelligens och kan innehålla mindre fel. Vid tveksamheter gäller <a href="../../inclusione/" hreflang="it">originalversionen på italienska</a>.</p>
       </aside>
-      <h1>Inkludering på Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Inkludering på Blalia</h1>
       <p class="subtitle">Enkla, konkreta guider som är öppna för alla – för att förstå varandra bättre, komma förbi fördomar och göra Gemenskaperna, Gruppchattarna och de fysiska träffarna välkomnande för alla.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Kön, identitet, läggning och relationer</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Varför den här guiden</h3>
-          <p>Blalia finns till för att man ska kunna träffa riktiga människor, småprata avslappnat, upptäcka nya platser och bygga vänskaper och band i verkliga livet. Just eftersom människor med väldigt olika bakgrund, känslor och livsvägar möts här händer det att man stöter på nya ord som handlar om identitet, stil eller sätt att leva sina relationer.</p>
-          <p>Den här guiden är varken en facktext eller ett prov man måste klara: den är en enkelt skriven vägledning, tänkt både för dig som vill få bättre koll på begrepp som ofta dyker upp och för dig som vill veta redan från början att alla på Blalia tas emot med självklarhet och respekt.</p>
-          <div class="guide-callout">
-            <h4>Metodnot</h4>
-            <p>Språket kring identitet och läggning förändras över tid. Vissa begrepp hör hemma i vetenskaplig litteratur, andra i socialt och kulturellt språkbruk. Förklaringarna i den här guiden är till för att sprida kunskap: de är inga diagnoser, stela fack eller krav på att definiera sig. De finns till för att förstå människor, inte för att sätta etiketter på dem mot deras vilja.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Utgångspunkten: fem skilda dimensioner</h3>
-          <p>Mycket av förvirringen uppstår när vi lägger saker i samma låda som egentligen behöver ses var för sig. För att göra det lättare att orientera sig använder den här guiden en pedagogisk modell med fem dimensioner: de kan samspela i en persons liv, men ingen av dem avgör automatiskt de andra.</p>
-          <ol>
-            <li><strong>Könskarakteristika och tilldelat kön vid födseln</strong> — de biologiska egenskaperna (kromosomer, hormoner, könskörtlar, anatomi) och den klassificering som görs vid födseln.</li>
-            <li><strong>Könsidentitet</strong> — den djupa och inre upplevelsen av det egna könet.</li>
-            <li><strong>Könsuttryck</strong> — hur en person visar och uttrycker sig utåt (kläder, utseende, röst, kroppsspråk).</li>
-            <li><strong>Sexuell läggning</strong> — vem en person känner sexuell attraktion till.</li>
-            <li><strong>Romantisk läggning</strong> — vem en person känner romantisk attraktion till.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Kön, identitet, läggning och relationer">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Varför den här guiden</a></li>
+            <li><a href="#dimensioni">Utgångspunkten: fem skilda dimensioner</a></li>
+            <li><a href="#sesso">1. Kön och könskarakteristika</a></li>
+            <li><a href="#identita">2. Könsidentitet</a></li>
+            <li><a href="#espressione">3. Könsuttryck</a></li>
+            <li><a href="#affermazione">4. Könsbekräftelse</a></li>
+            <li><a href="#orientamenti">5. Sexuell läggning och romantisk läggning</a></li>
+            <li><a href="#altre-attrazioni">6. Andra former av attraktion</a></li>
+            <li><a href="#modelli-relazionali">7. Relationsmodeller</a></li>
+            <li><a href="#termini-trasversali">8. Övergripande begrepp och förkortningen LGBTQIA+</a></li>
+            <li><a href="#faq">Vanliga funderingar, kort förklarade</a></li>
+            <li><a href="#pronomi">Pronomen och det italienska språket: så hittar du rätt med lätthet</a></li>
+            <li><a href="#su-blalia">Så lever vi inkludering på Blalia</a></li>
+            <li><a href="#fonti">Källor och redaktionell öppenhet</a></li>
           </ol>
-          <p class="guide-note"><em>Ett användbart förtydligande:</em> i psykologisk litteratur definieras sexuell läggning ofta bredare, så att den även omfattar känslomässiga och identitetsmässiga delar. Att skilja mellan sexuell attraktion och romantisk attraktion (<em>modellen för dubbel attraktion</em>, eller <em>Split Attraction Model</em>) är ett väldigt hjälpsamt pedagogiskt verktyg — särskilt för att förstå det asexuella och aromantiska spektrumet — men det är inget måste för alla, och ska inte blandas ihop med skillnaden mellan allmän omtanke (som vänskap eller familjekärlek) och romantik.</p>
-          <p>Att hålla de här dimensionerna isär rätar ut nästan alla frågetecken: <strong>utifrån en persons kropp eller utseende går det inte att automatiskt dra slutsatser om vem hen är på insidan, eller vem hen dras till.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Kön och könskarakteristika</h3>
-          <ul>
-            <li><strong>Könskarakteristika och tilldelning vid födseln:</strong> könskarakteristika omfattar kromosomer, hormoner, könskörtlar, inre och yttre anatomi samt sekundära könsdrag, och de kan också förändras under livet. Vid födseln görs vanligtvis en bedömning utifrån de yttre könsorganen: förkortningarna <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) och <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) syftar på att ha blivit tilldelad manligt respektive kvinnligt kön vid födseln, inte på personens nuvarande identitet.</li>
-            <li><strong>Intersex — variationer i könskarakteristika:</strong> beskriver situationer där en person föds med könskarakteristika (kromosomala, hormonella, gonadala eller anatomiska) som inte helt passar in i de typiska binära definitionerna av manligt eller kvinnligt. Dessa variationer kan upptäckas vid födseln, under puberteten eller först i vuxen ålder. Intersex är inte samma sak som ett enda ”tredje kön”, det är ingen sexuell läggning och det sammanfaller inte med transidentitet: en intersexperson kan identifiera sig som cisperson, transperson eller ickebinär.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Könsidentitet</h3>
-          <p>Handlar om vilket kön en person känner sig vara på insidan, oavsett vilket kön som tilldelades vid födseln, fysiskt utseende eller eventuella medicinska insatser.</p>
-          <ul>
-            <li><strong>Cisperson (cis):</strong> en person vars könsidentitet stämmer överens med det kön som tilldelades vid födseln.</li>
-            <li><strong>Transperson (trans):</strong> paraplybegrepp för den som har en könsidentitet som skiljer sig från det kön som tilldelades vid födseln. Det omfattar transmän (personer som tilldelades kvinnligt kön vid födseln och identifierar sig som män), transkvinnor (personer som tilldelades manligt kön vid födseln och identifierar sig som kvinnor) och, för många, även ickebinära personer. En transidentitet beror inte på om man har genomgått medicinsk behandling eller ändrat juridiskt kön.</li>
-            <li><strong>Ickebinär (<em>Non-binary</em>, vardagligt <em>Enby</em>):</strong> paraplybegrepp för den som inte identifierar sig uteslutande som man eller kvinna. Det pekar inte ut ett enda ”tredje kön mitt emellan”, utan rymmer väldigt olika upplevelser: den som känner sig mellan eller bortom manligt och kvinnligt, den som känner igen sig i flera kön, den som upplever en identitet som växlar över tid och den som inte identifierar sig med något kön alls. Inte alla ickebinära personer använder etiketten <em>trans</em> om sig själva, och det krävs varken medicinsk behandling eller ett androgynt utseende för att vara ickebinär. Under det här paraplyet finns flera olika självbeskrivningar:
-              <ul>
-                <li><strong>Agender:</strong> den som upplever att hen inte har någon könsidentitet eller som står utanför själva begreppet kön.</li>
-                <li><strong>Genderfluid:</strong> den som upplever en könsidentitet som kan variera eller flyta över tid.</li>
-                <li><strong>Bigender / Polygender / Pangender:</strong> den som identifierar sig med två kön, flera kön respektive en mycket bred mångfald av kön, utifrån sin egen definition.</li>
-                <li><strong>Demigender:</strong> den som känner en delvis identifikation med ett kön (manligt, kvinnligt eller ickebinärt; till exempel <em>demiboy</em> eller <em>demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> ett brett paraplybegrepp som används av personer som går utanför traditionella könskategorier.</li>
-              </ul>
-            </li>
-            <li><strong>Könsidentitet och sociala roller i olika kulturer:</strong> en strikt uppdelning i bara två kön är inte universell i människans historia. Olika kulturer har genom tiderna utvecklat särskilda identiteter och sociala roller, med egna innebörder som inte mekaniskt kan jämställas med samtida västerländska kategorier: till exempel <strong>Two-Spirit</strong> (ett samtida nordamerikanskt urfolksbegrepp som också anknyter till traditioner samt sociala och andliga roller hos många urfolksnationer, skilt från det västerländska begreppet ”ickebinär”), <strong>Femminielli</strong> i den napolitanska folktraditionen och <strong>Hijra</strong> i historiska gemenskaper på den indiska subkontinenten.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Könsuttryck</h3>
-          <p>Handlar om <strong>hur en person visar upp sig och uttrycker sig</strong> utåt genom kläder, stil, utseende, röst och kroppsspråk (saker som inte alltid är resultat av ett helt medvetet val). Koder för maskulinitet och femininitet varierar mellan kulturer och historiska epoker, och könsuttrycket avgör inte automatiskt vare sig identitet eller läggning.</p>
-          <ul>
-            <li><strong>Maskulint, feminint och androgynt:</strong> de mest igenkännbara uttrycken; androgynitet kombinerar eller överskrider drag som traditionellt kopplas till manligt och kvinnligt, utan att automatiskt innebära en ickebinär identitet.</li>
-            <li><strong>Könsnormsbrytande / Gender non-conforming (GNC):</strong> den som inte följer de utseendemässiga eller beteendemässiga förväntningar som traditionellt kopplas till det egna könet (gäller både cispersoner, transpersoner och ickebinära).</li>
-            <li><strong>Femboy:</strong> ett informellt begrepp (en självbeskrivning, inte en klinisk kategori) som främst används av killar och män — cis eller trans — med ett traditionellt feminint uttryck; ibland används det också av vissa ickebinära personer. En feminiserad kropp eller eventuell hormonbehandling avgör inte på egen hand identiteten och är varken nödvändiga eller typiska drag för en femboy.</li>
-            <li><strong>Tomboy:</strong> ett begrepp som traditionellt syftar på tjejer och kvinnor — cis eller trans — med en stil, ett sätt eller intressen som kopplas till maskulinitet; det kan också användas av vissa ickebinära personer. <em>Femboy</em> och <em>tomboy</em> har olika användningshistoria och är inte exakta spegelbilder av varandra, och de bör inte tillskrivas någon utifrån bara genom att titta på personens utseende.</li>
-            <li><strong>Butch och Femme:</strong> begrepp som framför allt vuxit fram i lesbisk och queer kultur, och som i dag även används av bisexuella och ickebinära personer. De kan uttrycka både kulturell tillhörighet och identitet utöver estetik (mer maskulin respektive mer feminin).</li>
-            <li><strong>Crossdresser:</strong> den som bär kläder som traditionellt förknippas med ett annat kön än det egna (inte nödvändigtvis privat eller bara ibland), utan att det innebär en transidentitet.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> en konstnärlig och scenisk uttrycksform som utforskar och förstärker könsuttryck (på scen men inte bara där). <em>Queen</em>, <em>king</em> och <em>thing</em> är konstnärliga beteckningar, inte nödvändigtvis vardagliga könsidentiteter.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Könsbekräftelse</h3>
-          <p>Med <strong>könsbekräftande process</strong> menas de val — personliga och frivilliga — som vissa transpersoner eller ickebinära personer gör för att leva i samklang med sin identitet. Varje väg är unik och kan omfatta ett eller flera plan:</p>
-          <ul>
-            <li><strong>Social transition:</strong> att använda ett valt namn, nya pronomen eller förändra hur man presenterar sig i vardagen.</li>
-            <li><strong>Medicinsk transition:</strong> eventuella vårdinsatser (som hormonbehandling eller kirurgiska ingrepp), som beslutas individuellt tillsammans med vårdpersonal.</li>
-            <li><strong>Juridisk transition:</strong> ändring av officiella uppgifter i folkbokföring och dokument enligt de rutiner som lagen föreskriver.</li>
-          </ul>
-          <p>Två begrepp som är bra att känna till i det här sammanhanget:</p>
-          <ul>
-            <li><strong>Könsdysfori:</strong> det kliniskt betydande psykiska lidande som kan uppstå när könsidentiteten och det kön som tilldelades vid födseln inte stämmer överens. Inte alla transpersoner upplever dysfori, och att vara transperson är i sig varken en sjukdom eller en störning.</li>
-            <li><strong>Könseufori:</strong> känslan av välbefinnande, lättnad och självklarhet som en person upplever när det egna könet blir sett och bekräftat.</li>
-            <li><strong>Transfeminin och transmaskulin:</strong> bredare självbeskrivningar som används av transpersoner (binära eller ickebinära) som känner samhörighet med det feminina eller maskulina spektrumet; de är inte synonymer till <em>femboy</em> eller <em>tomboy</em>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Sexuell läggning och romantisk läggning</h3>
-          <p>En läggning handlar om <strong>vem man känner attraktion till</strong> — den kan inte reduceras till handlingar man gjort eller tidigare relationer, och syftar alltid på personers <strong>kön</strong>, inte det kön de tilldelades vid födseln (till exempel är en heterosexuell man som attraheras av en transkvinna fortfarande heterosexuell).</p>
-          <h4>Sexuell läggning</h4>
-          <ul>
-            <li><strong>Heterosexuell:</strong> attraktion till personer av ett annat kön än det egna.</li>
-            <li><strong>Homosexuell (Gay / Lesbisk):</strong> attraktion till personer av samma kön.</li>
-            <li><strong>Heteroflexibel och Homoflexibel:</strong> övervägande heterosexuell eller homosexuell attraktion, med möjlig tillfällig attraktion till andra kön.</li>
-            <li><strong>Bisexuell (Bi):</strong> attraktion till mer än ett kön, inte nödvändigtvis på samma sätt, i samma grad eller vid samma tidpunkt (kräver inte nödvändigtvis attraktion till det egna könet).</li>
-            <li><strong>Pansexuell (Pan):</strong> attraktion till personer där kön inte nödvändigtvis är en avgörande faktor.</li>
-            <li><strong>Omnisexuell och Polysexuell:</strong> <em>omnisexuell</em> innebär attraktion till alla kön, där könet ändå kan spela roll; <em>polysexuell</em> innebär enligt vanligast språkbruk attraktion till flera kön men inte alla. Etiketterna <em>bi</em>, <em>pan</em>, <em>omni</em> och <em>poly</em> överlappar mycket: var och en väljer det ord som ligger närmast den egna upplevelsen.</li>
-            <li><strong>Abrosexuell:</strong> en flytande sexuell läggning som kan förändras eller skifta över tid (det handlar varken om obeslutsamhet eller ett aktivt val).</li>
-            <li><strong>Androsexuell och Gynosexuell:</strong> begrepp som beskriver attraktion utifrån vem eller vad attraktionen riktas mot, oavsett vilket kön den som känner attraktionen har. Användningen skiljer sig åt: vissa använder dem för att beskriva attraktion till maskulinitet eller femininitet i sig, andra för attraktion till män eller kvinnor.</li>
-            <li><strong>Sapiosexuell:</strong> ett informellt begrepp (inte en klinisk kategori) som vissa använder för att betona hur centrala intellekt och samtal är för deras attraktion.</li>
-            <li><strong>Allosexuell:</strong> den som inte känner igen sig i det asexuella spektrumet och upplever sexuell attraktion.</li>
-            <li><strong>Det asexuella spektrumet (Ace):</strong>
-              <ul>
-                <li><strong>Asexuell:</strong> låg eller ingen sexuell attraktion. Det är något annat än sexlust (libido), sexuellt beteende, celibat (som är ett val) och önskan att ha relationer eller närhet.</li>
-                <li><strong>Demisexuell:</strong> sexuell attraktion kan uppstå först efter att man har byggt ett starkt känslomässigt band (utan att ett känslomässigt band automatiskt garanterar att attraktion uppstår).</li>
-                <li><strong>Gråasexuell (<em>Gray-ace</em>):</strong> sällsynt, svag eller situationsbunden sexuell attraktion.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Romantisk läggning</h4>
-          <ul>
-            <li><strong>Alloromantisk:</strong> den som inte tillhör det aromantiska spektrumet och upplever romantisk attraktion (i olika former som <em>heteroromantisk, homoromantisk, biromantisk, panromantisk, omniromantisk…</em>).</li>
-            <li><strong>Det aromantiska spektrumet (Aro):</strong>
-              <ul>
-                <li><strong>Aromantisk:</strong> låg eller ingen romantisk attraktion. Det betyder inte att man saknar förmåga att känna kärlek eller omtanke, och det hindrar inte att man bygger mycket djupa vänskaper eller andra viktiga relationer.</li>
-                <li><strong>Demiromantisk:</strong> romantisk attraktion kan uppstå först efter ett starkt känslomässigt band.</li>
-                <li><strong>Gråromantisk:</strong> sällsynt eller villkorad romantisk attraktion.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> den som känner igen sig i både det aromantiska och det asexuella spektrumet samtidigt.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. Andra former av attraktion</h3>
-          <p>Utöver sexuell och romantisk attraktion tycker många att det är hjälpsamt att skilja mellan fler nyanser av mänsklig attraktion:</p>
-          <ul>
-            <li><strong>Estetisk attraktion:</strong> uppskattning av en persons skönhet, utseende eller stil, utan att det innebär romantisk eller sexuell längtan.</li>
-            <li><strong>Sensuell attraktion:</strong> längtan efter närhet eller fysisk beröring som inte nödvändigtvis är sexuell (till exempel kramar, att hålla hand eller mys).</li>
-            <li><strong>Platonisk attraktion:</strong> längtan efter att bygga en djup vänskap eller ett nära personligt band.</li>
-            <li><strong>Intellektuell dragning:</strong> starkt intresse som väcks av utbyte av idéer, nyfikenhet och samtal.</li>
-          </ul>
-          <p>De här uppdelningarna är användbara sätt att beskriva upplevelser, inte en allmängiltig psykologisk klassificering. Och en enkel regel gäller alltid: <strong>ingen form av längtan eller närhet ersätter någonsin den andra personens samtycke.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Relationsmodeller</h3>
-          <p>Det här är varken läggningar eller könsidentiteter, utan beskriver hur människor väljer att utforma sina relationer, alltid utifrån öppenhet och tydliga överenskommelser:</p>
-          <ul>
-            <li><strong>Monogami:</strong> överenskommen romantisk och/eller sexuell exklusivitet mellan två personer (inte exklusivitet kring alla former av tillgivenhet, som vänskap).</li>
-            <li><strong>Etisk / samtyckande icke-monogami (ENM):</strong> paraplybegrepp för relationer där alla inblandade uttryckligen är överens om möjligheten till andra intima, romantiska eller sexuella relationer. Det har ingenting med otrohet att göra. Hit hör bland annat:
-              <ul>
-                <li><strong>Polyamori:</strong> möjligheten att leva i flera medvetna och samtyckande kärleksrelationer (kan upplevas både som relationsmodell och som personlig identitet, även under perioder då man inte har flera partners samtidigt).</li>
-                <li><strong>Öppet förhållande:</strong> ett par som kommer överens om visst utrymme för frihet gentemot andra personer, utifrån gränser som varierar mycket från par till par.</li>
-              </ul>
-            </li>
-            <li><strong>Relationsanarki:</strong> ett förhållningssätt där man väljer att inte följa färdiga hierarkier eller mallar mellan vänskap, kärlek och parrelation, utan formar varje relation utifrån vad som passar just där — utan att det innebär brist på engagemang, omsorg eller ansvar.</li>
-            <li><strong>Queerplatonisk relation (QPR):</strong> en relation som inte är konventionellt romantisk, där nivå av intimitet, prioritering och engagemang formas fritt av de inblandade; den kan även innehålla gester eller delar som ofta förknippas med romantik, utan att vänskapsband värderas lägre.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Övergripande begrepp och förkortningen LGBTQIA+</h3>
-          <p>Vissa ord hör inte bara till en enda kategori, utan spänner över olika könsidentiteter, läggningar och erfarenheter:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> en internationellt använd förkortning (på svenska ofta motsvarad av HBTQIA+) för <strong>L</strong>esbiska, <strong>G</strong>ay (homosexuella), <strong>B</strong>isexuella, <strong>T</strong>ranspersoner, <strong>Q</strong>ueer eller <strong>Q</strong>uestioning (sökande), <strong>I</strong>ntersexpersoner och <strong>A</strong>sexuella (samt i vissa sammanhang <strong>A</strong>romantiska och <strong>A</strong>gender), där tecknet <strong>+</strong> inkluderar många andra erfarenheter. Förkortningarna och deras varianter skiljer sig åt beroende på sammanhang.</li>
-            <li><strong>Queer:</strong> ett flytande paraplybegrepp som används av personer som inte känner igen sig i traditionella kategorier eller föredrar att inte använda stela etiketter, både när det gäller kön och läggning. Historiskt uppstod ordet på engelska även som skällsord, men har senare återtagits positivt av många i gemenskapen; just på grund av den historien bör det bara användas om personer som själva identifierar sig med ordet.</li>
-            <li><strong>Questioning (sökande):</strong> den som fortfarande utforskar och håller på att förstå sin könsidentitet eller sin läggning.</li>
-            <li><strong>Ally (allierad):</strong> den som själv är cisperson och heterosexuell, men aktivt bidrar till ett respektfullt och inkluderande klimat för alla identiteter.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>Och alla andra nyanser?</h4>
-            <p>Språket fortsätter att förändras och det finns många fler ord och mikroetiketter som en person kan välja att beskriva sig med. Man behöver inte kunna alla utantill: den bästa kompassen är alltid att lyssna med respekt på hur den du har framför dig presenterar sig.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Vanliga funderingar, kort förklarade</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Vad är skillnaden mellan en transkvinna och en femboy?</dt>
-              <dd>En transkvinna identifierar sig som <strong>kvinna</strong>, oavsett utseende eller eventuella medicinska insatser. En <em>femboy</em> är en person som kallar sig så och vanligen identifierar sig som <strong>kille/man</strong> (cis eller trans) eller som ickebinär med ett traditionellt feminint uttryck. Även om en femboy kan välja estetiska förändringar eller hormonbehandling är det varken nödvändiga eller typiska drag. Att kalla en transkvinna för <em>femboy</em> mot hennes vilja är fel.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Varför den här guiden</h3>
+            <p>Blalia finns till för att man ska kunna träffa riktiga människor, småprata avslappnat, upptäcka nya platser och bygga vänskaper och band i verkliga livet. Just eftersom människor med väldigt olika bakgrund, känslor och livsvägar möts här händer det att man stöter på nya ord som handlar om identitet, stil eller sätt att leva sina relationer.</p>
+            <p>Den här guiden är varken en facktext eller ett prov man måste klara: den är en enkelt skriven vägledning, tänkt både för dig som vill få bättre koll på begrepp som ofta dyker upp och för dig som vill veta redan från början att alla på Blalia tas emot med självklarhet och respekt.</p>
+            <div class="guide-callout">
+              <h4>Metodnot</h4>
+              <p>Språket kring identitet och läggning förändras över tid. Vissa begrepp hör hemma i vetenskaplig litteratur, andra i socialt och kulturellt språkbruk. Förklaringarna i den här guiden är till för att sprida kunskap: de är inga diagnoser, stela fack eller krav på att definiera sig. De finns till för att förstå människor, inte för att sätta etiketter på dem mot deras vilja.</p>
             </div>
-            <div>
-              <dt>Kan en transman vara en femboy?</dt>
-              <dd>Ja: att vara transman handlar om könsidentitet, medan <em>femboy</em> handlar om personligt uttryck. Precis som en cisman kan tycka om en feminin estetik utan att sluta vara man, gäller samma sak för en transman.</dd>
-            </div>
-            <div>
-              <dt>Vad är skillnaden mellan en transman och en tomboy?</dt>
-              <dd>En transman identifierar sig som <strong>man</strong>, oavsett utseende eller eventuella medicinska insatser. En <em>tomboy</em> är en <strong>tjej/kvinna</strong> (cis eller trans) — eller ibland en ickebinär person — med stil, sätt eller intressen som traditionellt förknippas med maskulinitet, utan att det innebär en manlig identitet eller någon särskild sexuell läggning.</dd>
-            </div>
-            <div>
-              <dt>Kan en transkvinna vara en tomboy?</dt>
-              <dd>Ja: precis som en ciskvinna kan föredra en traditionellt maskulin stil eller maskulina intressen utan att sluta vara kvinna, gäller samma sak för en transkvinna. Könsidentitet och personligt uttryck är två skilda saker.</dd>
-            </div>
-            <div>
-              <dt>Måste en ickebinär eller agender person se androgyn ut?</dt>
-              <dd>Nej. En ickebinär eller <em>agender</em> person kan ha en traditionellt feminin, maskulin, androgyn eller föränderlig stil över tid — och kan välja eller avstå från könsbekräftande insatser — utan att sluta vara ickebinär eller agender.</dd>
-            </div>
-            <div>
-              <dt>Hur fungerar läggningar som hetero, gay eller lesbisk för den som är ickebinär eller agender?</dt>
-              <dd>Många traditionella ord skapades utifrån att det bara fanns man och kvinna. Den som är ickebinär eller agender väljer fritt det ord som känns närmast (till exempel <em>queer</em>, <em>bisexuell</em>, <em>pansexuell</em>, <em>androsexuell</em> eller <em>gynosexuell</em>, eller <em>gay</em> eller <em>lesbisk</em> utifrån sin egen upplevelse), eller väljer att inte använda någon etikett alls.</dd>
-            </div>
-            <div>
-              <dt>Vad är skillnaden mellan bisexuell och pansexuell?</dt>
-              <dd>I praktiken överlappar de väldigt mycket. Vanligtvis betyder <em>bisexuell</em> attraktion till mer än ett kön (inte nödvändigtvis på samma sätt eller i samma grad), medan <em>pansexuell</em> syftar på attraktion där kön inte nödvändigtvis är en avgörande faktor. Ingen av dem utesluter transpersoner (transmän är män, transkvinnor är kvinnor) eller ickebinära personer: var och en väljer det begrepp som beskriver en bäst.</dd>
-            </div>
-            <div>
-              <dt>Betyder det att en person som är asexuell eller aromantisk inte vill ha relationer?</dt>
-              <dd>Inte alls: en asexuell person kan längta efter kärlek, känslomässig närhet och ett parförhållande; en aromantisk person kan vilja ha djupa vänskaper, queerplatoniska relationer eller sexuella band. Varje person upplever sitt spektrum på sitt eget sätt.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Pronomen och det italienska språket: så hittar du rätt med lätthet</h3>
-          <p>På italienska har många adjektiv och particip grammatiskt genus (<em>benvenuto / benvenuta</em>, ”välkommen”), och det är helt naturligt att undra hur man tilltalar en ickebinär person, en <em>agender</em>-person eller någon som är <em>genderfluid</em> på rätt sätt. Det räcker med några enkla knep:</p>
-          <ul>
-            <li><strong>Följ alltid det personen själv anger:</strong> vissa ickebinära eller <em>agender</em> personer använder maskulina pronomen, feminina pronomen eller växlar mellan båda; den som är <em>genderfluid</em> kan föredra olika pronomen vid olika tillfällen, eller inte ha några fasta önskemål.</li>
-            <li><strong>Använd namnet och naturligt neutrala formuleringar:</strong> när en person föredrar att varken använda maskulina eller feminina former erbjuder italienskan många smidiga och fina lösningar — till exempel att använda personens namn (”chiediamo ad Alex”, ”vi frågar Alex”) eller välja könsneutrala uttryck (”che piacere averti qui!” i stället för ”benvenuto/a”, ”tutto pronto?” i stället för ”sei pronto/a?”, ”grazie per la disponibilità”).</li>
-            <li><strong>Blalias språkval:</strong> på Blalia använder vi standarditalienskans egna möjligheter för att kommunicera inkluderande, naturligt, tydligt och lättillgängligt, och föredrar formuleringar som inte kräver ovanliga symboler eller ändelser (som asterisk eller schwa). På så sätt flyter språket smidigt både i skrift och i tal, samtidigt som vi respekterar varje persons identitet.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>Utgångspunkten: fem skilda dimensioner</h3>
+            <p>Mycket av förvirringen uppstår när vi lägger saker i samma låda som egentligen behöver ses var för sig. För att göra det lättare att orientera sig använder den här guiden en pedagogisk modell med fem dimensioner: de kan samspela i en persons liv, men ingen av dem avgör automatiskt de andra.</p>
+            <ol>
+              <li><strong>Könskarakteristika och tilldelat kön vid födseln</strong> — de biologiska egenskaperna (kromosomer, hormoner, könskörtlar, anatomi) och den klassificering som görs vid födseln.</li>
+              <li><strong>Könsidentitet</strong> — den djupa och inre upplevelsen av det egna könet.</li>
+              <li><strong>Könsuttryck</strong> — hur en person visar och uttrycker sig utåt (kläder, utseende, röst, kroppsspråk).</li>
+              <li><strong>Sexuell läggning</strong> — vem en person känner sexuell attraktion till.</li>
+              <li><strong>Romantisk läggning</strong> — vem en person känner romantisk attraktion till.</li>
+            </ol>
+            <p class="guide-note"><em>Ett användbart förtydligande:</em> i psykologisk litteratur definieras sexuell läggning ofta bredare, så att den även omfattar känslomässiga och identitetsmässiga delar. Att skilja mellan sexuell attraktion och romantisk attraktion (<em>modellen för dubbel attraktion</em>, eller <em>Split Attraction Model</em>) är ett väldigt hjälpsamt pedagogiskt verktyg — särskilt för att förstå det asexuella och aromantiska spektrumet — men det är inget måste för alla, och ska inte blandas ihop med skillnaden mellan allmän omtanke (som vänskap eller familjekärlek) och romantik.</p>
+            <p>Att hålla de här dimensionerna isär rätar ut nästan alla frågetecken: <strong>utifrån en persons kropp eller utseende går det inte att automatiskt dra slutsatser om vem hen är på insidan, eller vem hen dras till.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Så lever vi inkludering på Blalia</h3>
-          <p>Bortom själva orden är det hur vi bemöter varandra i Gemenskaperna, Gruppchattarna och på de fysiska träffarna som räknas i vardagen:</p>
-          <ul>
-            <li><strong>Det valda namnet respekteras i Gemenskaperna och Gruppchattarna.</strong> Enligt Blalias regler kan man presentera sig med sitt eget personnamn, antingen det folkbokförda eller ett valt tilltalsnamn — alltså det namn man normalt använder i verkliga livet, oavsett identitet, könsuttryck eller personlig livsväg (till skillnad från initialer, smeknamn eller pseudonymer). Det valda namnet gäller socialt inom Gemenskaperna och Gruppchattarna — det är ingen juridisk namnändring — och kräver varken medicinska eller byråkratiska steg. Om en person presenterar sig med ett visst namn och vissa pronomen använder vi dem, utan att någonsin använda det tidigare namnet mot personens vilja (<em>deadnaming</em>) eller tvinga på fel kön (<em>misgendering</em>).</li>
-            <li><strong>Vi dömer ingen efter utseende eller profilbild.</strong> En bild, en röst eller en klädstil berättar inte allt om personen framför oss: vi låter alltid var och en berätta om sig själv, om och när hen känner för det.</li>
-            <li><strong>Nyfikenhet ja, påträngande frågor nej.</strong> Att fråga något vänligt för att förstå varandra bättre är mänskligt; att ställa närgångna frågor om kropp, behandlingar, ingrepp eller privatliv är det inte, om inte personen själv tar upp ämnet. Samtycke gäller alltid, både i handlingar och i frågor.</li>
-            <li><strong>Ingen outing.</strong> Att komma ut (<em>coming out</em>) är ett fritt och personligt val. Att berätta offentligt eller för andra medlemmar om någons identitet eller läggning utan personens tillåtelse (<em>outing</em>) bryter mot personens integritet och förtroende.</li>
-            <li><strong>Att råka göra fel i all välmening kan hända.</strong> Det är stor skillnad på ett oavsiktligt misstag och medveten respektlöshet. Om det av misstag slinker ur fel pronomen eller begrepp räcker det med en uppriktig ursäkt och en snabb rättelse, så går vi vidare i lugn och ro.</li>
-            <li><strong>Det är enkelt att vara allierad.</strong> Även den som är cisperson och heterosexuell är en aktiv del av inkluderingen: det räcker att bidra till en avslappnad stämning, respektera andras identitet och inte ge utrymme för olämpliga skämt.</li>
-            <li><strong>Inget krav på att sätta etikett på sig själv.</strong> På Blalia behöver ingen uppge sin läggning eller identitet, och ingen behöver ”förklara sig” för att motivera vem hen är.</li>
-            <li><strong>Teamet finns alltid här.</strong> Om en kommentar eller ett beteende får dig att känna dig illa till mods kan du anmäla det genom att svara med <code class="inline-code">@admin</code> i gruppen, eller skriva privat till Teamet eller till <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Kön och könskarakteristika</h3>
+            <ul>
+              <li><strong>Könskarakteristika och tilldelning vid födseln:</strong> könskarakteristika omfattar kromosomer, hormoner, könskörtlar, inre och yttre anatomi samt sekundära könsdrag, och de kan också förändras under livet. Vid födseln görs vanligtvis en bedömning utifrån de yttre könsorganen: förkortningarna <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) och <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) syftar på att ha blivit tilldelad manligt respektive kvinnligt kön vid födseln, inte på personens nuvarande identitet.</li>
+              <li><strong>Intersex — variationer i könskarakteristika:</strong> beskriver situationer där en person föds med könskarakteristika (kromosomala, hormonella, gonadala eller anatomiska) som inte helt passar in i de typiska binära definitionerna av manligt eller kvinnligt. Dessa variationer kan upptäckas vid födseln, under puberteten eller först i vuxen ålder. Intersex är inte samma sak som ett enda ”tredje kön”, det är ingen sexuell läggning och det sammanfaller inte med transidentitet: en intersexperson kan identifiera sig som cisperson, transperson eller ickebinär.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Källor och redaktionell öppenhet</h3>
-          <p>Guiden har tagits fram med hjälp av verktyg för artificiell intelligens, baserat på källorna nedan.</p>
-          <p class="sources-note">Källorna nedan är referenser som har använts för att säkerställa guidens faktamässiga noggrannhet; att de nämns innebär inte att de angivna organisationerna står bakom eller sponsrar Blalia.</p>
-          <h4>Italienska källor</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità och UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (italiensk myndighetskälla om identitet, könsuttryck, läggningar, variationer i könskarakteristika/VSC och könsbekräftelse; läst den 3 december 2026).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (italiensk föreningskälla om sexuell och romantisk läggning, bisexualitet och asexualitet; läst den 3 december 2026).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (språkrådgivning om standarditalienska, asterisk, schwa och naturliga inkluderande lösningar; läst den 3 december 2026).</li>
-          </ul>
-          <h4>Internationella källor</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (vetenskaplig konsensusrapport om kön, könsidentitet och sexuell läggning; läst den 3 december 2026).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinisk källa om skillnaden mellan identitet, dysfori, uttryck och könsbekräftande processer; läst den 3 december 2026).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> och <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (communitybaserad källa om det aromantiska spektrumet, andra former av attraktion och queerplatoniska relationer; lästa den 3 december 2026).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (myndighetskälla om nordamerikanska urfolks traditioner och kulturella roller; läst den 3 december 2026).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Könsidentitet</h3>
+            <p>Handlar om vilket kön en person känner sig vara på insidan, oavsett vilket kön som tilldelades vid födseln, fysiskt utseende eller eventuella medicinska insatser.</p>
+            <ul>
+              <li><strong>Cisperson (cis):</strong> en person vars könsidentitet stämmer överens med det kön som tilldelades vid födseln.</li>
+              <li><strong>Transperson (trans):</strong> paraplybegrepp för den som har en könsidentitet som skiljer sig från det kön som tilldelades vid födseln. Det omfattar transmän (personer som tilldelades kvinnligt kön vid födseln och identifierar sig som män), transkvinnor (personer som tilldelades manligt kön vid födseln och identifierar sig som kvinnor) och, för många, även ickebinära personer. En transidentitet beror inte på om man har genomgått medicinsk behandling eller ändrat juridiskt kön.</li>
+              <li><strong>Ickebinär (<em>Non-binary</em>, vardagligt <em>Enby</em>):</strong> paraplybegrepp för den som inte identifierar sig uteslutande som man eller kvinna. Det pekar inte ut ett enda ”tredje kön mitt emellan”, utan rymmer väldigt olika upplevelser: den som känner sig mellan eller bortom manligt och kvinnligt, den som känner igen sig i flera kön, den som upplever en identitet som växlar över tid och den som inte identifierar sig med något kön alls. Inte alla ickebinära personer använder etiketten <em>trans</em> om sig själva, och det krävs varken medicinsk behandling eller ett androgynt utseende för att vara ickebinär. Under det här paraplyet finns flera olika självbeskrivningar:
+                <ul>
+                  <li><strong>Agender:</strong> den som upplever att hen inte har någon könsidentitet eller som står utanför själva begreppet kön.</li>
+                  <li><strong>Genderfluid:</strong> den som upplever en könsidentitet som kan variera eller flyta över tid.</li>
+                  <li><strong>Bigender / Polygender / Pangender:</strong> den som identifierar sig med två kön, flera kön respektive en mycket bred mångfald av kön, utifrån sin egen definition.</li>
+                  <li><strong>Demigender:</strong> den som känner en delvis identifikation med ett kön (manligt, kvinnligt eller ickebinärt; till exempel <em>demiboy</em> eller <em>demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> ett brett paraplybegrepp som används av personer som går utanför traditionella könskategorier.</li>
+                </ul>
+              </li>
+              <li><strong>Könsidentitet och sociala roller i olika kulturer:</strong> en strikt uppdelning i bara två kön är inte universell i människans historia. Olika kulturer har genom tiderna utvecklat särskilda identiteter och sociala roller, med egna innebörder som inte mekaniskt kan jämställas med samtida västerländska kategorier: till exempel <strong>Two-Spirit</strong> (ett samtida nordamerikanskt urfolksbegrepp som också anknyter till traditioner samt sociala och andliga roller hos många urfolksnationer, skilt från det västerländska begreppet ”ickebinär”), <strong>Femminielli</strong> i den napolitanska folktraditionen och <strong>Hijra</strong> i historiska gemenskaper på den indiska subkontinenten.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Könsuttryck</h3>
+            <p>Handlar om <strong>hur en person visar upp sig och uttrycker sig</strong> utåt genom kläder, stil, utseende, röst och kroppsspråk (saker som inte alltid är resultat av ett helt medvetet val). Koder för maskulinitet och femininitet varierar mellan kulturer och historiska epoker, och könsuttrycket avgör inte automatiskt vare sig identitet eller läggning.</p>
+            <ul>
+              <li><strong>Maskulint, feminint och androgynt:</strong> de mest igenkännbara uttrycken; androgynitet kombinerar eller överskrider drag som traditionellt kopplas till manligt och kvinnligt, utan att automatiskt innebära en ickebinär identitet.</li>
+              <li><strong>Könsnormsbrytande / Gender non-conforming (GNC):</strong> den som inte följer de utseendemässiga eller beteendemässiga förväntningar som traditionellt kopplas till det egna könet (gäller både cispersoner, transpersoner och ickebinära).</li>
+              <li><strong>Femboy:</strong> ett informellt begrepp (en självbeskrivning, inte en klinisk kategori) som främst används av killar och män — cis eller trans — med ett traditionellt feminint uttryck; ibland används det också av vissa ickebinära personer. En feminiserad kropp eller eventuell hormonbehandling avgör inte på egen hand identiteten och är varken nödvändiga eller typiska drag för en femboy.</li>
+              <li><strong>Tomboy:</strong> ett begrepp som traditionellt syftar på tjejer och kvinnor — cis eller trans — med en stil, ett sätt eller intressen som kopplas till maskulinitet; det kan också användas av vissa ickebinära personer. <em>Femboy</em> och <em>tomboy</em> har olika användningshistoria och är inte exakta spegelbilder av varandra, och de bör inte tillskrivas någon utifrån bara genom att titta på personens utseende.</li>
+              <li><strong>Butch och Femme:</strong> begrepp som framför allt vuxit fram i lesbisk och queer kultur, och som i dag även används av bisexuella och ickebinära personer. De kan uttrycka både kulturell tillhörighet och identitet utöver estetik (mer maskulin respektive mer feminin).</li>
+              <li><strong>Crossdresser:</strong> den som bär kläder som traditionellt förknippas med ett annat kön än det egna (inte nödvändigtvis privat eller bara ibland), utan att det innebär en transidentitet.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> en konstnärlig och scenisk uttrycksform som utforskar och förstärker könsuttryck (på scen men inte bara där). <em>Queen</em>, <em>king</em> och <em>thing</em> är konstnärliga beteckningar, inte nödvändigtvis vardagliga könsidentiteter.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Könsbekräftelse</h3>
+            <p>Med <strong>könsbekräftande process</strong> menas de val — personliga och frivilliga — som vissa transpersoner eller ickebinära personer gör för att leva i samklang med sin identitet. Varje väg är unik och kan omfatta ett eller flera plan:</p>
+            <ul>
+              <li><strong>Social transition:</strong> att använda ett valt namn, nya pronomen eller förändra hur man presenterar sig i vardagen.</li>
+              <li><strong>Medicinsk transition:</strong> eventuella vårdinsatser (som hormonbehandling eller kirurgiska ingrepp), som beslutas individuellt tillsammans med vårdpersonal.</li>
+              <li><strong>Juridisk transition:</strong> ändring av officiella uppgifter i folkbokföring och dokument enligt de rutiner som lagen föreskriver.</li>
+            </ul>
+            <p>Två begrepp som är bra att känna till i det här sammanhanget:</p>
+            <ul>
+              <li><strong>Könsdysfori:</strong> det kliniskt betydande psykiska lidande som kan uppstå när könsidentiteten och det kön som tilldelades vid födseln inte stämmer överens. Inte alla transpersoner upplever dysfori, och att vara transperson är i sig varken en sjukdom eller en störning.</li>
+              <li><strong>Könseufori:</strong> känslan av välbefinnande, lättnad och självklarhet som en person upplever när det egna könet blir sett och bekräftat.</li>
+              <li><strong>Transfeminin och transmaskulin:</strong> bredare självbeskrivningar som används av transpersoner (binära eller ickebinära) som känner samhörighet med det feminina eller maskulina spektrumet; de är inte synonymer till <em>femboy</em> eller <em>tomboy</em>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Sexuell läggning och romantisk läggning</h3>
+            <p>En läggning handlar om <strong>vem man känner attraktion till</strong> — den kan inte reduceras till handlingar man gjort eller tidigare relationer, och syftar alltid på personers <strong>kön</strong>, inte det kön de tilldelades vid födseln (till exempel är en heterosexuell man som attraheras av en transkvinna fortfarande heterosexuell).</p>
+            <h4>Sexuell läggning</h4>
+            <ul>
+              <li><strong>Heterosexuell:</strong> attraktion till personer av ett annat kön än det egna.</li>
+              <li><strong>Homosexuell (Gay / Lesbisk):</strong> attraktion till personer av samma kön.</li>
+              <li><strong>Heteroflexibel och Homoflexibel:</strong> övervägande heterosexuell eller homosexuell attraktion, med möjlig tillfällig attraktion till andra kön.</li>
+              <li><strong>Bisexuell (Bi):</strong> attraktion till mer än ett kön, inte nödvändigtvis på samma sätt, i samma grad eller vid samma tidpunkt (kräver inte nödvändigtvis attraktion till det egna könet).</li>
+              <li><strong>Pansexuell (Pan):</strong> attraktion till personer där kön inte nödvändigtvis är en avgörande faktor.</li>
+              <li><strong>Omnisexuell och Polysexuell:</strong> <em>omnisexuell</em> innebär attraktion till alla kön, där könet ändå kan spela roll; <em>polysexuell</em> innebär enligt vanligast språkbruk attraktion till flera kön men inte alla. Etiketterna <em>bi</em>, <em>pan</em>, <em>omni</em> och <em>poly</em> överlappar mycket: var och en väljer det ord som ligger närmast den egna upplevelsen.</li>
+              <li><strong>Abrosexuell:</strong> en flytande sexuell läggning som kan förändras eller skifta över tid (det handlar varken om obeslutsamhet eller ett aktivt val).</li>
+              <li><strong>Androsexuell och Gynosexuell:</strong> begrepp som beskriver attraktion utifrån vem eller vad attraktionen riktas mot, oavsett vilket kön den som känner attraktionen har. Användningen skiljer sig åt: vissa använder dem för att beskriva attraktion till maskulinitet eller femininitet i sig, andra för attraktion till män eller kvinnor.</li>
+              <li><strong>Sapiosexuell:</strong> ett informellt begrepp (inte en klinisk kategori) som vissa använder för att betona hur centrala intellekt och samtal är för deras attraktion.</li>
+              <li><strong>Allosexuell:</strong> den som inte känner igen sig i det asexuella spektrumet och upplever sexuell attraktion.</li>
+              <li><strong>Det asexuella spektrumet (Ace):</strong>
+                <ul>
+                  <li><strong>Asexuell:</strong> låg eller ingen sexuell attraktion. Det är något annat än sexlust (libido), sexuellt beteende, celibat (som är ett val) och önskan att ha relationer eller närhet.</li>
+                  <li><strong>Demisexuell:</strong> sexuell attraktion kan uppstå först efter att man har byggt ett starkt känslomässigt band (utan att ett känslomässigt band automatiskt garanterar att attraktion uppstår).</li>
+                  <li><strong>Gråasexuell (<em>Gray-ace</em>):</strong> sällsynt, svag eller situationsbunden sexuell attraktion.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Romantisk läggning</h4>
+            <ul>
+              <li><strong>Alloromantisk:</strong> den som inte tillhör det aromantiska spektrumet och upplever romantisk attraktion (i olika former som <em>heteroromantisk, homoromantisk, biromantisk, panromantisk, omniromantisk…</em>).</li>
+              <li><strong>Det aromantiska spektrumet (Aro):</strong>
+                <ul>
+                  <li><strong>Aromantisk:</strong> låg eller ingen romantisk attraktion. Det betyder inte att man saknar förmåga att känna kärlek eller omtanke, och det hindrar inte att man bygger mycket djupa vänskaper eller andra viktiga relationer.</li>
+                  <li><strong>Demiromantisk:</strong> romantisk attraktion kan uppstå först efter ett starkt känslomässigt band.</li>
+                  <li><strong>Gråromantisk:</strong> sällsynt eller villkorad romantisk attraktion.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> den som känner igen sig i både det aromantiska och det asexuella spektrumet samtidigt.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. Andra former av attraktion</h3>
+            <p>Utöver sexuell och romantisk attraktion tycker många att det är hjälpsamt att skilja mellan fler nyanser av mänsklig attraktion:</p>
+            <ul>
+              <li><strong>Estetisk attraktion:</strong> uppskattning av en persons skönhet, utseende eller stil, utan att det innebär romantisk eller sexuell längtan.</li>
+              <li><strong>Sensuell attraktion:</strong> längtan efter närhet eller fysisk beröring som inte nödvändigtvis är sexuell (till exempel kramar, att hålla hand eller mys).</li>
+              <li><strong>Platonisk attraktion:</strong> längtan efter att bygga en djup vänskap eller ett nära personligt band.</li>
+              <li><strong>Intellektuell dragning:</strong> starkt intresse som väcks av utbyte av idéer, nyfikenhet och samtal.</li>
+            </ul>
+            <p>De här uppdelningarna är användbara sätt att beskriva upplevelser, inte en allmängiltig psykologisk klassificering. Och en enkel regel gäller alltid: <strong>ingen form av längtan eller närhet ersätter någonsin den andra personens samtycke.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Relationsmodeller</h3>
+            <p>Det här är varken läggningar eller könsidentiteter, utan beskriver hur människor väljer att utforma sina relationer, alltid utifrån öppenhet och tydliga överenskommelser:</p>
+            <ul>
+              <li><strong>Monogami:</strong> överenskommen romantisk och/eller sexuell exklusivitet mellan två personer (inte exklusivitet kring alla former av tillgivenhet, som vänskap).</li>
+              <li><strong>Etisk / samtyckande icke-monogami (ENM):</strong> paraplybegrepp för relationer där alla inblandade uttryckligen är överens om möjligheten till andra intima, romantiska eller sexuella relationer. Det har ingenting med otrohet att göra. Hit hör bland annat:
+                <ul>
+                  <li><strong>Polyamori:</strong> möjligheten att leva i flera medvetna och samtyckande kärleksrelationer (kan upplevas både som relationsmodell och som personlig identitet, även under perioder då man inte har flera partners samtidigt).</li>
+                  <li><strong>Öppet förhållande:</strong> ett par som kommer överens om visst utrymme för frihet gentemot andra personer, utifrån gränser som varierar mycket från par till par.</li>
+                </ul>
+              </li>
+              <li><strong>Relationsanarki:</strong> ett förhållningssätt där man väljer att inte följa färdiga hierarkier eller mallar mellan vänskap, kärlek och parrelation, utan formar varje relation utifrån vad som passar just där — utan att det innebär brist på engagemang, omsorg eller ansvar.</li>
+              <li><strong>Queerplatonisk relation (QPR):</strong> en relation som inte är konventionellt romantisk, där nivå av intimitet, prioritering och engagemang formas fritt av de inblandade; den kan även innehålla gester eller delar som ofta förknippas med romantik, utan att vänskapsband värderas lägre.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Övergripande begrepp och förkortningen LGBTQIA+</h3>
+            <p>Vissa ord hör inte bara till en enda kategori, utan spänner över olika könsidentiteter, läggningar och erfarenheter:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> en internationellt använd förkortning (på svenska ofta motsvarad av HBTQIA+) för <strong>L</strong>esbiska, <strong>G</strong>ay (homosexuella), <strong>B</strong>isexuella, <strong>T</strong>ranspersoner, <strong>Q</strong>ueer eller <strong>Q</strong>uestioning (sökande), <strong>I</strong>ntersexpersoner och <strong>A</strong>sexuella (samt i vissa sammanhang <strong>A</strong>romantiska och <strong>A</strong>gender), där tecknet <strong>+</strong> inkluderar många andra erfarenheter. Förkortningarna och deras varianter skiljer sig åt beroende på sammanhang.</li>
+              <li><strong>Queer:</strong> ett flytande paraplybegrepp som används av personer som inte känner igen sig i traditionella kategorier eller föredrar att inte använda stela etiketter, både när det gäller kön och läggning. Historiskt uppstod ordet på engelska även som skällsord, men har senare återtagits positivt av många i gemenskapen; just på grund av den historien bör det bara användas om personer som själva identifierar sig med ordet.</li>
+              <li><strong>Questioning (sökande):</strong> den som fortfarande utforskar och håller på att förstå sin könsidentitet eller sin läggning.</li>
+              <li><strong>Ally (allierad):</strong> den som själv är cisperson och heterosexuell, men aktivt bidrar till ett respektfullt och inkluderande klimat för alla identiteter.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>Och alla andra nyanser?</h4>
+              <p>Språket fortsätter att förändras och det finns många fler ord och mikroetiketter som en person kan välja att beskriva sig med. Man behöver inte kunna alla utantill: den bästa kompassen är alltid att lyssna med respekt på hur den du har framför dig presenterar sig.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Vanliga funderingar, kort förklarade</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Vad är skillnaden mellan en transkvinna och en femboy?</span></summary>
+                <div class="faq-item__body"><p>En transkvinna identifierar sig som <strong>kvinna</strong>, oavsett utseende eller eventuella medicinska insatser. En <em>femboy</em> är en person som kallar sig så och vanligen identifierar sig som <strong>kille/man</strong> (cis eller trans) eller som ickebinär med ett traditionellt feminint uttryck. Även om en femboy kan välja estetiska förändringar eller hormonbehandling är det varken nödvändiga eller typiska drag. Att kalla en transkvinna för <em>femboy</em> mot hennes vilja är fel.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kan en transman vara en femboy?</span></summary>
+                <div class="faq-item__body"><p>Ja: att vara transman handlar om könsidentitet, medan <em>femboy</em> handlar om personligt uttryck. Precis som en cisman kan tycka om en feminin estetik utan att sluta vara man, gäller samma sak för en transman.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Vad är skillnaden mellan en transman och en tomboy?</span></summary>
+                <div class="faq-item__body"><p>En transman identifierar sig som <strong>man</strong>, oavsett utseende eller eventuella medicinska insatser. En <em>tomboy</em> är en <strong>tjej/kvinna</strong> (cis eller trans) — eller ibland en ickebinär person — med stil, sätt eller intressen som traditionellt förknippas med maskulinitet, utan att det innebär en manlig identitet eller någon särskild sexuell läggning.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Kan en transkvinna vara en tomboy?</span></summary>
+                <div class="faq-item__body"><p>Ja: precis som en ciskvinna kan föredra en traditionellt maskulin stil eller maskulina intressen utan att sluta vara kvinna, gäller samma sak för en transkvinna. Könsidentitet och personligt uttryck är två skilda saker.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Måste en ickebinär eller agender person se androgyn ut?</span></summary>
+                <div class="faq-item__body"><p>Nej. En ickebinär eller <em>agender</em> person kan ha en traditionellt feminin, maskulin, androgyn eller föränderlig stil över tid — och kan välja eller avstå från könsbekräftande insatser — utan att sluta vara ickebinär eller agender.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Hur fungerar läggningar som hetero, gay eller lesbisk för den som är ickebinär eller agender?</span></summary>
+                <div class="faq-item__body"><p>Många traditionella ord skapades utifrån att det bara fanns man och kvinna. Den som är ickebinär eller agender väljer fritt det ord som känns närmast (till exempel <em>queer</em>, <em>bisexuell</em>, <em>pansexuell</em>, <em>androsexuell</em> eller <em>gynosexuell</em>, eller <em>gay</em> eller <em>lesbisk</em> utifrån sin egen upplevelse), eller väljer att inte använda någon etikett alls.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Vad är skillnaden mellan bisexuell och pansexuell?</span></summary>
+                <div class="faq-item__body"><p>I praktiken överlappar de väldigt mycket. Vanligtvis betyder <em>bisexuell</em> attraktion till mer än ett kön (inte nödvändigtvis på samma sätt eller i samma grad), medan <em>pansexuell</em> syftar på attraktion där kön inte nödvändigtvis är en avgörande faktor. Ingen av dem utesluter transpersoner (transmän är män, transkvinnor är kvinnor) eller ickebinära personer: var och en väljer det begrepp som beskriver en bäst.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Betyder det att en person som är asexuell eller aromantisk inte vill ha relationer?</span></summary>
+                <div class="faq-item__body"><p>Inte alls: en asexuell person kan längta efter kärlek, känslomässig närhet och ett parförhållande; en aromantisk person kan vilja ha djupa vänskaper, queerplatoniska relationer eller sexuella band. Varje person upplever sitt spektrum på sitt eget sätt.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Pronomen och det italienska språket: så hittar du rätt med lätthet</h3>
+            <p>På italienska har många adjektiv och particip grammatiskt genus (<em>benvenuto / benvenuta</em>, ”välkommen”), och det är helt naturligt att undra hur man tilltalar en ickebinär person, en <em>agender</em>-person eller någon som är <em>genderfluid</em> på rätt sätt. Det räcker med några enkla knep:</p>
+            <ul>
+              <li><strong>Följ alltid det personen själv anger:</strong> vissa ickebinära eller <em>agender</em> personer använder maskulina pronomen, feminina pronomen eller växlar mellan båda; den som är <em>genderfluid</em> kan föredra olika pronomen vid olika tillfällen, eller inte ha några fasta önskemål.</li>
+              <li><strong>Använd namnet och naturligt neutrala formuleringar:</strong> när en person föredrar att varken använda maskulina eller feminina former erbjuder italienskan många smidiga och fina lösningar — till exempel att använda personens namn (”chiediamo ad Alex”, ”vi frågar Alex”) eller välja könsneutrala uttryck (”che piacere averti qui!” i stället för ”benvenuto/a”, ”tutto pronto?” i stället för ”sei pronto/a?”, ”grazie per la disponibilità”).</li>
+              <li><strong>Blalias språkval:</strong> på Blalia använder vi standarditalienskans egna möjligheter för att kommunicera inkluderande, naturligt, tydligt och lättillgängligt, och föredrar formuleringar som inte kräver ovanliga symboler eller ändelser (som asterisk eller schwa). På så sätt flyter språket smidigt både i skrift och i tal, samtidigt som vi respekterar varje persons identitet.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Så lever vi inkludering på Blalia</h3>
+            <p>Bortom själva orden är det hur vi bemöter varandra i Gemenskaperna, Gruppchattarna och på de fysiska träffarna som räknas i vardagen:</p>
+            <ul>
+              <li><strong>Det valda namnet respekteras i Gemenskaperna och Gruppchattarna.</strong> Enligt Blalias regler kan man presentera sig med sitt eget personnamn, antingen det folkbokförda eller ett valt tilltalsnamn — alltså det namn man normalt använder i verkliga livet, oavsett identitet, könsuttryck eller personlig livsväg (till skillnad från initialer, smeknamn eller pseudonymer). Det valda namnet gäller socialt inom Gemenskaperna och Gruppchattarna — det är ingen juridisk namnändring — och kräver varken medicinska eller byråkratiska steg. Om en person presenterar sig med ett visst namn och vissa pronomen använder vi dem, utan att någonsin använda det tidigare namnet mot personens vilja (<em>deadnaming</em>) eller tvinga på fel kön (<em>misgendering</em>).</li>
+              <li><strong>Vi dömer ingen efter utseende eller profilbild.</strong> En bild, en röst eller en klädstil berättar inte allt om personen framför oss: vi låter alltid var och en berätta om sig själv, om och när hen känner för det.</li>
+              <li><strong>Nyfikenhet ja, påträngande frågor nej.</strong> Att fråga något vänligt för att förstå varandra bättre är mänskligt; att ställa närgångna frågor om kropp, behandlingar, ingrepp eller privatliv är det inte, om inte personen själv tar upp ämnet. Samtycke gäller alltid, både i handlingar och i frågor.</li>
+              <li><strong>Ingen outing.</strong> Att komma ut (<em>coming out</em>) är ett fritt och personligt val. Att berätta offentligt eller för andra medlemmar om någons identitet eller läggning utan personens tillåtelse (<em>outing</em>) bryter mot personens integritet och förtroende.</li>
+              <li><strong>Att råka göra fel i all välmening kan hända.</strong> Det är stor skillnad på ett oavsiktligt misstag och medveten respektlöshet. Om det av misstag slinker ur fel pronomen eller begrepp räcker det med en uppriktig ursäkt och en snabb rättelse, så går vi vidare i lugn och ro.</li>
+              <li><strong>Det är enkelt att vara allierad.</strong> Även den som är cisperson och heterosexuell är en aktiv del av inkluderingen: det räcker att bidra till en avslappnad stämning, respektera andras identitet och inte ge utrymme för olämpliga skämt.</li>
+              <li><strong>Inget krav på att sätta etikett på sig själv.</strong> På Blalia behöver ingen uppge sin läggning eller identitet, och ingen behöver ”förklara sig” för att motivera vem hen är.</li>
+              <li><strong>Teamet finns alltid här.</strong> Om en kommentar eller ett beteende får dig att känna dig illa till mods kan du anmäla det genom att svara med <code class="inline-code">@admin</code> i gruppen, eller skriva privat till Teamet eller till <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Källor och redaktionell öppenhet</h3>
+            <p>Guiden har tagits fram med hjälp av verktyg för artificiell intelligens, baserat på källorna nedan.</p>
+            <p class="sources-note">Källorna nedan är referenser som har använts för att säkerställa guidens faktamässiga noggrannhet; att de nämns innebär inte att de angivna organisationerna står bakom eller sponsrar Blalia.</p>
+            <h4>Italienska källor</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità och UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (italiensk myndighetskälla om identitet, könsuttryck, läggningar, variationer i könskarakteristika/VSC och könsbekräftelse; läst den 3 december 2026).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (italiensk föreningskälla om sexuell och romantisk läggning, bisexualitet och asexualitet; läst den 3 december 2026).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (språkrådgivning om standarditalienska, asterisk, schwa och naturliga inkluderande lösningar; läst den 3 december 2026).</li>
+            </ul>
+            <h4>Internationella källor</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (vetenskaplig konsensusrapport om kön, könsidentitet och sexuell läggning; läst den 3 december 2026).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (klinisk källa om skillnaden mellan identitet, dysfori, uttryck och könsbekräftande processer; läst den 3 december 2026).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italiano)</a> och <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (communitybaserad källa om det aromantiska spektrumet, andra former av attraktion och queerplatoniska relationer; lästa den 3 december 2026).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (myndighetskälla om nordamerikanska urfolks traditioner och kulturella roller; läst den 3 december 2026).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Guide under arbete</p>
           <p>Vi förbereder en särskild guide för att göra Blalias Gemenskaper, Gruppchattar och fysiska träffar ännu tydligare, bekvämare och mer välkomnande för personer som har svårt med att skriva, tala eller fokusera (som dyslexi, andra inlärningssvårigheter, ADHD och annan neurodivergens) samt för personer med fysiska, motoriska eller sensoriska funktionsnedsättningar.</p>
-          <p>Om du har förslag, erfarenheter eller praktiska tips som du tycker borde vara med i den här guiden får du gärna skriva till oss redan nu på <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</p>
+          <p>Om du har förslag, erfarenheter eller praktiska tips som du tycker borde vara med i den här guiden får du gärna skriva till oss redan nu på <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Huvudnavigering">
+      <nav class="footer__nav" aria-label="Blalia · sedan 2016">
         <a href="../">Hem</a>
         <a href="../gruppi/">Grupper</a>
         <a href="../regole/">Regler</a>
         <a href="./">Inkludering</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Kontakt: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Kontakt: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · sedan 2016</p>
   </div>

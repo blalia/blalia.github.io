@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "Blalia",
+  "short_name": "Blalia",
+  "description": "Community, Chat di Gruppo e Impara e pratica l’italiano: tre spazi su Telegram per conoscersi e incontrarsi davvero.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#2e47c4",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

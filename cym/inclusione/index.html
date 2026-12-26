@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Cynhwysiant — Blalia</title>
   <meta name="description" content="Canllawiau syml ac agored i bawb ar rywedd, hunaniaeth, cyfeiriadedd, perthnasoedd a chynhwysiant yng Nghymunedau a Sgyrsiau Grŵp Blalia ar Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/cym/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="cy_GB">
   <meta property="og:title" content="Cynhwysiant — Blalia">
   <meta property="og:description" content="Canllawiau syml ac ymarferol i ddeall ein gilydd yn well a gwneud Cymunedau, Sgyrsiau Grŵp a chyfarfodydd wyneb yn wyneb Blalia yn lleoedd croesawgar i bawb.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cynhwysiant — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cynhwysiant — Blalia">
+  <meta name="twitter:description" content="Canllawiau syml ac ymarferol i ddeall ein gilydd yn well a gwneud Cymunedau, Sgyrsiau Grŵp a chyfarfodydd wyneb yn wyneb Blalia yn lleoedd croesawgar i bawb.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Cynhwysiant — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hafan","item":"https://blalia.github.io/cym/"},{"@type":"ListItem","position":2,"name":"Cynhwysiant","item":"https://blalia.github.io/cym/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/cym/inclusione/#article","headline":"Rhywedd, hunaniaeth, cyfeiriadedd a pherthnasoedd","name":"Cynhwysiant — Blalia","description":"Canllawiau syml ac agored i bawb ar rywedd, hunaniaeth, cyfeiriadedd, perthnasoedd a chynhwysiant yng Nghymunedau a Sgyrsiau Grŵp Blalia ar Telegram.","inLanguage":"cy","url":"https://blalia.github.io/cym/inclusione/","mainEntityOfPage":"https://blalia.github.io/cym/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/cym/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/cym/inclusione/#faq","url":"https://blalia.github.io/cym/inclusione/","inLanguage":"cy","mainEntity":[{"@type":"Question","name":"Beth yw’r gwahaniaeth rhwng menyw draws a femboy?","acceptedAnswer":{"@type":"Answer","text":"Mae menyw draws yn uniaethu fel menyw, beth bynnag fo’i golwg neu unrhyw lwybrau meddygol. Mae femboy yn berson sy’n ei ddiffinio ei hun felly ac sy’n uniaethu fel arfer fel bachgen/dyn (cis neu draws) neu fel person anneuaidd â mynegiant sy’n draddodiadol fenywaidd. Er y gall femboy ddewis newidiadau esthetig neu driniaethau hormonaidd, nid yw’r rhain yn nodweddion angenrheidiol na nodweddiadol. Mae galw menyw draws yn femboy yn erbyn ei hewyllys yn anghywir."}},{"@type":"Question","name":"A all dyn traws fod yn femboy?","acceptedAnswer":{"@type":"Answer","text":"Gall: mae bod yn ddyn traws yn ymwneud â hunaniaeth rywedd, tra bod femboy yn ymwneud â mynegiant personol. Yn union fel y gall dyn cisryweddol fwynhau estheteg fenywaidd heb roi’r gorau i fod yn ddyn, mae’r un peth yn wir am ddyn traws."}},{"@type":"Question","name":"Beth yw’r gwahaniaeth rhwng dyn traws a tomboy?","acceptedAnswer":{"@type":"Answer","text":"Mae dyn traws yn uniaethu fel dyn, beth bynnag fo’i olwg neu unrhyw lwybrau meddygol. Mae tomboy yn ferch/menyw (cis neu draws) — neu weithiau’n berson anneuaidd — ag arddull, ymddygiadau neu ddiddordebau sy’n draddodiadol gysylltiedig â gwrywdod, heb i hynny awgrymu hunaniaeth wrywaidd na chyfeiriadedd rhywiol penodol."}},{"@type":"Question","name":"A all menyw draws fod yn tomboy?","acceptedAnswer":{"@type":"Answer","text":"Gall: yn union fel y gall menyw cisryweddol ffafrio arddull neu ddiddordebau sy’n draddodiadol wrywaidd heb roi’r gorau i fod yn fenyw, mae’r un peth yn wir am fenyw draws. Mae hunaniaeth rywedd a mynegiant personol yn parhau i fod yn ddau ddimensiwn gwahanol."}},{"@type":"Question","name":"A oes rhaid i berson anneuaidd neu agender gael golwg androgyn?","acceptedAnswer":{"@type":"Answer","text":"Nac oes. Gall person anneuaidd neu agender gael estheteg sy’n draddodiadol fenywaidd, gwrywaidd, androgyn neu’n newid dros amser — a gall ddilyn llwybrau cadarnhau rhywedd neu beidio — heb roi’r gorau i fod yn anneuaidd neu’n agender."}},{"@type":"Question","name":"Sut mae cyfeiriadedd fel heterorywiol, hoyw neu lesbiaidd yn gweithio i bobl anneuaidd neu agender?","acceptedAnswer":{"@type":"Answer","text":"Datblygwyd llawer o eiriau traddodiadol gan feddwl dim ond am y ddeuaeth dyn/menyw. Mae pobl anneuaidd neu agender yn defnyddio’n rhydd y term sy’n teimlo agosaf atyn nhw (er enghraifft queer, deurywiol, hollrywiol, androsexual neu gynesexual, neu hoyw neu lesbiaidd yn ôl eu profiad eu hunain), neu maen nhw’n dewis peidio â defnyddio unrhyw label o gwbl."}},{"@type":"Question","name":"Beth yw’r gwahaniaeth rhwng deurywiol a hollrywiol (pansexual)?","acceptedAnswer":{"@type":"Answer","text":"Yn ymarferol maen nhw’n gorgyffwrdd yn fawr. Fel arfer mae deurywiol yn dynodi atyniad at fwy nag un rhywedd (nid o reidrwydd yn yr un ffordd nac i’r un graddau), tra bod hollrywiol yn dynodi atyniad lle nad yw rhywedd o reidrwydd yn faen prawf pendant. Nid yw’r naill na’r llall yn eithrio pobl draws (mae dynion traws yn ddynion, mae menywod traws yn fenywod) na phobl anneuaidd: mae pob person yn dewis y term sy’n ei ddisgrifio orau."}},{"@type":"Question","name":"Os yw person yn anrhywiol neu’n anrhamantaidd, a yw hynny’n golygu nad yw eisiau perthnasoedd?","acceptedAnswer":{"@type":"Answer","text":"Ddim o reidrwydd: gall person anrhywiol ddyheu am gariad, agosrwydd emosiynol a pherthynas pâr; gall person anrhamantaidd ddyheu am gyfeillgarwch dwfn, perthnasoedd queerplatonig neu gysylltiadau rhywiol. Mae pob person yn profi ei sbectrwm yn ei ffordd unigryw ei hun."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/cym/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Hafan","item":"https://blalia.github.io/cym/"},{"@type":"ListItem","position":2,"name":"Cynhwysiant","item":"https://blalia.github.io/cym/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Cynhwysiant ar Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Ymuna nawr</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Lluniwyd a chyfieithwyd y canllawiau ar y dudalen hon o’r Eidaleg gyda chymorth offer deallusrwydd artiffisial, a gallant gynnwys rhai anghywirdebau. Os oes unrhyw amheuaeth, y <a href="../../inclusione/" hreflang="it">fersiwn wreiddiol yn yr Eidaleg</a> sy’n berthnasol.</p>
       </aside>
-      <h1>Cynhwysiant ar Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Cynhwysiant ar Blalia</h1>
       <p class="subtitle">Canllawiau syml, ymarferol ac agored i bawb i ddeall ein gilydd yn well, symud y tu hwnt i ystrydebau, a gwneud Cymunedau, Sgyrsiau Grŵp a chyfarfodydd wyneb yn wyneb Blalia yn groesawgar i bob person.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Rhywedd, hunaniaeth, cyfeiriadedd a pherthnasoedd</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Pam y canllaw hwn</h3>
-          <p>Mae Blalia yn bodoli i gwrdd â phobl go iawn, sgwrsio’n hamddenol, darganfod lleoedd newydd a meithrin cysylltiadau wyneb yn wyneb. Oherwydd ei fod yn croesawu pobl â hanesion, sensitifrwydd a llwybrau bywyd gwahanol iawn, mae’n naturiol dod ar draws geiriau newydd sy’n ymwneud â hunaniaeth, arddull neu’r ffordd y mae pobl yn profi serch.</p>
-          <p>Nid traethawd arbenigol na rhestr o arholiadau i’w pasio yw’r canllaw hwn: mae’n bwynt cyfeirio sydd wedi’i ysgrifennu’n syml, wedi’i gynllunio ar gyfer pobl sydd eisiau eglurder ar dermau y maen nhw’n eu clywed yn aml, yn ogystal ag ar gyfer unrhyw un sydd eisiau gwybod o’r cychwyn cyntaf fod pob person yn cael ei groesawu ar Blalia yn naturiol a chyda pharch.</p>
-          <div class="guide-callout">
-            <h4>Nodyn methodolegol</h4>
-            <p>Mae iaith hunaniaethau a chyfeiriadedd yn esblygu dros amser. Mae rhai termau’n perthyn i lenyddiaeth wyddonol, ac eraill i ddefnydd cymdeithasol a diwylliannol. Diben addysgol ac eglurhaol sydd i ddiffiniadau’r canllaw hwn: nid ydyn nhw’n ddiagnosisau, yn gategorïau anhyblyg nac yn rhwymedigaethau i hunan-adnabod. Maen nhw yno i’n helpu i ddeall pobl, nid i’w dosbarthu yn erbyn eu hewyllys.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Y man cychwyn: pum dimensiwn gwahanol</h3>
-          <p>Mae llawer o’r dryswch yn codi pan fyddwn ni’n rhoi agweddau gwahanol yn yr un blwch, pan ddylid eu darllen ar wahân mewn gwirionedd. I’n helpu i lywio’n glir, mae’r canllaw hwn yn defnyddio model eglurhaol sy’n gwahaniaethu rhwng pum dimensiwn: gallant ryngweithio â’i gilydd ym mywyd person, ond nid oes yr un ohonynt yn pennu’r lleill yn awtomatig.</p>
-          <ol>
-            <li><strong>Nodweddion rhywiol a’r rhyw a neilltuwyd adeg geni</strong> — y priodoleddau biolegol (cromosomau, hormonau, gonadau, anatomi) a’r dosbarthiad a wneir adeg geni.</li>
-            <li><strong>Hunaniaeth rywedd</strong> — yr ymdeimlad dwfn a mewnol o’ch rhywedd eich hun.</li>
-            <li><strong>Mynegiant rhywedd</strong> — y ffordd y mae person yn ymddangos ac yn mynegi ei hun ar y tu allan (dillad, golwg, llais, iaith y corff).</li>
-            <li><strong>Cyfeiriadedd rhywiol</strong> — tuag at bwy y mae person yn teimlo atyniad rhywiol.</li>
-            <li><strong>Cyfeiriadedd rhamantus</strong> — tuag at bwy y mae person yn teimlo atyniad rhamantus.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Rhywedd, hunaniaeth, cyfeiriadedd a pherthnasoedd">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Pam y canllaw hwn</a></li>
+            <li><a href="#dimensioni">Y man cychwyn: pum dimensiwn gwahanol</a></li>
+            <li><a href="#sesso">1. Rhyw a nodweddion rhywiol</a></li>
+            <li><a href="#identita">2. Hunaniaeth rywedd</a></li>
+            <li><a href="#espressione">3. Mynegiant rhywedd</a></li>
+            <li><a href="#affermazione">4. Cadarnhau rhywedd</a></li>
+            <li><a href="#orientamenti">5. Cyfeiriadedd rhywiol a chyfeiriadedd rhamantus</a></li>
+            <li><a href="#altre-attrazioni">6. Ffurfiau eraill ar atyniad</a></li>
+            <li><a href="#modelli-relazionali">7. Modelau perthynas</a></li>
+            <li><a href="#termini-trasversali">8. Termau trawsbynciol a’r acronym LGBTQIA+</a></li>
+            <li><a href="#faq">Cwestiynau cyffredin, wedi’u hegluro’n gryno</a></li>
+            <li><a href="#pronomi">Rhagenwau a’r iaith Eidaleg: sut i’w llywio’n naturiol</a></li>
+            <li><a href="#su-blalia">Sut rydyn ni’n byw cynhwysiant ar Blalia</a></li>
+            <li><a href="#fonti">Ffynonellau a thryloywder golygyddol</a></li>
           </ol>
-          <p class="guide-note"><em>Eglurhad defnyddiol:</em> mewn llenyddiaeth seicolegol, caiff cyfeiriadedd rhywiol ei ddiffinio’n ehangach yn aml, gan gynnwys elfennau emosiynol a hunaniaeth hefyd. Mae gwahanu atyniad rhywiol ac atyniad rhamantus (<em>model atyniad dwbl</em>, neu <em>Split Attraction Model</em>) yn offeryn eglurhaol defnyddiol iawn — yn enwedig i ddeall y sbectrwm anrhywiol ac anrhamantaidd — ond nid yw’n orfodol i bawb, ac ni ddylid ei ddrysu â’r gwahaniaeth rhwng serch cyffredinol (fel cyfeillgarwch neu serch teuluol) a rhamant.</p>
-          <p>Mae cadw’r dimensiynau hyn ar wahân yn datrys bron bob amheuaeth: <strong>o gorff neu olwg person, ni allwch ddyfalu’n awtomatig pwy ydyn nhw y tu mewn, na phwy sy’n apelio atyn nhw.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Rhyw a nodweddion rhywiol</h3>
-          <ul>
-            <li><strong>Nodweddion rhywiol a’r neilltuad adeg geni:</strong> mae nodweddion rhywiol yn cynnwys cromosomau, hormonau, gonadau, anatomi mewnol ac allanol a nodweddion rhywiol eilaidd, a gallant newid yn ystod bywyd hefyd. Adeg geni, gwneir dosbarthiad fel arfer ar sail organau cenhedlu allanol: mae’r talfyriadau <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) ac <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) yn dangos yn y drefn honno i’r person gael ei ddosbarthu’n wrywaidd neu’n fenywaidd adeg geni, nid hunaniaeth bresennol y person.</li>
-            <li><strong>Rhyngrywioldeb — Amrywiadau mewn Nodweddion Rhywiol (VSC):</strong> mae’n disgrifio sefyllfaoedd lle mae person yn cael ei eni â nodweddion rhywiol (cromosomaidd, hormonaidd, gonadaidd neu anatomig) nad ydyn nhw’n cyd-fynd yn llwyr â’r diffiniadau deuaidd nodweddiadol o wryw neu fenyw. Gellir adnabod yr amrywiadau hyn adeg geni, yn ystod y glasoed neu hyd yn oed mewn oedolion. Nid yw rhyngrywioldeb yn gyfystyr ag un “trydydd rhyw”, nid yw’n gyfeiriadedd rhywiol ac nid yw’r un peth â hunaniaeth drawsryweddol: gall person rhyngrywiol uniaethu fel cisryweddol, trawsryweddol neu anneuaidd.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Hunaniaeth rywedd</h3>
-          <p>Mae’n ymwneud â’r rhywedd y mae person yn uniaethu ag ef y tu mewn, beth bynnag fo’r rhyw a neilltuwyd adeg geni, ei olwg corfforol neu unrhyw lwybrau meddygol.</p>
-          <ul>
-            <li><strong>Cisryweddol (cis):</strong> person y mae ei hunaniaeth rywedd yn cyd-fynd â’r rhyw a neilltuwyd iddo adeg geni.</li>
-            <li><strong>Trawsryweddol (traws):</strong> term ymbarél ar gyfer unrhyw un y mae ei hunaniaeth rywedd yn wahanol i’r rhyw a neilltuwyd adeg geni. Mae’n cynnwys dynion traws (pobl a neilltuwyd yn fenywaidd adeg geni sy’n uniaethu fel dynion), menywod traws (pobl a neilltuwyd yn wrywaidd adeg geni sy’n uniaethu fel menywod) ac, i lawer o bobl, bobl anneuaidd hefyd. Nid yw hunaniaeth draws yn dibynnu ar fod wedi dilyn triniaethau meddygol na newid cofrestriad cyfreithiol.</li>
-            <li><strong>Anneuaidd (<em>Non-binary</em>, yn anffurfiol <em>Enby</em>):</strong> term ymbarél i bobl nad ydyn nhw’n uniaethu’n llwyr fel dyn neu fel menyw. Nid yw’n golygu un “trydydd rhywedd hanner ffordd”, ond mae’n cwmpasu profiadau gwahanol iawn: pobl sy’n teimlo rhwng neu y tu hwnt i wrywaidd a benywaidd, pobl sy’n uniaethu â sawl rhywedd, pobl sy’n byw hunaniaeth hylifol dros amser, a phobl nad ydyn nhw’n uniaethu ag unrhyw rywedd. Nid yw pob person anneuaidd yn defnyddio’r label <em>traws</em> drostyn nhw eu hunain, ac nid oes angen unrhyw driniaeth feddygol na golwg androgyn i fod yn anneuaidd. O dan yr ymbarél hwn ceir sawl hunan-ddiffiniad:
-              <ul>
-                <li><strong>Agender:</strong> rhywun nad yw’n teimlo bod ganddo hunaniaeth rywedd neu sy’n ei osod ei hun y tu allan i’r cysyniad o rywedd yn gyfan gwbl.</li>
-                <li><strong>Genderfluid:</strong> rhywun sy’n profi hunaniaeth rywedd a all amrywio neu lifo dros amser.</li>
-                <li><strong>Bigender / Polygender / Pangender:</strong> rhywun sy’n uniaethu â dau rywedd, sawl rhywedd neu amrywiaeth eang iawn o ryweddau yn y drefn honno, yn ôl ei hunan-ddiffiniad.</li>
-                <li><strong>Demigender:</strong> rhywun sy’n teimlo cysylltiad rhannol ag un rhywedd (gwrywaidd, benywaidd neu anneuaidd; er enghraifft <em>demiboy</em> neu <em>demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> term ymbarél eang a ddefnyddir gan bobl sy’n camu y tu allan i gategorïau rhywedd traddodiadol.</li>
-              </ul>
-            </li>
-            <li><strong>Hunaniaeth rywedd a rolau cymdeithasol mewn gwahanol ddiwylliannau:</strong> nid yw’r rhaniad anhyblyg yn ddau rywedd yn unig yn gyffredinol drwy hanes dynoliaeth. Mae gwahanol ddiwylliannau wedi datblygu hunaniaethau a rolau cymdeithasol penodol dros amser, gydag ystyron unigryw na ellir eu mapio’n fecanyddol ar gategorïau gorllewinol cyfoes: er enghraifft <strong>Two-Spirit</strong> (term Brodorol cyfoes yng Ngogledd America sydd hefyd yn cyfeirio at draddodiadau, rolau cymdeithasol ac ysbrydol llawer o genhedloedd brodorol, yn wahanol i’r cysyniad gorllewinol o “anneuaidd”), y <strong>Femminielli</strong> yn nhraddodiad poblogaidd Napoli, a’r <strong>Hijra</strong> yng nghymunedau hanesyddol isgyfandir India.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Mynegiant rhywedd</h3>
-          <p>Mae’n ymwneud â <strong>sut mae person yn ymddangos ac yn mynegi ei hun</strong> ar y tu allan drwy ddillad, arddull, golwg, llais ac iaith y corff (elfennau nad ydyn nhw bob amser yn deillio o ddewis hollol fwriadol). Mae codau gwrywdod a benyweidd-dra yn amrywio yn ôl diwylliant a chyfnod hanesyddol, ac nid yw mynegiant rhywedd yn diffinio hunaniaeth na chyfeiriadedd yn awtomatig.</p>
-          <ul>
-            <li><strong>Gwrywaidd, benywaidd ac androgyn:</strong> y mynegiadau mwyaf adnabyddus; mae androgynrwydd yn cyfuno neu’n mynd y tu hwnt i nodweddion sy’n draddodiadol gysylltiedig â gwrywdod a benyweidd-dra, heb awgrymu hunaniaeth anneuaidd yn awtomatig.</li>
-            <li><strong>Anghydffurfiol â rhywedd (GNC / Gender non-conforming):</strong> rhywun nad yw’n dilyn y disgwyliadau esthetig nac ymddygiadol sy’n draddodiadol gysylltiedig â’i rywedd (mae hyn yn wir am bobl cisryweddol, trawsryweddol ac anneuaidd).</li>
-            <li><strong>Femboy:</strong> term anffurfiol (hunan-ddiffiniad, nid categori clinigol) a ddefnyddir yn bennaf gan fechgyn a dynion — cisryweddol neu drawsryweddol — â mynegiant sy’n draddodiadol fenywaidd; weithiau caiff ei fabwysiadu gan rai pobl anneuaidd hefyd. Nid yw corff wedi’i fenyweiddio na thriniaeth hormonaidd bosibl yn pennu hunaniaeth ar eu pen eu hunain, ac nid ydyn nhw’n nodweddion angenrheidiol na nodweddiadol o femboy.</li>
-            <li><strong>Tomboy:</strong> term sy’n cyfeirio’n draddodiadol at ferched a menywod — cisryweddol neu drawsryweddol — ag arddull, ymddygiadau neu ddiddordebau sy’n gysylltiedig â gwrywdod; gall rhai pobl anneuaidd ei fabwysiadu hefyd. Mae gan <em>femboy</em> a <em>tomboy</em> hanesion defnydd gwahanol ac nid ydyn nhw’n adlewyrchiad union o’i gilydd, ac ni ddylid eu priodoli o’r tu allan dim ond drwy edrych ar olwg person.</li>
-            <li><strong>Butch a Femme:</strong> termau a ddatblygodd yn bennaf o fewn diwylliant lesbiaidd a queer, ac a ddefnyddir heddiw hefyd gan bobl ddeurywiol ac anneuaidd, a all fynegi perthynas ddiwylliannol a hunaniaeth yn ogystal ag estheteg (yn fwy gwrywaidd neu’n fwy benywaidd yn y drefn honno).</li>
-            <li><strong>Crossdresser:</strong> rhywun sy’n gwisgo dillad sy’n draddodiadol gysylltiedig â rhywedd gwahanol i’w rywedd ei hun (nid o reidrwydd yn breifat nac yn achlysurol), heb i hynny awgrymu hunaniaeth drawsryweddol.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> arfer artistig a pherfformiadol sy’n archwilio ac yn ymhelaethu ar fynegiant rhywedd (ar y llwyfan ond nid yn unig). Enwau artistig yw <em>queen</em>, <em>king</em> a <em>thing</em>, nid o reidrwydd hunaniaethau rhywedd pob dydd.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Cadarnhau rhywedd</h3>
-          <p>Mae <strong>llwybr cadarnhau rhywedd</strong> yn cyfeirio at y dewisiadau — personol a heb fod yn orfodol — y mae rhai pobl drawsryweddol neu anneuaidd yn eu gwneud er mwyn byw mewn cytgord â’u hunaniaeth. Mae pob llwybr yn wahanol a gall gynnwys un neu fwy o lefelau:</p>
-          <ul>
-            <li><strong>Trawsnewid cymdeithasol:</strong> defnyddio enw dewisol, rhagenwau newydd neu newid sut rydych yn cyflwyno eich hun mewn bywyd bob dydd.</li>
-            <li><strong>Trawsnewid meddygol:</strong> triniaethau gofal iechyd posibl (megis therapi hormonau neu lawdriniaethau), y penderfynir arnynt yn unigol ynghyd â gweithwyr iechyd proffesiynol.</li>
-            <li><strong>Trawsnewid cyfreithiol neu gofrestru:</strong> newid manylion swyddogol ar ddogfennau yn unol â’r gweithdrefnau a bennir gan y gyfraith.</li>
-          </ul>
-          <p>Dau gysyniad defnyddiol i’w gwybod yn y cyd-destun hwn:</p>
-          <ul>
-            <li><strong>Dysfforia rhywedd:</strong> y gofid seicolegol sy’n arwyddocaol yn glinigol a all godi o’r anghydweddiad rhwng hunaniaeth rywedd a’r rhyw a neilltuwyd adeg geni. Nid yw pob person trawsryweddol yn profi dysfforia, ac nid yw bod yn drawsryweddol ynddo’i hun yn salwch nac yn anhwylder.</li>
-            <li><strong>Ewfforia rhywedd:</strong> y teimlad o les, rhyddhad a naturioldeb y mae person yn ei brofi pan gaiff ei rywedd ei gydnabod a’i gadarnhau.</li>
-            <li><strong>Trawsbenywaidd a thrawsgwrywaidd:</strong> hunan-ddiffiniadau ehangach a ddefnyddir gan bobl drawsryweddol (deuaidd neu anneuaidd) sy’n teimlo cysylltiad â’r sbectrwm benywaidd neu wrywaidd; nid ydyn nhw’n gyfystyron â <em>femboy</em> neu <em>tomboy</em>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Cyfeiriadedd rhywiol a chyfeiriadedd rhamantus</h3>
-          <p>Mae cyfeiriadedd yn ymwneud â <strong>thuag at bwy rydych yn teimlo atyniad</strong> — nid yw’n cael ei gyfyngu i ymddygiadau neu berthnasoedd y gorffennol, ac mae bob amser yn cyfeirio at <strong>rywedd</strong> pobl, nid y rhyw a neilltuwyd iddynt adeg geni (er enghraifft, mae dyn heterorywiol sy’n teimlo atyniad at fenyw draws yn parhau i fod yn heterorywiol).</p>
-          <h4>Cyfeiriadedd rhywiol</h4>
-          <ul>
-            <li><strong>Heterorywiol (Syth):</strong> atyniad at bobl o rywedd gwahanol i’ch un eich hun.</li>
-            <li><strong>Gwrywgydiol (Hoyw / Lesbiaidd):</strong> atyniad at bobl o’r un rhywedd.</li>
-            <li><strong>Heterohyblig a Homohyblig (Heteroflexible / Homoflexible):</strong> atyniad heterorywiol neu wrywgydiol/hoyw yn bennaf, gyda phosibilrwydd o atyniad achlysurol tuag at ryweddau eraill.</li>
-            <li><strong>Deurywiol (Bi):</strong> atyniad at fwy nag un rhywedd, nid o reidrwydd yn yr un ffordd, i’r un graddau nac ar yr un pryd (nid yw’n gofyn o reidrwydd am atyniad at eich rhywedd eich hun).</li>
-            <li><strong>Hollrywiol (Pan):</strong> atyniad at bobl lle nad yw rhywedd o reidrwydd yn faen prawf pendant.</li>
-            <li><strong>Omnisexual a Polysexual:</strong> mae <em>omnisexual</em> yn dynodi atyniad at bob rhywedd, lle gall rhywedd chwarae rhan o hyd; mae <em>polysexual</em> yn dynodi, yn ôl y defnydd mwyaf cyffredin, atyniad at sawl rhywedd ond nid pob un. Mae’r labeli <em>bi</em>, <em>pan</em>, <em>omni</em> a <em>poli</em> yn gorgyffwrdd yn fawr: mae pob person yn dewis yr un sy’n teimlo agosaf at ei brofiad ei hun.</li>
-            <li><strong>Abrosexual:</strong> cyfeiriadedd rhywiol hylifol, a all newid neu amrywio dros amser (nid yw’n amhendantrwydd nac yn ddewis gwirfoddol).</li>
-            <li><strong>Androsexual a Gynesexual:</strong> termau a ddefnyddir i ddisgrifio atyniad tuag at wrthrych yr atyniad waeth beth fo rhywedd y person sy’n ei deimlo. Mae’r defnyddiau’n amrywio: mae rhai pobl yn eu defnyddio i olygu atyniad at wrywdod neu fenyweidd-dra ynddo’i hun, ac eraill tuag at ddynion neu fenywod.</li>
-            <li><strong>Sapiosexual:</strong> term anffurfiol (nid categori clinigol) a ddefnyddir gan rai pobl i bwysleisio pa mor ganolog yw deallusrwydd a deialog yn eu hatyniad.</li>
-            <li><strong>Allorhywiol (Allosexual):</strong> rhywun nad yw’n uniaethu â’r sbectrwm anrhywiol ac sy’n profi atyniad rhywiol.</li>
-            <li><strong>Y sbectrwm anrhywiol (Ace):</strong>
-              <ul>
-                <li><strong>Anrhywiol (Asexual):</strong> ychydig iawn o atyniad rhywiol neu ddim o gwbl. Mae’n wahanol i libido, ymddygiadau rhywiol, ymataliaeth (sy’n ddewis) a’r awydd i gael perthnasoedd neu serch.</li>
-                <li><strong>Demirywiol (Demisexual):</strong> dim ond ar ôl meithrin cysylltiad emosiynol ystyrlon y gall atyniad rhywiol ddod i’r amlwg (heb i gysylltiad emosiynol ei warantu’n awtomatig).</li>
-                <li><strong>Llwyd-anrhywiol (<em>Gray-ace</em>):</strong> atyniad rhywiol prin, gwan neu sy’n gysylltiedig ag amgylchiadau penodol.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Cyfeiriadedd rhamantus</h4>
-          <ul>
-            <li><strong>Allorhamantaidd:</strong> rhywun nad yw’n perthyn i’r sbectrwm anrhamantaidd ac sy’n profi atyniad rhamantus (yn ei amrywiol ffurfiau megis <em>heterorhamantaidd, homorhamantaidd, deurhamantaidd, panrhamantaidd, omnirhamantaidd…</em>).</li>
-            <li><strong>Y sbectrwm anrhamantaidd (Aro):</strong>
-              <ul>
-                <li><strong>Anrhamantaidd (Aromantic):</strong> ychydig iawn o atyniad rhamantus neu ddim o gwbl. Nid yw’n dynodi anallu i deimlo serch, ac nid yw’n rhwystro rhywun rhag meithrin cyfeillgarwch dwfn iawn na chysylltiadau pwysig eraill.</li>
-                <li><strong>Demirhamantaidd:</strong> dim ond ar ôl cysylltiad emosiynol ystyrlon y gall atyniad rhamantus ddod i’r amlwg.</li>
-                <li><strong>Llwyd-rhamantaidd (Gray-romantic):</strong> atyniad rhamantus prin neu amodol.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> rhywun sy’n uniaethu ar yr un pryd â’r sbectrwm anrhamantaidd a’r sbectrwm anrhywiol.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. Ffurfiau eraill ar atyniad</h3>
-          <p>Yn ogystal ag atyniad rhywiol ac atyniad rhamantus, mae llawer o bobl yn ei chael yn ddefnyddiol gwahaniaethu rhwng arlliwiau eraill o atyniad dynol:</p>
-          <ul>
-            <li><strong>Atyniad esthetig:</strong> gwerthfawrogi harddwch, golwg neu arddull person, heb i hynny awgrymu awydd rhamantus na rhywiol.</li>
-            <li><strong>Atyniad synhwyraidd:</strong> awydd am agosrwydd neu gyswllt corfforol nad yw o reidrwydd yn rhywiol (er enghraifft cofleidiau, dal dwylo, anwesu).</li>
-            <li><strong>Atyniad platonig:</strong> awydd i feithrin cysylltiad cyfeillgar neu bersonol dwfn.</li>
-            <li><strong>Cysylltiad deallusol:</strong> diddordeb cryf sy’n deillio o gyfnewid syniadau, chwilfrydedd a deialog.</li>
-          </ul>
-          <p>Mae’r gwahaniaethau hyn yn offer disgrifiadol defnyddiol, nid yn ddosbarthiad seicolegol cyffredinol. Ac mae un rheol syml yn berthnasol bob amser: <strong>nid yw unrhyw fath o awydd nac agosrwydd byth yn disodli caniatâd y person arall.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Modelau perthynas</h3>
-          <p>Nid cyfeiriadedd na hunaniaeth rywedd ydyn nhw, ond maen nhw’n disgrifio sut mae pobl yn dewis strwythuro eu cysylltiadau, bob amser ar sail tryloywder a chytundebau clir:</p>
-          <ul>
-            <li><strong>Monogami:</strong> neilltuedd rhamantus a/neu rywiol y cytunwyd arno rhwng dau berson (nid neilltuedd o bob math o serch, fel cyfeillgarwch).</li>
-            <li><strong>Anfonogami gydsyniol / foesegol (ENM):</strong> term ymbarél ar gyfer perthnasoedd lle mae pawb dan sylw yn cytuno’n benodol ar y posibilrwydd o gysylltiadau agos, rhamantus neu rywiol eraill. Nid oes a wnelo ddim â thwyllo. Mae’n cynnwys ymhlith eraill:
-              <ul>
-                <li><strong>Amlserch (Polyamory):</strong> y posibilrwydd o fyw sawl perthynas serch ymwybodol a chydsyniol (gellir ei phrofi hefyd fel model perthynas neu hunaniaeth bersonol, hyd yn oed mewn cyfnodau pan nad oes gan rywun sawl partner ar yr un pryd).</li>
-                <li><strong>Perthynas agored:</strong> pâr sy’n cytuno ar rywfaint o ryddid tuag at bobl eraill, yn unol â ffiniau sy’n amrywio’n fawr o un pâr i’r llall.</li>
-              </ul>
-            </li>
-            <li><strong>Anarchiaeth berthynol:</strong> dull sy’n dewis peidio â dilyn hierarchaethau na phatrymau rhagosodedig rhwng cyfeillgarwch, cariad a phâr, gan adeiladu pob cysylltiad yn arbennig — heb i hynny olygu diffyg ymrwymiad, gofal na chyfrifoldeb.</li>
-            <li><strong>Perthynas queerplatonig (QPR):</strong> perthynas nad yw’n ramantus yn y ffordd gonfensiynol, gyda ffurfiau o agosrwydd, blaenoriaethau neu ymrwymiad a ddiffinnir yn rhydd gan y bobl dan sylw; gall gynnwys ystumiau neu elfennau a gysylltir yn gyffredin â rhamant hefyd, heb ddibrisio gwerth cyfeillgarwch.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Termau trawsbynciol a’r acronym LGBTQIA+</h3>
-          <p>Nid yw rhai geiriau’n perthyn i un categori yn unig, ond maen nhw’n croesi gwahanol hunaniaethau rhywedd, cyfeiriadedd a phrofiadau:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> acronym a ddefnyddir yn gyffredin i gynrychioli pobl <strong>L</strong>esbiaidd, <strong>G</strong>ay (hoyw), <strong>B</strong>isecsual (deurywiol), <strong>T</strong>rawsryweddol, <strong>Q</strong>ueer neu <strong>Q</strong>uestioning (yn archwilio), <strong>I</strong>ntersecs (rhyngrywiol), ac <strong>A</strong>nrhywiol (ac, mewn rhai defnyddiau, <strong>A</strong>nrhamantaidd ac <strong>A</strong>gender), gyda’r arwydd <strong>+</strong> yn cynnwys llawer o brofiadau eraill. Mae’r llythrennau a’r estyniadau’n amrywio yn ôl y cyd-destun.</li>
-            <li><strong>Queer:</strong> term ymbarél hylifol a ddefnyddir gan bobl nad ydyn nhw’n uniaethu â chategorïau traddodiadol neu sy’n well ganddyn nhw beidio â defnyddio labeli anhyblyg, o ran rhywedd a chyfeiriadedd fel ei gilydd. Yn hanesyddol, dechreuodd yn Saesneg gyda defnydd sarhaus hefyd, cyn cael ei adennill yn gadarnhaol gan lawer o bobl yn y gymuned; oherwydd yr hanes hwnnw, dim ond ar gyfer pobl sy’n uniaethu â’r term y dylid ei ddefnyddio.</li>
-            <li><strong>Questioning (Yn archwilio):</strong> rhywun sy’n dal i archwilio ac i ddeall ei hunaniaeth rywedd neu ei gyfeiriadedd.</li>
-            <li><strong>Cynghreiriad (Ally):</strong> rhywun sydd, er ei fod yn cisryweddol ac yn heterorywiol, yn cefnogi awyrgylch parchus a chynhwysol tuag at bob hunaniaeth.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>A beth am yr holl arlliwiau eraill?</h4>
-            <p>Mae iaith yn parhau i newid ac mae llawer o eiriau a micro-labeli eraill y gall person ddewis eu defnyddio i’w ddisgrifio ei hun. Nid oes angen eu dysgu i gyd ar gof: y cwmpawd gorau bob amser yw gwrando’n barchus ar sut mae’r person o’ch blaen yn ei gyflwyno ei hun.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Cwestiynau cyffredin, wedi’u hegluro’n gryno</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Beth yw’r gwahaniaeth rhwng menyw draws a femboy?</dt>
-              <dd>Mae menyw draws yn uniaethu fel <strong>menyw</strong>, beth bynnag fo’i golwg neu unrhyw lwybrau meddygol. Mae <em>femboy</em> yn berson sy’n ei ddiffinio ei hun felly ac sy’n uniaethu fel arfer fel <strong>bachgen/dyn</strong> (cis neu draws) neu fel person anneuaidd â mynegiant sy’n draddodiadol fenywaidd. Er y gall femboy ddewis newidiadau esthetig neu driniaethau hormonaidd, nid yw’r rhain yn nodweddion angenrheidiol na nodweddiadol. Mae galw menyw draws yn <em>femboy</em> yn erbyn ei hewyllys yn anghywir.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Pam y canllaw hwn</h3>
+            <p>Mae Blalia yn bodoli i gwrdd â phobl go iawn, sgwrsio’n hamddenol, darganfod lleoedd newydd a meithrin cysylltiadau wyneb yn wyneb. Oherwydd ei fod yn croesawu pobl â hanesion, sensitifrwydd a llwybrau bywyd gwahanol iawn, mae’n naturiol dod ar draws geiriau newydd sy’n ymwneud â hunaniaeth, arddull neu’r ffordd y mae pobl yn profi serch.</p>
+            <p>Nid traethawd arbenigol na rhestr o arholiadau i’w pasio yw’r canllaw hwn: mae’n bwynt cyfeirio sydd wedi’i ysgrifennu’n syml, wedi’i gynllunio ar gyfer pobl sydd eisiau eglurder ar dermau y maen nhw’n eu clywed yn aml, yn ogystal ag ar gyfer unrhyw un sydd eisiau gwybod o’r cychwyn cyntaf fod pob person yn cael ei groesawu ar Blalia yn naturiol a chyda pharch.</p>
+            <div class="guide-callout">
+              <h4>Nodyn methodolegol</h4>
+              <p>Mae iaith hunaniaethau a chyfeiriadedd yn esblygu dros amser. Mae rhai termau’n perthyn i lenyddiaeth wyddonol, ac eraill i ddefnydd cymdeithasol a diwylliannol. Diben addysgol ac eglurhaol sydd i ddiffiniadau’r canllaw hwn: nid ydyn nhw’n ddiagnosisau, yn gategorïau anhyblyg nac yn rhwymedigaethau i hunan-adnabod. Maen nhw yno i’n helpu i ddeall pobl, nid i’w dosbarthu yn erbyn eu hewyllys.</p>
             </div>
-            <div>
-              <dt>A all dyn traws fod yn femboy?</dt>
-              <dd>Gall: mae bod yn ddyn traws yn ymwneud â hunaniaeth rywedd, tra bod <em>femboy</em> yn ymwneud â mynegiant personol. Yn union fel y gall dyn cisryweddol fwynhau estheteg fenywaidd heb roi’r gorau i fod yn ddyn, mae’r un peth yn wir am ddyn traws.</dd>
-            </div>
-            <div>
-              <dt>Beth yw’r gwahaniaeth rhwng dyn traws a tomboy?</dt>
-              <dd>Mae dyn traws yn uniaethu fel <strong>dyn</strong>, beth bynnag fo’i olwg neu unrhyw lwybrau meddygol. Mae <em>tomboy</em> yn <strong>ferch/menyw</strong> (cis neu draws) — neu weithiau’n berson anneuaidd — ag arddull, ymddygiadau neu ddiddordebau sy’n draddodiadol gysylltiedig â gwrywdod, heb i hynny awgrymu hunaniaeth wrywaidd na chyfeiriadedd rhywiol penodol.</dd>
-            </div>
-            <div>
-              <dt>A all menyw draws fod yn tomboy?</dt>
-              <dd>Gall: yn union fel y gall menyw cisryweddol ffafrio arddull neu ddiddordebau sy’n draddodiadol wrywaidd heb roi’r gorau i fod yn fenyw, mae’r un peth yn wir am fenyw draws. Mae hunaniaeth rywedd a mynegiant personol yn parhau i fod yn ddau ddimensiwn gwahanol.</dd>
-            </div>
-            <div>
-              <dt>A oes rhaid i berson anneuaidd neu agender gael golwg androgyn?</dt>
-              <dd>Nac oes. Gall person anneuaidd neu <em>agender</em> gael estheteg sy’n draddodiadol fenywaidd, gwrywaidd, androgyn neu’n newid dros amser — a gall ddilyn llwybrau cadarnhau rhywedd neu beidio — heb roi’r gorau i fod yn anneuaidd neu’n agender.</dd>
-            </div>
-            <div>
-              <dt>Sut mae cyfeiriadedd fel heterorywiol, hoyw neu lesbiaidd yn gweithio i bobl anneuaidd neu agender?</dt>
-              <dd>Datblygwyd llawer o eiriau traddodiadol gan feddwl dim ond am y ddeuaeth dyn/menyw. Mae pobl anneuaidd neu agender yn defnyddio’n rhydd y term sy’n teimlo agosaf atyn nhw (er enghraifft <em>queer</em>, <em>deurywiol</em>, <em>hollrywiol</em>, <em>androsexual</em> neu <em>gynesexual</em>, neu <em>hoyw</em> neu <em>lesbiaidd</em> yn ôl eu profiad eu hunain), neu maen nhw’n dewis peidio â defnyddio unrhyw label o gwbl.</dd>
-            </div>
-            <div>
-              <dt>Beth yw’r gwahaniaeth rhwng deurywiol a hollrywiol (pansexual)?</dt>
-              <dd>Yn ymarferol maen nhw’n gorgyffwrdd yn fawr. Fel arfer mae <em>deurywiol</em> yn dynodi atyniad at fwy nag un rhywedd (nid o reidrwydd yn yr un ffordd nac i’r un graddau), tra bod <em>hollrywiol</em> yn dynodi atyniad lle nad yw rhywedd o reidrwydd yn faen prawf pendant. Nid yw’r naill na’r llall yn eithrio pobl draws (mae dynion traws yn ddynion, mae menywod traws yn fenywod) na phobl anneuaidd: mae pob person yn dewis y term sy’n ei ddisgrifio orau.</dd>
-            </div>
-            <div>
-              <dt>Os yw person yn anrhywiol neu’n anrhamantaidd, a yw hynny’n golygu nad yw eisiau perthnasoedd?</dt>
-              <dd>Ddim o reidrwydd: gall person anrhywiol ddyheu am gariad, agosrwydd emosiynol a pherthynas pâr; gall person anrhamantaidd ddyheu am gyfeillgarwch dwfn, perthnasoedd queerplatonig neu gysylltiadau rhywiol. Mae pob person yn profi ei sbectrwm yn ei ffordd unigryw ei hun.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Rhagenwau a’r iaith Eidaleg: sut i’w llywio’n naturiol</h3>
-          <p>Yn yr Eidaleg mae gan lawer o ansoddeiriau a rhangymeriadau rywedd gramadegol (<em>benvenuto / benvenuta</em>), ac mae’n naturiol gofyn sut i annerch person anneuaidd, <em>agender</em> neu <em>genderfluid</em> yn y ffordd iawn. Dim ond ychydig o ofal syml sydd ei angen:</p>
-          <ul>
-            <li><strong>Dilynwch yr hyn y mae’r person yn ei nodi bob amser:</strong> mae rhai pobl anneuaidd neu <em>agender</em> yn defnyddio rhagenwau gwrywaidd, benywaidd neu’r ddau yn gyfnewidiol; gall rhywun sy’n <em>genderfluid</em> ffafrio rhagenwau gwahanol ar adegau gwahanol, neu beidio â chael dewisiadau caeth.</li>
-            <li><strong>Defnyddiwch yr enw ac ymadroddion sy’n niwtral yn naturiol:</strong> pan fydd person yn dewis peidio â defnyddio’r gwrywaidd na’r benywaidd, mae’r Eidaleg yn cynnig llawer o atebion digymell a chain — er enghraifft defnyddio ei enw («chiediamo ad Alex») neu ddewis ymadroddion niwtral («che piacere averti qui!» yn lle «benvenuto/a», «tutto pronto?» yn lle «sei pronto/a?», «grazie per la disponibilità»).</li>
-            <li><strong>Dewis ieithyddol Blalia:</strong> ar Blalia rydyn ni’n defnyddio adnoddau Eidaleg safonol i gyfathrebu mewn ffordd gynhwysol, naturiol, glir a hygyrch, gan ffafrio geiriad nad oes angen symbolau na therfyniadau anghonfensiynol arno (fel y seren * neu’r schwa ə). Yn y ffordd hon rydyn ni’n sicrhau llif llyfn yn ysgrifenedig ac ar lafar, gan barchu hunaniaeth pob person ar yr un pryd.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>Y man cychwyn: pum dimensiwn gwahanol</h3>
+            <p>Mae llawer o’r dryswch yn codi pan fyddwn ni’n rhoi agweddau gwahanol yn yr un blwch, pan ddylid eu darllen ar wahân mewn gwirionedd. I’n helpu i lywio’n glir, mae’r canllaw hwn yn defnyddio model eglurhaol sy’n gwahaniaethu rhwng pum dimensiwn: gallant ryngweithio â’i gilydd ym mywyd person, ond nid oes yr un ohonynt yn pennu’r lleill yn awtomatig.</p>
+            <ol>
+              <li><strong>Nodweddion rhywiol a’r rhyw a neilltuwyd adeg geni</strong> — y priodoleddau biolegol (cromosomau, hormonau, gonadau, anatomi) a’r dosbarthiad a wneir adeg geni.</li>
+              <li><strong>Hunaniaeth rywedd</strong> — yr ymdeimlad dwfn a mewnol o’ch rhywedd eich hun.</li>
+              <li><strong>Mynegiant rhywedd</strong> — y ffordd y mae person yn ymddangos ac yn mynegi ei hun ar y tu allan (dillad, golwg, llais, iaith y corff).</li>
+              <li><strong>Cyfeiriadedd rhywiol</strong> — tuag at bwy y mae person yn teimlo atyniad rhywiol.</li>
+              <li><strong>Cyfeiriadedd rhamantus</strong> — tuag at bwy y mae person yn teimlo atyniad rhamantus.</li>
+            </ol>
+            <p class="guide-note"><em>Eglurhad defnyddiol:</em> mewn llenyddiaeth seicolegol, caiff cyfeiriadedd rhywiol ei ddiffinio’n ehangach yn aml, gan gynnwys elfennau emosiynol a hunaniaeth hefyd. Mae gwahanu atyniad rhywiol ac atyniad rhamantus (<em>model atyniad dwbl</em>, neu <em>Split Attraction Model</em>) yn offeryn eglurhaol defnyddiol iawn — yn enwedig i ddeall y sbectrwm anrhywiol ac anrhamantaidd — ond nid yw’n orfodol i bawb, ac ni ddylid ei ddrysu â’r gwahaniaeth rhwng serch cyffredinol (fel cyfeillgarwch neu serch teuluol) a rhamant.</p>
+            <p>Mae cadw’r dimensiynau hyn ar wahân yn datrys bron bob amheuaeth: <strong>o gorff neu olwg person, ni allwch ddyfalu’n awtomatig pwy ydyn nhw y tu mewn, na phwy sy’n apelio atyn nhw.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Sut rydyn ni’n byw cynhwysiant ar Blalia</h3>
-          <p>Y tu hwnt i eiriau, yr hyn sy’n cyfri bob dydd yng Nghymunedau, Sgyrsiau Grŵp a chyfarfodydd wyneb yn wyneb yw’r ffordd rydyn ni’n trin ein gilydd:</p>
-          <ul>
-            <li><strong>Mae’r enw dewisol yn cael ei barchu yng Nghymunedau a Sgyrsiau Grŵp.</strong> Yn rheolau Blalia, i gyflwyno eich hun gallwch ddefnyddio eich enw personol, cyfreithiol neu ddewisol — hynny yw, yr enw rydych yn ei ddefnyddio fel arfer i gyflwyno eich hun mewn bywyd go iawn, waeth beth fo’ch hunaniaeth, mynegiant rhywedd neu lwybr personol (yn wahanol i lythrennau blaen, llysenwau neu ffugenwau). Mae gan yr enw dewisol werth cymdeithasol o fewn y Cymunedau a’r Sgyrsiau Grŵp — nid newid cofrestriad cyfreithiol ydyw — ac nid oes angen unrhyw lwybr meddygol na biwrocrataidd arno. Os yw person yn cyflwyno ei hun ag enw a rhagenwau penodol, rydyn ni’n defnyddio’r rheini, heb byth ddefnyddio’r enw blaenorol yn erbyn ei ewyllys (<em>deadnaming</em>) na gorfodi’r rhywedd anghywir (<em>misgendering</em>).</li>
-            <li><strong>Nid ydyn ni’n barnu yn ôl golwg na llun proffil.</strong> Nid yw llun, llais nac arddull dillad yn dweud popeth wrthym am y person o’n blaen: rydyn ni bob amser yn gadael i’r person rannu ei stori ei hun, os a phan fydd eisiau gwneud hynny.</li>
-            <li><strong>Chwilfrydedd ie, ymwthgarwch na.</strong> Mae gofyn rhywbeth yn garedig i ddeall ein gilydd yn well yn beth dynol; nid yw gofyn cwestiynau personol iawn am y corff, therapïau, llawdriniaethau neu fywyd preifat yn iawn, os nad y person ei hun sy’n agor y sgwrs. Mae caniatâd yn berthnasol bob amser, mewn ystumiau yn ogystal ag mewn cwestiynau.</li>
-            <li><strong>Dim outing.</strong> Mae <em>dod allan</em> yn ddewis rhydd a phersonol. Mae dweud rhywbeth yn gyhoeddus neu wrth aelodau eraill am hunaniaeth neu gyfeiriadedd rhywun arall heb ei ganiatâd (<em>outing</em>) yn torri ei breifatrwydd a’i ymddiriedaeth.</li>
-            <li><strong>Gall camgymeriadau didwyll ddigwydd.</strong> Mae gwahaniaeth mawr rhwng camgymeriad anfwriadol a diffyg parch bwriadol. Os bydd rhagenw neu derm anghywir yn llithro allan trwy dynnu sylw, mae ymddiheuriad diffuant, cywiriad cyflym, ac yna symud ymlaen yn dawel.</li>
-            <li><strong>Mae bod yn gynghreiriad yn syml.</strong> Mae pobl cisryweddol a heterorywiol hefyd yn rhan weithredol o gynhwysiant: cyfrannwch at awyrgylch hamddenol, parchwch hunaniaeth pobl eraill a pheidiwch â gadael lle i jôcs amhriodol.</li>
-            <li><strong>Dim rhwymedigaeth i roi label arnoch chi’ch hun.</strong> Ar Blalia nid oes raid i neb ddatgan ei gyfeiriadedd na’i hunaniaeth, na “esbonio’i hun” i gyfiawnhau pwy ydyw.</li>
-            <li><strong>Mae’r Staff yma bob amser.</strong> Os yw sylw neu ymddygiad yn gwneud i chi deimlo’n anghyfforddus, gallwch ei riportio drwy ateb gyda <code class="inline-code">@admin</code> yn y grŵp neu ysgrifennu’n breifat at y Staff neu at <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Rhyw a nodweddion rhywiol</h3>
+            <ul>
+              <li><strong>Nodweddion rhywiol a’r neilltuad adeg geni:</strong> mae nodweddion rhywiol yn cynnwys cromosomau, hormonau, gonadau, anatomi mewnol ac allanol a nodweddion rhywiol eilaidd, a gallant newid yn ystod bywyd hefyd. Adeg geni, gwneir dosbarthiad fel arfer ar sail organau cenhedlu allanol: mae’r talfyriadau <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) ac <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) yn dangos yn y drefn honno i’r person gael ei ddosbarthu’n wrywaidd neu’n fenywaidd adeg geni, nid hunaniaeth bresennol y person.</li>
+              <li><strong>Rhyngrywioldeb — Amrywiadau mewn Nodweddion Rhywiol (VSC):</strong> mae’n disgrifio sefyllfaoedd lle mae person yn cael ei eni â nodweddion rhywiol (cromosomaidd, hormonaidd, gonadaidd neu anatomig) nad ydyn nhw’n cyd-fynd yn llwyr â’r diffiniadau deuaidd nodweddiadol o wryw neu fenyw. Gellir adnabod yr amrywiadau hyn adeg geni, yn ystod y glasoed neu hyd yn oed mewn oedolion. Nid yw rhyngrywioldeb yn gyfystyr ag un “trydydd rhyw”, nid yw’n gyfeiriadedd rhywiol ac nid yw’r un peth â hunaniaeth drawsryweddol: gall person rhyngrywiol uniaethu fel cisryweddol, trawsryweddol neu anneuaidd.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Ffynonellau a thryloywder golygyddol</h3>
-          <p>Canllaw wedi’i lunio gyda chymorth offer deallusrwydd artiffisial, ar sail y ffynonellau a restrir isod.</p>
-          <p class="sources-note">Cyfeiriadau yr ymgynghorwyd â nhw ar gyfer cywirdeb addysgol y canllaw yw’r ffynonellau a restrir; nid yw eu dyfynnu’n awgrymu cymeradwyaeth na nawdd i Blalia gan y sefydliadau a nodir.</p>
-          <h4>Ffynonellau Eidaleg</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità ac UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (ffynhonnell sefydliadol Eidaleg ar hunaniaeth, mynegiant, cyfeiriadedd, VSC a chadarnhau rhywedd; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (ffynhonnell cymdeithas Eidaleg ar gyfeiriadedd rhywiol a rhamantus, deurywioldeb ac anrhywioldeb; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (cyngor ieithyddol ar Eidaleg safonol, y seren, y schwa ac atebion cynhwysol naturiol; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
-          </ul>
-          <h4>Ffynonellau rhyngwladol</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (adroddiad gwyddonol consensws ar ryw, hunaniaeth rywedd a chyfeiriadedd rhywiol; ymgynghorwyd â fo ar 3 Rhagfyr 2026).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (ffynhonnell glinigol ar y gwahaniaeth rhwng hunaniaeth, dysfforia, mynegiant a llwybrau cadarnhau rhywedd; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (Eidaleg)</a> ac <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (ffynhonnell gymunedol ar y sbectrwm anrhamantaidd, ffurfiau eraill ar atyniad a pherthnasoedd queerplatonig; ymgynghorwyd â nhw ar 3 Rhagfyr 2026).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (ffynhonnell sefydliadol ar draddodiadau a rolau diwylliannol brodorol Gogledd America; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Hunaniaeth rywedd</h3>
+            <p>Mae’n ymwneud â’r rhywedd y mae person yn uniaethu ag ef y tu mewn, beth bynnag fo’r rhyw a neilltuwyd adeg geni, ei olwg corfforol neu unrhyw lwybrau meddygol.</p>
+            <ul>
+              <li><strong>Cisryweddol (cis):</strong> person y mae ei hunaniaeth rywedd yn cyd-fynd â’r rhyw a neilltuwyd iddo adeg geni.</li>
+              <li><strong>Trawsryweddol (traws):</strong> term ymbarél ar gyfer unrhyw un y mae ei hunaniaeth rywedd yn wahanol i’r rhyw a neilltuwyd adeg geni. Mae’n cynnwys dynion traws (pobl a neilltuwyd yn fenywaidd adeg geni sy’n uniaethu fel dynion), menywod traws (pobl a neilltuwyd yn wrywaidd adeg geni sy’n uniaethu fel menywod) ac, i lawer o bobl, bobl anneuaidd hefyd. Nid yw hunaniaeth draws yn dibynnu ar fod wedi dilyn triniaethau meddygol na newid cofrestriad cyfreithiol.</li>
+              <li><strong>Anneuaidd (<em>Non-binary</em>, yn anffurfiol <em>Enby</em>):</strong> term ymbarél i bobl nad ydyn nhw’n uniaethu’n llwyr fel dyn neu fel menyw. Nid yw’n golygu un “trydydd rhywedd hanner ffordd”, ond mae’n cwmpasu profiadau gwahanol iawn: pobl sy’n teimlo rhwng neu y tu hwnt i wrywaidd a benywaidd, pobl sy’n uniaethu â sawl rhywedd, pobl sy’n byw hunaniaeth hylifol dros amser, a phobl nad ydyn nhw’n uniaethu ag unrhyw rywedd. Nid yw pob person anneuaidd yn defnyddio’r label <em>traws</em> drostyn nhw eu hunain, ac nid oes angen unrhyw driniaeth feddygol na golwg androgyn i fod yn anneuaidd. O dan yr ymbarél hwn ceir sawl hunan-ddiffiniad:
+                <ul>
+                  <li><strong>Agender:</strong> rhywun nad yw’n teimlo bod ganddo hunaniaeth rywedd neu sy’n ei osod ei hun y tu allan i’r cysyniad o rywedd yn gyfan gwbl.</li>
+                  <li><strong>Genderfluid:</strong> rhywun sy’n profi hunaniaeth rywedd a all amrywio neu lifo dros amser.</li>
+                  <li><strong>Bigender / Polygender / Pangender:</strong> rhywun sy’n uniaethu â dau rywedd, sawl rhywedd neu amrywiaeth eang iawn o ryweddau yn y drefn honno, yn ôl ei hunan-ddiffiniad.</li>
+                  <li><strong>Demigender:</strong> rhywun sy’n teimlo cysylltiad rhannol ag un rhywedd (gwrywaidd, benywaidd neu anneuaidd; er enghraifft <em>demiboy</em> neu <em>demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> term ymbarél eang a ddefnyddir gan bobl sy’n camu y tu allan i gategorïau rhywedd traddodiadol.</li>
+                </ul>
+              </li>
+              <li><strong>Hunaniaeth rywedd a rolau cymdeithasol mewn gwahanol ddiwylliannau:</strong> nid yw’r rhaniad anhyblyg yn ddau rywedd yn unig yn gyffredinol drwy hanes dynoliaeth. Mae gwahanol ddiwylliannau wedi datblygu hunaniaethau a rolau cymdeithasol penodol dros amser, gydag ystyron unigryw na ellir eu mapio’n fecanyddol ar gategorïau gorllewinol cyfoes: er enghraifft <strong>Two-Spirit</strong> (term Brodorol cyfoes yng Ngogledd America sydd hefyd yn cyfeirio at draddodiadau, rolau cymdeithasol ac ysbrydol llawer o genhedloedd brodorol, yn wahanol i’r cysyniad gorllewinol o “anneuaidd”), y <strong>Femminielli</strong> yn nhraddodiad poblogaidd Napoli, a’r <strong>Hijra</strong> yng nghymunedau hanesyddol isgyfandir India.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Mynegiant rhywedd</h3>
+            <p>Mae’n ymwneud â <strong>sut mae person yn ymddangos ac yn mynegi ei hun</strong> ar y tu allan drwy ddillad, arddull, golwg, llais ac iaith y corff (elfennau nad ydyn nhw bob amser yn deillio o ddewis hollol fwriadol). Mae codau gwrywdod a benyweidd-dra yn amrywio yn ôl diwylliant a chyfnod hanesyddol, ac nid yw mynegiant rhywedd yn diffinio hunaniaeth na chyfeiriadedd yn awtomatig.</p>
+            <ul>
+              <li><strong>Gwrywaidd, benywaidd ac androgyn:</strong> y mynegiadau mwyaf adnabyddus; mae androgynrwydd yn cyfuno neu’n mynd y tu hwnt i nodweddion sy’n draddodiadol gysylltiedig â gwrywdod a benyweidd-dra, heb awgrymu hunaniaeth anneuaidd yn awtomatig.</li>
+              <li><strong>Anghydffurfiol â rhywedd (GNC / Gender non-conforming):</strong> rhywun nad yw’n dilyn y disgwyliadau esthetig nac ymddygiadol sy’n draddodiadol gysylltiedig â’i rywedd (mae hyn yn wir am bobl cisryweddol, trawsryweddol ac anneuaidd).</li>
+              <li><strong>Femboy:</strong> term anffurfiol (hunan-ddiffiniad, nid categori clinigol) a ddefnyddir yn bennaf gan fechgyn a dynion — cisryweddol neu drawsryweddol — â mynegiant sy’n draddodiadol fenywaidd; weithiau caiff ei fabwysiadu gan rai pobl anneuaidd hefyd. Nid yw corff wedi’i fenyweiddio na thriniaeth hormonaidd bosibl yn pennu hunaniaeth ar eu pen eu hunain, ac nid ydyn nhw’n nodweddion angenrheidiol na nodweddiadol o femboy.</li>
+              <li><strong>Tomboy:</strong> term sy’n cyfeirio’n draddodiadol at ferched a menywod — cisryweddol neu drawsryweddol — ag arddull, ymddygiadau neu ddiddordebau sy’n gysylltiedig â gwrywdod; gall rhai pobl anneuaidd ei fabwysiadu hefyd. Mae gan <em>femboy</em> a <em>tomboy</em> hanesion defnydd gwahanol ac nid ydyn nhw’n adlewyrchiad union o’i gilydd, ac ni ddylid eu priodoli o’r tu allan dim ond drwy edrych ar olwg person.</li>
+              <li><strong>Butch a Femme:</strong> termau a ddatblygodd yn bennaf o fewn diwylliant lesbiaidd a queer, ac a ddefnyddir heddiw hefyd gan bobl ddeurywiol ac anneuaidd, a all fynegi perthynas ddiwylliannol a hunaniaeth yn ogystal ag estheteg (yn fwy gwrywaidd neu’n fwy benywaidd yn y drefn honno).</li>
+              <li><strong>Crossdresser:</strong> rhywun sy’n gwisgo dillad sy’n draddodiadol gysylltiedig â rhywedd gwahanol i’w rywedd ei hun (nid o reidrwydd yn breifat nac yn achlysurol), heb i hynny awgrymu hunaniaeth drawsryweddol.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> arfer artistig a pherfformiadol sy’n archwilio ac yn ymhelaethu ar fynegiant rhywedd (ar y llwyfan ond nid yn unig). Enwau artistig yw <em>queen</em>, <em>king</em> a <em>thing</em>, nid o reidrwydd hunaniaethau rhywedd pob dydd.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Cadarnhau rhywedd</h3>
+            <p>Mae <strong>llwybr cadarnhau rhywedd</strong> yn cyfeirio at y dewisiadau — personol a heb fod yn orfodol — y mae rhai pobl drawsryweddol neu anneuaidd yn eu gwneud er mwyn byw mewn cytgord â’u hunaniaeth. Mae pob llwybr yn wahanol a gall gynnwys un neu fwy o lefelau:</p>
+            <ul>
+              <li><strong>Trawsnewid cymdeithasol:</strong> defnyddio enw dewisol, rhagenwau newydd neu newid sut rydych yn cyflwyno eich hun mewn bywyd bob dydd.</li>
+              <li><strong>Trawsnewid meddygol:</strong> triniaethau gofal iechyd posibl (megis therapi hormonau neu lawdriniaethau), y penderfynir arnynt yn unigol ynghyd â gweithwyr iechyd proffesiynol.</li>
+              <li><strong>Trawsnewid cyfreithiol neu gofrestru:</strong> newid manylion swyddogol ar ddogfennau yn unol â’r gweithdrefnau a bennir gan y gyfraith.</li>
+            </ul>
+            <p>Dau gysyniad defnyddiol i’w gwybod yn y cyd-destun hwn:</p>
+            <ul>
+              <li><strong>Dysfforia rhywedd:</strong> y gofid seicolegol sy’n arwyddocaol yn glinigol a all godi o’r anghydweddiad rhwng hunaniaeth rywedd a’r rhyw a neilltuwyd adeg geni. Nid yw pob person trawsryweddol yn profi dysfforia, ac nid yw bod yn drawsryweddol ynddo’i hun yn salwch nac yn anhwylder.</li>
+              <li><strong>Ewfforia rhywedd:</strong> y teimlad o les, rhyddhad a naturioldeb y mae person yn ei brofi pan gaiff ei rywedd ei gydnabod a’i gadarnhau.</li>
+              <li><strong>Trawsbenywaidd a thrawsgwrywaidd:</strong> hunan-ddiffiniadau ehangach a ddefnyddir gan bobl drawsryweddol (deuaidd neu anneuaidd) sy’n teimlo cysylltiad â’r sbectrwm benywaidd neu wrywaidd; nid ydyn nhw’n gyfystyron â <em>femboy</em> neu <em>tomboy</em>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Cyfeiriadedd rhywiol a chyfeiriadedd rhamantus</h3>
+            <p>Mae cyfeiriadedd yn ymwneud â <strong>thuag at bwy rydych yn teimlo atyniad</strong> — nid yw’n cael ei gyfyngu i ymddygiadau neu berthnasoedd y gorffennol, ac mae bob amser yn cyfeirio at <strong>rywedd</strong> pobl, nid y rhyw a neilltuwyd iddynt adeg geni (er enghraifft, mae dyn heterorywiol sy’n teimlo atyniad at fenyw draws yn parhau i fod yn heterorywiol).</p>
+            <h4>Cyfeiriadedd rhywiol</h4>
+            <ul>
+              <li><strong>Heterorywiol (Syth):</strong> atyniad at bobl o rywedd gwahanol i’ch un eich hun.</li>
+              <li><strong>Gwrywgydiol (Hoyw / Lesbiaidd):</strong> atyniad at bobl o’r un rhywedd.</li>
+              <li><strong>Heterohyblig a Homohyblig (Heteroflexible / Homoflexible):</strong> atyniad heterorywiol neu wrywgydiol/hoyw yn bennaf, gyda phosibilrwydd o atyniad achlysurol tuag at ryweddau eraill.</li>
+              <li><strong>Deurywiol (Bi):</strong> atyniad at fwy nag un rhywedd, nid o reidrwydd yn yr un ffordd, i’r un graddau nac ar yr un pryd (nid yw’n gofyn o reidrwydd am atyniad at eich rhywedd eich hun).</li>
+              <li><strong>Hollrywiol (Pan):</strong> atyniad at bobl lle nad yw rhywedd o reidrwydd yn faen prawf pendant.</li>
+              <li><strong>Omnisexual a Polysexual:</strong> mae <em>omnisexual</em> yn dynodi atyniad at bob rhywedd, lle gall rhywedd chwarae rhan o hyd; mae <em>polysexual</em> yn dynodi, yn ôl y defnydd mwyaf cyffredin, atyniad at sawl rhywedd ond nid pob un. Mae’r labeli <em>bi</em>, <em>pan</em>, <em>omni</em> a <em>poli</em> yn gorgyffwrdd yn fawr: mae pob person yn dewis yr un sy’n teimlo agosaf at ei brofiad ei hun.</li>
+              <li><strong>Abrosexual:</strong> cyfeiriadedd rhywiol hylifol, a all newid neu amrywio dros amser (nid yw’n amhendantrwydd nac yn ddewis gwirfoddol).</li>
+              <li><strong>Androsexual a Gynesexual:</strong> termau a ddefnyddir i ddisgrifio atyniad tuag at wrthrych yr atyniad waeth beth fo rhywedd y person sy’n ei deimlo. Mae’r defnyddiau’n amrywio: mae rhai pobl yn eu defnyddio i olygu atyniad at wrywdod neu fenyweidd-dra ynddo’i hun, ac eraill tuag at ddynion neu fenywod.</li>
+              <li><strong>Sapiosexual:</strong> term anffurfiol (nid categori clinigol) a ddefnyddir gan rai pobl i bwysleisio pa mor ganolog yw deallusrwydd a deialog yn eu hatyniad.</li>
+              <li><strong>Allorhywiol (Allosexual):</strong> rhywun nad yw’n uniaethu â’r sbectrwm anrhywiol ac sy’n profi atyniad rhywiol.</li>
+              <li><strong>Y sbectrwm anrhywiol (Ace):</strong>
+                <ul>
+                  <li><strong>Anrhywiol (Asexual):</strong> ychydig iawn o atyniad rhywiol neu ddim o gwbl. Mae’n wahanol i libido, ymddygiadau rhywiol, ymataliaeth (sy’n ddewis) a’r awydd i gael perthnasoedd neu serch.</li>
+                  <li><strong>Demirywiol (Demisexual):</strong> dim ond ar ôl meithrin cysylltiad emosiynol ystyrlon y gall atyniad rhywiol ddod i’r amlwg (heb i gysylltiad emosiynol ei warantu’n awtomatig).</li>
+                  <li><strong>Llwyd-anrhywiol (<em>Gray-ace</em>):</strong> atyniad rhywiol prin, gwan neu sy’n gysylltiedig ag amgylchiadau penodol.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Cyfeiriadedd rhamantus</h4>
+            <ul>
+              <li><strong>Allorhamantaidd:</strong> rhywun nad yw’n perthyn i’r sbectrwm anrhamantaidd ac sy’n profi atyniad rhamantus (yn ei amrywiol ffurfiau megis <em>heterorhamantaidd, homorhamantaidd, deurhamantaidd, panrhamantaidd, omnirhamantaidd…</em>).</li>
+              <li><strong>Y sbectrwm anrhamantaidd (Aro):</strong>
+                <ul>
+                  <li><strong>Anrhamantaidd (Aromantic):</strong> ychydig iawn o atyniad rhamantus neu ddim o gwbl. Nid yw’n dynodi anallu i deimlo serch, ac nid yw’n rhwystro rhywun rhag meithrin cyfeillgarwch dwfn iawn na chysylltiadau pwysig eraill.</li>
+                  <li><strong>Demirhamantaidd:</strong> dim ond ar ôl cysylltiad emosiynol ystyrlon y gall atyniad rhamantus ddod i’r amlwg.</li>
+                  <li><strong>Llwyd-rhamantaidd (Gray-romantic):</strong> atyniad rhamantus prin neu amodol.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> rhywun sy’n uniaethu ar yr un pryd â’r sbectrwm anrhamantaidd a’r sbectrwm anrhywiol.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. Ffurfiau eraill ar atyniad</h3>
+            <p>Yn ogystal ag atyniad rhywiol ac atyniad rhamantus, mae llawer o bobl yn ei chael yn ddefnyddiol gwahaniaethu rhwng arlliwiau eraill o atyniad dynol:</p>
+            <ul>
+              <li><strong>Atyniad esthetig:</strong> gwerthfawrogi harddwch, golwg neu arddull person, heb i hynny awgrymu awydd rhamantus na rhywiol.</li>
+              <li><strong>Atyniad synhwyraidd:</strong> awydd am agosrwydd neu gyswllt corfforol nad yw o reidrwydd yn rhywiol (er enghraifft cofleidiau, dal dwylo, anwesu).</li>
+              <li><strong>Atyniad platonig:</strong> awydd i feithrin cysylltiad cyfeillgar neu bersonol dwfn.</li>
+              <li><strong>Cysylltiad deallusol:</strong> diddordeb cryf sy’n deillio o gyfnewid syniadau, chwilfrydedd a deialog.</li>
+            </ul>
+            <p>Mae’r gwahaniaethau hyn yn offer disgrifiadol defnyddiol, nid yn ddosbarthiad seicolegol cyffredinol. Ac mae un rheol syml yn berthnasol bob amser: <strong>nid yw unrhyw fath o awydd nac agosrwydd byth yn disodli caniatâd y person arall.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Modelau perthynas</h3>
+            <p>Nid cyfeiriadedd na hunaniaeth rywedd ydyn nhw, ond maen nhw’n disgrifio sut mae pobl yn dewis strwythuro eu cysylltiadau, bob amser ar sail tryloywder a chytundebau clir:</p>
+            <ul>
+              <li><strong>Monogami:</strong> neilltuedd rhamantus a/neu rywiol y cytunwyd arno rhwng dau berson (nid neilltuedd o bob math o serch, fel cyfeillgarwch).</li>
+              <li><strong>Anfonogami gydsyniol / foesegol (ENM):</strong> term ymbarél ar gyfer perthnasoedd lle mae pawb dan sylw yn cytuno’n benodol ar y posibilrwydd o gysylltiadau agos, rhamantus neu rywiol eraill. Nid oes a wnelo ddim â thwyllo. Mae’n cynnwys ymhlith eraill:
+                <ul>
+                  <li><strong>Amlserch (Polyamory):</strong> y posibilrwydd o fyw sawl perthynas serch ymwybodol a chydsyniol (gellir ei phrofi hefyd fel model perthynas neu hunaniaeth bersonol, hyd yn oed mewn cyfnodau pan nad oes gan rywun sawl partner ar yr un pryd).</li>
+                  <li><strong>Perthynas agored:</strong> pâr sy’n cytuno ar rywfaint o ryddid tuag at bobl eraill, yn unol â ffiniau sy’n amrywio’n fawr o un pâr i’r llall.</li>
+                </ul>
+              </li>
+              <li><strong>Anarchiaeth berthynol:</strong> dull sy’n dewis peidio â dilyn hierarchaethau na phatrymau rhagosodedig rhwng cyfeillgarwch, cariad a phâr, gan adeiladu pob cysylltiad yn arbennig — heb i hynny olygu diffyg ymrwymiad, gofal na chyfrifoldeb.</li>
+              <li><strong>Perthynas queerplatonig (QPR):</strong> perthynas nad yw’n ramantus yn y ffordd gonfensiynol, gyda ffurfiau o agosrwydd, blaenoriaethau neu ymrwymiad a ddiffinnir yn rhydd gan y bobl dan sylw; gall gynnwys ystumiau neu elfennau a gysylltir yn gyffredin â rhamant hefyd, heb ddibrisio gwerth cyfeillgarwch.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Termau trawsbynciol a’r acronym LGBTQIA+</h3>
+            <p>Nid yw rhai geiriau’n perthyn i un categori yn unig, ond maen nhw’n croesi gwahanol hunaniaethau rhywedd, cyfeiriadedd a phrofiadau:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> acronym a ddefnyddir yn gyffredin i gynrychioli pobl <strong>L</strong>esbiaidd, <strong>G</strong>ay (hoyw), <strong>B</strong>isecsual (deurywiol), <strong>T</strong>rawsryweddol, <strong>Q</strong>ueer neu <strong>Q</strong>uestioning (yn archwilio), <strong>I</strong>ntersecs (rhyngrywiol), ac <strong>A</strong>nrhywiol (ac, mewn rhai defnyddiau, <strong>A</strong>nrhamantaidd ac <strong>A</strong>gender), gyda’r arwydd <strong>+</strong> yn cynnwys llawer o brofiadau eraill. Mae’r llythrennau a’r estyniadau’n amrywio yn ôl y cyd-destun.</li>
+              <li><strong>Queer:</strong> term ymbarél hylifol a ddefnyddir gan bobl nad ydyn nhw’n uniaethu â chategorïau traddodiadol neu sy’n well ganddyn nhw beidio â defnyddio labeli anhyblyg, o ran rhywedd a chyfeiriadedd fel ei gilydd. Yn hanesyddol, dechreuodd yn Saesneg gyda defnydd sarhaus hefyd, cyn cael ei adennill yn gadarnhaol gan lawer o bobl yn y gymuned; oherwydd yr hanes hwnnw, dim ond ar gyfer pobl sy’n uniaethu â’r term y dylid ei ddefnyddio.</li>
+              <li><strong>Questioning (Yn archwilio):</strong> rhywun sy’n dal i archwilio ac i ddeall ei hunaniaeth rywedd neu ei gyfeiriadedd.</li>
+              <li><strong>Cynghreiriad (Ally):</strong> rhywun sydd, er ei fod yn cisryweddol ac yn heterorywiol, yn cefnogi awyrgylch parchus a chynhwysol tuag at bob hunaniaeth.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>A beth am yr holl arlliwiau eraill?</h4>
+              <p>Mae iaith yn parhau i newid ac mae llawer o eiriau a micro-labeli eraill y gall person ddewis eu defnyddio i’w ddisgrifio ei hun. Nid oes angen eu dysgu i gyd ar gof: y cwmpawd gorau bob amser yw gwrando’n barchus ar sut mae’r person o’ch blaen yn ei gyflwyno ei hun.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Cwestiynau cyffredin, wedi’u hegluro’n gryno</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Beth yw’r gwahaniaeth rhwng menyw draws a femboy?</span></summary>
+                <div class="faq-item__body"><p>Mae menyw draws yn uniaethu fel <strong>menyw</strong>, beth bynnag fo’i golwg neu unrhyw lwybrau meddygol. Mae <em>femboy</em> yn berson sy’n ei ddiffinio ei hun felly ac sy’n uniaethu fel arfer fel <strong>bachgen/dyn</strong> (cis neu draws) neu fel person anneuaidd â mynegiant sy’n draddodiadol fenywaidd. Er y gall femboy ddewis newidiadau esthetig neu driniaethau hormonaidd, nid yw’r rhain yn nodweddion angenrheidiol na nodweddiadol. Mae galw menyw draws yn <em>femboy</em> yn erbyn ei hewyllys yn anghywir.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>A all dyn traws fod yn femboy?</span></summary>
+                <div class="faq-item__body"><p>Gall: mae bod yn ddyn traws yn ymwneud â hunaniaeth rywedd, tra bod <em>femboy</em> yn ymwneud â mynegiant personol. Yn union fel y gall dyn cisryweddol fwynhau estheteg fenywaidd heb roi’r gorau i fod yn ddyn, mae’r un peth yn wir am ddyn traws.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Beth yw’r gwahaniaeth rhwng dyn traws a tomboy?</span></summary>
+                <div class="faq-item__body"><p>Mae dyn traws yn uniaethu fel <strong>dyn</strong>, beth bynnag fo’i olwg neu unrhyw lwybrau meddygol. Mae <em>tomboy</em> yn <strong>ferch/menyw</strong> (cis neu draws) — neu weithiau’n berson anneuaidd — ag arddull, ymddygiadau neu ddiddordebau sy’n draddodiadol gysylltiedig â gwrywdod, heb i hynny awgrymu hunaniaeth wrywaidd na chyfeiriadedd rhywiol penodol.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>A all menyw draws fod yn tomboy?</span></summary>
+                <div class="faq-item__body"><p>Gall: yn union fel y gall menyw cisryweddol ffafrio arddull neu ddiddordebau sy’n draddodiadol wrywaidd heb roi’r gorau i fod yn fenyw, mae’r un peth yn wir am fenyw draws. Mae hunaniaeth rywedd a mynegiant personol yn parhau i fod yn ddau ddimensiwn gwahanol.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>A oes rhaid i berson anneuaidd neu agender gael golwg androgyn?</span></summary>
+                <div class="faq-item__body"><p>Nac oes. Gall person anneuaidd neu <em>agender</em> gael estheteg sy’n draddodiadol fenywaidd, gwrywaidd, androgyn neu’n newid dros amser — a gall ddilyn llwybrau cadarnhau rhywedd neu beidio — heb roi’r gorau i fod yn anneuaidd neu’n agender.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Sut mae cyfeiriadedd fel heterorywiol, hoyw neu lesbiaidd yn gweithio i bobl anneuaidd neu agender?</span></summary>
+                <div class="faq-item__body"><p>Datblygwyd llawer o eiriau traddodiadol gan feddwl dim ond am y ddeuaeth dyn/menyw. Mae pobl anneuaidd neu agender yn defnyddio’n rhydd y term sy’n teimlo agosaf atyn nhw (er enghraifft <em>queer</em>, <em>deurywiol</em>, <em>hollrywiol</em>, <em>androsexual</em> neu <em>gynesexual</em>, neu <em>hoyw</em> neu <em>lesbiaidd</em> yn ôl eu profiad eu hunain), neu maen nhw’n dewis peidio â defnyddio unrhyw label o gwbl.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Beth yw’r gwahaniaeth rhwng deurywiol a hollrywiol (pansexual)?</span></summary>
+                <div class="faq-item__body"><p>Yn ymarferol maen nhw’n gorgyffwrdd yn fawr. Fel arfer mae <em>deurywiol</em> yn dynodi atyniad at fwy nag un rhywedd (nid o reidrwydd yn yr un ffordd nac i’r un graddau), tra bod <em>hollrywiol</em> yn dynodi atyniad lle nad yw rhywedd o reidrwydd yn faen prawf pendant. Nid yw’r naill na’r llall yn eithrio pobl draws (mae dynion traws yn ddynion, mae menywod traws yn fenywod) na phobl anneuaidd: mae pob person yn dewis y term sy’n ei ddisgrifio orau.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Os yw person yn anrhywiol neu’n anrhamantaidd, a yw hynny’n golygu nad yw eisiau perthnasoedd?</span></summary>
+                <div class="faq-item__body"><p>Ddim o reidrwydd: gall person anrhywiol ddyheu am gariad, agosrwydd emosiynol a pherthynas pâr; gall person anrhamantaidd ddyheu am gyfeillgarwch dwfn, perthnasoedd queerplatonig neu gysylltiadau rhywiol. Mae pob person yn profi ei sbectrwm yn ei ffordd unigryw ei hun.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Rhagenwau a’r iaith Eidaleg: sut i’w llywio’n naturiol</h3>
+            <p>Yn yr Eidaleg mae gan lawer o ansoddeiriau a rhangymeriadau rywedd gramadegol (<em>benvenuto / benvenuta</em>), ac mae’n naturiol gofyn sut i annerch person anneuaidd, <em>agender</em> neu <em>genderfluid</em> yn y ffordd iawn. Dim ond ychydig o ofal syml sydd ei angen:</p>
+            <ul>
+              <li><strong>Dilynwch yr hyn y mae’r person yn ei nodi bob amser:</strong> mae rhai pobl anneuaidd neu <em>agender</em> yn defnyddio rhagenwau gwrywaidd, benywaidd neu’r ddau yn gyfnewidiol; gall rhywun sy’n <em>genderfluid</em> ffafrio rhagenwau gwahanol ar adegau gwahanol, neu beidio â chael dewisiadau caeth.</li>
+              <li><strong>Defnyddiwch yr enw ac ymadroddion sy’n niwtral yn naturiol:</strong> pan fydd person yn dewis peidio â defnyddio’r gwrywaidd na’r benywaidd, mae’r Eidaleg yn cynnig llawer o atebion digymell a chain — er enghraifft defnyddio ei enw («chiediamo ad Alex») neu ddewis ymadroddion niwtral («che piacere averti qui!» yn lle «benvenuto/a», «tutto pronto?» yn lle «sei pronto/a?», «grazie per la disponibilità»).</li>
+              <li><strong>Dewis ieithyddol Blalia:</strong> ar Blalia rydyn ni’n defnyddio adnoddau Eidaleg safonol i gyfathrebu mewn ffordd gynhwysol, naturiol, glir a hygyrch, gan ffafrio geiriad nad oes angen symbolau na therfyniadau anghonfensiynol arno (fel y seren * neu’r schwa ə). Yn y ffordd hon rydyn ni’n sicrhau llif llyfn yn ysgrifenedig ac ar lafar, gan barchu hunaniaeth pob person ar yr un pryd.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Sut rydyn ni’n byw cynhwysiant ar Blalia</h3>
+            <p>Y tu hwnt i eiriau, yr hyn sy’n cyfri bob dydd yng Nghymunedau, Sgyrsiau Grŵp a chyfarfodydd wyneb yn wyneb yw’r ffordd rydyn ni’n trin ein gilydd:</p>
+            <ul>
+              <li><strong>Mae’r enw dewisol yn cael ei barchu yng Nghymunedau a Sgyrsiau Grŵp.</strong> Yn rheolau Blalia, i gyflwyno eich hun gallwch ddefnyddio eich enw personol, cyfreithiol neu ddewisol — hynny yw, yr enw rydych yn ei ddefnyddio fel arfer i gyflwyno eich hun mewn bywyd go iawn, waeth beth fo’ch hunaniaeth, mynegiant rhywedd neu lwybr personol (yn wahanol i lythrennau blaen, llysenwau neu ffugenwau). Mae gan yr enw dewisol werth cymdeithasol o fewn y Cymunedau a’r Sgyrsiau Grŵp — nid newid cofrestriad cyfreithiol ydyw — ac nid oes angen unrhyw lwybr meddygol na biwrocrataidd arno. Os yw person yn cyflwyno ei hun ag enw a rhagenwau penodol, rydyn ni’n defnyddio’r rheini, heb byth ddefnyddio’r enw blaenorol yn erbyn ei ewyllys (<em>deadnaming</em>) na gorfodi’r rhywedd anghywir (<em>misgendering</em>).</li>
+              <li><strong>Nid ydyn ni’n barnu yn ôl golwg na llun proffil.</strong> Nid yw llun, llais nac arddull dillad yn dweud popeth wrthym am y person o’n blaen: rydyn ni bob amser yn gadael i’r person rannu ei stori ei hun, os a phan fydd eisiau gwneud hynny.</li>
+              <li><strong>Chwilfrydedd ie, ymwthgarwch na.</strong> Mae gofyn rhywbeth yn garedig i ddeall ein gilydd yn well yn beth dynol; nid yw gofyn cwestiynau personol iawn am y corff, therapïau, llawdriniaethau neu fywyd preifat yn iawn, os nad y person ei hun sy’n agor y sgwrs. Mae caniatâd yn berthnasol bob amser, mewn ystumiau yn ogystal ag mewn cwestiynau.</li>
+              <li><strong>Dim outing.</strong> Mae <em>dod allan</em> yn ddewis rhydd a phersonol. Mae dweud rhywbeth yn gyhoeddus neu wrth aelodau eraill am hunaniaeth neu gyfeiriadedd rhywun arall heb ei ganiatâd (<em>outing</em>) yn torri ei breifatrwydd a’i ymddiriedaeth.</li>
+              <li><strong>Gall camgymeriadau didwyll ddigwydd.</strong> Mae gwahaniaeth mawr rhwng camgymeriad anfwriadol a diffyg parch bwriadol. Os bydd rhagenw neu derm anghywir yn llithro allan trwy dynnu sylw, mae ymddiheuriad diffuant, cywiriad cyflym, ac yna symud ymlaen yn dawel.</li>
+              <li><strong>Mae bod yn gynghreiriad yn syml.</strong> Mae pobl cisryweddol a heterorywiol hefyd yn rhan weithredol o gynhwysiant: cyfrannwch at awyrgylch hamddenol, parchwch hunaniaeth pobl eraill a pheidiwch â gadael lle i jôcs amhriodol.</li>
+              <li><strong>Dim rhwymedigaeth i roi label arnoch chi’ch hun.</strong> Ar Blalia nid oes raid i neb ddatgan ei gyfeiriadedd na’i hunaniaeth, na “esbonio’i hun” i gyfiawnhau pwy ydyw.</li>
+              <li><strong>Mae’r Staff yma bob amser.</strong> Os yw sylw neu ymddygiad yn gwneud i chi deimlo’n anghyfforddus, gallwch ei riportio drwy ateb gyda <code class="inline-code">@admin</code> yn y grŵp neu ysgrifennu’n breifat at y Staff neu at <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Ffynonellau a thryloywder golygyddol</h3>
+            <p>Canllaw wedi’i lunio gyda chymorth offer deallusrwydd artiffisial, ar sail y ffynonellau a restrir isod.</p>
+            <p class="sources-note">Cyfeiriadau yr ymgynghorwyd â nhw ar gyfer cywirdeb addysgol y canllaw yw’r ffynonellau a restrir; nid yw eu dyfynnu’n awgrymu cymeradwyaeth na nawdd i Blalia gan y sefydliadau a nodir.</p>
+            <h4>Ffynonellau Eidaleg</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità ac UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (ffynhonnell sefydliadol Eidaleg ar hunaniaeth, mynegiant, cyfeiriadedd, VSC a chadarnhau rhywedd; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (ffynhonnell cymdeithas Eidaleg ar gyfeiriadedd rhywiol a rhamantus, deurywioldeb ac anrhywioldeb; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (cyngor ieithyddol ar Eidaleg safonol, y seren, y schwa ac atebion cynhwysol naturiol; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
+            </ul>
+            <h4>Ffynonellau rhyngwladol</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (adroddiad gwyddonol consensws ar ryw, hunaniaeth rywedd a chyfeiriadedd rhywiol; ymgynghorwyd â fo ar 3 Rhagfyr 2026).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (ffynhonnell glinigol ar y gwahaniaeth rhwng hunaniaeth, dysfforia, mynegiant a llwybrau cadarnhau rhywedd; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (Eidaleg)</a> ac <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (ffynhonnell gymunedol ar y sbectrwm anrhamantaidd, ffurfiau eraill ar atyniad a pherthnasoedd queerplatonig; ymgynghorwyd â nhw ar 3 Rhagfyr 2026).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (ffynhonnell sefydliadol ar draddodiadau a rolau diwylliannol brodorol Gogledd America; ymgynghorwyd â hi ar 3 Rhagfyr 2026).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Canllaw ar y gweill</p>
           <p>Rydyn ni’n paratoi canllaw pwrpasol i wneud Cymunedau, Sgyrsiau Grŵp a chyfarfodydd wyneb yn wyneb Blalia yn fwy clir, cyfforddus a chroesawgar fyth i bobl ag anawsterau ysgrifennu, lleferydd neu sylw (fel dyslecsia, anhwylderau dysgu penodol, ADHD a niwrowahaniaethau eraill) ac i bobl ag anableddau corfforol, echddygol neu synhwyraidd.</p>
-          <p>Os oes gennych awgrymiadau, profiadau neu bethau ymarferol yr hoffech eu gweld yn y canllaw hwn, gallwch ysgrifennu atom nawr yn <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</p>
+          <p>Os oes gennych awgrymiadau, profiadau neu bethau ymarferol yr hoffech eu gweld yn y canllaw hwn, gallwch ysgrifennu atom nawr yn <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Prif lywio">
+      <nav class="footer__nav" aria-label="Blalia · ers 2016">
         <a href="../">Hafan</a>
         <a href="../gruppi/">Grwpiau</a>
         <a href="../regole/">Rheolau</a>
         <a href="./">Cynhwysiant</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Cyswllt: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Cyswllt: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · ers 2016</p>
   </div>

@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+4jULfBUa/IVWTTjHu0fs/jH7usPlYvqXhIQ6CkcbqI='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Përfshirja — Blalia</title>
   <meta name="description" content="Udhëzues të thjeshtë dhe të hapur për këdo mbi gjininë, identitetin, orientimet, marrëdhëniet dhe përfshirjen në Komunitetet dhe Bisedat në Grup të Blalia-s në Telegram.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f2022" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.min.css">
   <link rel="canonical" href="https://blalia.github.io/sqi/inclusione/">
+  <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" href="../../48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <meta property="og:site_name" content="Blalia">
+  <meta property="og:locale" content="sq_AL">
   <meta property="og:title" content="Përfshirja — Blalia">
   <meta property="og:description" content="Udhëzues të thjeshtë dhe praktikë për t’u kuptuar më mirë dhe për t’i bërë Komunitetet, Bisedat në Grup dhe takimet ballë për ballë të Blalia-s mikpritëse për të gjithë njerëzit.">
   <meta property="og:type" content="article">
@@ -21,6 +26,12 @@
   <meta property="og:image" content="https://blalia.github.io/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Përfshirja — Blalia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Përfshirja — Blalia">
+  <meta name="twitter:description" content="Udhëzues të thjeshtë dhe praktikë për t’u kuptuar më mirë dhe për t’i bërë Komunitetet, Bisedat në Grup dhe takimet ballë për ballë të Blalia-s mikpritëse për të gjithë njerëzit.">
+  <meta name="twitter:image" content="https://blalia.github.io/og-image.jpg">
+  <meta name="twitter:image:alt" content="Përfshirja — Blalia">
   <link rel="alternate" hreflang="it" href="https://blalia.github.io/inclusione/">
   <link rel="alternate" hreflang="en" href="https://blalia.github.io/eng/inclusione/">
   <link rel="alternate" hreflang="fr" href="https://blalia.github.io/fra/inclusione/">
@@ -125,16 +136,15 @@
   <link rel="alternate" hreflang="tw" href="https://blalia.github.io/twi/inclusione/">
   <link rel="alternate" hreflang="af" href="https://blalia.github.io/afr/inclusione/">
   <link rel="alternate" hreflang="x-default" href="https://blalia.github.io/inclusione/">
-  <link rel="preload" href="../../font/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../style.min.css">
-  <link rel="stylesheet" href="../../noto-intl.min.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kreu","item":"https://blalia.github.io/sqi/"},{"@type":"ListItem","position":2,"name":"Përfshirja","item":"https://blalia.github.io/sqi/inclusione/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://blalia.github.io/sqi/inclusione/#article","headline":"Gjinia, identiteti, orientimet dhe marrëdhëniet","name":"Përfshirja — Blalia","description":"Udhëzues të thjeshtë dhe të hapur për këdo mbi gjininë, identitetin, orientimet, marrëdhëniet dhe përfshirjen në Komunitetet dhe Bisedat në Grup të Blalia-s në Telegram.","inLanguage":"sq","url":"https://blalia.github.io/sqi/inclusione/","mainEntityOfPage":"https://blalia.github.io/sqi/inclusione/","publisher":{"@id":"https://blalia.github.io/#organization"},"breadcrumb":{"@id":"https://blalia.github.io/sqi/inclusione/#breadcrumb"}},{"@type":"FAQPage","@id":"https://blalia.github.io/sqi/inclusione/#faq","url":"https://blalia.github.io/sqi/inclusione/","inLanguage":"sq","mainEntity":[{"@type":"Question","name":"Cili është dallimi mes një gruaje trans dhe një femboy?","acceptedAnswer":{"@type":"Answer","text":"Një grua trans identifikohet si grua, pavarësisht nga pamja ose nga rrugëtimet e mundshme mjekësore. Një femboy është një person që e quan veten të tillë dhe zakonisht identifikohet si djalë/burrë (cis ose trans) ose si person jobinar me një shprehje tradicionalisht femërore. Edhe pse një femboy mund të zgjedhë ndryshime estetike ose trajtime hormonale, këto nuk janë tipare të domosdoshme e as tipike. Ta quash femboy një grua trans kundër vullnetit të saj është e gabuar."}},{"@type":"Question","name":"A mund të jetë një burrë trans femboy?","acceptedAnswer":{"@type":"Answer","text":"Po: të jesh burrë trans ka të bëjë me identitetin gjinor, ndërsa femboy ka të bëjë me shprehjen personale. Pikërisht ashtu si një burrë cisgender mund ta pëlqejë një estetikë femërore pa reshtur së qeni burrë, e njëjta gjë vlen edhe për një burrë trans."}},{"@type":"Question","name":"Cili është dallimi mes një burri trans dhe një tomboy?","acceptedAnswer":{"@type":"Answer","text":"Një burrë trans identifikohet si burrë, pavarësisht nga pamja ose nga rrugëtimet e mundshme mjekësore. Një tomboy është një vajzë/grua (cis ose trans) — ose ndonjëherë një person jobinar — me stil, sjellje ose interesa të lidhura tradicionalisht me mashkullorinë, pa nënkuptuar kjo as identitet mashkullor e as një orientim seksual të caktuar."}},{"@type":"Question","name":"A mund të jetë një grua trans tomboy?","acceptedAnswer":{"@type":"Answer","text":"Po: pikërisht ashtu si një grua cisgender mund të parapëlqejë një stil ose interesa tradicionalisht mashkullore pa reshtur së qeni grua, e njëjta gjë vlen edhe për një grua trans. Identiteti gjinor dhe shprehja personale mbeten dy dimensione të dallueshme."}},{"@type":"Question","name":"A duhet të ketë pamje androgjene një person jobinar ose agender?","acceptedAnswer":{"@type":"Answer","text":"Jo. Një person jobinar ose agender mund të ketë një estetikë tradicionalisht femërore, mashkullore, androgjene ose të ndryshueshme me kalimin e kohës — dhe mund të ndjekë ose jo rrugëtime të afirmimit gjinor — pa reshtur së qeni jobinar ose agender."}},{"@type":"Question","name":"Si funksionojnë orientimet si hetero, gej ose lezbike për ata që janë jobinarë ose agender?","acceptedAnswer":{"@type":"Answer","text":"Shumë fjalë tradicionale kanë lindur duke menduar vetëm binaritetin burrë/grua. Kush është jobinar ose agender përdor lirisht termin që e ndien më afër vetes (për shembull queer, biseksual, panseksual, androseksual ose gineseksual, ose gej ose lezbike sipas përvojës së vet), ose zgjedh të mos përdorë asnjë etiketë."}},{"@type":"Question","name":"Çfarë dallimi ka mes biseksualit dhe panseksualit?","acceptedAnswer":{"@type":"Answer","text":"Në praktikë mbivendosen shumë. Zakonisht biseksual tregon tërheqje ndaj më shumë se një gjinie (jo domosdoshmërisht në të njëjtën mënyrë ose masë), ndërsa panseksual tregon tërheqje ku gjinia nuk është domosdoshmërisht një kriter përcaktues. Asnjëra prej tyre nuk i përjashton personat trans (burrat trans janë burra, gratë trans janë gra) dhe as personat jobinarë: secili zgjedh termin që e përshkruan më mirë."}},{"@type":"Question","name":"Nëse një person është aseksual ose aromantik, a do të thotë se nuk do marrëdhënie?","acceptedAnswer":{"@type":"Answer","text":"Jo domosdoshmërisht: një person aseksual mund të dëshirojë dashuri, intimitet emocional dhe një lidhje në çift; një person aromantik mund të dëshirojë miqësi të thella, marrëdhënie queerplatonike ose lidhje seksuale. Çdo person e jeton spektrin e vet në mënyrë unike."}}]},{"@type":"BreadcrumbList","@id":"https://blalia.github.io/sqi/inclusione/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Kreu","item":"https://blalia.github.io/sqi/"},{"@type":"ListItem","position":2,"name":"Përfshirja","item":"https://blalia.github.io/sqi/inclusione/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=noopener]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
+<a class="skip-link" href="#main-content"><span aria-hidden="true">↓</span> Përfshirja në Blalia</a>
 <header class="topbar">
   <div class="topbar__inner">
-    <a class="topbar__logo" href="../../" aria-label="Blalia">
+    <a class="topbar__logo" href="../" aria-label="Blalia">
       <svg viewBox="0 0 72.998 20.77" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M1.217 0q-.53 0-.873.344Q0 .662 0 1.217v12.25q.027 2.064.979 3.73a7 7 0 0 0 2.593 2.62q1.667.953 3.73.953 2.09 0 3.73-.953a7.1 7.1 0 0 0 2.62-2.645q.98-1.668.98-3.758t-.927-3.73q-.9-1.668-2.46-2.62-1.56-.978-3.52-.979-1.666 0-3.016.688a6.8 6.8 0 0 0-2.275 1.852V1.217q0-.555-.344-.873Q1.773 0 1.217 0m18.098 0q-.53 0-.874.344-.317.318-.317.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.185q.689 0 1.111-.317.45-.345.45-.874 0-.554-.29-.873-.291-.344-.794-.344h-.662q-.608 0-1.032-.661-.396-.662-.396-1.694V1.191q0-.53-.345-.847Q19.87 0 19.315 0m24.844 0q-.53 0-.873.344-.318.318-.318.847V15.9q0 1.402.476 2.488.503 1.057 1.376 1.667a3.4 3.4 0 0 0 1.984.608h.186q.689 0 1.11-.317.45-.345.451-.874 0-.554-.291-.873-.291-.344-.794-.344h-.662q-.608 0-1.031-.661-.397-.662-.397-1.694V1.191q0-.53-.344-.847Q44.714 0 44.159 0m8.652.423q-.662 0-1.165.477-.476.45-.476 1.137t.476 1.164 1.138.477q.689 0 1.164-.477.477-.476.477-1.164A1.46 1.46 0 0 0 53.922.9Q53.445.423 52.81.423M32.173 6.085q-2.064 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.899 3.757a6.77 6.77 0 0 0 2.46 2.62q1.562.951 3.546.952 1.932 0 3.44-.926a6.7 6.7 0 0 0 1.826-1.619v1.248q0 .53.343.874t.874.343q.528 0 .872-.343.37-.345.371-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m33.496 0q-2.063 0-3.73.98a7.2 7.2 0 0 0-2.62 2.619q-.952 1.64-.952 3.757 0 2.09.9 3.757.9 1.666 2.46 2.62 1.56.951 3.546.952 1.93 0 3.44-.926a6.7 6.7 0 0 0 1.825-1.619v1.248q0 .53.343.874.345.343.874.343.53 0 .873-.343.37-.345.37-.874v-6.032q-.026-2.09-1.005-3.757a7 7 0 0 0-2.593-2.62q-1.64-.978-3.73-.979m-12.858.106q-.555 0-.9.344-.344.318-.344.873v12.039q0 .53.344.873.345.345.9.344.529 0 .873-.344t.344-.873V7.408q0-.555-.344-.873-.344-.344-.873-.344M7.302 8.255q1.402 0 2.514.688a4.64 4.64 0 0 1 1.772 1.825q.662 1.164.662 2.646 0 1.483-.662 2.673a4.83 4.83 0 0 1-1.772 1.852q-1.11.66-2.514.661-1.401 0-2.54-.661a4.9 4.9 0 0 1-1.746-1.852q-.635-1.191-.635-2.673t.635-2.646a4.7 4.7 0 0 1 1.747-1.825q1.137-.687 2.54-.688m24.871 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.635-1.191-.635-2.646 0-1.482.635-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688m33.496 0q1.43 0 2.54.688a4.65 4.65 0 0 1 1.746 1.852q.662 1.164.662 2.646 0 1.455-.662 2.646a4.9 4.9 0 0 1-1.746 1.852q-1.11.66-2.54.661a4.9 4.9 0 0 1-2.513-.661 5.04 5.04 0 0 1-1.8-1.852q-.634-1.191-.634-2.646 0-1.482.634-2.646a4.8 4.8 0 0 1 1.8-1.852 4.76 4.76 0 0 1 2.513-.688" />
       </svg>
@@ -156,6 +166,7 @@
       <a class="topbar__cta" href="../gruppi/">Bashkohu tani</a>
     </div>
   </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
 
 <aside class="lang-banner" id="lang-banner" hidden></aside>
@@ -167,7 +178,7 @@
       <aside class="ai-note">
         <p>Udhëzuesit e kësaj faqeje janë hartuar dhe përkthyer nga italishtja me ndihmën e mjeteve të inteligjencës artificiale dhe mund të përmbajnë pasaktësi. Në rast dyshimi, merret si referencë <a href="../../inclusione/" hreflang="it">versioni origjinal në italisht</a>.</p>
       </aside>
-      <h1>Përfshirja në Blalia</h1>
+      <h1 id="main-content" tabindex="-1">Përfshirja në Blalia</h1>
       <p class="subtitle">Udhëzues të thjeshtë, praktikë dhe të hapur për këdo, për t’u kuptuar më mirë, për të kapërcyer klishetë dhe për t’i bërë Komunitetet, Bisedat në Grup dhe takimet ballë për ballë mikpritëse për të gjithë.</p>
     </header>
 
@@ -183,248 +194,269 @@
       <div class="dir-panel__head">
         <h2 id="genere">Gjinia, identiteti, orientimet dhe marrëdhëniet</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <h3>Pse ky udhëzues</h3>
-          <p>Blalia ekziston për të takuar njerëz të vërtetë, për të bërë muhabet lirshëm, për të zbuluar vende të reja dhe për të ndërtuar lidhje ballë për ballë. Pikërisht sepse pret njerëz me histori, ndjeshmëri dhe rrugëtime shumë të ndryshme, mund të ndodhë të hasësh fjalë të reja që lidhen me identitetin, stilin ose mënyrën e të jetuarit të ndjenjave.</p>
-          <p>Ky udhëzues nuk është një traktat specialistësh e as një listë provimesh për t’u kaluar: është një pikë referimi e shkruar thjesht, e menduar si për ata që duan të qartësohen mbi terma që i dëgjojnë shpesh, ashtu edhe për ata që duan ta dinë që në çastin e parë se në Blalia çdo person pritet me natyrshmëri dhe respekt.</p>
-          <div class="guide-callout">
-            <h4>Shënim metodologjik</h4>
-            <p>Gjuha e identiteteve dhe e orientimeve zhvillohet me kalimin e kohës. Disa terma i përkasin literaturës shkencore, të tjerë përdorimit shoqëror dhe kulturor. Përkufizimet në këtë udhëzues kanë qëllim informues: nuk janë diagnoza, kategori të ngurta apo detyrime për t’u identifikuar. Ato shërbejnë për t’i kuptuar njerëzit, jo për t’i klasifikuar kundër vullnetit të tyre.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Pika e nisjes: pesë dimensione të dallueshme</h3>
-          <p>Një pjesë e madhe e konfuzionit lind kur i futim në të njëjtin thes aspekte që në fakt duhen parë veçmas. Për t’u orientuar qartë, ky udhëzues përdor një model informues që dallon pesë dimensione: ato mund të ndërveprojnë me njëra-tjetrën në jetën e një personi, por asnjëra nuk i përcakton automatikisht të tjerat.</p>
-          <ol>
-            <li><strong>Karakteristikat seksuale dhe seksi i caktuar në lindje</strong> — tiparet biologjike (kromozomet, hormonet, gonadet, anatomia) dhe klasifikimi i bërë në lindje.</li>
-            <li><strong>Identiteti gjinor</strong> — ndjesia e thellë dhe e brendshme për gjininë e vet.</li>
-            <li><strong>Shprehja gjinore</strong> — mënyra si një person shfaqet dhe shprehet nga jashtë (veshja, pamja, zëri, gjestikulacioni).</li>
-            <li><strong>Orientimi seksual</strong> — drejt kujt ndien një person tërheqje seksuale.</li>
-            <li><strong>Orientimi romantik</strong> — drejt kujt ndien një person tërheqje romantike.</li>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="Gjinia, identiteti, orientimet dhe marrëdhëniet">
+          <ol class="page-toc__list">
+            <li><a href="#perche">Pse ky udhëzues</a></li>
+            <li><a href="#dimensioni">Pika e nisjes: pesë dimensione të dallueshme</a></li>
+            <li><a href="#sesso">1. Seksi dhe karakteristikat seksuale</a></li>
+            <li><a href="#identita">2. Identiteti gjinor</a></li>
+            <li><a href="#espressione">3. Shprehja gjinore</a></li>
+            <li><a href="#affermazione">4. Afirmimi gjinor</a></li>
+            <li><a href="#orientamenti">5. Orientimi seksual dhe orientimi romantik</a></li>
+            <li><a href="#altre-attrazioni">6. Forma të tjera tërheqjeje</a></li>
+            <li><a href="#modelli-relazionali">7. Modelet e marrëdhënieve</a></li>
+            <li><a href="#termini-trasversali">8. Terma të përbashkët dhe akronimi LGBTQIA+</a></li>
+            <li><a href="#faq">Dyshime të shpeshta, të sqaruara shkurt</a></li>
+            <li><a href="#pronomi">Përemrat dhe gjuha italiane: si të orientohemi natyrshëm</a></li>
+            <li><a href="#su-blalia">Si e jetojmë përfshirjen në Blalia</a></li>
+            <li><a href="#fonti">Burimet dhe transparenca editoriale</a></li>
           </ol>
-          <p class="guide-note"><em>Një sqarim i dobishëm:</em> në literaturën psikologjike orientimi seksual shpesh përkufizohet në një kuptim më të gjerë, duke përfshirë edhe përbërës emocionalë e të identitetit. Ndarja mes tërheqjes seksuale dhe asaj romantike (<em>modeli i tërheqjes së dyfishtë</em>, ose <em>Split Attraction Model</em>) është një mjet informues shumë i dobishëm — sidomos për të kuptuar spektrin aseksual dhe aromantik — por nuk është i detyrueshëm për këdo, dhe as nuk duhet ngatërruar me dallimin mes dashurisë së përgjithshme (si miqësia apo dashuria familjare) dhe romantizmit.</p>
-          <p>Mbajtja e këtyre dimensioneve të ndara zgjidh pothuajse çdo dyshim: <strong>nga trupi ose pamja e një personi nuk mund të nxirret automatikisht se kush është ai nga brenda, dhe as kush i pëlqen.</strong></p>
-        </div>
+        </nav>
 
-        <div class="rule-card">
-          <h3>1. Seksi dhe karakteristikat seksuale</h3>
-          <ul>
-            <li><strong>Karakteristikat seksuale dhe caktimi në lindje:</strong> karakteristikat seksuale përfshijnë kromozomet, hormonet, gonadet, anatominë e brendshme dhe të jashtme si dhe tiparet seksuale dytësore, dhe madje mund të ndryshojnë gjatë jetës. Në lindje zakonisht bëhet një klasifikim bazuar te gjenitalet e jashtme: shkurtimet <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) dhe <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) tregojnë përkatësisht caktimin si mashkull ose si femër në lindje, jo identitetin aktual të personit.</li>
-            <li><strong>Interseksualiteti — Variacionet e Karakteristikave të Seksit (VKS):</strong> përshkruan rastet kur një person lind me karakteristika seksuale (kromozomike, hormonale, gonadike ose anatomike) që nuk hyjnë plotësisht në përkufizimet binare tipike të mashkullit ose femrës. Këto variacione mund të vërehen në lindje, gjatë pubertetit ose edhe në moshë madhore. Interseksualiteti nuk është i barabartë me një «seks të tretë» të vetëm, nuk është orientim seksual dhe nuk përkon me identitetin transgjinor: një person interseksual mund të identifikohet si cisgjinor, transgjinor ose jobinar.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>2. Identiteti gjinor</h3>
-          <p>Ka të bëjë me gjininë me të cilën një person identifikohet nga brenda, pavarësisht nga seksi i caktuar në lindje, pamja fizike apo rrugëtimet e mundshme mjekësore.</p>
-          <ul>
-            <li><strong>Cisgender (cis):</strong> person identiteti gjinor i të cilit përkon me seksin e caktuar në lindje.</li>
-            <li><strong>Transgender (trans):</strong> term ombrellë për këdo që ka një identitet gjinor të ndryshëm nga seksi i caktuar në lindje. Përfshin burrat trans (persona të caktuar femra në lindje që identifikohen si burra), gratë trans (persona të caktuar meshkuj në lindje që identifikohen si gra) dhe, për shumë njerëz, edhe ata që janë jobinarë. Identiteti trans nuk varet nga ndjekja e procedurave mjekësore ose të gjendjes civile.</li>
-            <li><strong>Jobinar (<em>Non-binary</em>, joformalisht <em>Enby</em>):</strong> term ombrellë për këdo që nuk identifikohet vetëm si burrë ose vetëm si grua. Nuk tregon një «gjini të tretë» të vetme diku në mes, por përfshin përvoja shumë të ndryshme nga njëra-tjetra: ata që ndihen mes ose përtej mashkullores dhe femërores, ata që identifikohen me më shumë se një gjini, ata që përjetojnë një identitet të rrjedhshëm me kalimin e kohës dhe ata që nuk identifikohen me asnjë gjini. Jo të gjithë personat jobinarë e përdorin etiketën <em>trans</em> për veten, dhe nuk nevojitet asnjë ndërhyrje mjekësore e as pamje androgjene për të qenë jobinar. Nën këtë ombrellë hyjnë disa vetëpërkufizime:
-              <ul>
-                <li><strong>Agender:</strong> kush nuk ndien se ka një identitet gjinor ose vendoset jashtë vetë konceptit të gjinisë.</li>
-                <li><strong>Genderfluid:</strong> kush përjeton një identitet gjinor që mund të ndryshojë ose të rrjedhë me kalimin e kohës.</li>
-                <li><strong>Bigender / Poligender / Pangender:</strong> kush identifikohet përkatësisht me dy gjini, me më shumë gjini ose me një larmi shumë të gjerë gjinish, sipas vetëpërkufizimit të vet.</li>
-                <li><strong>Demigender:</strong> kush ndien një identifikim të pjesshëm me një gjini (mashkullore, femërore ose jobinare; për shembull <em>demiboy</em> ose <em>demigirl</em>).</li>
-                <li><strong>Genderqueer:</strong> term i gjerë ombrellë i përdorur nga ata që dalin jashtë kategorive tradicionale të gjinisë.</li>
-              </ul>
-            </li>
-            <li><strong>Identiteti gjinor dhe rolet shoqërore në kultura të ndryshme:</strong> ndarja e ngurtë në vetëm dy gjini nuk është universale në historinë njerëzore. Kultura të ndryshme kanë zhvilluar me kohën identitete dhe role shoqërore të posaçme, me kuptime të vetat që nuk mbivendosen mekanikisht mbi kategoritë bashkëkohore perëndimore: për shembull <strong>Two-Spirit</strong> (term bashkëkohor indigjen i Amerikës së Veriut që sjell ndërmend edhe tradita, role shoqërore e shpirtërore të shumë kombeve vendase, i dallueshëm nga koncepti perëndimor «jobinar»), <strong>Femminielli</strong> në traditën popullore napolitane dhe <strong>Hijra</strong> në komunitetet historike të nënkontinentit indian.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>3. Shprehja gjinore</h3>
-          <p>Ka të bëjë me <strong>si shfaqet dhe shprehet një person</strong> nga jashtë përmes veshjes, stilit, pamjes, zërit dhe gjestikulacionit (elemente që jo gjithmonë janë rezultat i një zgjedhjeje plotësisht të qëllimshme). Kodet e mashkullorisë dhe të feminitetit ndryshojnë sipas kulturës dhe epokës historike, dhe shprehja gjinore nuk përcakton automatikisht as identitetin e as orientimin.</p>
-          <ul>
-            <li><strong>Mashkullore, femërore dhe androgjene:</strong> shprehjet më të dallueshme; androgjinia kombinon ose tejkalon tiparet që tradicionalisht lidhen me mashkulloren dhe femëroren, pa nënkuptuar automatikisht një identitet jobinar.</li>
-            <li><strong>Gender non-conforming (GNC):</strong> kush nuk ndjek pritshmëritë estetike ose të sjelljes që tradicionalisht lidhen me gjininë e vet (vlen për persona cisgender, transgender dhe jobinarë).</li>
-            <li><strong>Femboy:</strong> term joformal (një vetëpërkufizim, jo kategori klinike) i përdorur sidomos nga djem dhe burra — cisgender ose transgender — me një shprehje tradicionalisht femërore; ndonjëherë përdoret edhe nga disa persona jobinarë. Një trup i feminizuar ose një trajtim i mundshëm hormonal nuk e përcaktojnë më vete identitetin dhe nuk janë tipare të domosdoshme e as tipike për një femboy.</li>
-            <li><strong>Tomboy:</strong> term që tradicionalisht u referohet vajzave dhe grave — cisgender ose transgender — me stil, sjellje ose interesa të lidhura me mashkullorinë; mund të përdoret edhe nga disa persona jobinarë. <em>Femboy</em> dhe <em>tomboy</em> kanë histori përdorimi të ndryshme dhe nuk janë plotësisht pasqyrë e njëri-tjetrit, e as nuk duhen vënë nga jashtë vetëm duke parë pamjen e një personi.</li>
-            <li><strong>Butch dhe Femme:</strong> terma të lindur sidomos në kulturën lezbike dhe queer, sot të përdorur edhe nga persona biseksualë e jobinarë, të cilët mund të shprehin përkatësi kulturore dhe identitet përveç estetikës (përkatësisht më mashkullore ose më femërore).</li>
-            <li><strong>Crossdresser:</strong> kush vesh rroba që tradicionalisht lidhen me një gjini tjetër nga e veta (jo domosdoshmërisht privatisht ose herë pas here), pa nënkuptuar kjo një identitet transgender.</li>
-            <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> praktikë artistike dhe performuese që eksploron dhe zmadhon shprehjen gjinore (në skenë por jo vetëm). <em>Queen</em>, <em>king</em> dhe <em>thing</em> janë emërtime artistike, jo domosdoshmërisht identitete gjinore të përditshme.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>4. Afirmimi gjinor</h3>
-          <p>Me <strong>rrugëtim të afirmimit gjinor</strong> kuptohen zgjedhjet — personale dhe jo të detyrueshme — që disa persona transgender ose jobinarë ndërmarrin për të jetuar në harmoni me identitetin e tyre. Çdo rrugëtim është i ndryshëm dhe mund të përfshijë një ose më shumë plane:</p>
-          <ul>
-            <li><strong>Tranzicioni shoqëror:</strong> përdorimi i një emri të zgjedhur, përemrave të rinj ose ndryshimi i mënyrës së paraqitjes në jetën e përditshme.</li>
-            <li><strong>Tranzicioni mjekësor:</strong> trajtime të mundshme shëndetësore (si terapia hormonale ose ndërhyrje kirurgjikale), të vendosura individualisht së bashku me profesionistë të shëndetit.</li>
-            <li><strong>Tranzicioni ligjor ose i gjendjes civile:</strong> ndryshimi i të dhënave zyrtare në dokumente sipas procedurave të parashikuara nga ligji.</li>
-          </ul>
-          <p>Dy koncepte të dobishme për t’u njohur në këtë kontekst:</p>
-          <ul>
-            <li><strong>Disforia gjinore:</strong> shqetësimi psikologjik klinikisht domethënës që mund të lindë nga mospërputhja mes identitetit gjinor dhe seksit të caktuar në lindje. Jo të gjithë personat transgender përjetojnë disfori, dhe të qenit transgender në vetvete nuk është sëmundje e as çrregullim.</li>
-            <li><strong>Euforia gjinore:</strong> ndjenja e mirëqenies, lehtësimit dhe natyrshmërisë që një person provon kur gjinia e tij njihet dhe afirmohet.</li>
-            <li><strong>Transfemëror dhe transmashkullor:</strong> vetëpërkufizime më të gjera të përdorura nga persona transgender (binarë ose jobinarë) që ndihen të afërt me spektrin femëror ose mashkullor; nuk janë sinonime të <em>femboy</em> ose <em>tomboy</em>.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>5. Orientimi seksual dhe orientimi romantik</h3>
-          <p>Orientimi ka të bëjë me <strong>drejt kujt ndihet tërheqje</strong> — nuk reduktohet në sjelljet e kaluara apo marrëdhëniet e mëparshme, dhe i referohet gjithmonë <strong>gjinisë</strong> së njerëzve, jo seksit të caktuar në lindje (për shembull, një burrë heteroseksual që tërhiqet nga një grua trans mbetet heteroseksual).</p>
-          <h4>Orientimi seksual</h4>
-          <ul>
-            <li><strong>Heteroseksual:</strong> tërheqje ndaj personave të një gjinie të ndryshme nga e veta.</li>
-            <li><strong>Homoseksual (Gej / Lezbike):</strong> tërheqje ndaj personave të së njëjtës gjini.</li>
-            <li><strong>Heterofleksibël dhe Homofleksibël:</strong> tërheqje kryesisht heteroseksuale ose homoseksuale, me tërheqje të mundshme të rastësishme ndaj gjinive të tjera.</li>
-            <li><strong>Biseksual (Bi):</strong> tërheqje ndaj më shumë se një gjinie, jo domosdoshmërisht në të njëjtën mënyrë, në të njëjtën masë apo në të njëjtin moment (nuk kërkon domosdoshmërisht tërheqje ndaj gjinisë së vet).</li>
-            <li><strong>Panseksual (Pan):</strong> tërheqje ndaj njerëzve ku gjinia nuk është domosdoshmërisht një kriter përcaktues.</li>
-            <li><strong>Omniseksual dhe Poliseksual:</strong> <em>omniseksual</em> tregon tërheqje ndaj të gjitha gjinive, ku gjinia mund të ketë prapëseprapë një rol; <em>poliseksual</em> tregon, sipas përdorimit mbizotërues, tërheqje ndaj disa gjinive por jo ndaj të gjitha. Etiketat <em>bi</em>, <em>pan</em>, <em>omni</em> dhe <em>poli</em> mbivendosen shumë: secili zgjedh atë që e ndien më afër përvojës së vet.</li>
-            <li><strong>Abroseksual:</strong> orientim seksual i rrjedhshëm, që mund të ndryshojë ose të luhatet me kalimin e kohës (nuk është pavendosmëri dhe as zgjedhje e vullnetshme).</li>
-            <li><strong>Androseksual dhe Gineseksual:</strong> terma të përdorur për të përshkruar tërheqjen e drejtuar nga objekti i tërheqjes, pavarësisht nga gjinia e atij që e ndien. Përdorimet ndryshojnë: disa i përdorin për të treguar tërheqjen ndaj mashkullorisë ose femërores në vetvete, të tjerë ndaj burrave ose grave.</li>
-            <li><strong>Sapioseksual:</strong> term joformal (jo kategori klinike) i përdorur nga disa persona për të theksuar se sa qendrorë janë intelekti dhe dialogu në tërheqjen e tyre.</li>
-            <li><strong>Aloseksual:</strong> kush nuk identifikohet në spektrin aseksual dhe ndien tërheqje seksuale.</li>
-            <li><strong>Spektri aseksual (Ace):</strong>
-              <ul>
-                <li><strong>Aseksual:</strong> tërheqje seksuale e pakët ose e munguar. Dallon nga libidoja, sjelljet seksuale, abstinenca (që është zgjedhje) dhe dëshira për të pasur marrëdhënie apo dashuri.</li>
-                <li><strong>Demiseksual:</strong> tërheqja seksuale mund të lindë vetëm pasi të jetë ndërtuar një lidhje emocionale domethënëse (pa e garantuar atë automatikisht çdo lidhje emocionale).</li>
-                <li><strong>Gray-aseksual (<em>Gray-ace</em>):</strong> tërheqje seksuale e rrallë, e dobët ose e lidhur me rrethana të veçanta.</li>
-              </ul>
-            </li>
-          </ul>
-          <h4>Orientimi romantik</h4>
-          <ul>
-            <li><strong>Aloromantik:</strong> kush nuk i përket spektrit aromantik dhe ndien tërheqje romantike (në format e ndryshme si <em>heteroromantik, homoromantik, biromantik, panromantik, omniromantik…</em>).</li>
-            <li><strong>Spektri aromantik (Aro):</strong>
-              <ul>
-                <li><strong>Aromantik:</strong> tërheqje romantike e pakët ose e munguar. Nuk tregon paaftësi për të ndier dashuri, e as nuk pengon ndërtimin e miqësive shumë të thella apo lidhjeve të tjera të rëndësishme.</li>
-                <li><strong>Demiromantik:</strong> tërheqja romantike mund të shfaqet vetëm pas një lidhjeje emocionale domethënëse.</li>
-                <li><strong>Gray-romantik:</strong> tërheqje romantike e rrallë ose e kushtëzuar.</li>
-              </ul>
-            </li>
-            <li><strong>AroAce:</strong> kush identifikohet njëkohësisht në spektrin aromantik dhe në atë aseksual.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>6. Forma të tjera tërheqjeje</h3>
-          <p>Përveç tërheqjes seksuale dhe asaj romantike, shumë njerëz e shohin të dobishme të dallojnë edhe nuanca të tjera të tërheqjes njerëzore:</p>
-          <ul>
-            <li><strong>Tërheqja estetike:</strong> vlerësimi për bukurinë, pamjen ose stilin e një personi, pa nënkuptuar dëshirë romantike apo seksuale.</li>
-            <li><strong>Tërheqja sensuale:</strong> dëshira për afërsi ose kontakt fizik jo domosdoshmërisht seksual (për shembull përqafime, mbajtje përdore, ledhatime).</li>
-            <li><strong>Tërheqja platonike:</strong> dëshira për të ndërtuar një lidhje miqësore ose personale të thellë.</li>
-            <li><strong>Përputhja intelektuale:</strong> interes i fortë i lindur nga shkëmbimi i ideve, kurioziteti dhe dialogu.</li>
-          </ul>
-          <p>Këto dallime janë mjete të dobishme përshkruese, jo një klasifikim psikologjik universal. Dhe vlen gjithmonë një rregull i thjeshtë: <strong>asnjë formë dëshire apo afërsie nuk e zëvendëson kurrë pëlqimin e personit tjetër.</strong></p>
-        </div>
-
-        <div class="rule-card">
-          <h3>7. Modelet e marrëdhënieve</h3>
-          <p>Nuk janë orientime e as identitete gjinore, por përshkruajnë se si njerëzit zgjedhin t’i strukturojnë lidhjet e tyre, gjithmonë mbi bazën e transparencës dhe marrëveshjeve të qarta:</p>
-          <ul>
-            <li><strong>Monogamia:</strong> ekskluzivitet romantik dhe/ose seksual i rënë dakord mes dy personave (jo ekskluzivitet i çdo forme dashurie, si miqësia).</li>
-            <li><strong>Jomonogamia konsensuale / etike (ENM):</strong> term ombrellë për marrëdhënie ku të gjithë personat e përfshirë bien dakord shprehimisht për mundësinë e lidhjeve të tjera intime, romantike ose seksuale. Nuk ka asgjë të përbashkët me tradhtinë. Përfshin ndër të tjera:
-              <ul>
-                <li><strong>Poliamoria:</strong> mundësia për të jetuar disa marrëdhënie dashurie të vetëdijshme dhe konsensuale (mund të përjetohet edhe si model marrëdhënieje ose identitet personal, madje edhe në periudhat kur nuk ke më shumë se një partner në të njëjtën kohë).</li>
-                <li><strong>Marrëdhënia e hapur:</strong> një çift që bie dakord për hapësira lirie ndaj personave të tjerë, sipas kufijve që ndryshojnë shumë nga çifti në çift.</li>
-              </ul>
-            </li>
-            <li><strong>Anarkia e marrëdhënieve:</strong> një qasje që zgjedh të mos ndjekë hierarki apo skema të paracaktuara mes miqësisë, dashurisë dhe çiftit, duke e ndërtuar çdo lidhje sipas masës së vet — pa nënkuptuar mungesë angazhimi, kujdesi apo përgjegjësie.</li>
-            <li><strong>Marrëdhënia queerplatonike (QPR):</strong> një marrëdhënie jo konvencionalisht romantike, me forma intimiteti, përparësish ose angazhimi të përcaktuara lirisht nga personat e përfshirë; mund të përfshijë edhe gjeste ose elemente që zakonisht lidhen me romantizmin, pa zhvlerësuar vlerën e miqësive.</li>
-          </ul>
-        </div>
-
-        <div class="rule-card">
-          <h3>8. Terma të përbashkët dhe akronimi LGBTQIA+</h3>
-          <p>Disa fjalë nuk i përkasin vetëm një kategorie, por përshkojnë identitete gjinore, orientime dhe përvoja të ndryshme:</p>
-          <ul>
-            <li><strong>LGBTQIA+:</strong> akronim i përdorur zakonisht për të treguar persona <strong>L</strong>ezbike, <strong>G</strong>ej, <strong>B</strong>iseksualë, <strong>T</strong>ransgender, <strong>Q</strong>ueer ose <strong>Q</strong>uestioning (në eksplorim), <strong>I</strong>nterseksualë, <strong>A</strong>seksualë (dhe, në disa përdorime, <strong>A</strong>romantikë dhe <strong>A</strong>gender), me shenjën <strong>+</strong> për të përfshirë shumë përvoja të tjera. Shkurtimet dhe shtesat ndryshojnë sipas kontekstit.</li>
-            <li><strong>Queer:</strong> term ombrellë i rrjedhshëm, i përdorur nga ata që nuk identifikohen me kategoritë tradicionale ose parapëlqejnë të mos përdorin etiketa të ngurta, si për gjininë ashtu edhe për orientimin. Historikisht ka lindur në anglisht edhe me përdorim fyes, pastaj është rimarrë pozitivisht nga shumë njerëz të komunitetit; pikërisht për këtë histori, duhet përdorur vetëm për ata që identifikohen me këtë term.</li>
-            <li><strong>Questioning:</strong> kush është ende duke eksploruar dhe kuptuar identitetin e vet gjinor ose orientimin e vet.</li>
-            <li><strong>Ally (person aleat):</strong> kush, ndonëse është cisgender dhe heteroseksual, mbështet aktivisht një klimë të respektueshme dhe përfshirëse ndaj të gjitha identiteteve.</li>
-          </ul>
-          <div class="guide-callout">
-            <h4>Po të gjitha nuancat e tjera?</h4>
-            <p>Gjuha vazhdon të ndryshojë dhe ekzistojnë shumë fjalë dhe mikro-etiketa të tjera me të cilat një person mund të zgjedhë ta përshkruajë veten. Nuk ke nevojë t’i dish të gjitha përmendësh: busulla më e mirë mbetet gjithmonë dëgjimi me respekt i mënyrës si prezantohet personi që ke përballë.</p>
-          </div>
-        </div>
-
-        <div class="rule-card">
-          <h3>Dyshime të shpeshta, të sqaruara shkurt</h3>
-          <dl class="faq-list">
-            <div>
-              <dt>Cili është dallimi mes një gruaje trans dhe një femboy?</dt>
-              <dd>Një grua trans identifikohet si <strong>grua</strong>, pavarësisht nga pamja ose nga rrugëtimet e mundshme mjekësore. Një <em>femboy</em> është një person që e quan veten të tillë dhe zakonisht identifikohet si <strong>djalë/burrë</strong> (cis ose trans) ose si person jobinar me një shprehje tradicionalisht femërore. Edhe pse një femboy mund të zgjedhë ndryshime estetike ose trajtime hormonale, këto nuk janë tipare të domosdoshme e as tipike. Ta quash <em>femboy</em> një grua trans kundër vullnetit të saj është e gabuar.</dd>
+        <div class="rules-stack">
+          <section class="rule-card" id="perche" tabindex="-1">
+            <h3>Pse ky udhëzues</h3>
+            <p>Blalia ekziston për të takuar njerëz të vërtetë, për të bërë muhabet lirshëm, për të zbuluar vende të reja dhe për të ndërtuar lidhje ballë për ballë. Pikërisht sepse pret njerëz me histori, ndjeshmëri dhe rrugëtime shumë të ndryshme, mund të ndodhë të hasësh fjalë të reja që lidhen me identitetin, stilin ose mënyrën e të jetuarit të ndjenjave.</p>
+            <p>Ky udhëzues nuk është një traktat specialistësh e as një listë provimesh për t’u kaluar: është një pikë referimi e shkruar thjesht, e menduar si për ata që duan të qartësohen mbi terma që i dëgjojnë shpesh, ashtu edhe për ata që duan ta dinë që në çastin e parë se në Blalia çdo person pritet me natyrshmëri dhe respekt.</p>
+            <div class="guide-callout">
+              <h4>Shënim metodologjik</h4>
+              <p>Gjuha e identiteteve dhe e orientimeve zhvillohet me kalimin e kohës. Disa terma i përkasin literaturës shkencore, të tjerë përdorimit shoqëror dhe kulturor. Përkufizimet në këtë udhëzues kanë qëllim informues: nuk janë diagnoza, kategori të ngurta apo detyrime për t’u identifikuar. Ato shërbejnë për t’i kuptuar njerëzit, jo për t’i klasifikuar kundër vullnetit të tyre.</p>
             </div>
-            <div>
-              <dt>A mund të jetë një burrë trans femboy?</dt>
-              <dd>Po: të jesh burrë trans ka të bëjë me identitetin gjinor, ndërsa <em>femboy</em> ka të bëjë me shprehjen personale. Pikërisht ashtu si një burrë cisgender mund ta pëlqejë një estetikë femërore pa reshtur së qeni burrë, e njëjta gjë vlen edhe për një burrë trans.</dd>
-            </div>
-            <div>
-              <dt>Cili është dallimi mes një burri trans dhe një tomboy?</dt>
-              <dd>Një burrë trans identifikohet si <strong>burrë</strong>, pavarësisht nga pamja ose nga rrugëtimet e mundshme mjekësore. Një <em>tomboy</em> është një <strong>vajzë/grua</strong> (cis ose trans) — ose ndonjëherë një person jobinar — me stil, sjellje ose interesa të lidhura tradicionalisht me mashkullorinë, pa nënkuptuar kjo as identitet mashkullor e as një orientim seksual të caktuar.</dd>
-            </div>
-            <div>
-              <dt>A mund të jetë një grua trans tomboy?</dt>
-              <dd>Po: pikërisht ashtu si një grua cisgender mund të parapëlqejë një stil ose interesa tradicionalisht mashkullore pa reshtur së qeni grua, e njëjta gjë vlen edhe për një grua trans. Identiteti gjinor dhe shprehja personale mbeten dy dimensione të dallueshme.</dd>
-            </div>
-            <div>
-              <dt>A duhet të ketë pamje androgjene një person jobinar ose agender?</dt>
-              <dd>Jo. Një person jobinar ose <em>agender</em> mund të ketë një estetikë tradicionalisht femërore, mashkullore, androgjene ose të ndryshueshme me kalimin e kohës — dhe mund të ndjekë ose jo rrugëtime të afirmimit gjinor — pa reshtur së qeni jobinar ose agender.</dd>
-            </div>
-            <div>
-              <dt>Si funksionojnë orientimet si hetero, gej ose lezbike për ata që janë jobinarë ose agender?</dt>
-              <dd>Shumë fjalë tradicionale kanë lindur duke menduar vetëm binaritetin burrë/grua. Kush është jobinar ose agender përdor lirisht termin që e ndien më afër vetes (për shembull <em>queer</em>, <em>biseksual</em>, <em>panseksual</em>, <em>androseksual</em> ose <em>gineseksual</em>, ose <em>gej</em> ose <em>lezbike</em> sipas përvojës së vet), ose zgjedh të mos përdorë asnjë etiketë.</dd>
-            </div>
-            <div>
-              <dt>Çfarë dallimi ka mes biseksualit dhe panseksualit?</dt>
-              <dd>Në praktikë mbivendosen shumë. Zakonisht <em>biseksual</em> tregon tërheqje ndaj më shumë se një gjinie (jo domosdoshmërisht në të njëjtën mënyrë ose masë), ndërsa <em>panseksual</em> tregon tërheqje ku gjinia nuk është domosdoshmërisht një kriter përcaktues. Asnjëra prej tyre nuk i përjashton personat trans (burrat trans janë burra, gratë trans janë gra) dhe as personat jobinarë: secili zgjedh termin që e përshkruan më mirë.</dd>
-            </div>
-            <div>
-              <dt>Nëse një person është aseksual ose aromantik, a do të thotë se nuk do marrëdhënie?</dt>
-              <dd>Jo domosdoshmërisht: një person aseksual mund të dëshirojë dashuri, intimitet emocional dhe një lidhje në çift; një person aromantik mund të dëshirojë miqësi të thella, marrëdhënie queerplatonike ose lidhje seksuale. Çdo person e jeton spektrin e vet në mënyrë unike.</dd>
-            </div>
-          </dl>
-        </div>
+          </section>
 
-        <div class="rule-card">
-          <h3>Përemrat dhe gjuha italiane: si të orientohemi natyrshëm</h3>
-          <p>Në italisht shumë mbiemra dhe pjesore kanë gjini gramatikore (<em>benvenuto / benvenuta</em>), dhe është e natyrshme të pyesësh veten se si t’i drejtohesh në mënyrën e duhur një personi jobinar, <em>agender</em> ose <em>genderfluid</em>. Mjaftojnë disa kujdese të thjeshta:</p>
-          <ul>
-            <li><strong>Ndiq gjithmonë atë që tregon personi:</strong> disa persona jobinarë ose <em>agender</em> përdorin përemra mashkullorë, femërorë ose të dy në mënyrë të ndërsjellë; kush është <em>genderfluid</em> mund të parapëlqejë përemra të ndryshëm në momente të ndryshme, ose të mos ketë preferenca të ngurta.</li>
-            <li><strong>Përdor emrin dhe fjali natyrshëm neutrale:</strong> kur një person parapëlqen të mos përdoret as mashkullorja e as femërorja, italishtja ofron plot zgjidhje spontane dhe elegante — për shembull të përdorësh emrin e tij («chiediamo ad Alex») ose të zgjedhësh shprehje neutrale («che piacere averti qui!» në vend të «benvenuto/a», «tutto pronto?» në vend të «sei pronto/a?», «grazie per la disponibilità»).</li>
-            <li><strong>Zgjedhja gjuhësore e Blalia-s:</strong> në Blalia përdorim mundësitë e italishtes standarde për të komunikuar në mënyrë përfshirëse, të natyrshme, të qartë dhe të kuptueshme, duke u dhënë përparësi formulimeve që nuk kërkojnë simbole apo mbaresa jokonvencionale (si ylli ose schwa). Në këtë mënyrë garantojmë rrjedhshmëri si me shkrim ashtu edhe me gojë, duke respektuar njëkohësisht identitetin e çdo personi.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="dimensioni" tabindex="-1">
+            <h3>Pika e nisjes: pesë dimensione të dallueshme</h3>
+            <p>Një pjesë e madhe e konfuzionit lind kur i futim në të njëjtin thes aspekte që në fakt duhen parë veçmas. Për t’u orientuar qartë, ky udhëzues përdor një model informues që dallon pesë dimensione: ato mund të ndërveprojnë me njëra-tjetrën në jetën e një personi, por asnjëra nuk i përcakton automatikisht të tjerat.</p>
+            <ol>
+              <li><strong>Karakteristikat seksuale dhe seksi i caktuar në lindje</strong> — tiparet biologjike (kromozomet, hormonet, gonadet, anatomia) dhe klasifikimi i bërë në lindje.</li>
+              <li><strong>Identiteti gjinor</strong> — ndjesia e thellë dhe e brendshme për gjininë e vet.</li>
+              <li><strong>Shprehja gjinore</strong> — mënyra si një person shfaqet dhe shprehet nga jashtë (veshja, pamja, zëri, gjestikulacioni).</li>
+              <li><strong>Orientimi seksual</strong> — drejt kujt ndien një person tërheqje seksuale.</li>
+              <li><strong>Orientimi romantik</strong> — drejt kujt ndien një person tërheqje romantike.</li>
+            </ol>
+            <p class="guide-note"><em>Një sqarim i dobishëm:</em> në literaturën psikologjike orientimi seksual shpesh përkufizohet në një kuptim më të gjerë, duke përfshirë edhe përbërës emocionalë e të identitetit. Ndarja mes tërheqjes seksuale dhe asaj romantike (<em>modeli i tërheqjes së dyfishtë</em>, ose <em>Split Attraction Model</em>) është një mjet informues shumë i dobishëm — sidomos për të kuptuar spektrin aseksual dhe aromantik — por nuk është i detyrueshëm për këdo, dhe as nuk duhet ngatërruar me dallimin mes dashurisë së përgjithshme (si miqësia apo dashuria familjare) dhe romantizmit.</p>
+            <p>Mbajtja e këtyre dimensioneve të ndara zgjidh pothuajse çdo dyshim: <strong>nga trupi ose pamja e një personi nuk mund të nxirret automatikisht se kush është ai nga brenda, dhe as kush i pëlqen.</strong></p>
+          </section>
 
-        <div class="rule-card">
-          <h3>Si e jetojmë përfshirjen në Blalia</h3>
-          <p>Përtej fjalëve, ajo që ka rëndësi çdo ditë në Komunitetet, në Bisedat në Grup dhe në takimet ballë për ballë është mënyra si e trajtojmë njëri-tjetrin:</p>
-          <ul>
-            <li><strong>Emri i zgjedhur respektohet në Komunitetet dhe në Bisedat në Grup.</strong> Në Rregullat e Blalia-s, për t’u prezantuar mund të përdoret emri vetjak, i gjendjes civile ose i zgjedhur — pra ai me të cilin prezantohesh zakonisht në jetën reale, pavarësisht nga identiteti, shprehja gjinore apo rrugëtimet personale (ndryshe nga inicialet, nofkat ose pseudonimet). Emri i zgjedhur ka vlerë shoqërore brenda Komuniteteve dhe Bisedave në Grup — nuk është ndryshim ligjor i gjendjes civile — dhe nuk kërkon asnjë procedurë mjekësore apo burokratike. Nëse një person prezantohet me një emër dhe përemra të caktuar, përdorim pikërisht ata, pa përdorur kurrë emrin e mëparshëm kundër vullnetit të tij (<em>deadnaming</em>) dhe pa imponuar gjininë e gabuar (<em>misgendering</em>).</li>
-            <li><strong>Nuk gjykojmë nga pamja apo nga fotoja e profilit.</strong> Një foto, një zë ose një stil veshjeje nuk na tregon gjithçka për personin që kemi përballë: ia lëmë gjithmonë personit vetë të tregojë për veten, nëse dhe kur ka dëshirë.</li>
-            <li><strong>Kuriozitet po, ndërhyrje jo.</strong> Të pyesësh diçka me mirësjellje për t’u kuptuar më mirë është njerëzore; të bësh pyetje intime për trupin, terapitë, ndërhyrjet apo jetën private nuk është, nëse nuk e hap vetë personi bisedën. Pëlqimi vlen gjithmonë, si në gjeste ashtu edhe në pyetje.</li>
-            <li><strong>Asnjë outing.</strong> <em>Coming out</em> është një zgjedhje e lirë dhe personale. T’u tregosh në publik ose anëtarëve të tjerë diçka për identitetin ose orientimin e dikujt tjetër pa lejen e tij (<em>outing</em>) shkel privatësinë dhe besimin e tij.</li>
-            <li><strong>Gabimet pa dashje mund të ndodhin.</strong> Ka një ndryshim të madh mes një gabimi të paqëllimshëm dhe një mungese të qëllimshme respekti. Nëse të shpëton një përemër ose një term i gabuar nga pakujdesia, një ndjesë e sinqertë, një korrigjim i shpejtë dhe vazhdohet qetësisht.</li>
-            <li><strong>Të jesh aleat është e thjeshtë.</strong> Edhe kush është cisgender dhe heteroseksual është pjesë aktive e përfshirjes: mjafton të kontribuosh për një atmosferë të relaksuar, të respektosh identitetin e tjetrit dhe të mos u lësh vend shakave të papërshtatshme.</li>
-            <li><strong>Asnjë detyrim për t’u etiketuar.</strong> Në Blalia askush nuk është i detyruar të deklarojë orientimin ose identitetin e vet, e as të «shpjegohet» për të përligjur se kush është.</li>
-            <li><strong>Stafi është gjithmonë këtu.</strong> Nëse një koment ose një sjellje të bën të ndihesh keq, mund ta raportosh duke u përgjigjur me <code class="inline-code">@admin</code> në grup ose t’i shkruash privatisht Stafit apo në <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</li>
-          </ul>
-        </div>
+          <section class="rule-card" id="sesso" tabindex="-1">
+            <h3>1. Seksi dhe karakteristikat seksuale</h3>
+            <ul>
+              <li><strong>Karakteristikat seksuale dhe caktimi në lindje:</strong> karakteristikat seksuale përfshijnë kromozomet, hormonet, gonadet, anatominë e brendshme dhe të jashtme si dhe tiparet seksuale dytësore, dhe madje mund të ndryshojnë gjatë jetës. Në lindje zakonisht bëhet një klasifikim bazuar te gjenitalet e jashtme: shkurtimet <strong>AMAB</strong> (<em>Assigned Male At Birth</em>) dhe <strong>AFAB</strong> (<em>Assigned Female At Birth</em>) tregojnë përkatësisht caktimin si mashkull ose si femër në lindje, jo identitetin aktual të personit.</li>
+              <li><strong>Interseksualiteti — Variacionet e Karakteristikave të Seksit (VKS):</strong> përshkruan rastet kur një person lind me karakteristika seksuale (kromozomike, hormonale, gonadike ose anatomike) që nuk hyjnë plotësisht në përkufizimet binare tipike të mashkullit ose femrës. Këto variacione mund të vërehen në lindje, gjatë pubertetit ose edhe në moshë madhore. Interseksualiteti nuk është i barabartë me një «seks të tretë» të vetëm, nuk është orientim seksual dhe nuk përkon me identitetin transgjinor: një person interseksual mund të identifikohet si cisgjinor, transgjinor ose jobinar.</li>
+            </ul>
+          </section>
 
-        <div class="rule-card sources-card">
-          <h3>Burimet dhe transparenca editoriale</h3>
-          <p>Udhëzues i hartuar me ndihmën e mjeteve të inteligjencës artificiale, bazuar në burimet e listuara më poshtë.</p>
-          <p class="sources-note">Burimet e listuara janë referenca të konsultuara për saktësinë informuese të udhëzuesit; përmendja e tyre nuk nënkupton miratim apo mbështetje të Blalia-s nga entet e përmendura.</p>
-          <h4>Burime italiane</h4>
-          <ul class="sources-list">
-            <li><strong>InfoTrans (Istituto Superiore di Sanità dhe UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (burim institucional italian mbi identitetin, shprehjen, orientimet, VKS dhe afirmimin gjinor; konsultuar më 3 dhjetor 2026).</li>
-            <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (burim i shoqatave italiane mbi orientimin seksual dhe romantik, biseksualitetin dhe aseksualitetin; konsultuar më 3 dhjetor 2026).</li>
-            <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (këshillim gjuhësor mbi italishten standarde, yllin, schwa-në dhe zgjidhjet e natyrshme përfshirëse; konsultuar më 3 dhjetor 2026).</li>
-          </ul>
-          <h4>Burime ndërkombëtare</h4>
-          <ul class="sources-list">
-            <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (raport shkencor konsensusi mbi seksin, identitetin gjinor dhe orientimin seksual; konsultuar më 3 dhjetor 2026).</li>
-            <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (burim klinik mbi dallimin mes identitetit, disforisë, shprehjes dhe rrugëtimeve të afirmimit gjinor; konsultuar më 3 dhjetor 2026).</li>
-            <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italisht)</a> dhe <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (burim komunitar mbi spektrin aromantik, format e tjera të tërheqjes dhe marrëdhëniet queerplatonike; konsultuar më 3 dhjetor 2026).</li>
-            <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (burim institucional mbi traditat dhe rolet kulturore indigjene të Amerikës së Veriut; konsultuar më 3 dhjetor 2026).</li>
-          </ul>
+          <section class="rule-card" id="identita" tabindex="-1">
+            <h3>2. Identiteti gjinor</h3>
+            <p>Ka të bëjë me gjininë me të cilën një person identifikohet nga brenda, pavarësisht nga seksi i caktuar në lindje, pamja fizike apo rrugëtimet e mundshme mjekësore.</p>
+            <ul>
+              <li><strong>Cisgender (cis):</strong> person identiteti gjinor i të cilit përkon me seksin e caktuar në lindje.</li>
+              <li><strong>Transgender (trans):</strong> term ombrellë për këdo që ka një identitet gjinor të ndryshëm nga seksi i caktuar në lindje. Përfshin burrat trans (persona të caktuar femra në lindje që identifikohen si burra), gratë trans (persona të caktuar meshkuj në lindje që identifikohen si gra) dhe, për shumë njerëz, edhe ata që janë jobinarë. Identiteti trans nuk varet nga ndjekja e procedurave mjekësore ose të gjendjes civile.</li>
+              <li><strong>Jobinar (<em>Non-binary</em>, joformalisht <em>Enby</em>):</strong> term ombrellë për këdo që nuk identifikohet vetëm si burrë ose vetëm si grua. Nuk tregon një «gjini të tretë» të vetme diku në mes, por përfshin përvoja shumë të ndryshme nga njëra-tjetra: ata që ndihen mes ose përtej mashkullores dhe femërores, ata që identifikohen me më shumë se një gjini, ata që përjetojnë një identitet të rrjedhshëm me kalimin e kohës dhe ata që nuk identifikohen me asnjë gjini. Jo të gjithë personat jobinarë e përdorin etiketën <em>trans</em> për veten, dhe nuk nevojitet asnjë ndërhyrje mjekësore e as pamje androgjene për të qenë jobinar. Nën këtë ombrellë hyjnë disa vetëpërkufizime:
+                <ul>
+                  <li><strong>Agender:</strong> kush nuk ndien se ka një identitet gjinor ose vendoset jashtë vetë konceptit të gjinisë.</li>
+                  <li><strong>Genderfluid:</strong> kush përjeton një identitet gjinor që mund të ndryshojë ose të rrjedhë me kalimin e kohës.</li>
+                  <li><strong>Bigender / Poligender / Pangender:</strong> kush identifikohet përkatësisht me dy gjini, me më shumë gjini ose me një larmi shumë të gjerë gjinish, sipas vetëpërkufizimit të vet.</li>
+                  <li><strong>Demigender:</strong> kush ndien një identifikim të pjesshëm me një gjini (mashkullore, femërore ose jobinare; për shembull <em>demiboy</em> ose <em>demigirl</em>).</li>
+                  <li><strong>Genderqueer:</strong> term i gjerë ombrellë i përdorur nga ata që dalin jashtë kategorive tradicionale të gjinisë.</li>
+                </ul>
+              </li>
+              <li><strong>Identiteti gjinor dhe rolet shoqërore në kultura të ndryshme:</strong> ndarja e ngurtë në vetëm dy gjini nuk është universale në historinë njerëzore. Kultura të ndryshme kanë zhvilluar me kohën identitete dhe role shoqërore të posaçme, me kuptime të vetat që nuk mbivendosen mekanikisht mbi kategoritë bashkëkohore perëndimore: për shembull <strong>Two-Spirit</strong> (term bashkëkohor indigjen i Amerikës së Veriut që sjell ndërmend edhe tradita, role shoqërore e shpirtërore të shumë kombeve vendase, i dallueshëm nga koncepti perëndimor «jobinar»), <strong>Femminielli</strong> në traditën popullore napolitane dhe <strong>Hijra</strong> në komunitetet historike të nënkontinentit indian.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="espressione" tabindex="-1">
+            <h3>3. Shprehja gjinore</h3>
+            <p>Ka të bëjë me <strong>si shfaqet dhe shprehet një person</strong> nga jashtë përmes veshjes, stilit, pamjes, zërit dhe gjestikulacionit (elemente që jo gjithmonë janë rezultat i një zgjedhjeje plotësisht të qëllimshme). Kodet e mashkullorisë dhe të feminitetit ndryshojnë sipas kulturës dhe epokës historike, dhe shprehja gjinore nuk përcakton automatikisht as identitetin e as orientimin.</p>
+            <ul>
+              <li><strong>Mashkullore, femërore dhe androgjene:</strong> shprehjet më të dallueshme; androgjinia kombinon ose tejkalon tiparet që tradicionalisht lidhen me mashkulloren dhe femëroren, pa nënkuptuar automatikisht një identitet jobinar.</li>
+              <li><strong>Gender non-conforming (GNC):</strong> kush nuk ndjek pritshmëritë estetike ose të sjelljes që tradicionalisht lidhen me gjininë e vet (vlen për persona cisgender, transgender dhe jobinarë).</li>
+              <li><strong>Femboy:</strong> term joformal (një vetëpërkufizim, jo kategori klinike) i përdorur sidomos nga djem dhe burra — cisgender ose transgender — me një shprehje tradicionalisht femërore; ndonjëherë përdoret edhe nga disa persona jobinarë. Një trup i feminizuar ose një trajtim i mundshëm hormonal nuk e përcaktojnë më vete identitetin dhe nuk janë tipare të domosdoshme e as tipike për një femboy.</li>
+              <li><strong>Tomboy:</strong> term që tradicionalisht u referohet vajzave dhe grave — cisgender ose transgender — me stil, sjellje ose interesa të lidhura me mashkullorinë; mund të përdoret edhe nga disa persona jobinarë. <em>Femboy</em> dhe <em>tomboy</em> kanë histori përdorimi të ndryshme dhe nuk janë plotësisht pasqyrë e njëri-tjetrit, e as nuk duhen vënë nga jashtë vetëm duke parë pamjen e një personi.</li>
+              <li><strong>Butch dhe Femme:</strong> terma të lindur sidomos në kulturën lezbike dhe queer, sot të përdorur edhe nga persona biseksualë e jobinarë, të cilët mund të shprehin përkatësi kulturore dhe identitet përveç estetikës (përkatësisht më mashkullore ose më femërore).</li>
+              <li><strong>Crossdresser:</strong> kush vesh rroba që tradicionalisht lidhen me një gjini tjetër nga e veta (jo domosdoshmërisht privatisht ose herë pas here), pa nënkuptuar kjo një identitet transgender.</li>
+              <li><strong>Drag (<em>Drag Queen, Drag King, Drag Thing</em>):</strong> praktikë artistike dhe performuese që eksploron dhe zmadhon shprehjen gjinore (në skenë por jo vetëm). <em>Queen</em>, <em>king</em> dhe <em>thing</em> janë emërtime artistike, jo domosdoshmërisht identitete gjinore të përditshme.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="affermazione" tabindex="-1">
+            <h3>4. Afirmimi gjinor</h3>
+            <p>Me <strong>rrugëtim të afirmimit gjinor</strong> kuptohen zgjedhjet — personale dhe jo të detyrueshme — që disa persona transgender ose jobinarë ndërmarrin për të jetuar në harmoni me identitetin e tyre. Çdo rrugëtim është i ndryshëm dhe mund të përfshijë një ose më shumë plane:</p>
+            <ul>
+              <li><strong>Tranzicioni shoqëror:</strong> përdorimi i një emri të zgjedhur, përemrave të rinj ose ndryshimi i mënyrës së paraqitjes në jetën e përditshme.</li>
+              <li><strong>Tranzicioni mjekësor:</strong> trajtime të mundshme shëndetësore (si terapia hormonale ose ndërhyrje kirurgjikale), të vendosura individualisht së bashku me profesionistë të shëndetit.</li>
+              <li><strong>Tranzicioni ligjor ose i gjendjes civile:</strong> ndryshimi i të dhënave zyrtare në dokumente sipas procedurave të parashikuara nga ligji.</li>
+            </ul>
+            <p>Dy koncepte të dobishme për t’u njohur në këtë kontekst:</p>
+            <ul>
+              <li><strong>Disforia gjinore:</strong> shqetësimi psikologjik klinikisht domethënës që mund të lindë nga mospërputhja mes identitetit gjinor dhe seksit të caktuar në lindje. Jo të gjithë personat transgender përjetojnë disfori, dhe të qenit transgender në vetvete nuk është sëmundje e as çrregullim.</li>
+              <li><strong>Euforia gjinore:</strong> ndjenja e mirëqenies, lehtësimit dhe natyrshmërisë që një person provon kur gjinia e tij njihet dhe afirmohet.</li>
+              <li><strong>Transfemëror dhe transmashkullor:</strong> vetëpërkufizime më të gjera të përdorura nga persona transgender (binarë ose jobinarë) që ndihen të afërt me spektrin femëror ose mashkullor; nuk janë sinonime të <em>femboy</em> ose <em>tomboy</em>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="orientamenti" tabindex="-1">
+            <h3>5. Orientimi seksual dhe orientimi romantik</h3>
+            <p>Orientimi ka të bëjë me <strong>drejt kujt ndihet tërheqje</strong> — nuk reduktohet në sjelljet e kaluara apo marrëdhëniet e mëparshme, dhe i referohet gjithmonë <strong>gjinisë</strong> së njerëzve, jo seksit të caktuar në lindje (për shembull, një burrë heteroseksual që tërhiqet nga një grua trans mbetet heteroseksual).</p>
+            <h4>Orientimi seksual</h4>
+            <ul>
+              <li><strong>Heteroseksual:</strong> tërheqje ndaj personave të një gjinie të ndryshme nga e veta.</li>
+              <li><strong>Homoseksual (Gej / Lezbike):</strong> tërheqje ndaj personave të së njëjtës gjini.</li>
+              <li><strong>Heterofleksibël dhe Homofleksibël:</strong> tërheqje kryesisht heteroseksuale ose homoseksuale, me tërheqje të mundshme të rastësishme ndaj gjinive të tjera.</li>
+              <li><strong>Biseksual (Bi):</strong> tërheqje ndaj më shumë se një gjinie, jo domosdoshmërisht në të njëjtën mënyrë, në të njëjtën masë apo në të njëjtin moment (nuk kërkon domosdoshmërisht tërheqje ndaj gjinisë së vet).</li>
+              <li><strong>Panseksual (Pan):</strong> tërheqje ndaj njerëzve ku gjinia nuk është domosdoshmërisht një kriter përcaktues.</li>
+              <li><strong>Omniseksual dhe Poliseksual:</strong> <em>omniseksual</em> tregon tërheqje ndaj të gjitha gjinive, ku gjinia mund të ketë prapëseprapë një rol; <em>poliseksual</em> tregon, sipas përdorimit mbizotërues, tërheqje ndaj disa gjinive por jo ndaj të gjitha. Etiketat <em>bi</em>, <em>pan</em>, <em>omni</em> dhe <em>poli</em> mbivendosen shumë: secili zgjedh atë që e ndien më afër përvojës së vet.</li>
+              <li><strong>Abroseksual:</strong> orientim seksual i rrjedhshëm, që mund të ndryshojë ose të luhatet me kalimin e kohës (nuk është pavendosmëri dhe as zgjedhje e vullnetshme).</li>
+              <li><strong>Androseksual dhe Gineseksual:</strong> terma të përdorur për të përshkruar tërheqjen e drejtuar nga objekti i tërheqjes, pavarësisht nga gjinia e atij që e ndien. Përdorimet ndryshojnë: disa i përdorin për të treguar tërheqjen ndaj mashkullorisë ose femërores në vetvete, të tjerë ndaj burrave ose grave.</li>
+              <li><strong>Sapioseksual:</strong> term joformal (jo kategori klinike) i përdorur nga disa persona për të theksuar se sa qendrorë janë intelekti dhe dialogu në tërheqjen e tyre.</li>
+              <li><strong>Aloseksual:</strong> kush nuk identifikohet në spektrin aseksual dhe ndien tërheqje seksuale.</li>
+              <li><strong>Spektri aseksual (Ace):</strong>
+                <ul>
+                  <li><strong>Aseksual:</strong> tërheqje seksuale e pakët ose e munguar. Dallon nga libidoja, sjelljet seksuale, abstinenca (që është zgjedhje) dhe dëshira për të pasur marrëdhënie apo dashuri.</li>
+                  <li><strong>Demiseksual:</strong> tërheqja seksuale mund të lindë vetëm pasi të jetë ndërtuar një lidhje emocionale domethënëse (pa e garantuar atë automatikisht çdo lidhje emocionale).</li>
+                  <li><strong>Gray-aseksual (<em>Gray-ace</em>):</strong> tërheqje seksuale e rrallë, e dobët ose e lidhur me rrethana të veçanta.</li>
+                </ul>
+              </li>
+            </ul>
+            <h4>Orientimi romantik</h4>
+            <ul>
+              <li><strong>Aloromantik:</strong> kush nuk i përket spektrit aromantik dhe ndien tërheqje romantike (në format e ndryshme si <em>heteroromantik, homoromantik, biromantik, panromantik, omniromantik…</em>).</li>
+              <li><strong>Spektri aromantik (Aro):</strong>
+                <ul>
+                  <li><strong>Aromantik:</strong> tërheqje romantike e pakët ose e munguar. Nuk tregon paaftësi për të ndier dashuri, e as nuk pengon ndërtimin e miqësive shumë të thella apo lidhjeve të tjera të rëndësishme.</li>
+                  <li><strong>Demiromantik:</strong> tërheqja romantike mund të shfaqet vetëm pas një lidhjeje emocionale domethënëse.</li>
+                  <li><strong>Gray-romantik:</strong> tërheqje romantike e rrallë ose e kushtëzuar.</li>
+                </ul>
+              </li>
+              <li><strong>AroAce:</strong> kush identifikohet njëkohësisht në spektrin aromantik dhe në atë aseksual.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="altre-attrazioni" tabindex="-1">
+            <h3>6. Forma të tjera tërheqjeje</h3>
+            <p>Përveç tërheqjes seksuale dhe asaj romantike, shumë njerëz e shohin të dobishme të dallojnë edhe nuanca të tjera të tërheqjes njerëzore:</p>
+            <ul>
+              <li><strong>Tërheqja estetike:</strong> vlerësimi për bukurinë, pamjen ose stilin e një personi, pa nënkuptuar dëshirë romantike apo seksuale.</li>
+              <li><strong>Tërheqja sensuale:</strong> dëshira për afërsi ose kontakt fizik jo domosdoshmërisht seksual (për shembull përqafime, mbajtje përdore, ledhatime).</li>
+              <li><strong>Tërheqja platonike:</strong> dëshira për të ndërtuar një lidhje miqësore ose personale të thellë.</li>
+              <li><strong>Përputhja intelektuale:</strong> interes i fortë i lindur nga shkëmbimi i ideve, kurioziteti dhe dialogu.</li>
+            </ul>
+            <p>Këto dallime janë mjete të dobishme përshkruese, jo një klasifikim psikologjik universal. Dhe vlen gjithmonë një rregull i thjeshtë: <strong>asnjë formë dëshire apo afërsie nuk e zëvendëson kurrë pëlqimin e personit tjetër.</strong></p>
+          </section>
+
+          <section class="rule-card" id="modelli-relazionali" tabindex="-1">
+            <h3>7. Modelet e marrëdhënieve</h3>
+            <p>Nuk janë orientime e as identitete gjinore, por përshkruajnë se si njerëzit zgjedhin t’i strukturojnë lidhjet e tyre, gjithmonë mbi bazën e transparencës dhe marrëveshjeve të qarta:</p>
+            <ul>
+              <li><strong>Monogamia:</strong> ekskluzivitet romantik dhe/ose seksual i rënë dakord mes dy personave (jo ekskluzivitet i çdo forme dashurie, si miqësia).</li>
+              <li><strong>Jomonogamia konsensuale / etike (ENM):</strong> term ombrellë për marrëdhënie ku të gjithë personat e përfshirë bien dakord shprehimisht për mundësinë e lidhjeve të tjera intime, romantike ose seksuale. Nuk ka asgjë të përbashkët me tradhtinë. Përfshin ndër të tjera:
+                <ul>
+                  <li><strong>Poliamoria:</strong> mundësia për të jetuar disa marrëdhënie dashurie të vetëdijshme dhe konsensuale (mund të përjetohet edhe si model marrëdhënieje ose identitet personal, madje edhe në periudhat kur nuk ke më shumë se një partner në të njëjtën kohë).</li>
+                  <li><strong>Marrëdhënia e hapur:</strong> një çift që bie dakord për hapësira lirie ndaj personave të tjerë, sipas kufijve që ndryshojnë shumë nga çifti në çift.</li>
+                </ul>
+              </li>
+              <li><strong>Anarkia e marrëdhënieve:</strong> një qasje që zgjedh të mos ndjekë hierarki apo skema të paracaktuara mes miqësisë, dashurisë dhe çiftit, duke e ndërtuar çdo lidhje sipas masës së vet — pa nënkuptuar mungesë angazhimi, kujdesi apo përgjegjësie.</li>
+              <li><strong>Marrëdhënia queerplatonike (QPR):</strong> një marrëdhënie jo konvencionalisht romantike, me forma intimiteti, përparësish ose angazhimi të përcaktuara lirisht nga personat e përfshirë; mund të përfshijë edhe gjeste ose elemente që zakonisht lidhen me romantizmin, pa zhvlerësuar vlerën e miqësive.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="termini-trasversali" tabindex="-1">
+            <h3>8. Terma të përbashkët dhe akronimi LGBTQIA+</h3>
+            <p>Disa fjalë nuk i përkasin vetëm një kategorie, por përshkojnë identitete gjinore, orientime dhe përvoja të ndryshme:</p>
+            <ul>
+              <li><strong>LGBTQIA+:</strong> akronim i përdorur zakonisht për të treguar persona <strong>L</strong>ezbike, <strong>G</strong>ej, <strong>B</strong>iseksualë, <strong>T</strong>ransgender, <strong>Q</strong>ueer ose <strong>Q</strong>uestioning (në eksplorim), <strong>I</strong>nterseksualë, <strong>A</strong>seksualë (dhe, në disa përdorime, <strong>A</strong>romantikë dhe <strong>A</strong>gender), me shenjën <strong>+</strong> për të përfshirë shumë përvoja të tjera. Shkurtimet dhe shtesat ndryshojnë sipas kontekstit.</li>
+              <li><strong>Queer:</strong> term ombrellë i rrjedhshëm, i përdorur nga ata që nuk identifikohen me kategoritë tradicionale ose parapëlqejnë të mos përdorin etiketa të ngurta, si për gjininë ashtu edhe për orientimin. Historikisht ka lindur në anglisht edhe me përdorim fyes, pastaj është rimarrë pozitivisht nga shumë njerëz të komunitetit; pikërisht për këtë histori, duhet përdorur vetëm për ata që identifikohen me këtë term.</li>
+              <li><strong>Questioning:</strong> kush është ende duke eksploruar dhe kuptuar identitetin e vet gjinor ose orientimin e vet.</li>
+              <li><strong>Ally (person aleat):</strong> kush, ndonëse është cisgender dhe heteroseksual, mbështet aktivisht një klimë të respektueshme dhe përfshirëse ndaj të gjitha identiteteve.</li>
+            </ul>
+            <div class="guide-callout">
+              <h4>Po të gjitha nuancat e tjera?</h4>
+              <p>Gjuha vazhdon të ndryshojë dhe ekzistojnë shumë fjalë dhe mikro-etiketa të tjera me të cilat një person mund të zgjedhë ta përshkruajë veten. Nuk ke nevojë t’i dish të gjitha përmendësh: busulla më e mirë mbetet gjithmonë dëgjimi me respekt i mënyrës si prezantohet personi që ke përballë.</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="faq" tabindex="-1">
+            <h3>Dyshime të shpeshta, të sqaruara shkurt</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Cili është dallimi mes një gruaje trans dhe një femboy?</span></summary>
+                <div class="faq-item__body"><p>Një grua trans identifikohet si <strong>grua</strong>, pavarësisht nga pamja ose nga rrugëtimet e mundshme mjekësore. Një <em>femboy</em> është një person që e quan veten të tillë dhe zakonisht identifikohet si <strong>djalë/burrë</strong> (cis ose trans) ose si person jobinar me një shprehje tradicionalisht femërore. Edhe pse një femboy mund të zgjedhë ndryshime estetike ose trajtime hormonale, këto nuk janë tipare të domosdoshme e as tipike. Ta quash <em>femboy</em> një grua trans kundër vullnetit të saj është e gabuar.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>A mund të jetë një burrë trans femboy?</span></summary>
+                <div class="faq-item__body"><p>Po: të jesh burrë trans ka të bëjë me identitetin gjinor, ndërsa <em>femboy</em> ka të bëjë me shprehjen personale. Pikërisht ashtu si një burrë cisgender mund ta pëlqejë një estetikë femërore pa reshtur së qeni burrë, e njëjta gjë vlen edhe për një burrë trans.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Cili është dallimi mes një burri trans dhe një tomboy?</span></summary>
+                <div class="faq-item__body"><p>Një burrë trans identifikohet si <strong>burrë</strong>, pavarësisht nga pamja ose nga rrugëtimet e mundshme mjekësore. Një <em>tomboy</em> është një <strong>vajzë/grua</strong> (cis ose trans) — ose ndonjëherë një person jobinar — me stil, sjellje ose interesa të lidhura tradicionalisht me mashkullorinë, pa nënkuptuar kjo as identitet mashkullor e as një orientim seksual të caktuar.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>A mund të jetë një grua trans tomboy?</span></summary>
+                <div class="faq-item__body"><p>Po: pikërisht ashtu si një grua cisgender mund të parapëlqejë një stil ose interesa tradicionalisht mashkullore pa reshtur së qeni grua, e njëjta gjë vlen edhe për një grua trans. Identiteti gjinor dhe shprehja personale mbeten dy dimensione të dallueshme.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>A duhet të ketë pamje androgjene një person jobinar ose agender?</span></summary>
+                <div class="faq-item__body"><p>Jo. Një person jobinar ose <em>agender</em> mund të ketë një estetikë tradicionalisht femërore, mashkullore, androgjene ose të ndryshueshme me kalimin e kohës — dhe mund të ndjekë ose jo rrugëtime të afirmimit gjinor — pa reshtur së qeni jobinar ose agender.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Si funksionojnë orientimet si hetero, gej ose lezbike për ata që janë jobinarë ose agender?</span></summary>
+                <div class="faq-item__body"><p>Shumë fjalë tradicionale kanë lindur duke menduar vetëm binaritetin burrë/grua. Kush është jobinar ose agender përdor lirisht termin që e ndien më afër vetes (për shembull <em>queer</em>, <em>biseksual</em>, <em>panseksual</em>, <em>androseksual</em> ose <em>gineseksual</em>, ose <em>gej</em> ose <em>lezbike</em> sipas përvojës së vet), ose zgjedh të mos përdorë asnjë etiketë.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Çfarë dallimi ka mes biseksualit dhe panseksualit?</span></summary>
+                <div class="faq-item__body"><p>Në praktikë mbivendosen shumë. Zakonisht <em>biseksual</em> tregon tërheqje ndaj më shumë se një gjinie (jo domosdoshmërisht në të njëjtën mënyrë ose masë), ndërsa <em>panseksual</em> tregon tërheqje ku gjinia nuk është domosdoshmërisht një kriter përcaktues. Asnjëra prej tyre nuk i përjashton personat trans (burrat trans janë burra, gratë trans janë gra) dhe as personat jobinarë: secili zgjedh termin që e përshkruan më mirë.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>Nëse një person është aseksual ose aromantik, a do të thotë se nuk do marrëdhënie?</span></summary>
+                <div class="faq-item__body"><p>Jo domosdoshmërisht: një person aseksual mund të dëshirojë dashuri, intimitet emocional dhe një lidhje në çift; një person aromantik mund të dëshirojë miqësi të thella, marrëdhënie queerplatonike ose lidhje seksuale. Çdo person e jeton spektrin e vet në mënyrë unike.</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="pronomi" tabindex="-1">
+            <h3>Përemrat dhe gjuha italiane: si të orientohemi natyrshëm</h3>
+            <p>Në italisht shumë mbiemra dhe pjesore kanë gjini gramatikore (<em>benvenuto / benvenuta</em>), dhe është e natyrshme të pyesësh veten se si t’i drejtohesh në mënyrën e duhur një personi jobinar, <em>agender</em> ose <em>genderfluid</em>. Mjaftojnë disa kujdese të thjeshta:</p>
+            <ul>
+              <li><strong>Ndiq gjithmonë atë që tregon personi:</strong> disa persona jobinarë ose <em>agender</em> përdorin përemra mashkullorë, femërorë ose të dy në mënyrë të ndërsjellë; kush është <em>genderfluid</em> mund të parapëlqejë përemra të ndryshëm në momente të ndryshme, ose të mos ketë preferenca të ngurta.</li>
+              <li><strong>Përdor emrin dhe fjali natyrshëm neutrale:</strong> kur një person parapëlqen të mos përdoret as mashkullorja e as femërorja, italishtja ofron plot zgjidhje spontane dhe elegante — për shembull të përdorësh emrin e tij («chiediamo ad Alex») ose të zgjedhësh shprehje neutrale («che piacere averti qui!» në vend të «benvenuto/a», «tutto pronto?» në vend të «sei pronto/a?», «grazie per la disponibilità»).</li>
+              <li><strong>Zgjedhja gjuhësore e Blalia-s:</strong> në Blalia përdorim mundësitë e italishtes standarde për të komunikuar në mënyrë përfshirëse, të natyrshme, të qartë dhe të kuptueshme, duke u dhënë përparësi formulimeve që nuk kërkojnë simbole apo mbaresa jokonvencionale (si ylli ose schwa). Në këtë mënyrë garantojmë rrjedhshmëri si me shkrim ashtu edhe me gojë, duke respektuar njëkohësisht identitetin e çdo personi.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="su-blalia" tabindex="-1">
+            <h3>Si e jetojmë përfshirjen në Blalia</h3>
+            <p>Përtej fjalëve, ajo që ka rëndësi çdo ditë në Komunitetet, në Bisedat në Grup dhe në takimet ballë për ballë është mënyra si e trajtojmë njëri-tjetrin:</p>
+            <ul>
+              <li><strong>Emri i zgjedhur respektohet në Komunitetet dhe në Bisedat në Grup.</strong> Në Rregullat e Blalia-s, për t’u prezantuar mund të përdoret emri vetjak, i gjendjes civile ose i zgjedhur — pra ai me të cilin prezantohesh zakonisht në jetën reale, pavarësisht nga identiteti, shprehja gjinore apo rrugëtimet personale (ndryshe nga inicialet, nofkat ose pseudonimet). Emri i zgjedhur ka vlerë shoqërore brenda Komuniteteve dhe Bisedave në Grup — nuk është ndryshim ligjor i gjendjes civile — dhe nuk kërkon asnjë procedurë mjekësore apo burokratike. Nëse një person prezantohet me një emër dhe përemra të caktuar, përdorim pikërisht ata, pa përdorur kurrë emrin e mëparshëm kundër vullnetit të tij (<em>deadnaming</em>) dhe pa imponuar gjininë e gabuar (<em>misgendering</em>).</li>
+              <li><strong>Nuk gjykojmë nga pamja apo nga fotoja e profilit.</strong> Një foto, një zë ose një stil veshjeje nuk na tregon gjithçka për personin që kemi përballë: ia lëmë gjithmonë personit vetë të tregojë për veten, nëse dhe kur ka dëshirë.</li>
+              <li><strong>Kuriozitet po, ndërhyrje jo.</strong> Të pyesësh diçka me mirësjellje për t’u kuptuar më mirë është njerëzore; të bësh pyetje intime për trupin, terapitë, ndërhyrjet apo jetën private nuk është, nëse nuk e hap vetë personi bisedën. Pëlqimi vlen gjithmonë, si në gjeste ashtu edhe në pyetje.</li>
+              <li><strong>Asnjë outing.</strong> <em>Coming out</em> është një zgjedhje e lirë dhe personale. T’u tregosh në publik ose anëtarëve të tjerë diçka për identitetin ose orientimin e dikujt tjetër pa lejen e tij (<em>outing</em>) shkel privatësinë dhe besimin e tij.</li>
+              <li><strong>Gabimet pa dashje mund të ndodhin.</strong> Ka një ndryshim të madh mes një gabimi të paqëllimshëm dhe një mungese të qëllimshme respekti. Nëse të shpëton një përemër ose një term i gabuar nga pakujdesia, një ndjesë e sinqertë, një korrigjim i shpejtë dhe vazhdohet qetësisht.</li>
+              <li><strong>Të jesh aleat është e thjeshtë.</strong> Edhe kush është cisgender dhe heteroseksual është pjesë aktive e përfshirjes: mjafton të kontribuosh për një atmosferë të relaksuar, të respektosh identitetin e tjetrit dhe të mos u lësh vend shakave të papërshtatshme.</li>
+              <li><strong>Asnjë detyrim për t’u etiketuar.</strong> Në Blalia askush nuk është i detyruar të deklarojë orientimin ose identitetin e vet, e as të «shpjegohet» për të përligjur se kush është.</li>
+              <li><strong>Stafi është gjithmonë këtu.</strong> Nëse një koment ose një sjellje të bën të ndihesh keq, mund ta raportosh duke u përgjigjur me <code class="inline-code">@admin</code> në grup ose t’i shkruash privatisht Stafit apo në <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="fonti" tabindex="-1">
+            <h3>Burimet dhe transparenca editoriale</h3>
+            <p>Udhëzues i hartuar me ndihmën e mjeteve të inteligjencës artificiale, bazuar në burimet e listuara më poshtë.</p>
+            <p class="sources-note">Burimet e listuara janë referenca të konsultuara për saktësinë informuese të udhëzuesit; përmendja e tyre nuk nënkupton miratim apo mbështetje të Blalia-s nga entet e përmendura.</p>
+            <h4>Burime italiane</h4>
+            <ul class="sources-list">
+              <li><strong>InfoTrans (Istituto Superiore di Sanità dhe UNAR)</strong> — <a href="https://www.infotrans.it/it-schede-8-glossario_transgender" rel="noopener">Identità di genere: glossario</a> (burim institucional italian mbi identitetin, shprehjen, orientimet, VKS dhe afirmimin gjinor; konsultuar më 3 dhjetor 2026).</li>
+              <li><strong>Arcigay</strong> — <a href="https://www.arcigay.it/wp-content/uploads/2023/10/Chi-Sono-io_Toolkit_Arcigay.pdf" rel="noopener">Chi sono io? Toolkit per famiglie e scuole (2023)</a> (burim i shoqatave italiane mbi orientimin seksual dhe romantik, biseksualitetin dhe aseksualitetin; konsultuar më 3 dhjetor 2026).</li>
+              <li><strong>Accademia della Crusca</strong> — <a href="https://accademiadellacrusca.it/it/consulenza/un-asterisco-sul-genere/4018" rel="noopener">Un asterisco sul genere (2021)</a> (këshillim gjuhësor mbi italishten standarde, yllin, schwa-në dhe zgjidhjet e natyrshme përfshirëse; konsultuar më 3 dhjetor 2026).</li>
+            </ul>
+            <h4>Burime ndërkombëtare</h4>
+            <ul class="sources-list">
+              <li><strong>National Academies of Sciences, Engineering, and Medicine (NASEM)</strong> — <a href="https://www.nationalacademies.org/read/26424/chapter/3" rel="noopener">Measuring Sex, Gender Identity, and Sexual Orientation (2022)</a> (raport shkencor konsensusi mbi seksin, identitetin gjinor dhe orientimin seksual; konsultuar më 3 dhjetor 2026).</li>
+              <li><strong>American Psychiatric Association (APA)</strong> — <a href="https://www.psychiatry.org/patients-families/gender-dysphoria/what-is-gender-dysphoria" rel="noopener">What is Gender Dysphoria?</a> (burim klinik mbi dallimin mes identitetit, disforisë, shprehjes dhe rrugëtimeve të afirmimit gjinor; konsultuar më 3 dhjetor 2026).</li>
+              <li><strong>AUREA (Aromantic-spectrum Union for Recognition, Education, and Advocacy)</strong> — <a href="https://www.aromanticism.org/it/termini-base" rel="noopener">Termini base (italisht)</a> dhe <a href="https://www.aromanticism.org/en/attraction-relationship-terms" rel="noopener">Aromantic Attraction and Relationship Terms</a> (burim komunitar mbi spektrin aromantik, format e tjera të tërheqjes dhe marrëdhëniet queerplatonike; konsultuar më 3 dhjetor 2026).</li>
+              <li><strong>Indian Health Service (U.S. Department of Health and Human Services)</strong> — <a href="https://www.ihs.gov/lgbt/twospirit/" rel="noopener">Two-Spirit</a> (burim institucional mbi traditat dhe rolet kulturore indigjene të Amerikës së Veriut; konsultuar më 3 dhjetor 2026).</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
@@ -437,7 +469,7 @@
         <div class="rule-card">
           <p class="guide-badge">Udhëzues në përgatitje</p>
           <p>Po përgatisim një udhëzues të posaçëm për t’i bërë Komunitetet, Bisedat në Grup dhe takimet ballë për ballë të Blalia-s akoma më të qarta, të rehatshme dhe mikpritëse për njerëzit me vështirësi në shkrim, në të folur ose në vëmendje (si disleksia, çrregullimet specifike të të nxënit, ADHD dhe neurodivergjenca të tjera) si dhe për personat me aftësi të kufizuara fizike, motorike ose shqisore.</p>
-          <p>Nëse ke sugjerime, përvoja ose këshilla praktike që do të doje t’i shihje të përfshira në këtë udhëzues, mund të na shkruash që tani në <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a>.</p>
+          <p>Nëse ke sugjerime, përvoja ose këshilla praktike që do të doje t’i shihje të përfshira në këtë udhëzues, mund të na shkruash që tani në <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a>.</p>
         </div>
       </div>
     </section>
@@ -453,14 +485,14 @@
 <footer class="footer">
   <div class="footer__inner">
     <div class="footer__meta">
-      <nav class="footer__nav" aria-label="Navigimi kryesor">
+      <nav class="footer__nav" aria-label="Blalia · që nga 2016">
         <a href="../">Kreu</a>
         <a href="../gruppi/">Grupet</a>
         <a href="../regole/">Rregullat</a>
         <a href="./">Përfshirja</a>
         <a href="https://blalia.net/privacy/" hreflang="it" lang="it" rel="noopener">Privacy</a>
       </nav>
-      <p>Kontakte: <a href="https://t.me/ParlaConBlalia">@ParlaConBlalia</a></p>
+      <p>Kontakte: <a href="https://t.me/ParlaConBlalia" rel="noopener">@ParlaConBlalia</a></p>
     </div>
     <p>Blalia · që nga 2016</p>
   </div>
