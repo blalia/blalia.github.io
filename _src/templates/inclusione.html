@@ -17,8 +17,9 @@
     <div class="dir-controls dir-controls--rules">
       <div class="dir-tabs" role="group" aria-label="{{inc_filter_label}}">
         <button type="button" class="dir-tab" data-tab="genere" aria-pressed="true">{{inc_tab_gender}}</button>
-        <!-- Scheda 2 predisposta per il futuro: rimuovere l’attributo hidden qui e sul pannello corrispondente quando la guida sarà pronta. -->
-        <button type="button" class="dir-tab" data-tab="accessibilita" aria-pressed="false" hidden>{{inc_tab_access}}</button>
+        <button type="button" class="dir-tab" data-tab="accessibilita" aria-pressed="false">{{inc_tab_access}}</button>
+        <button type="button" class="dir-tab" data-tab="culture" aria-pressed="false">{{inc_tab_culture}}</button>
+        <button type="button" class="dir-tab" data-tab="confini" aria-pressed="false">{{inc_tab_boundaries}}</button>
       </div>
     </div>
 
@@ -293,15 +294,387 @@
       </div>
     </section>
 
-    <section class="dir-panel" data-panel="accessibilita" aria-labelledby="accessibilita" hidden>
+    <section class="dir-panel" data-panel="accessibilita" aria-labelledby="accessibilita" hidden="until-found">
       <div class="dir-panel__head">
         <h2 id="accessibilita">{{a_h2}}</h2>
       </div>
-      <div class="rules-stack">
-        <div class="rule-card">
-          <p class="guide-badge">{{a_badge}}</p>
-          <p>{{a_p1}}</p>
-          <p>{{a_p2}}</p>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="{{a_h2}}">
+          <ol class="page-toc__list">
+            <li><a href="#acc-perche">{{a_why_title}}</a></li>
+            <li><a href="#acc-modello">{{a_s1_title}}</a></li>
+            <li><a href="#acc-neuro">{{a_s2_title}}</a></li>
+            <li><a href="#acc-disabilita">{{a_s3_title}}</a></li>
+            <li><a href="#acc-chat">{{a_s4_title}}</a></li>
+            <li><a href="#acc-incontri">{{a_s5_title}}</a></li>
+            <li><a href="#acc-faq">{{a_faq_title}}</a></li>
+            <li><a href="#acc-su-blalia">{{a_blalia_title}}</a></li>
+            <li><a href="#acc-fonti">{{a_src_title}}</a></li>
+          </ol>
+        </nav>
+
+        <div class="rules-stack">
+          <section class="rule-card" id="acc-perche" tabindex="-1">
+            <h3>{{a_why_title}}</h3>
+            <p>{{a_why_p1}}</p>
+            <p>{{a_why_p2}}</p>
+            <div class="guide-callout">
+              <h4>{{a_method_title}}</h4>
+              <p>{{a_method_p}}</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="acc-modello" tabindex="-1">
+            <h3>{{a_s1_title}}</h3>
+            <p>{{a_s1_p}}</p>
+            <ul>
+              <li>{{a_s1_b1}}</li>
+              <li>{{a_s1_b2}}</li>
+              <li>{{a_s1_b3}}</li>
+              <li>{{a_s1_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="acc-neuro" tabindex="-1">
+            <h3>{{a_s2_title}}</h3>
+            <p>{{a_s2_p}}</p>
+            <ul>
+              <li>{{a_s2_b1}}</li>
+              <li>{{a_s2_b2}}</li>
+              <li>{{a_s2_b3}}</li>
+              <li>{{a_s2_b4}}</li>
+              <li>{{a_s2_b5}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="acc-disabilita" tabindex="-1">
+            <h3>{{a_s3_title}}</h3>
+            <p>{{a_s3_p}}</p>
+            <ul>
+              <li>{{a_s3_b1}}</li>
+              <li>{{a_s3_b2}}</li>
+              <li>{{a_s3_b3}}</li>
+              <li>{{a_s3_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="acc-chat" tabindex="-1">
+            <h3>{{a_s4_title}}</h3>
+            <p>{{a_s4_p}}</p>
+            <ul>
+              <li>{{a_s4_b1}}</li>
+              <li>{{a_s4_b2}}</li>
+              <li>{{a_s4_b3}}</li>
+              <li>{{a_s4_b4}}</li>
+              <li>{{a_s4_b5}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="acc-incontri" tabindex="-1">
+            <h3>{{a_s5_title}}</h3>
+            <p>{{a_s5_p}}</p>
+            <ul>
+              <li>{{a_s5_b1}}</li>
+              <li>{{a_s5_b2}}</li>
+              <li>{{a_s5_b3}}</li>
+              <li>{{a_s5_b4}}</li>
+              <li>{{a_s5_b5}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="acc-faq" tabindex="-1">
+            <h3>{{a_faq_title}}</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{a_faq_q1}}</span></summary>
+                <div class="faq-item__body"><p>{{a_faq_a1}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{a_faq_q2}}</span></summary>
+                <div class="faq-item__body"><p>{{a_faq_a2}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{a_faq_q3}}</span></summary>
+                <div class="faq-item__body"><p>{{a_faq_a3}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{a_faq_q4}}</span></summary>
+                <div class="faq-item__body"><p>{{a_faq_a4}}</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="acc-su-blalia" tabindex="-1">
+            <h3>{{a_blalia_title}}</h3>
+            <p>{{a_blalia_p}}</p>
+            <ul>
+              <li>{{a_blalia_b1}}</li>
+              <li>{{a_blalia_b2}}</li>
+              <li>{{a_blalia_b3}}</li>
+              <li>{{a_blalia_b4}}</li>
+              <li>{{a_blalia_b5}}</li>
+              <li>{{a_blalia_b6}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="acc-fonti" tabindex="-1">
+            <h3>{{a_src_title}}</h3>
+            <p>{{a_src_p1}}</p>
+            <p class="sources-note">{{a_src_note}}</p>
+            <ul class="sources-list">
+              <li>{{a_src_1}}</li>
+              <li>{{a_src_2}}</li>
+              <li>{{a_src_3}}</li>
+              <li>{{a_src_4}}</li>
+              <li>{{a_src_5}}</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="dir-panel" data-panel="culture" aria-labelledby="culture" hidden="until-found">
+      <div class="dir-panel__head">
+        <h2 id="culture">{{c_h2}}</h2>
+      </div>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="{{c_h2}}">
+          <ol class="page-toc__list">
+            <li><a href="#cul-perche">{{c_why_title}}</a></li>
+            <li><a href="#cul-stili">{{c_s1_title}}</a></li>
+            <li><a href="#cul-lingua">{{c_s2_title}}</a></li>
+            <li><a href="#cul-nomi">{{c_s3_title}}</a></li>
+            <li><a href="#cul-incontri">{{c_s4_title}}</a></li>
+            <li><a href="#cul-faq">{{c_faq_title}}</a></li>
+            <li><a href="#cul-su-blalia">{{c_blalia_title}}</a></li>
+            <li><a href="#cul-fonti">{{c_src_title}}</a></li>
+          </ol>
+        </nav>
+
+        <div class="rules-stack">
+          <section class="rule-card" id="cul-perche" tabindex="-1">
+            <h3>{{c_why_title}}</h3>
+            <p>{{c_why_p1}}</p>
+            <p>{{c_why_p2}}</p>
+            <div class="guide-callout">
+              <h4>{{c_method_title}}</h4>
+              <p>{{c_method_p}}</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="cul-stili" tabindex="-1">
+            <h3>{{c_s1_title}}</h3>
+            <p>{{c_s1_p}}</p>
+            <ul>
+              <li>{{c_s1_b1}}</li>
+              <li>{{c_s1_b2}}</li>
+              <li>{{c_s1_b3}}</li>
+              <li>{{c_s1_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cul-lingua" tabindex="-1">
+            <h3>{{c_s2_title}}</h3>
+            <p>{{c_s2_p}}</p>
+            <ul>
+              <li>{{c_s2_b1}}</li>
+              <li>{{c_s2_b2}}</li>
+              <li>{{c_s2_b3}}</li>
+              <li>{{c_s2_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cul-nomi" tabindex="-1">
+            <h3>{{c_s3_title}}</h3>
+            <p>{{c_s3_p}}</p>
+            <ul>
+              <li>{{c_s3_b1}}</li>
+              <li>{{c_s3_b2}}</li>
+              <li>{{c_s3_b3}}</li>
+              <li>{{c_s3_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cul-incontri" tabindex="-1">
+            <h3>{{c_s4_title}}</h3>
+            <p>{{c_s4_p}}</p>
+            <ul>
+              <li>{{c_s4_b1}}</li>
+              <li>{{c_s4_b2}}</li>
+              <li>{{c_s4_b3}}</li>
+              <li>{{c_s4_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cul-faq" tabindex="-1">
+            <h3>{{c_faq_title}}</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{c_faq_q1}}</span></summary>
+                <div class="faq-item__body"><p>{{c_faq_a1}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{c_faq_q2}}</span></summary>
+                <div class="faq-item__body"><p>{{c_faq_a2}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{c_faq_q3}}</span></summary>
+                <div class="faq-item__body"><p>{{c_faq_a3}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{c_faq_q4}}</span></summary>
+                <div class="faq-item__body"><p>{{c_faq_a4}}</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="cul-su-blalia" tabindex="-1">
+            <h3>{{c_blalia_title}}</h3>
+            <p>{{c_blalia_p}}</p>
+            <ul>
+              <li>{{c_blalia_b1}}</li>
+              <li>{{c_blalia_b2}}</li>
+              <li>{{c_blalia_b3}}</li>
+              <li>{{c_blalia_b4}}</li>
+              <li>{{c_blalia_b5}}</li>
+              <li>{{c_blalia_b6}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="cul-fonti" tabindex="-1">
+            <h3>{{c_src_title}}</h3>
+            <p>{{c_src_p1}}</p>
+            <p class="sources-note">{{c_src_note}}</p>
+            <ul class="sources-list">
+              <li>{{c_src_1}}</li>
+              <li>{{c_src_2}}</li>
+              <li>{{c_src_3}}</li>
+              <li>{{c_src_4}}</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="dir-panel" data-panel="confini" aria-labelledby="confini" hidden="until-found">
+      <div class="dir-panel__head">
+        <h2 id="confini">{{b_h2}}</h2>
+      </div>
+      <div class="guide-layout">
+        <nav class="page-toc" aria-label="{{b_h2}}">
+          <ol class="page-toc__list">
+            <li><a href="#cnf-perche">{{b_why_title}}</a></li>
+            <li><a href="#cnf-battuta">{{b_s1_title}}</a></li>
+            <li><a href="#cnf-chat">{{b_s2_title}}</a></li>
+            <li><a href="#cnf-dalvivo">{{b_s3_title}}</a></li>
+            <li><a href="#cnf-bystander">{{b_s4_title}}</a></li>
+            <li><a href="#cnf-faq">{{b_faq_title}}</a></li>
+            <li><a href="#cnf-su-blalia">{{b_blalia_title}}</a></li>
+            <li><a href="#cnf-fonti">{{b_src_title}}</a></li>
+          </ol>
+        </nav>
+
+        <div class="rules-stack">
+          <section class="rule-card" id="cnf-perche" tabindex="-1">
+            <h3>{{b_why_title}}</h3>
+            <p>{{b_why_p1}}</p>
+            <p>{{b_why_p2}}</p>
+            <div class="guide-callout">
+              <h4>{{b_method_title}}</h4>
+              <p>{{b_method_p}}</p>
+            </div>
+          </section>
+
+          <section class="rule-card" id="cnf-battuta" tabindex="-1">
+            <h3>{{b_s1_title}}</h3>
+            <p>{{b_s1_p}}</p>
+            <ul>
+              <li>{{b_s1_b1}}</li>
+              <li>{{b_s1_b2}}</li>
+              <li>{{b_s1_b3}}</li>
+              <li>{{b_s1_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cnf-chat" tabindex="-1">
+            <h3>{{b_s2_title}}</h3>
+            <p>{{b_s2_p}}</p>
+            <ul>
+              <li>{{b_s2_b1}}</li>
+              <li>{{b_s2_b2}}</li>
+              <li>{{b_s2_b3}}</li>
+              <li>{{b_s2_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cnf-dalvivo" tabindex="-1">
+            <h3>{{b_s3_title}}</h3>
+            <p>{{b_s3_p}}</p>
+            <ul>
+              <li>{{b_s3_b1}}</li>
+              <li>{{b_s3_b2}}</li>
+              <li>{{b_s3_b3}}</li>
+              <li>{{b_s3_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cnf-bystander" tabindex="-1">
+            <h3>{{b_s4_title}}</h3>
+            <p>{{b_s4_p}}</p>
+            <ul>
+              <li>{{b_s4_b1}}</li>
+              <li>{{b_s4_b2}}</li>
+              <li>{{b_s4_b3}}</li>
+              <li>{{b_s4_b4}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card" id="cnf-faq" tabindex="-1">
+            <h3>{{b_faq_title}}</h3>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{b_faq_q1}}</span></summary>
+                <div class="faq-item__body"><p>{{b_faq_a1}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{b_faq_q2}}</span></summary>
+                <div class="faq-item__body"><p>{{b_faq_a2}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{b_faq_q3}}</span></summary>
+                <div class="faq-item__body"><p>{{b_faq_a3}}</p></div>
+              </details>
+              <details class="faq-item">
+                <summary><svg class="faq-item__chevron" width="12" height="12" viewBox="0 0 448 512" aria-hidden="true"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M235.3 411.3c-6.2 6.2-16.4 6.2-22.6 0l-208-208c-6.2-6.2-6.2-16.4 0-22.6s16.4-6.2 22.6 0L224 377.4 420.7 180.7c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6l-208 208z"/></svg><span>{{b_faq_q4}}</span></summary>
+                <div class="faq-item__body"><p>{{b_faq_a4}}</p></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="rule-card" id="cnf-su-blalia" tabindex="-1">
+            <h3>{{b_blalia_title}}</h3>
+            <p>{{b_blalia_p}}</p>
+            <ul>
+              <li>{{b_blalia_b1}}</li>
+              <li>{{b_blalia_b2}}</li>
+              <li>{{b_blalia_b3}}</li>
+              <li>{{b_blalia_b4}}</li>
+              <li>{{b_blalia_b5}}</li>
+              <li>{{b_blalia_b6}}</li>
+            </ul>
+          </section>
+
+          <section class="rule-card sources-card" id="cnf-fonti" tabindex="-1">
+            <h3>{{b_src_title}}</h3>
+            <p>{{b_src_p1}}</p>
+            <p class="sources-note">{{b_src_note}}</p>
+            <ul class="sources-list">
+              <li>{{b_src_1}}</li>
+              <li>{{b_src_2}}</li>
+              <li>{{b_src_3}}</li>
+              <li>{{b_src_4}}</li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>

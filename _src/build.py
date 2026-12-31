@@ -388,6 +388,10 @@ def strip_rich_tokens(s: str) -> str:
         .replace("{strong_close}", "")
         .replace("{em_open}", "")
         .replace("{em_close}", "")
+        .replace("{learn_link_open}", "")
+        .replace("{learn_link_close}", "")
+        .replace("{rules_link_open}", "")
+        .replace("{rules_link_close}", "")
         .replace("{contact_link}", "@ParlaConBlalia")
         .replace("{admin_tag}", "@admin")
     )
@@ -519,16 +523,22 @@ def build_json_ld(
         }
     else:
         inc = loc["inclusione"]
+        faq_pairs = (
+            [(f"g_faq_q{n}", f"g_faq_a{n}") for n in range(1, 9)]
+            + [(f"a_faq_q{n}", f"a_faq_a{n}") for n in range(1, 5)]
+            + [(f"c_faq_q{n}", f"c_faq_a{n}") for n in range(1, 5)]
+            + [(f"b_faq_q{n}", f"b_faq_a{n}") for n in range(1, 5)]
+        )
         faq_entities = [
             {
                 "@type": "Question",
-                "name": inc[f"g_faq_q{n}"],
+                "name": inc[qk],
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": strip_rich_tokens(inc[f"g_faq_a{n}"]),
+                    "text": strip_rich_tokens(inc[ak]),
                 },
             }
-            for n in range(1, 9)
+            for qk, ak in faq_pairs
         ]
         payload = {
             "@context": "https://schema.org",
@@ -536,7 +546,7 @@ def build_json_ld(
                 {
                     "@type": "Article",
                     "@id": f"{canonical_url}#article",
-                    "headline": inc["g_h2"],
+                    "headline": inc["inc_h1"],
                     "name": page_title,
                     "description": meta_desc,
                     "inLanguage": lang["bcp47"],
@@ -633,6 +643,10 @@ def render_rich_text(s: str, is_rtl: bool) -> str:
         .replace("{strong_close}", "</strong>")
         .replace("{em_open}", "<em>")
         .replace("{em_close}", "</em>")
+        .replace("{learn_link_open}", '<a href="../gruppi/#impara">')
+        .replace("{learn_link_close}", "</a>")
+        .replace("{rules_link_open}", '<a href="../regole/">')
+        .replace("{rules_link_close}", "</a>")
         .replace("{contact_link}", contact_a)
         .replace("{admin_tag}", admin_code)
     )
@@ -1314,10 +1328,31 @@ def render_inclusion_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "g_lang_p", "g_lang_b1", "g_lang_b2", "g_lang_b3",
         "g_blalia_b1", "g_blalia_b2", "g_blalia_b3", "g_blalia_b4",
         "g_blalia_b5", "g_blalia_b6", "g_blalia_b7", "g_blalia_b8",
-        "a_p2",
+        # Tab 2: accessibilita
+        "a_s1_b1", "a_s1_b2", "a_s1_b3", "a_s1_b4",
+        "a_s2_b1", "a_s2_b2", "a_s2_b3", "a_s2_b4", "a_s2_b5",
+        "a_s3_b1", "a_s3_b2", "a_s3_b3", "a_s3_b4",
+        "a_s4_b1", "a_s4_b2", "a_s4_b3", "a_s4_b4", "a_s4_b5",
+        "a_s5_b1", "a_s5_b2", "a_s5_b3", "a_s5_b4", "a_s5_b5",
+        "a_faq_a1", "a_faq_a2", "a_faq_a3", "a_faq_a4",
+        "a_blalia_b1", "a_blalia_b2", "a_blalia_b3", "a_blalia_b4", "a_blalia_b5", "a_blalia_b6",
+        # Tab 3: culture
+        "c_s1_b1", "c_s1_b2", "c_s1_b3", "c_s1_b4",
+        "c_s2_b1", "c_s2_b2", "c_s2_b3", "c_s2_b4",
+        "c_s3_b1", "c_s3_b2", "c_s3_b3", "c_s3_b4",
+        "c_s4_b1", "c_s4_b2", "c_s4_b3", "c_s4_b4",
+        "c_faq_a1", "c_faq_a2", "c_faq_a3", "c_faq_a4",
+        "c_blalia_b1", "c_blalia_b2", "c_blalia_b3", "c_blalia_b4", "c_blalia_b5", "c_blalia_b6",
+        # Tab 4: confini
+        "b_s1_b1", "b_s1_b2", "b_s1_b3", "b_s1_b4",
+        "b_s2_b1", "b_s2_b2", "b_s2_b3", "b_s2_b4",
+        "b_s3_b1", "b_s3_b2", "b_s3_b3", "b_s3_b4",
+        "b_s4_b1", "b_s4_b2", "b_s4_b3", "b_s4_b4",
+        "b_faq_a1", "b_faq_a2", "b_faq_a3", "b_faq_a4",
+        "b_blalia_b1", "b_blalia_b2", "b_blalia_b3", "b_blalia_b4", "b_blalia_b5", "b_blalia_b6",
     ]
     plain_keys = [
-        "inc_h1", "inc_subtitle", "inc_tab_gender", "inc_tab_access",
+        "inc_h1", "inc_subtitle", "inc_tab_gender", "inc_tab_access", "inc_tab_culture", "inc_tab_boundaries",
         "g_h2", "g_why_title", "g_why_p1", "g_why_p2", "g_method_title", "g_method_p",
         "g_dim_title", "g_dim_p1", "g_s1_title", "g_s2_title", "g_s2_p", "g_s3_title",
         "g_s4_title", "g_s4_p2", "g_s5_title", "g_s5_sex_h4", "g_s5_rom_h4",
@@ -1326,7 +1361,25 @@ def render_inclusion_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         "g_faq_q1", "g_faq_q2", "g_faq_q3", "g_faq_q4", "g_faq_q5", "g_faq_q6", "g_faq_q7", "g_faq_q8",
         "g_lang_title", "g_blalia_title", "g_blalia_p",
         "g_src_title", "g_src_p1", "g_src_note", "g_src_it_h4", "g_src_int_h4",
-        "a_h2", "a_badge", "a_p1", "inc_cta_text", "inc_cta_btn",
+        # Tab 2: accessibilita
+        "a_h2", "a_why_title", "a_why_p1", "a_why_p2", "a_method_title", "a_method_p",
+        "a_s1_title", "a_s1_p", "a_s2_title", "a_s2_p", "a_s3_title", "a_s3_p",
+        "a_s4_title", "a_s4_p", "a_s5_title", "a_s5_p", "a_faq_title",
+        "a_faq_q1", "a_faq_q2", "a_faq_q3", "a_faq_q4",
+        "a_blalia_title", "a_blalia_p", "a_src_title", "a_src_p1", "a_src_note",
+        # Tab 3: culture
+        "c_h2", "c_why_title", "c_why_p1", "c_why_p2", "c_method_title", "c_method_p",
+        "c_s1_title", "c_s1_p", "c_s2_title", "c_s2_p", "c_s3_title", "c_s3_p",
+        "c_s4_title", "c_s4_p", "c_faq_title",
+        "c_faq_q1", "c_faq_q2", "c_faq_q3", "c_faq_q4",
+        "c_blalia_title", "c_blalia_p", "c_src_title", "c_src_p1", "c_src_note",
+        # Tab 4: confini
+        "b_h2", "b_why_title", "b_why_p1", "b_why_p2", "b_method_title", "b_method_p",
+        "b_s1_title", "b_s1_p", "b_s2_title", "b_s2_p", "b_s3_title", "b_s3_p",
+        "b_s4_title", "b_s4_p", "b_faq_title",
+        "b_faq_q1", "b_faq_q2", "b_faq_q3", "b_faq_q4",
+        "b_blalia_title", "b_blalia_p", "b_src_title", "b_src_p1", "b_src_note",
+        "inc_cta_text", "inc_cta_btn",
     ]
 
     ctx = {
@@ -1349,6 +1402,42 @@ def render_inclusion_page(lang: dict, loc: dict, hreflang_block: str) -> str:
             "https://www.aromanticism.org/en/attraction-relationship-terms",
         ),
         "g_src_int_4": render_source_link(inc["g_src_int_4"], "https://www.ihs.gov/lgbt/twospirit/"),
+        "a_src_1": render_source_two_links(
+            inc["a_src_1"],
+            "https://www.who.int/publications/i/item/9789240063624",
+            "https://www.who.int/news-room/fact-sheets/detail/autism",
+        ),
+        "a_src_2": render_source_link(inc["a_src_2"], "https://www.who.int/publications/i/item/9789240049338"),
+        "a_src_3": render_source_two_links(
+            inc["a_src_3"],
+            "https://doi.org/10.1093/bmb/ldaa021",
+            "https://doi.org/10.1080/09687599.2012.710008",
+        ),
+        "a_src_4": render_source_two_links(
+            inc["a_src_4"],
+            "https://doi.org/10.1016/j.neubiorev.2021.01.022",
+            "https://doi.org/10.1145/2513383.2513447",
+        ),
+        "a_src_5": render_source_link(inc["a_src_5"], "https://www.w3.org/TR/WCAG22/"),
+        "c_src_1": render_source_two_links(
+            inc["c_src_1"],
+            "https://fra.europa.eu/en/publication/2023/being-black-eu",
+            "https://fra.europa.eu/en/publication/2024/being-muslim-eu",
+        ),
+        "c_src_2": render_source_link(inc["c_src_2"], "https://doi.org/10.1057/jibs.2014.26"),
+        "c_src_3": render_source_link(inc["c_src_3"], "https://doi.org/10.1016/j.jesp.2010.05.025"),
+        "c_src_4": render_source_link(inc["c_src_4"], "https://doi.org/10.1057/jibs.2009.85"),
+        "b_src_1": render_source_link(
+            inc["b_src_1"],
+            "https://www.ilo.org/publication/joint-reports/experiences-violence-and-harassment-work-global-first-survey",
+        ),
+        "b_src_2": render_source_link(inc["b_src_2"], "https://doi.org/10.1037/1076-8998.6.1.64"),
+        "b_src_3": render_source_link(inc["b_src_3"], "https://doi.org/10.1016/j.chb.2016.12.055"),
+        "b_src_4": render_source_two_links(
+            inc["b_src_4"],
+            "https://doi.org/10.5465/amr.2005.16387886",
+            "https://doi.org/10.1080/09585192.2015.1023331",
+        ),
         "dir_arrow": "←" if is_rtl else "→",
     }
     for k in rich_keys:

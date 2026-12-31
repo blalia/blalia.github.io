@@ -64,10 +64,21 @@ CJK_FILE_BY_BCP47 = {
 }
 
 EXPECTED_TOC_IDS = [
+    # genere (14)
     "perche", "dimensioni", "sesso", "identita", "espressione", "affermazione",
     "orientamenti", "altre-attrazioni", "modelli-relazionali", "termini-trasversali",
     "faq", "pronomi", "su-blalia", "fonti",
+    # accessibilita (9)
+    "acc-perche", "acc-modello", "acc-neuro", "acc-disabilita", "acc-chat",
+    "acc-incontri", "acc-faq", "acc-su-blalia", "acc-fonti",
+    # culture (8)
+    "cul-perche", "cul-stili", "cul-lingua", "cul-nomi", "cul-incontri",
+    "cul-faq", "cul-su-blalia", "cul-fonti",
+    # confini (8)
+    "cnf-perche", "cnf-battuta", "cnf-chat", "cnf-dalvivo", "cnf-bystander",
+    "cnf-faq", "cnf-su-blalia", "cnf-fonti",
 ]
+EXPECTED_INCLUSION_TABS = ("genere", "accessibilita", "culture", "confini")
 
 BASE_URL = "https://blalia.github.io"
 VOID_TAGS = {"meta", "link", "source", "img", "hr", "br", "input"}
@@ -116,6 +127,7 @@ class PageValidator(HTMLParser):
         self.errors = []
         self.html_attrs = {}
         self.ids = set()
+        self.dup_ids = []
         self.hreflangs = []
         self.canonical_url = None
         self.og_url = None
@@ -145,8 +157,8 @@ class PageValidator(HTMLParser):
         self.groups_script_found = False
         self.rules_script_found = False
         self.inclusion_script_found = False
-        self.access_tab_hidden = False
-        self.access_panel_hidden = False
+        self.inclusion_tabs = {}
+        self.inclusion_panels = set()
         self.logo_href = None
         self.cta_href = None
         self.nav_links = []
@@ -167,6 +179,8 @@ class PageValidator(HTMLParser):
         if tag not in VOID_TAGS:
             self.stack.append(tag)
         if "id" in attr_dict:
+            if attr_dict["id"] in self.ids:
+                self.dup_ids.append(attr_dict["id"])
             self.ids.add(attr_dict["id"])
 
         if tag == "html":
@@ -220,10 +234,10 @@ class PageValidator(HTMLParser):
         elif tag == "button":
             if "aria-label" in attr_dict:
                 self.meta_contents.append(attr_dict["aria-label"])
-            if attr_dict.get("data-tab") == "accessibilita":
-                self.access_tab_hidden = "hidden" in attr_dict
-        elif tag == "section" and attr_dict.get("data-panel") == "accessibilita":
-            self.access_panel_hidden = "hidden" in attr_dict
+            if "data-tab" in attr_dict:
+                self.inclusion_tabs[attr_dict["data-tab"]] = "hidden" in attr_dict
+        elif tag == "section" and "data-panel" in attr_dict:
+            self.inclusion_panels.add(attr_dict["data-panel"])
         elif tag == "source" and "srcset" in attr_dict:
             self.local_refs.append(attr_dict["srcset"])
         elif tag == "img" and "src" in attr_dict:
@@ -431,8 +445,8 @@ def check_page(
                 if not {"Article", "FAQPage", "BreadcrumbList"}.issubset(types):
                     errs.append(f"Inclusion JSON-LD missing required types: {types}")
                 faq = next((n for n in graph if n.get("@type") == "FAQPage"), {})
-                if len(faq.get("mainEntity", [])) != 8:
-                    errs.append("Inclusion JSON-LD FAQPage must contain 8 questions")
+                if len(faq.get("mainEntity", [])) != 20:
+                    errs.append(f"Inclusion JSON-LD FAQPage must contain 20 questions, got {len(faq.get('mainEntity', []))}")
         except json.JSONDecodeError as exc:
             errs.append(f"Invalid JSON-LD: {exc}")
 
@@ -507,10 +521,15 @@ def check_page(
     if expected_page == "inclusione/":
         if not v.inclusion_script_found:
             errs.append("Missing <script src='...inclusione.js' defer>")
-        if not v.access_tab_hidden:
-            errs.append("Tab accessibilita should be hidden")
-        if not v.access_panel_hidden:
-            errs.append("Panel accessibilita should be hidden")
+        for tab_name in EXPECTED_INCLUSION_TABS:
+            if tab_name not in v.inclusion_tabs:
+                errs.append(f"Missing inclusion tab button: {tab_name}")
+            elif v.inclusion_tabs[tab_name]:
+                errs.append(f"Inclusion tab button should be visible: {tab_name}")
+            if tab_name not in v.inclusion_panels:
+                errs.append(f"Missing inclusion panel: {tab_name}")
+        if v.dup_ids:
+            errs.append(f"Duplicate IDs found: {v.dup_ids}")
         missing_toc = [tid for tid in EXPECTED_TOC_IDS if tid not in v.ids]
         if missing_toc:
             errs.append(f"Missing TOC target IDs: {missing_toc}")
