@@ -48,9 +48,8 @@
       if (isCurrent) {
         link.setAttribute("aria-current", "location");
         if (toc.scrollWidth > toc.clientWidth) {
-          try {
-            link.scrollIntoView({ block: "nearest", inline: "nearest" });
-          } catch (e) {}
+          var targetLeft = link.offsetLeft - (toc.clientWidth - link.offsetWidth) / 2;
+          toc.scrollTo({ left: Math.max(0, targetLeft), behavior: "auto" });
         }
       } else {
         link.removeAttribute("aria-current");

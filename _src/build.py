@@ -1300,6 +1300,139 @@ def render_rules_page(lang: dict, loc: dict, hreflang_block: str) -> str:
     })
 
 
+def build_it_extra_inclusion() -> tuple[str, str]:
+    """Schede aggiuntive in solo italiano su /inclusione/ finché non partono le traduzioni."""
+    guides = [
+        {
+            "key": "corpi",
+            "tab": "Corpi e aspetto fisico",
+            "h2": "Corpi, aspetto fisico e rispetto",
+            "sections": [
+                (
+                    "crp-perche",
+                    "Perché evitare commenti sull’aspetto",
+                    "Nelle Community partiamo dalla foto profilo pubblica e puntiamo agli incontri dal vivo. Trattare il corpo altrui come argomento di conversazione — anche con commenti che sembrano complimenti — crea disagio e allontana le persone.",
+                    [
+                        "<strong>Niente commenti non richiesti su peso o forma:</strong> un dimagrimento rapido o una variazione fisica possono essere legati a stress, lutto o cure. Evita sia battute sia elogi invadenti sul corpo.",
+                        "<strong>Differenze visibili con naturalezza:</strong> davanti a cicatrici, segni sulla pelle, perdita di capelli o protesi, evita sguardi insistenti e domande («cosa ti è successo?»). Lascia sempre alla persona la scelta se raccontare.",
+                        "<strong>Niente sorveglianza del piatto o domande intime:</strong> non commentare cosa mangia chi è a tavola ed evita domande su gravidanze o figli.",
+                        "<strong>In privato se serve davvero:</strong> frasi pubbliche come «hai una brutta cera» mettono a disagio; se ti preoccupi davvero, chiedi «come va oggi?» con discrezione.",
+                    ],
+                ),
+            ],
+        },
+        {
+            "key": "disaccordo",
+            "tab": "Disaccordo e confronto",
+            "h2": "Disaccordo sulle idee, mai sulle persone",
+            "sections": [
+                (
+                    "dis-confronto",
+                    "Discutere bene nelle chat e nei gruppi",
+                    "Un gruppo sano non è uno spazio dove si finge di pensarla allo stesso modo: è un posto in cui si può discutere con franchezza restando rispettosi.",
+                    [
+                        "<strong>Attacca il problema, non la persona:</strong> altro è dire «questo orario è scomodo per chi arriva da fuori», altro è dire «tu non pensi mai agli altri». Resta sui fatti concreti.",
+                        "<strong>Osservazioni senza etichette:</strong> descrivi l’episodio preciso e l’effetto avuto, evitando giudizi globali. Se una frase ti colpisce, ascolta e prenditi un momento prima di rispondere a caldo.",
+                        "<strong>Scuse che funzionano davvero:</strong> riconosci il fatto senza «ma» difensivi, riconosci l’impatto e di’ cosa cambierai da ora in poi.",
+                        "<strong>Spazio equilibrato per tutte le persone:</strong> evita di monopolizzare la conversazione; lasciare spazio anche a chi interviene poco migliora il clima del gruppo.",
+                    ],
+                ),
+            ],
+        },
+        {
+            "key": "digitale",
+            "tab": "Digitale e Telegram",
+            "h2": "Dimestichezza diversa con Telegram e notifiche",
+            "sections": [
+                (
+                    "dig-telegram",
+                    "Usare Telegram con rispetto per tutti i ritmi",
+                    "Non tutte le persone usano lo smartphone e le app allo stesso modo, e la dimestichezza digitale non dipende dall’età: dipende da abitudini, strumenti e tempo.",
+                    [
+                        "<strong>Nessuna ironia sulle domande tecniche:</strong> chiedere come si usa una funzione di Telegram (argomenti, sondaggi, privacy, risposta a un messaggio) è normalissimo.",
+                        "<strong>Meno raffiche di notifiche:</strong> meglio un messaggio completo e chiaro che dieci frammenti inviati uno dopo l’altro.",
+                        "<strong>Nessun obbligo di risposta immediata:</strong> un messaggio in chat non è automaticamente urgente. Rispetta tempi, pause e fasce di riposo altrui.",
+                        "<strong>Occhio agli strumenti nuovi:</strong> se si introduce un bot, un modulo o un sondaggio, spiega in due righe a cosa serve e lascia spazio per chiedere aiuto in semplicità.",
+                    ],
+                ),
+            ],
+        },
+        {
+            "key": "budget",
+            "tab": "Budget e pari opportunità",
+            "h2": "Budget diversi, trasporti e percorsi di vita",
+            "sections": [
+                (
+                    "bdg-uscite",
+                    "Uscite e partecipazione alla portata di tutte le persone",
+                    "Partecipare a un gruppo non dovrebbe mai dipendere dal portafoglio, dall’auto privata o dal titolo di studio.",
+                    [
+                        "<strong>Alterna uscite gratuite ed economiche:</strong> oltre a cene o locali, proponi passeggiate, mostre gratuite, caffè o picnic.",
+                        "<strong>Attenzione a orari e trasporti:</strong> indica se il luogo è raggiungibile con i mezzi pubblici e non fare ironia né insistenze quando qualcuno salta un’uscita per costi o distanza.",
+                        "<strong>Pari dignità per ogni lavoro e percorso:</strong> nessuna gerarchia tra chi ha studiato all’università e chi no, o tra lavori d’ufficio e lavori manuali e operativi.",
+                        "<strong>Niente cerchie chiuse:</strong> le proposte aperte pubblicate in Community evitano che le occasioni restino solo nel passaparola di pochi.",
+                    ],
+                ),
+            ],
+        },
+        {
+            "key": "eta",
+            "tab": "Età e generazioni",
+            "h2": "Oltre gli stereotipi d’età",
+            "sections": [
+                (
+                    "eta-generazioni",
+                    "A vent’anni come a settanta",
+                    "Nelle Community e nelle Chat di Gruppo convivono persone adulte di generazioni diverse: contano il rispetto e la voglia di partecipare, non l’anno di nascita.",
+                    [
+                        "<strong>Nessuna etichetta verso i più giovani:</strong> evita luoghi comuni come «poco affidabili» o «superficiali» verso chi è appena entrato nella vita adulta o in un nuovo gruppo.",
+                        "<strong>Nessuna etichetta verso chi ha più anni:</strong> non dare per scontato che chi ha più età sia meno aperto, meno attivo o «non portato» per le tecnologie e gli incontri misti.",
+                        "<strong>Stesso spazio per tutte le età:</strong> chiunque può proporre un’uscita, dire la propria in chat e fare domande senza sentirsi «fuori posto».",
+                    ],
+                ),
+            ],
+        },
+    ]
+
+    tab_parts = []
+    panel_parts = []
+    for g in guides:
+        key = g["key"]
+        tab_parts.append(
+            f'\n        <button type="button" class="dir-tab" data-tab="{key}" aria-pressed="false">{esc_text(g["tab"])}</button>'
+        )
+        toc_items = []
+        cards = []
+        for sec_id, sec_title, sec_p, bullets in g["sections"]:
+            toc_items.append(f'            <li><a href="#{sec_id}">{esc_text(sec_title)}</a></li>')
+            li_html = "\n".join(f"              <li>{b}</li>" for b in bullets)
+            cards.append(
+                f'          <section class="rule-card" id="{sec_id}" tabindex="-1">\n'
+                f"            <h3>{esc_text(sec_title)}</h3>\n"
+                f"            <p>{esc_text(sec_p)}</p>\n"
+                f"            <ul>\n{li_html}\n            </ul>\n"
+                f"          </section>"
+            )
+        panel_parts.append(
+            f'\n\n    <section class="dir-panel" data-panel="{key}" aria-labelledby="{key}" hidden="until-found">\n'
+            f'      <div class="dir-panel__head">\n'
+            f'        <h2 id="{key}">{esc_text(g["h2"])}</h2>\n'
+            f"      </div>\n"
+            f'      <div class="guide-layout">\n'
+            f'        <nav class="page-toc" aria-label="{esc_attr(g["h2"])}">\n'
+            f'          <ol class="page-toc__list">\n'
+            + "\n".join(toc_items)
+            + "\n          </ol>\n"
+            f"        </nav>\n\n"
+            f'        <div class="rules-stack">\n'
+            + "\n".join(cards)
+            + "\n        </div>\n"
+            f"      </div>\n"
+            f"    </section>"
+        )
+    return "".join(tab_parts), "".join(panel_parts)
+
+
 def render_inclusion_page(lang: dict, loc: dict, hreflang_block: str) -> str:
     is_italian = bool(lang.get("is_italian"))
     is_rtl = lang["dir"] == "rtl"
@@ -1440,6 +1573,9 @@ def render_inclusion_page(lang: dict, loc: dict, hreflang_block: str) -> str:
         ),
         "dir_arrow": "←" if is_rtl else "→",
     }
+    extra_it_tabs, extra_it_panels = build_it_extra_inclusion() if is_italian else ("", "")
+    ctx["extra_it_tabs"] = extra_it_tabs
+    ctx["extra_it_panels"] = extra_it_panels
     for k in rich_keys:
         ctx[k] = render_rich_text(inc[k], is_rtl)
     for k in plain_keys:
