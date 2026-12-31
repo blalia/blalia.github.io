@@ -933,7 +933,7 @@ def render_common_partials(lang: dict, loc: dict, active_page: str, root_prefix:
         og_desc = inc["inc_og_description"]
         og_type = "article"
         skip_label = inc["inc_h1"]
-        extra_scripts = f'\n<script src="{root_prefix}inclusione.js" defer></script>'
+        extra_scripts = f'\n<script src="{root_prefix}inclusione.js?v=20261231" defer></script>'
         home_href, groups_href, rules_href, inclusion_href = "../", "../gruppi/", "../regole/", "./"
         cta_href = "../gruppi/"
 

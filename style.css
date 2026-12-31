@@ -1725,7 +1725,6 @@ hr {
     overflow-x: auto;
     overflow-y: visible;
     padding: 0.6rem;
-    scroll-snap-type: inline proximity;
     scroll-padding-inline: 2.5rem;
     --fade-size: 2.5rem;
     --fade-dir: right;

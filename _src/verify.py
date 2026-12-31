@@ -256,7 +256,7 @@ class PageValidator(HTMLParser):
                     self.groups_script_found = True
                 if attr_dict["src"].endswith("rules.js") and "defer" in attr_dict:
                     self.rules_script_found = True
-                if attr_dict["src"].endswith("inclusione.js") and "defer" in attr_dict:
+                if attr_dict["src"].split("?", 1)[0].endswith("inclusione.js") and "defer" in attr_dict:
                     self.inclusion_script_found = True
         elif tag == "select" and attr_dict.get("id") == "lang-select":
             self.lang_select_found = True

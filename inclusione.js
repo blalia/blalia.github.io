@@ -47,10 +47,6 @@
       link.classList.toggle("is-current", isCurrent);
       if (isCurrent) {
         link.setAttribute("aria-current", "location");
-        if (toc.scrollWidth > toc.clientWidth) {
-          var targetLeft = link.offsetLeft - (toc.clientWidth - link.offsetWidth) / 2;
-          toc.scrollTo({ left: Math.max(0, targetLeft), behavior: "auto" });
-        }
       } else {
         link.removeAttribute("aria-current");
       }
